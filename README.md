@@ -44,6 +44,7 @@ python3 -m streamlit run app.py                          # opens http://localhos
 ```bash
 python3 update_live.py           # 0a) fixtures of the running season -> app_data/live_fixtures.csv
 python3 update_data.py           # 0b) newest public data     -> daten/ (optional refresh)
+API_FOOTBALL_KEY=... python3 update_injuries.py   # 0c) current injuries of all clubs (optional, free key)
 python3 build_player_weeks.py    # 1) player-week table      -> daten/player_weeks.csv      (~1 min)
 python3 train_evaluate.py        # 2) train/validation/test  -> ergebnisse/ (metrics, figures) (~3 min)
 python3 prepare_dashboard.py     # 3) final model + scores   -> app_data/                   (~3 min)
@@ -154,9 +155,15 @@ used to choose. Differences of ±0.01 are within the uncertainty.
   AI access (robots.txt, licence). In the app the staff therefore enter this week's minutes and who is unavailable
   (or paste them from Excel; the fields start from each player's average of last season); the model, trained on all
   completed seasons, scores the squad at once.
+- **Who is injured or suspended right now, for all 18 clubs:** `update_injuries.py` asks the API-Football
+  `/injuries` endpoint (api-sports.io) every morning which players each club will miss in its next Bundesliga match
+  ("Missing Fixture" = out, "Questionable" = doubtful, with the reason, e.g. hamstring injury or yellow cards) and
+  writes `app_data/unavailable_api.csv`. It needs a free API key (100 requests per day; the script uses 10) stored
+  as the GitHub repository secret `API_FOOTBALL_KEY`; if the API fails, the last list is kept. Players who are out get no risk score and count as injured
+  teammates for the others; doubtful players are scored and marked.
   That is also how a club would use the product: it has these numbers from its own match sheets every week.
 - **Automatic updates for every matchday:** the GitHub Action `.github/workflows/weekly_update.yml` runs every
-  morning: `update_live.py` → `update_data.py` → `build_player_weeks.py` → `prepare_dashboard.py`, then commits
+  morning: `update_live.py` → `update_injuries.py` → `update_data.py` → `build_player_weeks.py` → `prepare_dashboard.py`, then commits
   `app_data/`. Streamlit Cloud redeploys the app. As soon as the public datasets contain 2026/27, the pipeline detects
   the running season by itself, builds weeks up to the newest match, and marks weeks whose 14-day outcome is not yet
   known (`label_known = 0`; excluded from training).

@@ -1,0 +1,42 @@
+# Keeps the app up to date: runs every morning (and on demand),
+# refreshes fixtures/results and the public data, rebuilds the scores and commits app_data/.
+# Streamlit Community Cloud redeploys the app automatically after the commit.
+name: Daily update
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # every day, 05:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - name: Fixtures and results of the running season, European cups, national teams (OpenLigaDB)
+        run: python update_live.py
+      - name: Current injuries and suspensions of all Bundesliga clubs (API-Football)
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: python update_injuries.py
+      - name: Newest public match and injury data
+        run: python update_data.py
+      - name: Rebuild player-weeks and scores
+        run: |
+          python build_player_weeks.py
+          python prepare_dashboard.py
+      - name: Commit if anything changed
+        run: |
+          git config user.name "injuryiq-bot"
+          git config user.email "injuryiq-bot@users.noreply.github.com"
+          git add app_data
+          git diff --cached --quiet || git commit -m "Daily update $(date -u +%Y-%m-%d)"
+          git push

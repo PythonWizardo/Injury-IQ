@@ -50,11 +50,20 @@ def load_live():
                                    (["transfer_date"] if f == "transfers_recent" else None)))
         except (OSError, ValueError):
             out.append(None)
+    out.append(load_unavailable())
     return out
 
 
+def load_unavailable():
+    """Who is out: injury and suspension list of all clubs from API-Football, refreshed every morning."""
+    try:
+        return pd.read_csv("app_data/unavailable_api.csv", dtype=str)
+    except (OSError, ValueError):
+        return None
+
+
 M, W, INJ, EXPL = load()
-LIVE, NAT, PNT, TRANS = load_live()
+LIVE, NAT, PNT, TRANS, UNAV = load_live()
 FEATS, THR, REL, LT = M["features"], M["thr"], M["reliability"], M["light_stats"]
 CLUB_NAME = W.dropna(subset=["player_club_id"]).drop_duplicates("player_club_id").set_index("player_club_id").club.to_dict()
 
@@ -232,7 +241,23 @@ if TRANS is not None:  # summer transfers: move players to their new club, drop 
 squad = last_rows[last_rows.player_id.map(cur_club) == club]
 season_avg = W[W.season == W.season.max()].groupby("player_id")[["min_7d", "min_28d", "games_7d", "games_lt72h_21d"]].mean()
 
+club_unav = UNAV[UNAV.club == club] if UNAV is not None else pd.DataFrame(columns=["player", "status"])
+out_names = set(club_unav[club_unav.status.fillna("Out") == "Out"].player)
+
 with tab_squad:
+    if len(club_unav):
+        n_dbt = int((club_unav.status == "Doubtful").sum())
+        st.markdown(f"**Not available ({len(out_names)})**" + (f" · **doubtful ({n_dbt})**" if n_dbt else "") +
+                    ": players who are out get no risk score and count as injured teammates; doubtful players are "
+                    "scored but marked")
+        st.dataframe(club_unav[["player", "status", "reason", "fixture_date"]].fillna("–").rename(
+            columns={"player": "Player", "status": "Status", "reason": "Reason", "fixture_date": "Misses match on"}), hide_index=True, width="stretch")
+        st.caption(f"Injury and suspension list as of {club_unav.as_of.dropna().max()}, refreshed every morning from "
+                   "API-Football (players missing the next Bundesliga match).")
+    elif UNAV is not None:
+        st.caption(f"No injured or suspended players reported for this club (API-Football, as of {UNAV.as_of.max()}).")
+    else:
+        st.warning("Injury list not loaded yet: it is fetched by the daily update (GitHub Action with API key).")
     if len(squad) < 15:
         st.warning(f"Only {len(squad)} players of {club} have Bundesliga history in our data (newly promoted or many "
                    "new signings). Add the others as rows in “This week’s numbers”.")
@@ -240,7 +265,7 @@ with tab_squad:
     for b in squad.itertuples():
         stt = injury_state(b.player_id, monday)
         avg = season_avg.loc[b.player_id] if b.player_id in season_avg.index else None
-        rows.append({"Player": b.name, "Available": not stt["injured_now"],
+        rows.append({"Player": b.name, "Available": not stt["injured_now"] and b.name not in out_names,
                      "Min. last 7 d": int(round(avg.min_7d)) if avg is not None else 0,
                      "Min. last 28 d": int(round(avg.min_28d)) if avg is not None else 0,
                      "Games last 7 d": int(round(avg.games_7d)) if avg is not None else 0,
@@ -257,7 +282,7 @@ with tab_squad:
 
     # score every available player
     med = W[W.season == W.season.max()][FEATS].median(numeric_only=True)
-    n_out = int((ed.Available == False).sum())  # noqa: E712
+    n_out = int((ed.Available == False).sum()) + len(out_names - set(ed.Player.dropna()))  # noqa: E712
     base_by_name = {b.name: b for b in squad.itertuples()}
     feats, names = [], []
     for e in ed.fillna({"Available": True}).itertuples(index=False):
@@ -298,6 +323,8 @@ with tab_squad:
     res = pd.DataFrame({"Player": names, "risk": risk})
     res["light"] = res.risk.map(light)
     res["Track record"] = [f"{track_record(x)[0]:.1%}" for x in risk]
+    doubtful = set(club_unav[club_unav.status == "Doubtful"].player)
+    res["Status"] = res.Player.map(lambda n: "doubtful" if n in doubtful else "fit")
     res = res.sort_values("risk", ascending=False).reset_index(drop=True)
     log_request("matchday", club=club, week=str(monday.date()), players=len(res), unavailable=n_out)
 
@@ -306,7 +333,7 @@ with tab_squad:
     for i, a in enumerate(["red", "yellow", "green"]):
         k[i + 1].metric(f"{ICON[a]} {a}", int((res.light == a).sum()))
     st.dataframe(res.assign(Light=res.light.map(lambda a: f"{ICON[a]} {a}"), Risk=res.risk * 100)
-                 [["Player", "Light", "Risk", "Track record"]], hide_index=True, width="stretch",
+                 [["Player", "Status", "Light", "Risk", "Track record"]], hide_index=True, width="stretch",
                  column_config={"Risk": st.column_config.ProgressColumn("Risk next 14 days", format="%.1f%%",
                                                                         min_value=0, max_value=15),
                                 "Track record": st.column_config.TextColumn(
