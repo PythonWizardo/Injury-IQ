@@ -93,14 +93,10 @@ def main(fetch=api_football.get):
         rows = [entry(it, f["fixture"]["date"][:10]) for f in fixtures
                 for it in fetch("injuries", fixture=f["fixture"]["id"])]
         if fixtures and not rows:  # no reports for the next match yet: each club's last match instead
-            entries = fetch("injuries", league=LEAGUE, season=season)
-            last = {}
-            for it in entries:
-                d = it["fixture"]["date"][:10]
-                if d <= today.isoformat():
-                    last[it["team"]["name"]] = max(last.get(it["team"]["name"], ""), d)
-            rows = [entry(it, it["fixture"]["date"][:10]) for it in entries
-                    if last.get(it["team"]["name"]) == it["fixture"]["date"][:10]]
+            played = fetch("fixtures", league=LEAGUE, season=season, last=9)
+            last = {f["fixture"]["id"] for f in played}
+            rows = [entry(it, it["fixture"]["date"][:10]) for it in fetch("injuries", league=LEAGUE, season=season)
+                    if it["fixture"]["id"] in last]
             print(f"no reports for the next match yet: {len(rows)} players missed their club's last match")
     except Exception as e:  # keep yesterday's list
         print("API-Football request failed, list not refreshed:", e)
