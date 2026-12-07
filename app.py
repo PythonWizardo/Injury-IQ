@@ -356,8 +356,14 @@ with tab_squad:
     k[0].metric("Players available", len(res))
     for i, a in enumerate(["red", "yellow", "green"]):
         k[i + 1].metric(f"{ICON[a]} {a}", int((res.light == a).sum()))
-    st.dataframe(res.assign(Light=res.light.map(lambda a: f"{ICON[a]} {a}"), Risk=res.risk * 100)
-                 [["Player", "Status", "Light", "Risk", "Track record"]], hide_index=True, width="stretch",
+    table = res.assign(Light=res.light.map(lambda a: f"{ICON[a]} {a}"), Risk=res.risk * 100)
+    # the players who are out stay visible in the squad, at the bottom, without a score
+    out_rows = club_unav[club_unav.status.fillna("Out") == "Out"]
+    out_rows = out_rows[~out_rows.player.isin(table.Player)]
+    table = pd.concat([table, pd.DataFrame({"Player": out_rows.player.values,
+                                            "Status": ("out: " + out_rows.reason.fillna("injured")).values,
+                                            "Light": "⛔ out", "Risk": np.nan, "Track record": "–"})], ignore_index=True)
+    st.dataframe(table[["Player", "Status", "Light", "Risk", "Track record"]], hide_index=True, width="stretch",
                  column_config={"Risk": st.column_config.ProgressColumn("Risk next 14 days", format="%.1f%%",
                                                                         min_value=0, max_value=15),
                                 "Track record": st.column_config.TextColumn(
