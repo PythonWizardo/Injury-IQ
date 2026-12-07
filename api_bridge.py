@@ -1,15 +1,13 @@
-"""Joins the API-Football data (app_data/api/, fetched by api_football.py) with the Transfermarkt tables.
+"""Joins the API-Football data (app_data/api/, written by api_football.py) to the Transfermarkt tables.
 
-* Clubs and players are matched by the games they played: same club, same date, same surname and (almost) the same
-  minutes. Players who only appear in the running season are matched by full name and age via the current squads;
-  players we cannot match (new to European football) get an id of their own (10,000,000 + API id).
-* After the end of the Transfermarkt match data (28 Jun 2026) the running season comes from the API: appearances with
-  minutes, fixtures (also the published future ones), coach changes, and injury periods ("sidelined") after the end
-  of the public injury data (29 Sep 2026).
-* Match statistics (duels, dribbles, fouls drawn, tackles, rating) of all API seasons, for the new load features.
+Clubs are matched by the Bundesliga dates they have in common. Players are matched by the games they played: same
+club, same day, same surname and (almost) the same minutes. Players who only show up in the running season are
+matched by name and age through the current squads; whoever we cannot match (mostly players of the promoted clubs)
+gets an id of their own, 10,000,000 + API id.
 
-`extend(tables)` returns the Transfermarkt tables with the API rows appended (same columns), plus the statistics.
-Without app_data/api everything stays as it was.
+extend() appends everything after the end of the Transfermarkt data: appearances with minutes, the fixtures (also
+the ones still to come), coach changes and injury periods since October 2026. It also returns the match statistics
+of all API seasons, which we tested as features. Without app_data/api nothing changes.
 """
 import glob
 import os
@@ -24,7 +22,6 @@ SYNTH = 10_000_000  # id offset for players/clubs not in the Transfermarkt data
 COMP = {78: ("L1", "domestic_league"), 81: ("DFB", "domestic_cup"), 2: ("CL", "international_cup"),
         3: ("EL", "other"), 848: ("UCOL", "other")}  # same codes and types as Transfermarkt
 POS = {"Goalkeeper": "Goalkeeper", "Defender": "Defender", "Midfielder": "Midfield", "Attacker": "Attack"}
-MUSCLE_TYPES = r"muscle|muscular|hamstring|thigh|calf|groin|adductor|strain|pulled|tear"
 NOT_INJURY = r"suspen|card|red|yellow|personal|international|rest|coach|national|birth|family"
 
 
@@ -128,7 +125,7 @@ def map_players(pm, app, names, club_map, squads):
 
 
 def extend(games, app, club_games, players, inj, tm_end, inj_end, names):
-    """Append the API data after the end of the Transfermarkt data. Returns the extended tables and statistics."""
+    """The Transfermarkt tables with the API data after tm_end (games) and inj_end (injuries) appended."""
     fx, pm, opt = read_api()
     club_map = map_clubs(fx, games, club_games)
     pmap = map_players(pm, app, names, club_map, opt["squads"])
@@ -137,14 +134,14 @@ def extend(games, app, club_games, players, inj, tm_end, inj_end, names):
     print(f"API-Football: {len(club_map)} clubs, {pm.player_id.nunique()} players "
           f"({len(pmap)} matched to Transfermarkt)")
 
-    # --- running season after the end of the Transfermarkt data -------------------------------------------------
+    # running season: fixtures, coaches, appearances
     new_fx = fx[(fx.date > tm_end) & fx.league_id.isin(COMP)].drop_duplicates("fixture_id").copy()
     new_fx = new_fx[new_fx.home_id.isin(club_map) | new_fx.away_id.isin(club_map)]
     new_fx["game_id"] = 900_000_000 + new_fx.fixture_id
     new_fx["competition_id"] = new_fx.league_id.map(lambda x: COMP[x][0])
     new_fx["competition_type"] = new_fx.league_id.map(lambda x: COMP[x][1])
     g_new = new_fx[["game_id", "season", "date", "competition_type", "competition_id"]]
-    # coach: the last Transfermarkt coach, replaced only by a coach the API lists as appointed after that
+    # coach: the last one in the Transfermarkt data, unless the API lists a newer appointment with another name
     last_tm = club_games.merge(games[["game_id", "date"]], on="game_id").dropna(subset=["own_manager_name"]) \
         .sort_values("date").groupby("club_id").agg(coach=("own_manager_name", "last"), last=("date", "max"))
     change = {}
@@ -178,7 +175,7 @@ def extend(games, app, club_games, players, inj, tm_end, inj_end, names):
                               minutes_played=p_new.minutes, competition_id=p_new.league_id.map(lambda x: COMP[x][0]),
                               yellow_cards=p_new.yellow.fillna(0)))
 
-    # --- players new to the data (age, position from the squads) ------------------------------------------------
+    # players we could not match: age and position from the squads
     pl_new = pd.DataFrame(columns=players.columns)
     syn = pm[pm.tm_id >= SYNTH].drop_duplicates("tm_id")
     if len(syn):
@@ -193,10 +190,8 @@ def extend(games, app, club_games, players, inj, tm_end, inj_end, names):
                              position=POS.get(info.position) if info is not None else None))
         pl_new = pd.DataFrame(rows)
 
-    # --- injuries after the end of the public injury data -------------------------------------------------------
-    rev = {}
-    for a_id, t_id in pmap.items():
-        rev[a_id] = t_id
+    # injuries after the end of the Transfermarkt injury data
+    rev = dict(pmap)
     sd = opt["sidelined"]
     inj_new = pd.DataFrame(columns=["player_id", "from_date", "end_date", "injury_reason", "days_missed"])
     if sd is not None and len(sd):
@@ -206,7 +201,7 @@ def extend(games, app, club_games, players, inj, tm_end, inj_end, names):
         sd["tm"] = sd.player_id.map(lambda x: rev.get(x, SYNTH + int(x)))
         inj_new = pd.DataFrame(dict(player_id=sd.tm, from_date=sd.start, end_date=sd.end, injury_reason=sd.type,
                                     days_missed=(sd.end - sd.start).dt.days))
-    elif opt["injuries_season"] is not None and len(opt["injuries_season"]):  # fall-back: missed fixtures
+    elif opt["injuries_season"] is not None and len(opt["injuries_season"]):  # fallback: missed fixtures
         i = opt["injuries_season"].copy()
         i["date"] = pd.to_datetime(i.date)
         i = i[(i.date > inj_end) & ~i.reason.fillna("").str.contains(NOT_INJURY, case=False)]
@@ -218,11 +213,10 @@ def extend(games, app, club_games, players, inj, tm_end, inj_end, names):
         s["from_date"] -= pd.Timedelta(days=3)
         inj_new = pd.DataFrame(dict(player_id=s.tm, from_date=s.from_date, end_date=s.end_date,
                                     injury_reason=s.injury_reason, days_missed=(s.end_date - s.from_date).dt.days))
-    # still out today: open end
+    # still out today: no end date yet
     inj_new.loc[inj_new.end_date.isna(), "days_missed"] = np.nan
 
-    # --- match statistics for the new features ------------------------------------------------------------------
-    # a statistic missing for a whole season is "not recorded" (NaN); otherwise a missing value means 0
+    # match statistics: a value missing for a whole season was not recorded (NaN), otherwise missing means 0
     for c in ["duels", "dribbles", "fouls_drawn", "tackles"]:
         cov = pm[pm.minutes > 0].groupby("season")[c].apply(lambda x: x.notna().mean())
         ok = pm.season.map(cov).fillna(0) >= 0.3
@@ -247,98 +241,3 @@ def extend(games, app, club_games, players, inj, tm_end, inj_end, names):
                 inj=pd.concat([inj, inj_new], ignore_index=True),
                 stats=st, clubs_new=clubs_new, names_new=names_new, app_new=a_new, inj_new=inj_new,
                 club_map=club_map, player_map=pmap)
-
-
-# --------------------------------------------------------------------------------------------------------------
-# API-first tables: API-Football is the main source (one player id, minutes in all competitions, injury periods);
-# Transfermarkt fills only what the API does not have: birth date, position, foot, height, market value, the coach
-# of each past match, and the injury history of players for whom the API lists no injury period at all.
-# --------------------------------------------------------------------------------------------------------------
-def api_tables(games, app, club_games, players, vals, inj, names):
-    fx, pm, opt = read_api()
-    club_map = map_clubs(fx, games, club_games)
-    pmap = map_players(pm, app, names, club_map, opt["squads"])
-    comp = {**COMP, 79: ("L2", "domestic_league")}
-    fx = fx[fx.league_id.isin(comp)].drop_duplicates("fixture_id").copy()
-    fx["competition_id"] = fx.league_id.map(lambda x: comp[x][0])
-    fx["competition_type"] = fx.league_id.map(lambda x: comp[x][1])
-    g = fx[["fixture_id", "season", "date", "competition_type", "competition_id"]].rename(columns={"fixture_id": "game_id"})
-    p = pm[(pm.minutes > 0) & pm.fixture_id.isin(fx.fixture_id)].drop_duplicates(["fixture_id", "player_id"])
-    a = pd.DataFrame(dict(game_id=p.fixture_id, player_id=p.player_id.astype(int), player_club_id=p.team_id.astype(int),
-                          date=p.date.dt.normalize(), minutes_played=p.minutes,
-                          competition_id=p.league_id.map(lambda x: comp[x][0]), yellow_cards=p.yellow.fillna(0)))
-
-    # coach of every match: Transfermarkt match sheets (same club, last match on or before that date); after the end
-    # of the Transfermarkt data the API coach list (see extend); clubs never in the Transfermarkt data: one coach
-    tm_cg = club_games.merge(games[["game_id", "date"]], on="game_id").dropna(subset=["own_manager_name"])
-    tm_cg = tm_cg.sort_values("date")[["club_id", "date", "own_manager_name"]]
-    rows = []
-    for side, other, host in (("home", "away", "Home"), ("away", "home", "Away")):
-        rows.append(pd.DataFrame(dict(game_id=fx.fixture_id, club_id=fx[f"{side}_id"].astype(int), date=fx.date,
-                                      hosting=host, own_goals=fx[f"goals_{side}"], opponent_goals=fx[f"goals_{other}"],
-                                      own_position=np.nan)))
-    cg = pd.concat(rows, ignore_index=True)
-    cg["tm_club"] = cg.club_id.map(club_map).fillna(-1).astype("int64")
-    cg = cg.sort_values("date")
-    tm_cg = tm_cg.rename(columns={"club_id": "tm_club"}).astype({"tm_club": "int64"})
-    cg = pd.merge_asof(cg, tm_cg, on="date", by="tm_club", direction="backward")
-    ext = extend(games, app, club_games, players, inj, app.date.max(), inj.from_date.max(), names)
-    later = ext["club_games"].merge(ext["games"][["game_id", "date"]], on="game_id")
-    later = later[later.game_id >= 900_000_000].assign(fixture_id=lambda d: d.game_id - 900_000_000)
-    coach_later = {(int(r.fixture_id), int(r.club_id)): r.own_manager_name for r in later.itertuples()}
-    tm_end = app.date.max()
-    for i, r in enumerate(cg.itertuples()):
-        if r.date > tm_end and (r.game_id, r.tm_club) in coach_later:
-            cg.iat[i, cg.columns.get_loc("own_manager_name")] = coach_later[(r.game_id, r.tm_club)]
-    cg["own_manager_name"] = cg.own_manager_name.fillna("coach of " + cg.club_id.astype(str))
-    cg = cg.drop(columns=["date", "tm_club"])
-
-    # player attributes and market values from Transfermarkt (via the matched id); otherwise from the squads
-    ids = pd.Series(sorted(set(a.player_id) | set(pm.player_id.dropna().astype(int))))
-    tm = ids.map(pmap)
-    pl = players.set_index("player_id")
-    attr = pl.reindex(tm.values).reset_index(drop=True)
-    attr.insert(0, "player_id", ids.values)
-    sq = opt["squads"].drop_duplicates("player_id").set_index("player_id") if opt["squads"] is not None else None
-    if sq is not None:
-        miss = attr.date_of_birth.isna() & attr.player_id.isin(sq.index)
-        age = attr.loc[miss, "player_id"].map(sq.age)
-        attr.loc[miss, "date_of_birth"] = pd.Timestamp.today() - pd.to_timedelta((age + 0.5) * 365.25, unit="D")
-        miss = attr.position.isna() & attr.player_id.isin(sq.index)
-        attr.loc[miss, "position"] = attr.loc[miss, "player_id"].map(sq.position).map(POS)
-    inv = {}
-    for api_id, tm_id in pmap.items():
-        inv.setdefault(tm_id, api_id)
-    v = vals[vals.player_id.isin(inv)].copy()
-    v["player_id"] = v.player_id.map(inv)
-
-    # injuries: API injury periods; Transfermarkt history for players the API lists none for
-    sd = opt["sidelined"].copy() if opt["sidelined"] is not None else pd.DataFrame(columns=["player_id", "type", "start", "end"])
-    sd["start"], sd["end"] = pd.to_datetime(sd.start, errors="coerce"), pd.to_datetime(sd.end, errors="coerce")
-    sd = sd.dropna(subset=["start"])
-    sd = sd[~sd.type.fillna("").str.contains(NOT_INJURY, case=False)]
-    reason = sd.type.fillna("Unknown injury").str.replace(r"(?i).*bruise.*", "Bruise", regex=True) \
-        .str.replace(r"(?i).*operation.*", "Operation", regex=True)
-    i_api = pd.DataFrame(dict(player_id=sd.player_id.astype(int), from_date=sd.start, end_date=sd.end,
-                              injury_reason=reason, days_missed=(sd.end - sd.start).dt.days))
-    i_api = i_api.sort_values("days_missed", ascending=False).drop_duplicates(["player_id", "from_date"])
-    no_api = [api_id for api_id in ids if api_id not in set(i_api.player_id) and api_id in pmap]
-    i_tm = inj[inj.player_id.isin([pmap[x] for x in no_api])].copy()
-    i_tm["player_id"] = i_tm.player_id.map(inv)
-    i_tm = i_tm.dropna(subset=["player_id"])
-    inj_all = pd.concat([i_api.assign(source="api"), i_tm.assign(source="transfermarkt")], ignore_index=True)
-    print(f"API-first: {len(g)} games, {a.player_id.nunique()} players ({len(pmap)} linked to Transfermarkt), "
-          f"injuries: {len(i_api)} API periods, {len(i_tm)} Transfermarkt entries for {len(no_api)} players without API data")
-    st = pm[pm.minutes > 0][["player_id", "date", "minutes", "duels", "dribbles", "fouls_drawn", "tackles", "rating"]].copy()
-    st["player_id"] = st.player_id.astype(int)
-    st["date"] = st.date.dt.normalize()
-    team_names = pd.concat([fx[["home_id", "home"]].set_axis(["id", "name"], axis=1),
-                            fx[["away_id", "away"]].set_axis(["id", "name"], axis=1)]).drop_duplicates("id")
-    from update_injuries import club_of
-    clubs = pd.DataFrame(dict(club_id=team_names.id.astype(int), name=team_names.name.map(club_of)))
-    full = names.set_index("player_id").name
-    pnames = pm.drop_duplicates("player_id")[["player_id", "name"]].copy()
-    pnames["player_id"] = pnames.player_id.astype(int)
-    pnames["name"] = [full.get(pmap.get(x), n) if pmap.get(x) in full.index else n for x, n in zip(pnames.player_id, pnames.name)]
-    return dict(games=g, app=a, club_games=cg, players=attr, vals=v, inj=inj_all, stats=st,
-                clubs=clubs, names=pnames, player_map=pmap)

@@ -1,12 +1,9 @@
-"""Step 0 – downloads the newest public data into daten/ (run before build_player_weeks.py to refresh).
+"""Step 0: download the newest public data into daten/.
 
-  * Transfermarkt match data (David Cariboo's dataset, public bucket used by github.com/dcaribou/transfermarkt-datasets)
-  * Transfermarkt injury histories (github.com/salimt/football-datasets)
+  Transfermarkt match data: David Cariboo's dataset (github.com/dcaribou/transfermarkt-datasets)
+  Transfermarkt injury histories: github.com/salimt/football-datasets
 
-The pipeline then extends automatically to the newest week in the data: in the running season the dashboard shows the
-latest Monday, and weeks whose 14-day outcome is not known yet are marked as such.
-
-Usage:  python3 update_data.py
+    python3 update_data.py
 """
 import os
 import sys

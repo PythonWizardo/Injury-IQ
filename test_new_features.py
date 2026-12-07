@@ -1,7 +1,9 @@
-"""Tests candidate features with the adoption rule (validation seasons only, the test season is not touched).
+"""Tests the API-Football match statistics as extra features, with the same rule as every other data source.
 
-A candidate (or group) is kept only if it raises BOTH pooled AUC and PR-AUC on the validation seasons and AUC in at
-least 4 of the 5 seasons. Usage:  python3 test_new_features.py   (after build_player_weeks.py)
+A candidate is kept only if it raises both AUC and PR-AUC on the validation seasons and AUC in at least 4 of the 5
+seasons. The test season is not touched. None of them passed.
+
+    python3 test_new_features.py   -> ergebnisse/new_features_validation.csv
 """
 import warnings
 
@@ -13,7 +15,7 @@ from sklearn.metrics import average_precision_score, roc_auc_score
 
 from features import CATEGORICAL, FINAL, PARAMS, VALIDATION_SEASONS
 
-CANDIDATES = {  # API-Football match statistics (seasons 2017/18 onwards)
+CANDIDATES = {  # seasons 2017/18 onwards
     "duels_28d": ["duels_28d"], "duels_7d": ["duels_7d"], "duels_p90_28d": ["duels_p90_28d"],
     "dribbles_28d": ["dribbles_28d"], "fouls_drawn_28d": ["fouls_drawn_28d"], "tackles_28d": ["tackles_28d"],
     "rating_28d": ["rating_28d"],

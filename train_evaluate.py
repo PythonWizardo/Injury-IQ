@@ -1,13 +1,14 @@
-"""Step 2 – honest evaluation of InjuryIQ: train / validation / test.
+"""Step 2: train, validate and test.
 
-  * Validation: seasons 2020/21 – 2024/25. Each season is scored by a model trained only on EARLIER seasons
-    (rolling origin). All modelling choices (features, LightGBM settings) were made on these seasons only.
-  * Test: season 2025/26, never used for any choice. Scored once, by a model trained on all seasons up to 2024/25.
+Validation: seasons 2020/21 to 2024/25, each predicted by a model that only knew the seasons before it. All
+choices (features, settings, model) were made here. Test: season 2025/26, predicted once by a model trained on
+everything up to 2024/25. Both are measured on Bundesliga weeks only.
 
-Compared models: baseline logistic regression (3 features), logistic regression (all features), a small neural
-network (MLP), the mid-term LightGBM (14 features) and the final LightGBM (32 features).
+Models: a baseline logistic regression (3 features), logistic regression and a small neural network with all 32
+features, the mid-term LightGBM (14 features), LightGBM with 32 features on the Bundesliga alone, and the final
+XGBoost trained on the five top leagues.
 
-Usage:  python3 train_evaluate.py      ->  results and figures in ergebnisse/
+    python3 train_evaluate.py      -> tables and figures in ergebnisse/
 """
 import os
 import warnings
@@ -39,7 +40,7 @@ OUT = "ergebnisse"
 os.makedirs(OUT, exist_ok=True)
 df = pd.read_csv("daten/player_weeks.csv", parse_dates=["week"])
 df = df[df.label_known == 1]  # weeks whose 14-day outcome is already in the injury data
-# training data of the final model: the five top leagues (evaluation stays on the Bundesliga weeks in df)
+# the final model learns from all five top leagues; everything is measured on the Bundesliga weeks in df
 dft = pd.read_csv(TOP5_FILE, parse_dates=["week"])
 dft = dft[dft.label_known == 1]
 for c in CATEGORICAL:
@@ -133,7 +134,7 @@ print(test.round(4).to_string())
 print(f"Test set: {len(y)} player-weeks, {int(y.sum())} muscle injuries (base rate {y.mean():.2%})")
 test.round(4).to_csv(f"{OUT}/metrics_test.csv")
 
-# paired bootstrap: final vs baseline / mid-term
+# paired bootstrap: final model against the others
 fin = preds[FIN]
 for other in ["Baseline: logistic regression (3 features)", "LightGBM mid-term (14 features)",
               "LightGBM (32 features, Bundesliga)"]:
@@ -148,7 +149,7 @@ cal = CalibratedClassifierCV(xgb.XGBClassifier(**XGB_PARAMS), method="isotonic",
 p_cal = cal.predict_proba(te[FINAL])[:, 1]
 print(f"\nCalibrated: Brier {brier_score_loss(y, p_cal):.4f} (always-predict-base-rate: "
       f"{brier_score_loss(y, np.full(len(y), tr.label.mean())):.4f}); mean forecast {p_cal.mean():.2%} vs actual {y.mean():.2%}")
-# traffic-light thresholds from the TRAINING period only (top 30 % / top 10 % of out-of-fold scores)
+# traffic-light thresholds from the training seasons only (top 30% / top 10% of out-of-fold scores)
 oof = np.zeros(len(tr))
 for a, b in GroupKFold(n_splits=4).split(tr, tr.label, tr.player_id):
     m = CalibratedClassifierCV(xgb.XGBClassifier(**XGB_PARAMS), method="isotonic", cv=3).fit(tr.iloc[a][FINAL],

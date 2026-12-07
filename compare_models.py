@@ -1,9 +1,10 @@
-"""Which model and which training data? Validation seasons 2020/21–2024/25, scored on Bundesliga weeks only.
+"""Second model round: which model, and which training data? Validation seasons only, Bundesliga weeks only.
 
-Training data: Bundesliga only, or all five top leagues (Premier League, La Liga, Serie A, Ligue 1, Bundesliga;
-same features, built with INJURYIQ_LEAGUES=L1,GB1,ES1,IT1,FR1 python3 build_player_weeks.py).
-Models: LightGBM (our settings), CatBoost, XGBoost, logistic regression, and averages of their ranks.
-The test season is not used here. Usage: python3 compare_models.py
+Training data: the Bundesliga alone, or all five top leagues (same features, built with
+INJURYIQ_LEAGUES=L1,GB1,ES1,IT1,FR1 python3 build_player_weeks.py). Models: LightGBM with our settings, CatBoost,
+XGBoost, logistic regression, and averages of their ranks. Takes about 30 minutes.
+
+    python3 compare_models.py      -> ergebnisse/model_comparison_validation.csv
 """
 import warnings
 
@@ -24,7 +25,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 
-def logreg(feats):  # as in train_evaluate.py
+def logreg(feats):  # same as in train_evaluate.py
     num = [f for f in feats if f not in CATEGORICAL]
     cat = [f for f in feats if f in CATEGORICAL]
     pre = ColumnTransformer([("num", make_pipeline(SimpleImputer(strategy="median"), StandardScaler()), num)]

@@ -1,17 +1,16 @@
-"""API-Football (api-sports.io): everything InjuryIQ uses from it, fetched by the daily update.
+"""Everything we take from API-Football (api-sports.io). Called by update_injuries.py in the daily update.
 
-Writes app_data/api/ (committed by the GitHub Action, so the app and the next run can use it):
-  fixtures_<season>.csv            Bundesliga (and, for the running season, DFB-Pokal and European cup) fixtures
-  player_matches_<season>.csv.gz   one row per player and match: minutes, substitute, position, rating, duels,
-                                   dribbles, fouls, tackles, cards (fetched once per finished match, then cached)
-  squads.csv                       current squads of the Bundesliga clubs (incl. new signings)
-  coaches.csv                      coaches per club with start and end (coach changes)
-  injuries_season.csv              every "missing / doubtful" entry of the running season (per fixture)
-  sidelined.csv                    injury and absence periods per player (type, start, end)
-  ../unavailable_api.csv           who misses the next Bundesliga match (shown in the app)
+Writes app_data/api/, which the GitHub Action commits, so the next run only has to fetch what is new:
+  fixtures_<season>.csv            Bundesliga, 2. Bundesliga and the cup games of their clubs
+  player_matches_<season>.csv.gz   one row per player and match: minutes, position, rating, duels, dribbles,
+                                   fouls, tackles, cards (fetched once per finished match)
+  squads.csv, coaches.csv          current squads and coaches of the Bundesliga clubs
+  injuries_season.csv              every "missing / doubtful" report of the running season
+  sidelined.csv                    injury periods per player (type, start, end)
 
-Budget: the first run needs roughly 3,500 requests (back-fill of seasons 2017-2025), later runs ~100 per day.
-Pro plan: 7,500 requests per day, 300 per minute. Without a key nothing happens.
+The first run fetches seasons 2016/17 onwards, about 8,000 requests, so it takes two days on the Pro plan
+(7,500 a day). Later runs need a few hundred. If the daily limit is reached, the run stops cleanly and the
+next one carries on.
 """
 import datetime as dt
 import glob
@@ -29,9 +28,9 @@ BASE = "https://v3.football.api-sports.io"
 DIR = "app_data/api"
 BUNDESLIGA = 78
 CUPS = {81: "DFB-Pokal", 2: "Champions League", 3: "Europa League", 848: "Conference League"}
-SECOND = 79                          # 2. Bundesliga (history of promoted clubs and their players)
-HISTORY = range(2016, 2026)          # seasons back-filled (API player data start in 2016/17)
-TIME_BUDGET = 32 * 60                # seconds; the rest of the back-fill continues on the next run
+SECOND = 79                          # 2. Bundesliga: the past of promoted clubs and their players
+HISTORY = range(2016, 2026)          # past seasons (player data start in 2016/17)
+TIME_BUDGET = 32 * 60                # seconds per run, the rest follows the next day
 T0 = time.time()
 _lock = threading.Lock()
 _last = [0.0]
@@ -60,7 +59,7 @@ def get(path, **params):
             req = urllib.request.Request(url, headers={"x-apisports-key": key, "User-Agent": "InjuryIQ"})
             with urllib.request.urlopen(req, timeout=60) as r:
                 data = json.load(r)
-        except Exception as e:  # network hiccup: retry
+        except Exception as e:  # network hiccup: try again
             if attempt == 3:
                 raise ApiError(f"{path}: {e}")
             time.sleep(2 * (attempt + 1))
@@ -238,7 +237,7 @@ def season_fixtures(season, refresh):
 
 def _run():
     season = season_now()
-    # 1) running season: Bundesliga, 2. Bundesliga, cups; fixtures and player minutes
+    # 1) running season: fixtures and player minutes
     cur, bl_teams, teams = season_fixtures(season, refresh=True)
     update_player_matches(season, cur, teams)
     # 2) squads and coaches of the Bundesliga clubs
@@ -262,19 +261,18 @@ def _run():
             print("  coaches skipped", tid, e)
     if co:
         pd.DataFrame(co).to_csv(f"{DIR}/coaches.csv", index=False)
-    # 3) missing/doubtful entries of the running season
+    # 3) all missing/doubtful reports of the running season
     inj = get("injuries", league=BUNDESLIGA, season=season)
     pd.DataFrame([dict(fixture_id=i["fixture"]["id"], date=i["fixture"]["date"][:10], team_id=i["team"]["id"],
                        team=i["team"]["name"], player_id=i["player"]["id"], name=i["player"]["name"],
                        type=i["player"].get("type"), reason=i["player"].get("reason")) for i in inj]
                  ).to_csv(f"{DIR}/injuries_season.csv", index=False)
-    # 4) injury periods of the current squads (refreshed daily)
+    # 4) injury periods of the current squads, refreshed every day
     squad_ids = set(pd.DataFrame(sq).player_id)
     sidelined_update(squad_ids, refresh=squad_ids)
     print(f"current season done ({used[0]} requests so far)")
-    # 5) back-fill, newest seasons first. A) Bundesliga + cup games of Bundesliga clubs (match load as in the
-    #    Transfermarkt data), B) injury periods of all those players, C) 2. Bundesliga games (history of promoted
-    #    players). The daily limit may stop it: the next run continues where it stopped.
+    # 5) past seasons, newest first: Bundesliga and cup games, then the injury periods of all those players,
+    #    then the 2. Bundesliga
     hist = {}
     for s in sorted(HISTORY, reverse=True):
         if time.time() - T0 > TIME_BUDGET:

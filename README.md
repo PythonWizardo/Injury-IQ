@@ -1,234 +1,216 @@
-# InjuryIQ – muscle-injury risk for Bundesliga players
+# InjuryIQ: muscle-injury risk for Bundesliga players
 
-InjuryIQ estimates, every Monday, how likely each Bundesliga player is to suffer a **muscle injury in the next
-14 days**, explains why (SHAP), and suggests an action for the coaching and medical staff (e.g. rotate, cap minutes).
-Course project, *Introduction to Machine Learning and Deep Learning*, University of St. Gallen, HS 2026.
-Team: Moritz Berlemann, Linus Bucher.
+Every Monday, InjuryIQ estimates for each Bundesliga player how likely a **muscle injury in the next 14 days** is,
+shows why, and suggests what the staff could do about it (rotate, cap minutes, talk to the medical team).
 
-- **Live demo:** `<add Streamlit link here>`
-- **Website:** `<add website link here>`
+Course project for *Introduction to Machine Learning and Deep Learning*, University of St. Gallen, HS 2026.
+Moritz Berlemann and Linus Bucher.
 
-## Results in one table
+- Live demo: `<add Streamlit link here>`
+- Website: `<add website link here>`
 
-Unseen test season 2025/26: 13,045 player-weeks, 350 muscle injuries (base rate 2.7%). 95% bootstrap intervals.
+## Results
 
-| Model | AUC (95% interval) | PR-AUC | Injury rate in top 10% flagged |
+Test season 2025/26, never used for any decision: 13,045 Bundesliga player-weeks, 350 muscle injuries (2.7%).
+Intervals are 95% bootstrap intervals.
+
+| Model | AUC (95% interval) | PR-AUC | Injured among the top 10% |
 |---|---|---|---|
 | Baseline: logistic regression, 3 features | 0.662 (0.634–0.688) | 0.069 | 6.1% (2.3× average) |
 | Logistic regression, 32 features | 0.704 (0.679–0.730) | 0.066 | 6.8% (2.5×) |
-| Neural network (MLP), 32 features | 0.703 (0.676–0.729) | 0.054 | 6.7% (2.5×) |
-| LightGBM mid-term, 14 features | 0.694 (0.672–0.717) | 0.058 | 6.1% (2.3×) |
-| LightGBM, 32 features, trained on the Bundesliga (final until 7 Dec) | 0.730 (0.708–0.754) | 0.071 | 6.4% (2.4×) |
-| **XGBoost final, 32 features, trained on the five top leagues** | **0.738 (0.717–0.761)** | **0.072** | **8.3% (3.1×)** |
+| Small neural network (MLP), 32 features | 0.703 (0.676–0.729) | 0.054 | 6.7% (2.5×) |
+| LightGBM, mid-term version, 14 features | 0.694 (0.672–0.717) | 0.058 | 6.1% (2.3×) |
+| LightGBM, 32 features, Bundesliga only | 0.730 (0.708–0.754) | 0.071 | 6.4% (2.4×) |
+| **XGBoost, 32 features, five top leagues (final)** | **0.738 (0.717–0.761)** | **0.072** | **8.3% (3.1×)** |
 
-All models are tested on Bundesliga weeks only. Paired bootstrap on the test season: final vs baseline +0.077 AUC
-(95% CI +0.057 to +0.100), vs mid-term +0.045 (+0.027 to +0.062), vs LightGBM on the Bundesliga alone +0.008
-(−0.002 to +0.018; better in 94% of resamples). Traffic light on the test season (thresholds fixed on training data):
-red = 7.2% injured, yellow 3.8%, green 1.2%; the red group (14% of player-weeks) holds 36% of the injuries.
+Compared on the same resamples, the final model is 0.077 AUC above the baseline (95% CI +0.057 to +0.100) and 0.045
+above our mid-term model (+0.027 to +0.062). Against LightGBM on the Bundesliga alone the gain is +0.008 (−0.002 to
++0.018), so small and not certain. For the staff the traffic light matters most: red players were injured in 7.2% of
+cases, yellow 3.8%, green 1.2%. The red group is 14% of all player-weeks and contains 36% of the injuries.
 
-## How to run
+## How it works
 
-Python 3.13. Create a fresh environment so that the saved model files load with the same library versions:
+**Question.** One row per player and Monday. Label: does a muscle injury (hamstring, thigh, calf, groin, adductor,
+muscle strain or tear) start in the next 14 days? That is the case in about 2% of rows. Players who are injured on
+that Monday are left out.
 
-```bash
-python3 -m venv .venv && source .venv/bin/activate      # or: conda create -n injuryiq python=3.13
-pip install -r requirements.txt
-```
+**Data for training and testing.** Twelve seasons, 2014/15 to 2025/26, from the public Transfermarkt data: minutes
+in all competitions, fixtures, coaches and market values (David Cariboo's dataset) and the injury histories (salimt's
+dataset). The model learns from the Bundesliga, Premier League, La Liga, Serie A and Ligue 1 together (about 890,000
+player-weeks and 19,000 muscle injuries); validation and test only use the 155,186 Bundesliga player-weeks.
 
-**Only the demo (no raw data needed):** `app_data/` is included.
+**Features (32).** Every feature only uses what was known before the Monday.
+- Match load: minutes in the last 7 and 28 days, load spike (7 vs 28 days), EWMA load trend, games in the last 7
+  and 14 days, games with short rest, minutes this and last season, full-90 streak, European games.
+- Injury history: muscle injuries in the last year and in the career, days since the last return, severity of the
+  last muscle injury, days missed in the last year.
+- Club and schedule: club games in the last and the next 14 days, away games, days since a coach change, number of
+  injured teammates.
+- Player and time: age, height, position, strong foot, market value, month, phase of the season.
 
-```bash
-python3 -m streamlit run app.py                          # opens http://localhost:8501
-```
+**Model.** XGBoost (gradient-boosted trees), calibrated with isotonic regression so that a score of 5% means about
+5 in 100. SHAP values explain each score, and a short rule list turns the strongest drivers into a suggestion.
 
-**Full pipeline (raw data needed, see below):**
+**The running season.** The public Transfermarkt data stop in summer 2026, and Transfermarkt does not allow
+automated access. So the season 2026/27 comes from two APIs, refreshed every morning by a GitHub Action:
+- OpenLigaDB (free): fixtures and results of the Bundesliga clubs in all competitions, and the international windows.
+- API-Football (paid Pro plan): minutes of every player in every game, squads, coaches, injury periods, and the
+  players reported missing for the next match (until those reports come out, a few days before the match, we show
+  who missed the last one).
 
-```bash
-python3 update_live.py           # 0a) fixtures of the running season -> app_data/live_fixtures.csv
-python3 update_data.py           # 0b) newest public data     -> daten/ (optional refresh)
-API_FOOTBALL_KEY=... python3 update_injuries.py   # 0c) current injuries of all clubs (optional, free key)
-python3 build_player_weeks.py    # 1) player-week table, Bundesliga  -> daten/player_weeks.csv  (~2 min)
-INJURYIQ_LEAGUES=L1,GB1,ES1,IT1,FR1 python3 build_player_weeks.py   # 1b) five top leagues -> daten/player_weeks_top5.csv (~8 min)
-python3 compare_models.py        # 2a) model and training-data comparison on the validation seasons (~30 min)
-python3 train_evaluate.py        # 2b) train/validation/test  -> ergebnisse/ (metrics, figures) (~12 min)
-INJURYIQ_RETRAIN=1 python3 prepare_dashboard.py   # 3) final model + scores -> app_data/ (~40 min; the daily
-                                 #    update runs it without INJURYIQ_RETRAIN: frozen model, this season only)
-python3 -m streamlit run app.py  # 4) dashboard
-```
+`api_bridge.py` joins the API data to the Transfermarkt data: clubs by their common match dates, players by club,
+date, surname and minutes. 1,647 API players are matched. Players we cannot match, mostly at the promoted clubs
+Elversberg and Paderborn whose 2. Bundesliga past is not in the Transfermarkt data, get an id of their own. The
+running season then goes through exactly the same feature code as the past seasons, so every number the app shows
+for this week is real.
 
-Optional: `export ANTHROPIC_API_KEY=...` lets an LLM phrase the weekly report from the model's facts; without a key,
-a template is used. Every request in the app is appended to `logs/requests.csv`.
+## How we tested and chose
 
-### Raw data (not in the repository, too large)
+**Train, validation, test.** We always train on seasons before the one we predict, as a club would. Validation:
+2020/21 to 2024/25, each season predicted by a model that only knew the seasons before it; every choice was made
+here. Test: 2025/26. A random split would let the model learn from weeks after the week it predicts. In the
+mid-term we also checked players the model had never seen (AUC 0.66).
 
-`python3 update_data.py` downloads everything. Or put the files into `daten/` yourself (`.csv` or `.csv.gz`):
-
-```
-daten/transfermarkt_dcaribou/  appearances, games, club_games, game_events, transfers,
-                               players, player_valuations, clubs
-daten/verletzungen/            player_injuries_20260929.csv
-```
-
-- `transfermarkt_dcaribou/`: the public Transfermarkt dataset by David Cariboo ("player-scores", Kaggle / GitHub
-  `dcaribou/transfermarkt-datasets`).
-- `verletzungen/player_injuries*.csv`: Transfermarkt injury histories from `salimt/football-datasets` on GitHub
-  (snapshot of 29 Sep 2026; the newest file in the folder is used).
-
-We do not scrape anything ourselves; both sources are published datasets.
-
-## Put it online (Streamlit Community Cloud, free)
-
-1. Create a GitHub repository and upload this folder (without `daten/`; `.gitignore` already excludes it).
-2. On share.streamlit.io: "Create app" → pick the repository, branch `main`, file `app.py`; under
-   "Advanced settings" choose Python 3.13. Optional secret: `ANTHROPIC_API_KEY`.
-3. Copy the app's address into `website/index.html` (`DEMO_URL`) and into the README.
-
-## What the code does
-
-| File | Role |
-|---|---|
-| `features.py` | Feature lists, model settings, validation and test seasons: one place for every choice |
-| `build_player_weeks.py` | One row per player and Monday (2014/15 up to this Monday; the running season from API-Football via `api_bridge.py`). Label: a muscle injury starts in the next 14 days. All features use only information from before that Monday. Players who are currently injured are removed. |
-| `compare_models.py` | LightGBM, CatBoost, XGBoost, logistic regression and averages, trained on the Bundesliga or on five top leagues; validation seasons only |
-| `train_evaluate.py` | Compares 6 models on validation seasons and on the test season, bootstrap intervals, calibration, traffic light, SHAP, figures |
-| `prepare_dashboard.py` | Scores every Bundesliga season from 2018/19 with a model trained on earlier seasons of the five top leagues only; builds the reliability table; saves the frozen live model (the daily update only re-scores the running season) |
-| `update_live.py` | Fixtures and results of the running season (OpenLigaDB) |
-| `update_injuries.py`, `api_football.py` | API-Football: who is out for the next match, minutes per player and match, squads, coaches, injury periods, match statistics 2017–2025 (`app_data/api/`) |
-| `api_bridge.py` | Matches API-Football clubs and players to the Transfermarkt data and appends the running season (minutes, fixtures, coach changes, injuries after Sep 2026) |
-| `test_new_features.py` | Adoption-rule test for new candidate features (validation seasons only) |
-| `app.py` | Streamlit app for the **coming matchday**: pick a club; fixtures, results, international windows, this week's minutes and who is out come in automatically every morning; the squad is scored (traffic light, risk, track record); per player: drivers (SHAP), recommended action, what-if for planned minutes; weekly report; model card with results and limits. The past seasons are only used to train and test the model. |
-
-**Features (32).** Match load (minutes 7/28 days, load spike 7d vs 28d, EWMA load trend, games in 7/14 days,
-short-rest games, minutes this and last season, full-90 streak, European games), injury history (muscle injuries in
-the last year and career, days since return, severity of the last muscle injury, days missed), schedule and club
-(club fixtures in the last and the next 14 days, away games, days since a coach change, injured teammates), player (age, height, position, foot, market value) and time
-(month, season phase).
-
-## Train, validation, test
-
-- **Training:** all seasons before the season being scored; for the final model the same seasons of all five top
-  leagues (Bundesliga, Premier League, La Liga, Serie A, Ligue 1: 890,000 player-weeks instead of 155,000, about
-  19,000 muscle injuries instead of 3,700). Validation and test always on Bundesliga weeks only.
-- **Validation:** 2020/21 to 2024/25, rolling: each season is scored by a model trained only on earlier seasons.
-  All choices were made here: which features to add (by feature group), the LightGBM settings
-  (24 combinations; chosen: 7 leaves, at least 400 player-weeks per leaf, 600 trees, learning rate 0.015), and in the
-  second round the model and training data (XGBoost: depth 3, 700 trees, learning rate 0.02, see `features.py`).
-- **Test:** 2025/26. Used once, after all choices were frozen.
-
-Why a time split? A club always predicts the future from the past. A random split would let the model learn from
-weeks that lie after the week it predicts. A player-grouped check (no player in training and test at the same time)
-was part of the mid-term analysis (LightGBM AUC 0.66 for completely new players).
-
-**How we chose the model.** First round: on the validation seasons, LightGBM and logistic regression with the same
-features were close (AUC 0.683 vs 0.686; PR-AUC 0.059 vs 0.056); we kept LightGBM for the higher PR-AUC, non-linear
-effects such as the risk window right after a return, and exact SHAP explanations. The small neural network was
-weaker (validation AUC 0.657). Second round (`compare_models.py`, pooled over the validation seasons, Bundesliga
-weeks only):
-
-| Training data | Model | AUC | PR-AUC | Seasons better than LightGBM-Bundesliga |
-|---|---|---|---|---|
-| Bundesliga | LightGBM (previous final) | 0.682 | 0.054 | – |
-| Bundesliga | CatBoost / XGBoost / logistic regression | 0.680 / 0.683 / 0.686 | 0.053 / 0.053 / 0.053 | 1 / 3 / 2 of 5 |
-| Bundesliga | average of LightGBM + logistic regression | 0.688 | 0.055 | 5 of 5 |
-| Five top leagues | LightGBM / CatBoost | 0.687 / 0.686 | 0.058 / 0.058 | 3 / 3 of 5 |
-| **Five top leagues** | **XGBoost** | **0.688** | **0.058** | **4 of 5** |
-| Five top leagues | average of LightGBM + CatBoost + logistic regression | 0.689 | 0.057 | 4 of 5 |
-
-XGBoost on the five leagues passes the same rule as every data source (both AUC and PR-AUC up, AUC up in at least
-4 of 5 seasons) with the highest PR-AUC among the models that pass, and it is one tree model, so SHAP explanations
-and the what-if stay exact; the averages are about as good but harder to explain. The bigger step is the data:
-five times more injuries to learn from. Main lesson, still: **the gain came from more and better information, not
-from a fancier algorithm** (all tree models are within 0.002 AUC of each other on the same data).
-
-**Which extra data we tested (validation seasons, mean AUC / PR-AUC; the first three rows with the untuned mid-term settings, the rest with the final settings):**
+**Which data helped.** A data source was kept only if it raised both AUC and PR-AUC on the validation seasons and
+AUC in at least 4 of the 5 seasons. Mean over the validation seasons (the first rows with the untuned mid-term
+settings, the rest with the final LightGBM settings):
 
 | Feature set | AUC | PR-AUC |
 |---|---|---|
 | Mid-term features (14) | 0.637 | 0.041 |
 | + injury history | 0.654 | 0.046 |
 | + load pattern | 0.647 | 0.047 |
-| + club context, market value (= 30 features) | 0.668 | 0.053 |
-| + club fixtures in the next 14 days (31) | 0.679 | 0.057 |
-| + injured teammates (= final, 32) | 0.683 | 0.059 |
-| 31 + match events (substituted off for injury, early or rest substitutions, yellow cards) | 0.680 | 0.058 |
+| + club context and market value (30 features) | 0.668 | 0.053 |
+| + club games in the next 14 days (31) | 0.679 | 0.057 |
+| + injured teammates (final, 32) | 0.683 | 0.059 |
+| 31 + substitutions (for injury, early, rest) and yellow cards | 0.680 | 0.058 |
 | 31 + days since a transfer | 0.680 | 0.057 |
 | 31 + team form (points per game, league position) | 0.680 | 0.056 |
-| 31 + minutes at national-team tournaments (World Cup, Africa Cup) | 0.679 | 0.057 |
-| 32 + week after an international break (FIFA window) | 0.683 | 0.058 |
-| 32 + API-Football match statistics, 28 days: duels / dribbles / fouls drawn / tackles / rating (each alone or all physical actions together) | 0.678–0.680 | 0.053–0.055 |
+| 31 + minutes at national-team tournaments | 0.679 | 0.057 |
+| 32 + week after an international break | 0.683 | 0.058 |
+| 32 + match statistics from API-Football (duels, dribbles, fouls drawn, tackles, rating) | 0.678–0.680 | 0.053–0.055 |
 
-The last row was tested on a re-built table that includes the running season (validation pooled AUC of the 32 features
-0.679 / PR-AUC 0.054 on that table). None of the statistics passed: fouls drawn and tackles improved AUC in 4 of 5 seasons but
-lowered PR-AUC, the rating raised both a little but only in 3 of 5 seasons. Physical actions in matches add nothing
-beyond minutes, schedule and injury history; tracking data (sprints, high-speed running) would be the next thing to try.
+Only the coming fixtures and the injured teammates passed. The week after an international break does have more
+injuries (3.0% vs 2.3%), but the fixtures of the next 14 days already cover it. European games were in the model
+from the start, through the minutes in all competitions and the club's fixtures. The match statistics were tested
+on a rebuilt table that includes the running season (`test_new_features.py`); fouls drawn and tackles raised AUC in
+4 of 5 seasons but lowered PR-AUC. Sprints and high-speed running would be the next thing to try, but those data
+stay inside the clubs.
 
-Rule: a source is kept only if it raises both AUC and PR-AUC on the validation seasons and AUC in at least 4 of the 5
-seasons. Only the coming fixtures and the injured teammates passed. The others are still computed in
-`build_player_weeks.py` but not used. Per-match national-team appearances (friendlies, qualifiers) are not in any public
-dataset we could use; only tournaments are, and they affect too few player-weeks. The international-break calendar
-is known (weeks after a FIFA window have more injuries: 3.0% vs 2.3%), but it adds nothing once the fixtures of the
-next 14 days are in the model. European cup games were in the model from the start: match load counts minutes in all
-competitions, and the club's fixtures in the last and next 14 days include Champions League, Europa League,
-Conference League and DFB-Pokal.
+**Which model.** In the first round LightGBM and logistic regression were close on the validation seasons (AUC
+0.683 vs 0.686, PR-AUC 0.059 vs 0.056); we kept LightGBM for the higher PR-AUC, the non-linear effects (such as the
+risky weeks right after a return) and exact SHAP values. The neural network was weaker (0.657). In the second round
+(`compare_models.py`, pooled over the validation seasons, Bundesliga weeks only) we also tried other models and more
+training data:
 
-**Transparency note.** The test season was evaluated after each round of new data: 30 features AUC 0.712,
-31 features 0.732, 32 features 0.730, and after the second model round XGBoost on five leagues 0.738. Every decision
-was taken on the validation seasons; the test numbers were not used to choose. Differences of ±0.01 are within the
-uncertainty.
+| Training data | Model | AUC | PR-AUC | Seasons better than LightGBM on the Bundesliga |
+|---|---|---|---|---|
+| Bundesliga | LightGBM | 0.682 | 0.054 | – |
+| Bundesliga | CatBoost / XGBoost / logistic regression | 0.680 / 0.683 / 0.686 | 0.053 / 0.053 / 0.053 | 1 / 3 / 2 of 5 |
+| Bundesliga | average of LightGBM and logistic regression | 0.688 | 0.055 | 5 of 5 |
+| Five top leagues | LightGBM / CatBoost | 0.687 / 0.686 | 0.058 / 0.058 | 3 / 3 of 5 |
+| **Five top leagues** | **XGBoost** | **0.688** | **0.058** | **4 of 5** |
+| Five top leagues | average of LightGBM, CatBoost and logistic regression | 0.689 | 0.057 | 4 of 5 |
 
-## Comparing the two injury sources (why Transfermarkt stays the source of the labels)
+XGBoost on the five leagues passes the same rule as the data sources, has the best PR-AUC among the models that
+pass, and is a single tree model, so SHAP and the what-if stay exact. On the same data the tree models are within
+0.002 AUC of each other; what helped was having five times more injuries to learn from. That is our main lesson:
+**better information beat a fancier algorithm.**
 
-We wanted one source for everything and built an "API-first" version (`INJURYIQ_SOURCE=api python3
-build_player_weeks.py`: API-Football ids, minutes and injury periods, Transfermarkt only for birth date, position,
-foot, height, market value and coaches). Before training it we compared both sources for the same 495 players:
+**Two injury sources.** We also tried to take everything from API-Football, injuries included, to have a single
+source. Before training we compared the injuries for the 495 players that are in both sources
+(`compare_injury_sources.py`):
 
-| Season | Muscle injuries in Transfermarkt | in API-Football ("sidelined") | Transfermarkt injuries also in the API (±7 days) |
+| Season | Muscle injuries in Transfermarkt | in API-Football | Transfermarkt injuries also in the API (±7 days) |
 |---|---|---|---|
+| 2017/18 | 77 | 15 | 7 |
+| 2018/19 | 68 | 47 | 24 |
 | 2019/20 | 68 | 42 | 22 |
+| 2020/21 | 118 | 71 | 40 |
 | 2021/22 | 142 | 64 | 46 |
+| 2022/23 | 166 | 78 | 55 |
 | 2023/24 | 190 | 196 | 110 |
+| 2024/25 | 233 | 255 | 156 |
 | 2025/26 | 270 | 49 | 26 |
 
-Minutes agree (93% of the API's Bundesliga appearances have the same minutes ±3 in Transfermarkt; every Transfermarkt
-appearance 2018–2025 is in the API), but the API lists far fewer injuries, and different ones. Labels from the API
-would teach the model that most injured weeks were healthy. So the labels stay Transfermarkt's (up to 29 Sep 2026);
-the API supplies minutes, fixtures, squads and the current absentees. Weeks after the end of the Transfermarkt
-injury data are scored but not used for training. The injury history of the running season (Oct–Dec 2026) comes
-from the API and is therefore probably incomplete.
+The minutes agree (93% of the API's Bundesliga appearances have the same minutes ±3 in Transfermarkt), but the
+injuries do not: in most seasons the API lists far fewer, and often different ones. Labels from the API would teach
+the model that many injured weeks were healthy. So the labels stay Transfermarkt's (until 29 Sep 2026), and weeks
+after that are scored but not used for training.
 
-## Current matchday (running season) and automatic updates
+**A note on the test season.** We looked at the test season after each round of new data: 30 features 0.712, 31
+features 0.732, 32 features 0.730, and after the second model round 0.738. The decisions themselves were always
+taken on the validation seasons. Differences of about ±0.01 are within the uncertainty.
 
-- **Fixtures and results of the running season** come from OpenLigaDB (free, open community API):
-  `python3 update_live.py` writes `app_data/live_fixtures.csv` with all games of the Bundesliga clubs in the
-  Bundesliga, DFB-Pokal, Champions League, Europa League and Conference League, and `app_data/live_national.csv` with
-  national-team games (Nations League, Germany internationals). As of 7 Dec 2026: 2026/27, 12 matchdays played.
-  The app shows the coming matchday, the club's last results and next fixtures in all competitions and the last and
-  next international window; the club's games in the last and next 14 days are filled in automatically and cannot be
-  changed. Summer transfers (up to 1 Jul 2026) move players to their current club.
-- **Player minutes and injuries of the running season** come from API-Football (api-sports.io, Pro plan), because
-  the public Transfermarkt datasets stop at 28 Jun 2026 (matches) and 29 Sep 2026 (injuries) and Transfermarkt itself
-  forbids automated and AI access (robots.txt, licence). `api_football.py` fetches, every morning, the minutes of every
-  player in every match of the Bundesliga clubs (Bundesliga, DFB-Pokal, Champions League, Europa League, Conference
-  League), the current squads, the coaches, and injury periods with start and end ("sidelined"); finished matches
-  are cached, so a daily run needs at most about 1,500 requests (the plan allows 7,500). `api_bridge.py` matches clubs by
-  their common match dates and players by club, date, surname and minutes (1,647 API players matched to
-  Transfermarkt; current players without a match, mostly at the promoted clubs Elversberg and Paderborn, whose
-  2. Bundesliga past is not in the data, get an id of their own and no injury history before this season). The
-  running season is then built with exactly the same feature code as the past seasons, up to this Monday: in the app
-  every number of this week is real; the staff only change a number to test a what-if. Weeks of 2026/27 up to the
-  end of the Transfermarkt injury data (Sep 2026) are added to the training data of the live model.
-- **Who is injured or suspended right now, for all 18 clubs:** `update_injuries.py` asks the API-Football
-  `/injuries` endpoint (api-sports.io) every morning which players each club will miss in its next Bundesliga match
-  ("Missing Fixture" = out, "Questionable" = doubtful, with the reason, e.g. hamstring injury or yellow cards) and
-  writes `app_data/unavailable_api.csv`. These reports appear a few days before a match; until then the list shows
-  who missed the club's last match. The key is stored as the GitHub repository secret `API_FOOTBALL_KEY` (the free
-  plan only covers seasons 2022–2024, so the running season needs a paid plan); if the API fails, the last list is kept. Players who are out get no risk score and count as injured
-  teammates for the others; doubtful players are scored and marked.
-- **Automatic updates for every matchday:** the GitHub Action `.github/workflows/weekly_update.yml` runs every
-  morning: `update_live.py` → `update_injuries.py` → `update_data.py` → `build_player_weeks.py` → `prepare_dashboard.py`, then commits
-  `app_data/`. Streamlit Cloud redeploys the app. Weeks whose 14-day outcome is not yet known are marked
-  (`label_known = 0`) and excluded from training. If a source fails, the update keeps the last data and still runs.
-- **Limits of the live data:** two sources joined by name and date (a few players may be matched wrongly or not at
-  all); coach changes in the running season come from API-Football's coach list, which is incomplete; injury
-  periods after Sep 2026 come from API-Football, which records fewer injuries (see the comparison above): they feed
-  the injury history of the current week, not the labels; market values stay at their last public value (Jun 2026).
+## Run it
+
+Python 3.13. Use a fresh environment so the saved model loads with the same library versions:
+
+```bash
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+python3 -m streamlit run app.py          # the app; app_data/ is in the repository
+```
+
+The full pipeline needs the raw data (about 250 MB, not in the repository; `update_data.py` downloads it):
+
+```bash
+python3 update_data.py                    # 0) public Transfermarkt data -> daten/
+python3 build_player_weeks.py             # 1) Bundesliga player-weeks -> daten/player_weeks.csv (2 min)
+INJURYIQ_LEAGUES=L1,GB1,ES1,IT1,FR1 python3 build_player_weeks.py    #    five leagues -> daten/player_weeks_top5.csv (8 min)
+python3 compare_models.py                 # 2) second model round, validation only (30 min)
+python3 test_new_features.py              #    match statistics as features, validation only (4 min)
+python3 train_evaluate.py                 # 3) validation + test, tables and figures -> ergebnisse/ (12 min)
+INJURYIQ_RETRAIN=1 python3 prepare_dashboard.py   # 4) final model and scores -> app_data/ (20 min)
+```
+
+The running season needs the API data. With a key from api-sports.io (`API_FOOTBALL_KEY`):
+
+```bash
+python3 update_live.py                    # fixtures and results (OpenLigaDB, no key)
+python3 update_injuries.py                # absences + all API-Football data -> app_data/api/
+python3 compare_injury_sources.py         # the comparison of the two injury sources
+```
+
+Every morning the GitHub Action (`.github/workflows/weekly_update.yml`, secret `API_FOOTBALL_KEY`) runs
+`update_live.py`, `update_injuries.py`, `update_data.py`, `build_player_weeks.py` and `prepare_dashboard.py` and commits
+`app_data/`. The daily run does not retrain: it scores the running season with the saved model, which takes a few
+seconds. If a source fails, the last data stay. Streamlit Community Cloud redeploys the app after each commit.
+Optional: with `ANTHROPIC_API_KEY` set, an LLM rewrites the weekly report from the model's facts. Every request in
+the app goes to `logs/requests.csv`.
+
+## Files
+
+| File | What it does |
+|---|---|
+| `features.py` | Feature lists, model settings, validation and test seasons |
+| `update_data.py` | Downloads the public Transfermarkt data |
+| `update_live.py` | Fixtures and results of the running season (OpenLigaDB) |
+| `update_injuries.py` | Players out for the next match, then calls `api_football.py` |
+| `api_football.py` | Minutes per player and game, squads, coaches, injury periods, match statistics (`app_data/api/`) |
+| `api_bridge.py` | Matches API clubs and players to Transfermarkt and adds the running season |
+| `build_player_weeks.py` | The player-week table with label and features |
+| `compare_models.py`, `test_new_features.py`, `compare_injury_sources.py` | The experiments behind the decisions above |
+| `train_evaluate.py` | Validation and test of six models, bootstrap, calibration, traffic light, SHAP, figures |
+| `prepare_dashboard.py` | Out-of-sample scores, traffic-light thresholds, track record, saved model |
+| `app.py` | The Streamlit app |
+
+## Limits
+
+- **Moderate signal.** Most red weeks end without an injury, and some injuries start in green weeks. InjuryIQ helps
+  the staff look in the right place; the decision stays with them, and it is not a diagnosis.
+- **Noisy labels.** Transfermarkt misses minor injuries, and about 30,000 entries just say "unknown injury".
+- **Live data.** Two sources joined by name and date, so a few players may be matched wrongly or not at all.
+  Injuries after September 2026 come from API-Football and are probably incomplete; coach changes in 2026/27 come
+  from its coach list, which has gaps; market values stay at their last public value (June 2026).
+- **What we cannot see.** GPS data, training load, sleep and medical tests stay inside the clubs.
+- **Associations, not causes.** The what-if shows how the score moves, not what will happen.
+- **Drift.** Injuries were more frequent in 2025/26 and the model slightly underestimated the level (2.5% predicted
+  vs 2.7% observed). It has to be retrained every season.
+- **Privacy.** Injury history is health data (GDPR): consent, access for the medical staff only, never used for
+  contracts or transfers.
+
+## Use of AI tools
+
+We used AI assistants (Claude) for help with code, debugging and wording. The idea, the modelling decisions and the
+interpretation of the results are our own, and we checked every number in this README against the scripts above.

@@ -1,13 +1,10 @@
-"""Live data for the running season from OpenLigaDB (free, open community API, no key):
+"""Fixtures and results of the running season from OpenLigaDB (free, no key needed).
 
-  * app_data/live_fixtures.csv: every match of the current season of the Bundesliga clubs in the Bundesliga,
-    DFB-Pokal, Champions League, Europa League and Conference League (played and upcoming)
-  * app_data/live_national.csv: national-team matches (Nations League, Germany's internationals) = the calendar of
-    international windows and which national teams played
+  app_data/live_fixtures.csv   every game of the Bundesliga clubs this season: Bundesliga, DFB-Pokal, Champions
+                               League, Europa League, Conference League, played and still to come
+  app_data/live_national.csv   national-team games, which give us the international windows
 
-The dashboard uses them in the tab "This week (live)". The GitHub Action in .github/workflows runs this every day.
-
-Usage:  python3 update_live.py
+    python3 update_live.py
 """
 import datetime as dt
 import json
