@@ -14,6 +14,7 @@ Budget: the first run needs roughly 3,500 requests (back-fill of seasons 2017-20
 Pro plan: 7,500 requests per day, 300 per minute. Without a key nothing happens.
 """
 import datetime as dt
+import glob
 import json
 import os
 import threading
@@ -28,8 +29,9 @@ BASE = "https://v3.football.api-sports.io"
 DIR = "app_data/api"
 BUNDESLIGA = 78
 CUPS = {81: "DFB-Pokal", 2: "Champions League", 3: "Europa League", 848: "Conference League"}
-HISTORY = range(2017, 2026)          # seasons back-filled for the new match-statistics features
-TIME_BUDGET = 30 * 60                # seconds; the rest of the back-fill continues on the next run
+SECOND = 79                          # 2. Bundesliga (history of promoted clubs and their players)
+HISTORY = range(2016, 2026)          # seasons back-filled (API player data start in 2016/17)
+TIME_BUDGET = 32 * 60                # seconds; the rest of the back-fill continues on the next run
 T0 = time.time()
 _lock = threading.Lock()
 _last = [0.0]
@@ -38,6 +40,10 @@ used = [0]
 
 class ApiError(RuntimeError):
     pass
+
+
+class QuotaError(ApiError):
+    """Daily request limit reached: stop for today, the next run continues."""
 
 
 def get(path, **params):
@@ -63,6 +69,8 @@ def get(path, **params):
         if err and ("rateLimit" in str(err) or "requests" in str(err).lower() and "minute" in str(err).lower()):
             time.sleep(10)
             continue
+        if err and ("limit" in str(err).lower() and "day" in str(err).lower() or "requests" in str(err)):
+            raise QuotaError(str(err))
         if err:
             raise ApiError(f"{path} {params}: {err}")
         out = data.get("response", [])
@@ -115,26 +123,35 @@ def match_players(fid):
     return rows
 
 
-def update_player_matches(season, fx, bl_teams):
-    """Fetch player statistics for finished matches that are not cached yet."""
+def update_player_matches(season, fx, teams):
+    """Fetch player statistics for finished matches of the given clubs that are not cached yet (saved every 100)."""
     path = f"{DIR}/player_matches_{season}.csv.gz"
     old = pd.read_csv(path) if os.path.exists(path) else pd.DataFrame(columns=["fixture_id"])
     done = set(old.fixture_id)
     todo = fx[fx.status.isin(["FT", "AET", "PEN"]) & ~fx.fixture_id.isin(done)
-              & (fx.home_id.isin(bl_teams) | fx.away_id.isin(bl_teams))].fixture_id.tolist()
-    new = []
+              & (fx.home_id.isin(teams) | fx.away_id.isin(teams))].fixture_id.drop_duplicates().tolist()
+    n_new = 0
     with ThreadPoolExecutor(4) as ex:
-        for chunk_start in range(0, len(todo), 40):
+        for k in range(0, len(todo), 100):
             if time.time() - T0 > TIME_BUDGET:
-                print(f"  time budget reached, {len(todo) - chunk_start} matches of {season} left for the next run")
+                print(f"  time budget reached, {len(todo) - k} matches of {season} left for the next run")
                 break
-            for rows in ex.map(match_players, todo[chunk_start:chunk_start + 40]):
-                new += rows
-    if new:
-        out = pd.concat([old, pd.DataFrame(new)], ignore_index=True)
-        out.to_csv(path, index=False)
-    print(f"  {season}: {len(set(pd.DataFrame(new).fixture_id)) if new else 0} new matches, "
-          f"{len(done) + (len(set(pd.DataFrame(new).fixture_id)) if new else 0)} cached")
+            new = [r for rows in ex.map(match_players, todo[k:k + 100]) for r in rows]
+            if new:
+                old = pd.concat([old, pd.DataFrame(new)], ignore_index=True)
+                old.to_csv(path, index=False)
+                n_new += len(set(pd.DataFrame(new).fixture_id))
+    print(f"  {season}: {n_new} new matches, {len(done) + n_new} cached")
+
+
+def fixtures_cached(league, season, refresh=False):
+    p = f"{DIR}/fx/{league}_{season}.csv"
+    if os.path.exists(p) and not refresh:
+        return pd.read_csv(p)
+    os.makedirs(f"{DIR}/fx", exist_ok=True)
+    f = fixtures(league, season)
+    f.to_csv(p, index=False)
+    return f
 
 
 def sidelined(player_ids):
@@ -145,6 +162,8 @@ def sidelined(player_ids):
         part = ids[i:i + 20]
         try:
             res = get("sidelined", players="-".join(map(str, part))) if batched else None
+        except QuotaError:
+            raise
         except ApiError:
             batched, res = False, None
         if res is None:  # older API versions: one player per request
@@ -166,26 +185,63 @@ def sidelined(player_ids):
     return pd.DataFrame(rows, columns=["player_id", "type", "start", "end"])
 
 
+def sidelined_update(pids, refresh):
+    """Injury periods per player: fetched once per player, refreshed daily for the current squads."""
+    p = f"{DIR}/sidelined.csv"
+    have = pd.read_csv(p) if os.path.exists(p) else pd.DataFrame(columns=["player_id", "type", "start", "end"])
+    fp = f"{DIR}/sidelined_fetched.csv"
+    fetched = set(pd.read_csv(fp).player_id) if os.path.exists(fp) else set(have.player_id)
+    todo = sorted((set(pids) - fetched) | set(refresh))
+    for k in range(0, len(todo), 200):
+        if time.time() - T0 > TIME_BUDGET + 600:
+            print(f"  sidelined: {len(todo) - k} players left for the next run")
+            break
+        part = todo[k:k + 200]
+        new = sidelined(part)
+        have = pd.concat([have[~have.player_id.isin(part)], new], ignore_index=True)
+        have.to_csv(p, index=False)
+        fetched |= set(part)
+        pd.DataFrame(dict(player_id=sorted(fetched))).to_csv(fp, index=False)
+    print(f"  sidelined: {len(fetched)} players fetched, {len(have)} periods")
+
+
 def run():
     if not os.environ.get("API_FOOTBALL_KEY", "").strip():
         print("API_FOOTBALL_KEY not set: API-Football data not refreshed.")
         return
     os.makedirs(DIR, exist_ok=True)
-    season = season_now()
-    # 1) running season: Bundesliga + cups, fixtures and player statistics
-    fx = fixtures(BUNDESLIGA, season)
-    bl_teams = set(fx.home_id) | set(fx.away_id)
-    allfx = [fx]
+    try:
+        _run()
+    except QuotaError as e:
+        print("daily request limit reached, the next run continues:", e)
+    print(f"API-Football: {used[0]} requests in {time.time() - T0:.0f} s")
+
+
+def season_fixtures(season, refresh):
+    """Bundesliga + 2. Bundesliga + cup games of their clubs in one season."""
+    bl = fixtures_cached(BUNDESLIGA, season, refresh)
+    second = fixtures_cached(SECOND, season, refresh)
+    teams = set(bl.home_id) | set(bl.away_id) | set(second.home_id) | set(second.away_id)
+    parts = [bl, second]
     for lid in CUPS:
         try:
-            c = fixtures(lid, season)
-            allfx.append(c[c.home_id.isin(bl_teams) | c.away_id.isin(bl_teams)])
+            c = fixtures_cached(lid, season, refresh)
+            parts.append(c[c.home_id.isin(teams) | c.away_id.isin(teams)])
+        except QuotaError:
+            raise
         except ApiError as e:
-            print("  skipped", CUPS[lid], e)
-    cur = pd.concat(allfx, ignore_index=True)
-    cur.to_csv(f"{DIR}/fixtures_{season}.csv", index=False)
-    update_player_matches(season, cur, bl_teams)
-    # 2) squads (new signings, players without Bundesliga history)
+            print("  skipped", CUPS[lid], season, e)
+    allfx = pd.concat(parts, ignore_index=True).drop_duplicates("fixture_id")
+    allfx.to_csv(f"{DIR}/fixtures_{season}.csv", index=False)
+    return allfx, set(bl.home_id) | set(bl.away_id), teams
+
+
+def _run():
+    season = season_now()
+    # 1) running season: Bundesliga, 2. Bundesliga, cups; fixtures and player minutes
+    cur, bl_teams, teams = season_fixtures(season, refresh=True)
+    update_player_matches(season, cur, teams)
+    # 2) squads and coaches of the Bundesliga clubs
     sq = []
     for tid in sorted(bl_teams):
         for t in get("players/squads", team=tid):
@@ -193,7 +249,6 @@ def run():
                 sq.append(dict(team_id=t["team"]["id"], team=t["team"]["name"], player_id=p["id"], name=p["name"],
                                age=p.get("age"), number=p.get("number"), position=p.get("position")))
     pd.DataFrame(sq).to_csv(f"{DIR}/squads.csv", index=False)
-    # coaches (start/end per club: coach changes in the running season)
     co = []
     for tid in sorted(bl_teams):
         try:
@@ -201,34 +256,39 @@ def run():
                 for j in c.get("career") or []:
                     if (j.get("team") or {}).get("id") == tid:
                         co.append(dict(team_id=tid, coach=c.get("name"), start=j.get("start"), end=j.get("end")))
+        except QuotaError:
+            raise
         except ApiError as e:
             print("  coaches skipped", tid, e)
     if co:
         pd.DataFrame(co).to_csv(f"{DIR}/coaches.csv", index=False)
-    # 3) all missing/doubtful entries of the running season
+    # 3) missing/doubtful entries of the running season
     inj = get("injuries", league=BUNDESLIGA, season=season)
     pd.DataFrame([dict(fixture_id=i["fixture"]["id"], date=i["fixture"]["date"][:10], team_id=i["team"]["id"],
                        team=i["team"]["name"], player_id=i["player"]["id"], name=i["player"]["name"],
                        type=i["player"].get("type"), reason=i["player"].get("reason")) for i in inj]
                  ).to_csv(f"{DIR}/injuries_season.csv", index=False)
-    # 4) injury periods (start/end) of everyone in the current squads or the last two seasons
-    pids = set(pd.DataFrame(sq).player_id)
-    for s in (season - 1, season):
-        p = f"{DIR}/player_matches_{s}.csv.gz"
-        if os.path.exists(p):
-            pids |= set(pd.read_csv(p, usecols=["player_id"]).player_id)
-    sd = sidelined(sorted(pids))
-    if len(sd):
-        sd.to_csv(f"{DIR}/sidelined.csv", index=False)
-    print(f"current season done: {len(cur)} fixtures, {len(sq)} squad players, {len(inj)} injury entries, "
-          f"{len(sd)} sidelined periods ({used[0]} requests so far)")
-    # 5) back-fill of finished seasons (once; cached afterwards)
-    for s in HISTORY:
+    # 4) injury periods of the current squads (refreshed daily)
+    squad_ids = set(pd.DataFrame(sq).player_id)
+    sidelined_update(squad_ids, refresh=squad_ids)
+    print(f"current season done ({used[0]} requests so far)")
+    # 5) back-fill, newest seasons first. A) Bundesliga + cup games of Bundesliga clubs (match load as in the
+    #    Transfermarkt data), B) injury periods of all those players, C) 2. Bundesliga games (history of promoted
+    #    players). The daily limit may stop it: the next run continues where it stopped.
+    hist = {}
+    for s in sorted(HISTORY, reverse=True):
         if time.time() - T0 > TIME_BUDGET:
             print("back-fill paused, continues on the next run")
-            break
-        p = f"{DIR}/fixtures_{s}.csv"
-        hfx = pd.read_csv(p) if os.path.exists(p) else fixtures(BUNDESLIGA, s)
-        hfx.to_csv(p, index=False)
-        update_player_matches(s, hfx, set(hfx.home_id) | set(hfx.away_id))
-    print(f"API-Football: {used[0]} requests in {time.time() - T0:.0f} s")
+            return
+        hfx, hbl, hteams = season_fixtures(s, refresh=False)
+        hist[s] = (hfx, hteams)
+        update_player_matches(s, hfx[hfx.league_id != SECOND], hbl)
+    pids = set()
+    for f in glob.glob(f"{DIR}/player_matches_*.csv.gz"):
+        pids |= set(pd.read_csv(f, usecols=["player_id"]).player_id.dropna().astype(int))
+    sidelined_update(pids, refresh=set())
+    for s, (hfx, hteams) in hist.items():
+        if time.time() - T0 > TIME_BUDGET:
+            print("2. Bundesliga back-fill paused, continues on the next run")
+            return
+        update_player_matches(s, hfx[hfx.league_id == SECOND], hteams)
