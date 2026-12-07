@@ -78,7 +78,21 @@ subs = ev[ev.type == "Substitutions"].copy()
 import api_bridge  # noqa: E402
 
 STATS = None
-if api_bridge.available():
+LABEL_END = inj.from_date.max()  # end of the Transfermarkt injury data: labels after it would come from API-Football,
+# which lists far fewer injuries (README, "Comparing the two injury sources"), so they are not used for training
+SOURCE = os.environ.get("INJURYIQ_SOURCE", "transfermarkt")  # "api": API-Football as the main source (see README)
+OUT = "player_weeks.csv"
+if SOURCE == "api":
+    names_tm = pd.read_csv(src("transfermarkt_dcaribou/players"), usecols=["player_id", "name", "date_of_birth"],
+                           parse_dates=["date_of_birth"])
+    T = api_bridge.api_tables(games, app, club_games, players, vals, inj, names_tm)
+    games, app, club_games, players, vals, inj, STATS = (T[k] for k in ("games", "app", "club_games", "players", "vals",
+                                                                          "inj", "stats"))
+    transfers, subs = transfers.iloc[0:0], subs.iloc[0:0]
+    FIRST_SEASON = 2017  # API player data start in 2016/17, which serves as history for the first season
+    OUT = "player_weeks_api.csv"
+    pd.to_pickle({k: T[k] for k in ("clubs", "names", "app", "inj")}, D + "api_first.pkl")
+elif api_bridge.available():
     names_tm = pd.read_csv(src("transfermarkt_dcaribou/players"), usecols=["player_id", "name", "date_of_birth"],
                            parse_dates=["date_of_birth"])
     try:
@@ -318,7 +332,7 @@ for pid, g in pw.groupby("player_id"):
 f = pd.DataFrame(feat)
 # NEW: injured teammates on that Monday (players who must cover for them carry more load)
 f["injured_teammates"] = f.groupby(["club_id", "week"]).injured_now.transform("sum") - f.injured_now
-f["label_known"] = (f.week + pd.Timedelta(days=14) <= INJ_END).astype(int)
+f["label_known"] = (f.week + pd.Timedelta(days=14) <= min(INJ_END, LABEL_END)).astype(int)
 pw = pw.merge(f, on=["player_id", "week"]).merge(players, on="player_id", how="left")
 pw["age"] = (pw.week - pw.date_of_birth).dt.days / 365.25
 pw["month"] = pw.week.dt.month
@@ -329,6 +343,6 @@ pw = pw.drop(columns="date_of_birth")
 # Players who are currently injured cannot get a NEW injury -> excluded
 pw = pw[pw.injured_now == 0].drop(columns="injured_now")
 
-pw.to_csv(D + "player_weeks.csv", index=False)
+pw.to_csv(D + OUT, index=False)
 print(pw.shape, "| positive rate:", round(pw.label.mean(), 4), "| players:", pw.player_id.nunique())
 print(pw.groupby("season").label.agg(["size", "mean"]))

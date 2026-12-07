@@ -151,6 +151,26 @@ Conference League and DFB-Pokal.
 31 features 0.732, 32 features 0.730. Every decision was taken on the validation seasons; the test numbers were not
 used to choose. Differences of ±0.01 are within the uncertainty.
 
+## Comparing the two injury sources (why Transfermarkt stays the source of the labels)
+
+We wanted one source for everything and built an "API-first" version (`INJURYIQ_SOURCE=api python3
+build_player_weeks.py`: API-Football ids, minutes and injury periods, Transfermarkt only for birth date, position,
+foot, height, market value and coaches). Before training it we compared both sources for the same 495 players:
+
+| Season | Muscle injuries in Transfermarkt | in API-Football ("sidelined") | Transfermarkt injuries also in the API (±7 days) |
+|---|---|---|---|
+| 2019/20 | 68 | 42 | 22 |
+| 2021/22 | 142 | 64 | 46 |
+| 2023/24 | 190 | 196 | 110 |
+| 2025/26 | 270 | 49 | 26 |
+
+Minutes agree (93% of the API's Bundesliga appearances have the same minutes ±3 in Transfermarkt; every Transfermarkt
+appearance 2018–2025 is in the API), but the API lists far fewer injuries, and different ones. Labels from the API
+would teach the model that most injured weeks were healthy. So the labels stay Transfermarkt's (up to 29 Sep 2026);
+the API supplies minutes, fixtures, squads and the current absentees. Weeks after the end of the Transfermarkt
+injury data are scored but not used for training. The injury history of the running season (Oct–Dec 2026) comes
+from the API and is therefore probably incomplete.
+
 ## Current matchday (running season) and automatic updates
 
 - **Fixtures and results of the running season** come from OpenLigaDB (free, open community API):
@@ -170,8 +190,8 @@ used to choose. Differences of ±0.01 are within the uncertainty.
   Transfermarkt; current players without a match, mostly at the promoted clubs Elversberg and Paderborn, whose
   2. Bundesliga past is not in the data, get an id of their own and no injury history before this season). The
   running season is then built with exactly the same feature code as the past seasons, up to this Monday: in the app
-  every number of this week is real; the staff only change a number to test a what-if. Weeks of 2026/27 whose
-  14-day outcome is known (up to three days ago) are added to the training data of the live model.
+  every number of this week is real; the staff only change a number to test a what-if. Weeks of 2026/27 up to the
+  end of the Transfermarkt injury data (Sep 2026) are added to the training data of the live model.
 - **Who is injured or suspended right now, for all 18 clubs:** `update_injuries.py` asks the API-Football
   `/injuries` endpoint (api-sports.io) every morning which players each club will miss in its next Bundesliga match
   ("Missing Fixture" = out, "Questionable" = doubtful, with the reason, e.g. hamstring injury or yellow cards) and
@@ -185,5 +205,5 @@ used to choose. Differences of ±0.01 are within the uncertainty.
   (`label_known = 0`) and excluded from training. If a source fails, the update keeps the last data and still runs.
 - **Limits of the live data:** two sources joined by name and date (a few players may be matched wrongly or not at
   all); coach changes in the running season come from API-Football's coach list, which is incomplete; injury
-  periods after Sep 2026 come from API-Football instead of Transfermarkt, so the labels of 2026/27 are from a different
-  source than the training seasons; market values stay at their last public value (Jun 2026).
+  periods after Sep 2026 come from API-Football, which records fewer injuries (see the comparison above): they feed
+  the injury history of the current week, not the labels; market values stay at their last public value (Jun 2026).
