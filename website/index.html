@@ -133,7 +133,7 @@ tr.win td{font-weight:600}tr.win td:first-child{box-shadow:inset 4px 0 0 var(--o
         </tbody>
       </table>
       <p class="small" style="margin-top:12px">Test season 2025/26: 13,045 player-weeks, 350 muscle injuries (2.7%). AUC: the chance that a player who got injured was ranked above one who did not (0.5 = coin flip). Final vs baseline: +0.069 AUC (95% CI +0.047 to +0.093); vs mid-term: +0.036 (+0.019 to +0.053).</p>
-      <p>The biggest gain came from <b>better information</b>, not a fancier algorithm: adding injury history, load patterns, the coming fixtures and injured teammates lifted every model. We tested 11 data sources in total; substitutions for injury, yellow cards, transfers, team form and national-team tournaments did not help, so we left them out. LightGBM stays our choice because it had the best PR-AUC, the measure for a rare event, and gives exact explanations per player.</p>
+      <p>The biggest gain came from <b>better information</b>, not a fancier algorithm: adding injury history, load patterns, the coming fixtures and injured teammates lifted every model. We tested 11 data sources in total; substitutions for injury, yellow cards, transfers, team form, national-team tournaments and international breaks did not help, so we left them out. LightGBM stays our choice because it had the best PR-AUC, the measure for a rare event, and gives exact explanations per player.</p>
     </div>
     <figure style="margin:0">
       <img src="fig_auc_per_season.jpg" alt="Line chart of AUC per season from 2020/21 to 2025/26 for the baseline, the mid-term LightGBM and the final LightGBM. The final model beats the baseline and the mid-term model in every season, between 0.65 and 0.73." width="1400" height="700">
