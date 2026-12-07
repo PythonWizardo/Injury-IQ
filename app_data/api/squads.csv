@@ -1,0 +1,524 @@
+team_id,team,player_id,name,age,number,position
+157,Bayern München,432595,Jannis Bärtl,19,35.0,Goalkeeper
+157,Bayern München,497,M. Neuer,39,1.0,Goalkeeper
+157,Bayern München,670466,D. Podar-Stiube,16,38.0,Goalkeeper
+157,Bayern München,498,S. Ulreich,37,26.0,Goalkeeper
+157,Bayern München,203376,J. Urbig,22,40.0,Goalkeeper
+157,Bayern München,2195,S. Boey,25,23.0,Defender
+157,Bayern München,280074,N. Brown,22,11.0,Midfielder
+157,Bayern München,509,A. Davies,25,19.0,Defender
+157,Bayern München,32893,H. Ito,26,21.0,Defender
+157,Bayern München,524214,Cassiano Kiala,16,4.0,Defender
+157,Bayern München,2897,Kim Min-Jae,29,3.0,Defender
+157,Bayern München,1157,K. Laimer,28,27.0,Midfielder
+157,Bayern München,628356,F. Pavic,15,5.0,Defender
+157,Bayern München,125171,J. Stanišić,25,44.0,Defender
+157,Bayern München,972,J. Tah,29,4.0,Defender
+157,Bayern München,1149,D. Upamecano,27,2.0,Defender
+157,Bayern München,325975,T. Bischof,20,8.0,Midfielder
+157,Bayern München,449689,David Daiber,18,47.0,Midfielder
+157,Bayern München,453964,Guido Della Rovere,18,10.0,Midfielder
+157,Bayern München,494131,L. Karl,17,42.0,Midfielder
+157,Bayern München,502,J. Kimmich,30,6.0,Midfielder
+157,Bayern München,181812,J. Musiala,22,10.0,Midfielder
+157,Bayern München,328033,A. Pavlović,21,45.0,Midfielder
+157,Bayern München,161897,I. Saibari,24,34.0,Midfielder
+157,Bayern München,630895,Bara Ndiaye,18,39.0,Midfielder
+157,Bayern München,657672,B. Assomo,16,33.0,Attacker
+157,Bayern München,478668,T. Binder,18,46.0,Attacker
+157,Bayern München,568042,M. Cardozo,17,49.0,Midfielder
+157,Bayern München,568436,N. Codjo-Evora,18,36.0,Attacker
+157,Bayern München,2489,L. Díaz,29,14.0,Midfielder
+157,Bayern München,510,S. Gnabry,30,7.0,Attacker
+157,Bayern München,184,H. Kane,32,9.0,Attacker
+157,Bayern München,19617,M. Olise,24,17.0,Midfielder
+160,SC Freiburg,329578,M. Backhaus,21,1.0,Goalkeeper
+160,SC Freiburg,25904,J. Huth,31,24.0,Goalkeeper
+160,SC Freiburg,25905,F. Müller,28,21.0,Goalkeeper
+160,SC Freiburg,2915,M. Ginter,31,28.0,Defender
+160,SC Freiburg,26236,C. Günter,32,30.0,Defender
+160,SC Freiburg,15874,A. Jung,34,5.0,Defender
+160,SC Freiburg,26239,L. Kübler,33,17.0,Defender
+160,SC Freiburg,26240,P. Lienhart,29,3.0,Defender
+160,SC Freiburg,191160,J. Makengo,24,33.0,Defender
+160,SC Freiburg,361393,I. Ogbus,20,43.0,Defender
+160,SC Freiburg,202919,M. Rosenfelder,22,37.0,Defender
+160,SC Freiburg,178769,P. Treu,25,29.0,Defender
+160,SC Freiburg,353142,Berkay Yilmaz,20,27.0,Defender
+160,SC Freiburg,2917,M. Eggestein,29,8.0,Midfielder
+160,SC Freiburg,178709,Y. Engelhardt,24,16.0,Midfielder
+160,SC Freiburg,163022,P. Osterhage,25,6.0,Midfielder
+160,SC Freiburg,584890,R. Tarnutzer,18,39.0,Midfielder
+160,SC Freiburg,33805,R. Yamamoto,24,20.0,Midfielder
+160,SC Freiburg,25313,J. Beste,27,19.0,Midfielder
+160,SC Freiburg,375930,K. Goto,20,42.0,Attacker
+160,SC Freiburg,26248,V. Grifo,32,32.0,Midfielder
+160,SC Freiburg,26255,L. Höler,31,9.0,Attacker
+160,SC Freiburg,431149,Cyriaque Kalou Irié,20,22.0,Midfielder
+160,SC Freiburg,202696,I. Matanović,22,31.0,Attacker
+160,SC Freiburg,286710,D. Scherhant,23,7.0,Midfielder
+160,SC Freiburg,199143,Y. Suzuki,24,14.0,Midfielder
+160,SC Freiburg,406094,Mateo Zelic,17,40.0,Attacker
+162,Werder Bremen,169295,K. Hein,23,1.0,Goalkeeper
+162,Werder Bremen,25519,M. Kolke,35,25.0,Goalkeeper
+162,Werder Bremen,7525,A. Schlager,29,30.0,Goalkeeper
+162,Werder Bremen,375806,S. Smarkalev,18,77.0,Goalkeeper
+162,Werder Bremen,26319,F. Agu,26,27.0,Defender
+162,Werder Bremen,352375,Arthur,22,13.0,Defender
+162,Werder Bremen,8673,O. Deman,25,2.0,Defender
+162,Werder Bremen,25314,M. Friedl,27,32.0,Defender
+162,Werder Bremen,175415,M. N&apos;Diaye,23,16.0,Defender
+162,Werder Bremen,25011,A. Pieper,27,5.0,Defender
+162,Werder Bremen,444984,Mick Schmetgens,18,33.0,Defender
+162,Werder Bremen,2916,N. Stark,30,4.0,Defender
+162,Werder Bremen,270836,O. Wójcik,22,3.0,Defender
+162,Werder Bremen,193720,S. Alvero,23,80.0,Midfielder
+162,Werder Bremen,331004,Chuky San José,21,20.0,Midfielder
+162,Werder Bremen,38798,S. Lynen,26,14.0,Midfielder
+162,Werder Bremen,161883,Y. Regeer,22,44.0,Midfielder
+162,Werder Bremen,38124,L. Reis,25,15.0,Midfielder
+162,Werder Bremen,585661,D. Soylu,19,34.0,Midfielder
+162,Werder Bremen,15592,J. Stage,29,6.0,Midfielder
+162,Werder Bremen,323507,Dariusz Stalmach,20,23.0,Midfielder
+162,Werder Bremen,973,M. Weiser,31,8.0,Defender
+162,Werder Bremen,202526,E. Dinkçi,24,18.0,Midfielder
+162,Werder Bremen,623771,P. Erevbenagie,18,38.0,Midfielder
+162,Werder Bremen,25391,N. Füllkrug,32,10.0,Attacker
+162,Werder Bremen,7073,M. Grüll,27,17.0,Attacker
+162,Werder Bremen,48497,C. Itten,29,26.0,Attacker
+162,Werder Bremen,432519,Salim Amani Musah,19,29.0,Attacker
+162,Werder Bremen,177807,J. Njinmah,25,11.0,Attacker
+162,Werder Bremen,584356,K. Quetant,19,19.0,Attacker
+163,Borussia Mönchengladbach,90829,D. Batz,34,33.0,Goalkeeper
+163,Borussia Mönchengladbach,25626,M. Nicolas,28,1.0,Goalkeeper
+163,Borussia Mönchengladbach,178405,J. Olschowsky,24,23.0,Goalkeeper
+163,Borussia Mönchengladbach,25627,T. Sippel,37,21.0,Goalkeeper
+163,Borussia Mönchengladbach,322627,F. Chiarodia,20,2.0,Defender
+163,Borussia Mönchengladbach,31043,K. Diks,29,4.0,Defender
+163,Borussia Mönchengladbach,585708,E. Fard,17,,Defender
+163,Borussia Mönchengladbach,33095,D. Hashioka,26,14.0,Defender
+163,Borussia Mönchengladbach,162536,D. Herold,22,20.0,Defender
+163,Borussia Mönchengladbach,38114,K. Itakura,28,6.0,Defender
+163,Borussia Mönchengladbach,125418,Y. Konoplya,26,22.0,Defender
+163,Borussia Mönchengladbach,462217,J. Leszczyński,18,5.0,Defender
+163,Borussia Mönchengladbach,50852,J. Scally,23,29.0,Midfielder
+163,Borussia Mönchengladbach,26376,L. Schweers,29,48.0,Defender
+163,Borussia Mönchengladbach,327646,L. Ullrich,21,26.0,Defender
+163,Borussia Mönchengladbach,280358,J. Castrop,22,17.0,Midfielder
+163,Borussia Mönchengladbach,585704,F. Fleck,18,27.0,Midfielder
+163,Borussia Mönchengladbach,178250,E. Leopold,25,8.0,Midfielder
+163,Borussia Mönchengladbach,501906,W. Mohya,17,36.0,Midfielder
+163,Borussia Mönchengladbach,25638,F. Neuhaus,28,10.0,Midfielder
+163,Borussia Mönchengladbach,621893,M. Nguefack,18,34.0,Midfielder
+163,Borussia Mönchengladbach,24969,P. Sander,27,16.0,Defender
+163,Borussia Mönchengladbach,25461,K. Stöger,32,7.0,Midfielder
+163,Borussia Mönchengladbach,351084,Z. Uno,22,47.0,Midfielder
+163,Borussia Mönchengladbach,335095,H. Bolin,22,38.0,Midfielder
+163,Borussia Mönchengladbach,585705,I. M. Danfa,19,39.0,Attacker
+163,Borussia Mönchengladbach,725,R. Hack,27,25.0,Attacker
+163,Borussia Mönchengladbach,20784,F. Honorat,29,9.0,Midfielder
+163,Borussia Mönchengladbach,26256,T. Kleindienst,30,11.0,Attacker
+163,Borussia Mönchengladbach,38753,N. Kühn,25,19.0,Attacker
+163,Borussia Mönchengladbach,47895,I. Lidberg,27,3.0,Attacker
+163,Borussia Mönchengladbach,106851,S. Machino,26,18.0,Attacker
+164,FSV Mainz 05,280399,M. Kinzig,22,40.0,Goalkeeper
+164,FSV Mainz 05,26234,A. Schwolow,33,1.0,Goalkeeper
+164,FSV Mainz 05,25906,R. Zentner,31,27.0,Goalkeeper
+164,FSV Mainz 05,25907,S. Bell,34,16.0,Defender
+164,FSV Mainz 05,22244,A. Caci,28,19.0,Midfielder
+164,FSV Mainz 05,202845,F. Gruber,23,3.0,Defender
+164,FSV Mainz 05,694797,Fynn Hillbrunner,18,,Defender
+164,FSV Mainz 05,979,D. Kohr,31,31.0,Defender
+164,FSV Mainz 05,25915,P. Mwene,31,2.0,Defender
+164,FSV Mainz 05,668535,R. Nakuzola,19,47.0,Defender
+164,FSV Mainz 05,711,S. Posch,28,4.0,Defender
+164,FSV Mainz 05,442546,K. Potulski,18,48.0,Defender
+164,FSV Mainz 05,48378,S. Widmer,32,30.0,Midfielder
+164,FSV Mainz 05,1812,D. da Costa,32,21.0,Defender
+164,FSV Mainz 05,714,N. Amiri,29,10.0,Midfielder
+164,FSV Mainz 05,199897,S. Kawasaki,24,24.0,Midfielder
+164,FSV Mainz 05,2906,Lee Jae-Sung,33,7.0,Midfielder
+164,FSV Mainz 05,24842,L. Maloney,26,15.0,Midfielder
+164,FSV Mainz 05,162480,E. Martel,23,5.0,Midfielder
+164,FSV Mainz 05,202736,P. Nebel,23,8.0,Midfielder
+164,FSV Mainz 05,318083,O. Ruoppi,19,20.0,Midfielder
+164,FSV Mainz 05,33889,K. Sano,25,6.0,Midfielder
+164,FSV Mainz 05,37938,S. Becker,30,23.0,Attacker
+164,FSV Mainz 05,606691,A. Haidara,17,,Attacker
+164,FSV Mainz 05,162946,B. Hollerbach,24,17.0,Attacker
+164,FSV Mainz 05,162773,R. Königsdörffer,24,11.0,Attacker
+164,FSV Mainz 05,26171,P. Tietz,28,9.0,Attacker
+165,Borussia Dortmund,26395,P. Drewes,32,30.0,Goalkeeper
+165,Borussia Dortmund,25282,G. Kobel,28,1.0,Goalkeeper
+165,Borussia Dortmund,26292,A. Meyer,34,33.0,Goalkeeper
+165,Borussia Dortmund,280463,S. Ostrzinski,22,31.0,Goalkeeper
+165,Borussia Dortmund,25368,W. Anton,29,3.0,Defender
+165,Borussia Dortmund,2194,R. Bensebaïni,30,5.0,Midfielder
+165,Borussia Dortmund,409215,Kouakou Joane Gadou,18,22.0,Defender
+165,Borussia Dortmund,341839,F. Mané,20,39.0,Defender
+165,Borussia Dortmund,507692,Kauã Prates,17,36.0,Defender
+165,Borussia Dortmund,568225,L. Reggiani,17,49.0,Defender
+165,Borussia Dortmund,24845,J. Ryerson,28,26.0,Midfielder
+165,Borussia Dortmund,26243,N. Schlotterbeck,26,4.0,Defender
+165,Borussia Dortmund,198654,D. Svensson,23,24.0,Midfielder
+165,Borussia Dortmund,326757,J. Bellingham,20,7.0,Midfielder
+165,Borussia Dortmund,138935,C. Chukwuemeka,22,17.0,Midfielder
+165,Borussia Dortmund,404891,K. Karetsas,18,19.0,Midfielder
+165,Borussia Dortmund,162410,G. Konstantelias,22,45.0,Midfielder
+165,Borussia Dortmund,465666,Justin Lerma,17,28.0,Midfielder
+165,Borussia Dortmund,637,F. Nmecha,25,8.0,Midfielder
+165,Borussia Dortmund,313236,E. Nwaneri,18,18.0,Midfielder
+165,Borussia Dortmund,1159,M. Sabitzer,31,20.0,Midfielder
+165,Borussia Dortmund,37749,J. Veerman,27,25.0,Midfielder
+165,Borussia Dortmund,568612,T. Yamamoto,18,36.0,Midfielder
+165,Borussia Dortmund,494379,E. de Pina Duarte dos Santos,16,44.0,Midfielder
+165,Borussia Dortmund,486522,M. Albert,16,41.0,Attacker
+165,Borussia Dortmund,158644,M. Beier,23,14.0,Midfielder
+165,Borussia Dortmund,21393,S. Guirassy,29,9.0,Attacker
+165,Borussia Dortmund,478991,S. Inacio,17,40.0,Attacker
+165,Borussia Dortmund,129791,Fábio Silva,24,21.0,Attacker
+167,1899 Hoffenheim,702,O. Baumann,35,1.0,Goalkeeper
+167,1899 Hoffenheim,288097,L. Petersson,21,36.0,Goalkeeper
+167,1899 Hoffenheim,163066,L. Philipp,25,37.0,Goalkeeper
+167,1899 Hoffenheim,637696,Natnael Abraha,17,29.0,Defender
+167,1899 Hoffenheim,18964,Bernardo,30,13.0,Defender
+167,1899 Hoffenheim,1231,V. Coufal,33,34.0,Defender
+167,1899 Hoffenheim,387306,Sean Dulic,20,4.0,Defender
+167,1899 Hoffenheim,127631,V. Gendrey,25,15.0,Defender
+167,1899 Hoffenheim,278453,A. Hajdari,22,21.0,Defender
+167,1899 Hoffenheim,162964,R. Hranáč,25,2.0,Defender
+167,1899 Hoffenheim,26300,O. Kabak,25,5.0,Defender
+167,1899 Hoffenheim,202976,V. Lässig,22,47.0,Defender
+167,1899 Hoffenheim,33067,K. Machida,28,28.0,Defender
+167,1899 Hoffenheim,408853,M. Rots,19,39.0,Defender
+167,1899 Hoffenheim,390586,L. Avdullahu,21,7.0,Midfielder
+167,1899 Hoffenheim,37153,W. Burger,24,18.0,Midfielder
+167,1899 Hoffenheim,279905,B. Conté,22,20.0,Midfielder
+167,1899 Hoffenheim,453903,Nathan De Cat,17,17.0,Midfielder
+167,1899 Hoffenheim,455332,L. Engelns,18,16.0,Midfielder
+167,1899 Hoffenheim,24823,K. Gjasula,36,52.0,Midfielder
+167,1899 Hoffenheim,418888,Cajetan Benjamin Lenz,19,32.0,Midfielder
+167,1899 Hoffenheim,7327,A. Prass,24,22.0,Midfielder
+167,1899 Hoffenheim,202501,F. Asllani,23,11.0,Attacker
+167,1899 Hoffenheim,362564,A. Daghim,20,14.0,Midfielder
+167,1899 Hoffenheim,404024,J. Fields,18,11.0,Attacker
+167,1899 Hoffenheim,548549,O. Hencke,18,7.0,Attacker
+167,1899 Hoffenheim,66019,A. Hložek,23,10.0,Attacker
+167,1899 Hoffenheim,726,A. Kramarić,34,27.0,Midfielder
+167,1899 Hoffenheim,203040,T. Lemperle,23,19.0,Attacker
+167,1899 Hoffenheim,387973,Max Moerstedt,19,9.0,Attacker
+167,1899 Hoffenheim,621889,L. Wagenbach,19,18.0,Attacker
+167,1899 Hoffenheim,126642,P. Wimmer,24,8.0,Midfielder
+167,1899 Hoffenheim,548529,Y. B. Zor Muhammed,20,10.0,Attacker
+168,Bayer Leverkusen,37246,J. Blaswich,34,28.0,Goalkeeper
+168,Bayer Leverkusen,26232,M. Flekken,32,1.0,Goalkeeper
+168,Bayer Leverkusen,25168,N. Lomb,32,36.0,Goalkeeper
+168,Bayer Leverkusen,174918,L. Badé,25,5.0,Defender
+168,Bayer Leverkusen,161747,G. Doué,23,20.0,Defender
+168,Bayer Leverkusen,162032,Miguel Gutiérrez,24,3.0,Defender
+168,Bayer Leverkusen,486523,B. Hawighorst,17,43.0,Defender
+168,Bayer Leverkusen,6231,F. Medina,26,2.0,Defender
+168,Bayer Leverkusen,280091,T. Oermann,22,15.0,Defender
+168,Bayer Leverkusen,158698,J. Quansah,22,4.0,Defender
+168,Bayer Leverkusen,41150,E. Tapsoba,27,12.0,Defender
+168,Bayer Leverkusen,757,Lucas Vázquez,34,17.0,Defender
+168,Bayer Leverkusen,24903,R. Andrich,31,8.0,Midfielder
+168,Bayer Leverkusen,570735,K. Doganay,17,39.0,Midfielder
+168,Bayer Leverkusen,237087,E. Fernández,23,6.0,Midfielder
+168,Bayer Leverkusen,47516,Aleix García,28,24.0,Midfielder
+168,Bayer Leverkusen,25635,J. Hofmann,33,7.0,Midfielder
+168,Bayer Leverkusen,380587,I. Maza,20,30.0,Midfielder
+168,Bayer Leverkusen,610695,G. Minutillo,15,45.0,Midfielder
+168,Bayer Leverkusen,231029,N. Tella,26,23.0,Attacker
+168,Bayer Leverkusen,162037,M. Tillman,23,10.0,Midfielder
+168,Bayer Leverkusen,343320,E. Ben Seghir,20,29.0,Attacker
+168,Bayer Leverkusen,39071,V. Boniface,25,22.0,Attacker
+168,Bayer Leverkusen,502054,D. Buck,17,37.0,Attacker
+168,Bayer Leverkusen,444961,M. Culbreath,18,42.0,Midfielder
+168,Bayer Leverkusen,277,M. Diaby,26,19.0,Midfielder
+168,Bayer Leverkusen,505295,Christian Kofane,19,35.0,Attacker
+168,Bayer Leverkusen,345388,Afonso Moreira,21,9.0,Midfielder
+168,Bayer Leverkusen,794,P. Schick,29,14.0,Attacker
+168,Bayer Leverkusen,663,M. Terrier,28,11.0,Attacker
+169,Eintracht Frankfurt,178768,N. Atubolu,23,1.0,Goalkeeper
+169,Eintracht Frankfurt,26291,J. Grahl,37,33.0,Goalkeeper
+169,Eintracht Frankfurt,362884,Kauã Santos,22,40.0,Goalkeeper
+169,Eintracht Frankfurt,467927,A. Siljevic,18,39.0,Goalkeeper
+169,Eintracht Frankfurt,382492,Elias Baum,20,2.0,Defender
+169,Eintracht Frankfurt,126757,L. Brassier,26,3.0,Defender
+169,Eintracht Frankfurt,1803,T. Chandler,35,22.0,Defender
+169,Eintracht Frankfurt,269531,N. Collins,21,34.0,Defender
+169,Eintracht Frankfurt,535152,J. Etse,19,53.0,Defender
+169,Eintracht Frankfurt,26238,R. Koch,29,4.0,Defender
+169,Eintracht Frankfurt,423789,K. Kosugi,19,26.0,Defender
+169,Eintracht Frankfurt,585451,J. Maluze,21,37.0,Defender
+169,Eintracht Frankfurt,418774,Otávio,20,5.0,Defender
+169,Eintracht Frankfurt,567986,N. Scheller,17,4.0,Defender
+169,Eintracht Frankfurt,496976,L. Arrhov,17,31.0,Midfielder
+169,Eintracht Frankfurt,342171,N. Aséko Nkili,20,15.0,Midfielder
+169,Eintracht Frankfurt,276670,F. Chaïbi,23,8.0,Midfielder
+169,Eintracht Frankfurt,478662,M. Dills,18,10.0,Midfielder
+169,Eintracht Frankfurt,16,M. Götze,33,27.0,Midfielder
+169,Eintracht Frankfurt,339874,O. HÃ¸jlund,20,6.0,Midfielder
+169,Eintracht Frankfurt,567977,N. Ilicevic,14,23.0,Midfielder
+169,Eintracht Frankfurt,162219,R. Onyedika,24,25.0,Midfielder
+169,Eintracht Frankfurt,339887,C. Uzun,20,42.0,Midfielder
+169,Eintracht Frankfurt,535046,A. Amaimouni,20,29.0,Attacker
+169,Eintracht Frankfurt,25926,J. Burkardt,25,9.0,Attacker
+169,Eintracht Frankfurt,2598,R. Dōan,27,20.0,Midfielder
+169,Eintracht Frankfurt,409190,Y. Ebnoutalib,22,11.0,Attacker
+169,Eintracht Frankfurt,161922,A. Knauff,23,7.0,Defender
+169,Eintracht Frankfurt,585850,M. Pimpong,18,35.0,Attacker
+170,FC Augsburg,25903,F. Dahmen,27,1.0,Goalkeeper
+170,FC Augsburg,14553,N. Labrović,26,22.0,Goalkeeper
+170,FC Augsburg,449509,Abdulay Bah,19,35.0,Defender
+170,FC Augsburg,413065,Noahkai Kai Daniel Banks,19,40.0,Defender
+170,FC Augsburg,353143,Hennes Behrens,20,16.0,Midfielder
+170,FC Augsburg,178403,C. Brackelmann,26,2.0,Defender
+170,FC Augsburg,25290,J. Gouweleeuw,34,6.0,Defender
+170,FC Augsburg,163039,C. Matsima,23,5.0,Defender
+170,FC Augsburg,197985,Seol Young-Woo,27,7.0,Midfielder
+170,FC Augsburg,26,M. Wolf,30,27.0,Defender
+170,FC Augsburg,202755,T. Breithaupt,23,18.0,Midfielder
+170,FC Augsburg,20634,A. Claude-Maurice,27,20.0,Midfielder
+170,FC Augsburg,143831,R. Fellhauer,27,19.0,Midfielder
+170,FC Augsburg,606184,L. Husic,17,38.0,Midfielder
+170,FC Augsburg,279993,A. Kade,21,30.0,Midfielder
+170,FC Augsburg,178093,Y. Keitel,25,14.0,Defender
+170,FC Augsburg,348888,M. Kömür,20,10.0,Midfielder
+170,FC Augsburg,110,H. Massengo,24,4.0,Midfielder
+170,FC Augsburg,163032,F. Rieder,23,32.0,Midfielder
+170,FC Augsburg,585671,T. Schnitzer,17,37.0,Midfielder
+170,FC Augsburg,343159,K. Suso,20,8.0,Midfielder
+170,FC Augsburg,25297,M. Gregoritsch,31,11.0,Attacker
+170,FC Augsburg,327897,A. Ibrahimović,20,21.0,Midfielder
+170,FC Augsburg,499495,U. Ogundu,19,39.0,Attacker
+170,FC Augsburg,341641,Rodrigo Ribeiro,21,9.0,Attacker
+170,FC Augsburg,479269,F. Sakar,17,31.0,Attacker
+172,VfB Stuttgart,25597,F. Bredlow,30,1.0,Goalkeeper
+172,VfB Stuttgart,178217,S. Drljača,26,46.0,Goalkeeper
+172,VfB Stuttgart,25142,M. Funk,29,33.0,Goalkeeper
+172,VfB Stuttgart,327993,D. Seimen,20,41.0,Goalkeeper
+172,VfB Stuttgart,323449,A. Al Dakhil,23,2.0,Defender
+172,VfB Stuttgart,180731,L. Assignon,25,22.0,Defender
+172,VfB Stuttgart,38112,J. Chabot,27,24.0,Defender
+172,VfB Stuttgart,135883,R. Hendriks,24,3.0,Defender
+172,VfB Stuttgart,349344,L. Jaquez,22,14.0,Defender
+172,VfB Stuttgart,394734,Finn Jeltsch,19,29.0,Defender
+172,VfB Stuttgart,25342,M. Mittelstädt,28,7.0,Defender
+172,VfB Stuttgart,48481,L. Stergiou,23,45.0,Defender
+172,VfB Stuttgart,24868,J. Vagnoman,25,4.0,Midfielder
+172,VfB Stuttgart,13,D. Zagadou,26,46.0,Defender
+172,VfB Stuttgart,340573,B. El Khannouss,21,11.0,Attacker
+172,VfB Stuttgart,24963,A. Karazor,29,16.0,Midfielder
+172,VfB Stuttgart,24806,N. Nartey,25,28.0,Midfielder
+172,VfB Stuttgart,24854,G. Prömel,30,21.0,Midfielder
+172,VfB Stuttgart,535120,Y. Spalt,18,47.0,Midfielder
+172,VfB Stuttgart,137210,A. Stiller,24,6.0,Midfielder
+172,VfB Stuttgart,570641,E. Yigit,17,19.0,Midfielder
+172,VfB Stuttgart,46930,E. Demirović,27,9.0,Attacker
+172,VfB Stuttgart,24798,C. Führich,27,10.0,Midfielder
+172,VfB Stuttgart,128533,J. Leweling,24,18.0,Attacker
+172,VfB Stuttgart,394665,Jarzinho Ataide Adriano de Nascimento Malanga,19,27.0,Attacker
+172,VfB Stuttgart,342188,D. Pejčinović,20,17.0,Attacker
+172,VfB Stuttgart,342163,L. Sauer,20,44.0,Attacker
+172,VfB Stuttgart,265363,Tiago Tomás,24,8.0,Attacker
+172,VfB Stuttgart,26475,D. Undav,29,26.0,Attacker
+172,VfB Stuttgart,546701,T. van der Leij,19,9.0,Attacker
+173,RB Leipzig,19172,Ø. Nyland,35,1.0,Goalkeeper
+173,RB Leipzig,1924,M. Vandevoordt,23,26.0,Goalkeeper
+173,RB Leipzig,24814,L. Zingerle,31,25.0,Goalkeeper
+173,RB Leipzig,25917,R. Baku,27,17.0,Defender
+173,RB Leipzig,179400,M. Estève,23,3.0,Defender
+173,RB Leipzig,355167,Max Finkgräfe,21,35.0,Defender
+173,RB Leipzig,98,B. Henrichs,28,39.0,Defender
+173,RB Leipzig,1144,L. Klostermann,29,16.0,Defender
+173,RB Leipzig,442929,A. Koné,20,2.0,Defender
+173,RB Leipzig,162761,C. Lukeba,23,23.0,Defender
+173,RB Leipzig,1148,W. Orbán,33,4.0,Defender
+173,RB Leipzig,25158,D. Raum,27,22.0,Defender
+173,RB Leipzig,343286,E. Banzuzi,20,6.0,Midfielder
+173,RB Leipzig,715,C. Baumgartner,26,14.0,Midfielder
+173,RB Leipzig,277003,N. El Aynaoui,24,21.0,Midfielder
+173,RB Leipzig,469695,V. Gebel,18,24.0,Midfielder
+173,RB Leipzig,328225,B. Gruda,21,10.0,Attacker
+173,RB Leipzig,606949,B. Kaltefleiter,17,5.0,Midfielder
+173,RB Leipzig,606731,T. Langsteiner,17,31.0,Midfielder
+173,RB Leipzig,398192,A. MaksimoviÄ,18,30.0,Midfielder
+173,RB Leipzig,380978,A. Ouédraogo,19,8.0,Midfielder
+173,RB Leipzig,203007,R. Reitz,23,20.0,Midfielder
+173,RB Leipzig,7328,N. Seiwald,24,13.0,Midfielder
+173,RB Leipzig,290549,J. Bakayoko,22,11.0,Attacker
+173,RB Leipzig,383665,T. Gomis,19,27.0,Midfielder
+173,RB Leipzig,392270,Marc Guiu,19,9.0,Attacker
+173,RB Leipzig,570742,S. Konate,16,13.0,Attacker
+173,RB Leipzig,269,C. Nkunku,28,28.0,Midfielder
+173,RB Leipzig,314511,A. Nusa,20,7.0,Midfielder
+173,RB Leipzig,326102,Rômulo,23,40.0,Attacker
+174,FC Schalke 04,1972,L. Karius,32,1.0,Goalkeeper
+174,FC Schalke 04,24893,K. Müller,34,22.0,Goalkeeper
+174,FC Schalke 04,584046,J. Siebeking,19,36.0,Goalkeeper
+174,FC Schalke 04,361362,M. Ayhan,19,43.0,Defender
+174,FC Schalke 04,90977,T. Becker,28,5.0,Defender
+174,FC Schalke 04,361411,Vitalie  Becker,20,33.0,Defender
+174,FC Schalke 04,266192,A. Gantenbein,24,17.0,Defender
+174,FC Schalke 04,30422,R. Gosens,31,8.0,Defender
+174,FC Schalke 04,1741,N. Katić,29,25.0,Defender
+174,FC Schalke 04,81164,H. Kuruçay,28,4.0,Defender
+174,FC Schalke 04,2048,M. Wöber,27,39.0,Defender
+174,FC Schalke 04,137129,A. Aouchiche,23,24.0,Midfielder
+174,FC Schalke 04,26397,J. Bachmann,29,14.0,Midfielder
+174,FC Schalke 04,90594,J. Dina Ebimbe,25,29.0,Defender
+174,FC Schalke 04,280090,S. El-Faouzi,23,23.0,Midfielder
+174,FC Schalke 04,566877,E. Gashi,20,40.0,Midfielder
+174,FC Schalke 04,25466,K. Karaman,31,19.0,Midfielder
+174,FC Schalke 04,1725,D. Ljubičić,28,21.0,Midfielder
+174,FC Schalke 04,26525,F. Porath,28,27.0,Midfielder
+174,FC Schalke 04,88140,R. Schallenberg,27,6.0,Midfielder
+174,FC Schalke 04,33142,S. Tanaka,23,13.0,Midfielder
+174,FC Schalke 04,585777,L. Vozar,18,38.0,Midfielder
+174,FC Schalke 04,125173,J. Adamu,24,20.0,Midfielder
+174,FC Schalke 04,790,E. Džeko,39,10.0,Attacker
+174,FC Schalke 04,24888,Hwang Hee-Chan,29,7.0,Attacker
+174,FC Schalke 04,24228,B. Lasme,27,11.0,Attacker
+174,FC Schalke 04,634823,J. Ndiaye,20,35.0,Attacker
+174,FC Schalke 04,115,M. Sylla,26,9.0,Attacker
+175,Hamburger SV,416268,Fernando Dickes,18,33.0,Goalkeeper
+175,Hamburger SV,25033,Daniel Heuer Fernandes,33,1.0,Goalkeeper
+175,Hamburger SV,496479,E. Lahti,16,34.0,Goalkeeper
+175,Hamburger SV,264378,S. Tangvik,23,12.0,Goalkeeper
+175,Hamburger SV,668671,J. Bissi Mouelle,18,48.0,Defender
+175,Hamburger SV,1408,S. Bornauw,26,33.0,Defender
+175,Hamburger SV,5973,N. Capaldo,27,24.0,Midfielder
+175,Hamburger SV,283252,Z. El Ouahdi,24,7.0,Midfielder
+175,Hamburger SV,570798,L. Lemke,16,37.0,Defender
+175,Hamburger SV,48489,M. Muheim,27,28.0,Defender
+175,Hamburger SV,480452,S. Nandja,18,43.0,Defender
+175,Hamburger SV,162265,W. Omari,25,17.0,Defender
+175,Hamburger SV,25346,J. Torunarigha,28,23.0,Defender
+175,Hamburger SV,14335,M. Vušković,23,44.0,Defender
+175,Hamburger SV,265782,D. Møller Wolfe,23,3.0,Midfielder
+175,Hamburger SV,278408,M. Adeline,22,5.0,Midfielder
+175,Hamburger SV,355176,Kofi Jeremy Amoako,20,22.0,Midfielder
+175,Hamburger SV,263177,A. Grønbæk,24,11.0,Midfielder
+175,Hamburger SV,24880,B. Jatta,27,18.0,Midfielder
+175,Hamburger SV,1427,A. Sambi Lokonga,26,6.0,Midfielder
+175,Hamburger SV,283216,B. Nadir,22,4.0,Midfielder
+175,Hamburger SV,161923,I. Pherai,24,10.0,Midfielder
+175,Hamburger SV,260898,N. Remberg,25,21.0,Midfielder
+175,Hamburger SV,41725,Fábio Vieira,26,20.0,Midfielder
+175,Hamburger SV,1098,P. Daka,27,27.0,Attacker
+175,Hamburger SV,69971,T. Moffi,27,9.0,Attacker
+175,Hamburger SV,441501,Kelvin Ojo,18,46.0,Attacker
+175,Hamburger SV,1167,Y. Poulsen,31,15.0,Attacker
+175,Hamburger SV,470282,Alexander Røssing-Lelesiit,18,38.0,Attacker
+175,Hamburger SV,444962,Otto Emerson Stange,18,19.0,Attacker
+182,Union Berlin,127471,C. Klaus,31,25.0,Goalkeeper
+182,Union Berlin,262815,M. Raab,27,31.0,Goalkeeper
+182,Union Berlin,1798,F. Rønnow,33,1.0,Goalkeeper
+182,Union Berlin,24839,M. Friedrich,30,5.0,Defender
+182,Union Berlin,14330,J. Juranović,30,18.0,Defender
+182,Union Berlin,128853,D. Köhn,27,17.0,Midfielder
+182,Union Berlin,413294,Andrik Markgraf,19,3.0,Defender
+182,Union Berlin,288206,L. Querfeld,22,14.0,Defender
+182,Union Berlin,324957,T. Rothe,21,15.0,Defender
+182,Union Berlin,24848,C. Trimmel,38,28.0,Defender
+182,Union Berlin,25406,F. Uduokhai,28,2.0,Defender
+182,Union Berlin,303679,Z. Van Den Bosch,22,4.0,Defender
+182,Union Berlin,951,M. Aebischer,28,20.0,Midfielder
+182,Union Berlin,26249,J. Haberer,31,19.0,Midfielder
+182,Union Berlin,48612,K. Imeri,25,30.0,Midfielder
+182,Union Berlin,512,Jeong Woo-Yeong,26,11.0,Midfielder
+182,Union Berlin,327831,A. Kemlein,21,6.0,Midfielder
+182,Union Berlin,25300,R. Khedira,31,8.0,Midfielder
+182,Union Berlin,30785,A. Schäfer,26,13.0,Midfielder
+182,Union Berlin,1298,R. Skov,29,24.0,Midfielder
+182,Union Berlin,430354,Livan Burcu,21,9.0,Attacker
+182,Union Berlin,1124,O. Burke,28,7.0,Attacker
+182,Union Berlin,592161,Julien Friedrich,18,38.0,Attacker
+182,Union Berlin,631244,M. Gray,19,32.0,Attacker
+182,Union Berlin,655116,Linus Guther,16,49.0,Attacker
+182,Union Berlin,45892,A. Ilić,25,23.0,Midfielder
+182,Union Berlin,32137,E. Latte Lath,26,29.0,Attacker
+182,Union Berlin,292218,M. LjubiÄiÄ,23,27.0,Attacker
+182,Union Berlin,24910,T. Skarke,29,21.0,Midfielder
+185,SC Paderborn 07,203329,N. Noll,22,15.0,Goalkeeper
+185,SC Paderborn 07,428211,Florian Pruhs,19,12.0,Goalkeeper
+185,SC Paderborn 07,25114,M. Schubert,27,1.0,Goalkeeper
+185,SC Paderborn 07,25289,F. Götze,27,20.0,Defender
+185,SC Paderborn 07,334331,M. Hansen,21,22.0,Defender
+185,SC Paderborn 07,119173,M. Hoffmeier,26,33.0,Defender
+185,SC Paderborn 07,203015,T. Scheller,23,25.0,Defender
+185,SC Paderborn 07,334146,Jonah Benedict Sticker,21,3.0,Defender
+185,SC Paderborn 07,203132,J. ter Horst,23,21.0,Defender
+185,SC Paderborn 07,25059,T. Baack,26,6.0,Midfielder
+185,SC Paderborn 07,363156,S. Castañeda,21,5.0,Midfielder
+185,SC Paderborn 07,163078,L. Curda,24,17.0,Midfielder
+185,SC Paderborn 07,279913,L. Đurić,22,8.0,Midfielder
+185,SC Paderborn 07,26333,S. Klaas,27,26.0,Midfielder
+185,SC Paderborn 07,432554,C. Lippmann,19,29.0,Midfielder
+185,SC Paderborn 07,526403,N. Mohr,21,24.0,Midfielder
+185,SC Paderborn 07,380512,Ruben Müller,20,2.0,Midfielder
+185,SC Paderborn 07,7592,R. Obermair,29,23.0,Midfielder
+185,SC Paderborn 07,342268,L. Ulrich,20,28.0,Midfielder
+185,SC Paderborn 07,70099,O. Batista Meier,24,7.0,Midfielder
+185,SC Paderborn 07,328235,S. Marino,21,30.0,Attacker
+185,SC Paderborn 07,24826,S. Michel,35,11.0,Attacker
+185,SC Paderborn 07,573737,A. Millgramm,21,19.0,Attacker
+185,SC Paderborn 07,129693,R. Philippe,25,9.0,Attacker
+185,SC Paderborn 07,178106,M. Pieringer,26,18.0,Attacker
+185,SC Paderborn 07,26343,S. Tigges,27,27.0,Attacker
+185,SC Paderborn 07,280334,G. Vidović,22,40.0,Attacker
+185,SC Paderborn 07,407043,D. Zeitler,19,38.0,Midfielder
+192,1. FC Köln,15871,M. Schwäbe,30,1.0,Goalkeeper
+192,1. FC Köln,26293,R. Zieler,36,20.0,Goalkeeper
+192,1. FC Köln,8641,A. Castro-Montes,28,17.0,Defender
+192,1. FC Köln,457043,Jonathan Friemel,18,39.0,Defender
+192,1. FC Köln,507948,A. Kotya-Fofana,17,46.0,Defender
+192,1. FC Köln,61224,L. Lochoshvili,27,24.0,Defender
+192,1. FC Köln,7578,G. Mensah,28,14.0,Defender
+192,1. FC Köln,48765,J. Schmied,27,2.0,Defender
+192,1. FC Köln,191740,S. Sebulonsen,25,28.0,Defender
+192,1. FC Köln,404656,Jahmai Simpson-Pusey,20,22.0,Defender
+192,1. FC Köln,26303,B. Sosa,27,3.0,Defender
+192,1. FC Köln,287916,R. van den Berg,21,33.0,Defender
+192,1. FC Köln,48198,Í. Bergmann Jóhannesson,22,8.0,Midfielder
+192,1. FC Köln,1156,T. Krauß,24,5.0,Midfielder
+192,1. FC Köln,441269,Paul Michael Junior Okon-Engstler,20,23.0,Midfielder
+192,1. FC Köln,21587,E. Skhiri,30,6.0,Midfielder
+192,1. FC Köln,37439,R. Ache,27,9.0,Attacker
+192,1. FC Köln,25242,M. Bülter,32,30.0,Attacker
+192,1. FC Köln,93016,T. Dallinga,25,27.0,Attacker
+192,1. FC Köln,432311,M. El Mala,20,19.0,Attacker
+192,1. FC Köln,432310,S. El Mala,19,10.0,Attacker
+192,1. FC Köln,448969,Reigan Heskey,17,11.0,Attacker
+192,1. FC Köln,25380,L. Maina,26,37.0,Midfielder
+192,1. FC Köln,380690,M. Moore,18,47.0,Midfielder
+192,1. FC Köln,80497,I. Rondić,26,15.0,Attacker
+192,1. FC Köln,181908,J. Thielmann,23,29.0,Midfielder
+192,1. FC Köln,26260,L. Waldschmidt,30,7.0,Attacker
+1660,SV Elversberg,25113,T. Boss,32,28.0,Goalkeeper
+1660,SV Elversberg,667663,E. Etringer,18,,Goalkeeper
+1660,SV Elversberg,178194,N. Kristof,26,20.0,Goalkeeper
+1660,SV Elversberg,162079,L. Günther,22,21.0,Defender
+1660,SV Elversberg,25063,J. Gyamerah,30,30.0,Defender
+1660,SV Elversberg,21333,F. Le Joncour,30,3.0,Defender
+1660,SV Elversberg,39331,N. Mickelson,26,2.0,Defender
+1660,SV Elversberg,177731,L. Pinckert,25,19.0,Defender
+1660,SV Elversberg,126951,M. Rohr,30,31.0,Defender
+1660,SV Elversberg,177509,L. Sirch,26,26.0,Defender
+1660,SV Elversberg,90695,A. Condé,28,6.0,Midfielder
+1660,SV Elversberg,412704,Noah Darvich,19,10.0,Midfielder
+1660,SV Elversberg,280070,F. Keidel,22,43.0,Midfielder
+1660,SV Elversberg,392254,Francis-Ikechukwu Onyeka,18,40.0,Midfielder
+1660,SV Elversberg,40533,Ł. Poręba,25,8.0,Midfielder
+1660,SV Elversberg,203260,F. Schmahl,23,17.0,Midfielder
+1660,SV Elversberg,554307,R. Adam,20,15.0,Attacker
+1660,SV Elversberg,328617,William Cole Campbell,19,39.0,Attacker
+1660,SV Elversberg,196500,N. Futkeu,23,9.0,Attacker
+1660,SV Elversberg,342170,M. Krattenmacher,20,7.0,Attacker
+1660,SV Elversberg,350047,D. Mokwa,21,42.0,Attacker
+1660,SV Elversberg,177452,L. Petkov,25,25.0,Midfielder
+1660,SV Elversberg,26342,L. Pfeiffer,29,16.0,Attacker
+1660,SV Elversberg,26642,L. Schnellbacher,31,24.0,Attacker
+1660,SV Elversberg,177362,T. Zimmerschied,27,29.0,Attacker
