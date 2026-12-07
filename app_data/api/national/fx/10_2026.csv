@@ -1,0 +1,945 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1514456,2026-01-27,10,Friendlies,Friendly International,CANC,10300,Qatar U20,7527,Lusail City,,
+1514457,2026-01-30,10,Friendlies,Friendly International,CANC,10300,Qatar U20,4220,Pakhtakor,,
+1514458,2026-02-02,10,Friendlies,Friendly International,CANC,10300,Qatar U20,4220,Pakhtakor,,
+1517964,2026-02-14,10,Friendlies,Friendly International,CANC,12514,Netherlands U17,17942,Belgium U17,,
+1521152,2026-02-14,10,Friendlies,Friendly International,CANC,17947,Czech Republic U17,17981,Switzerland U17,,
+1501813,2026-02-15,10,Friendlies,Friendly International,CANC,17954,Germany U17,17948,Denmark U17,,
+1526254,2026-03-25,10,Friendlies,Friendly International,CANC,1095,Kazakhstan,1524,Comoros,,
+1536903,2026-03-25,10,Friendlies,Friendly International,CANC,21466,England U18,21463,Bulgaria U18,,
+1526334,2026-03-26,10,Friendlies,Friendly International,CANC,1546,Singapore,1098,Faroe Islands,,
+1514460,2026-03-26,10,Friendlies,Friendly International,CANC,1569,Qatar,14,Serbia,,
+1526335,2026-03-26,10,Friendlies,Friendly International,CANC,1563,United Arab Emirates,1094,Armenia,,
+1528270,2026-03-27,10,Friendlies,Friendly International,CANC,1516,Benin,1562,Palestine,,
+1528272,2026-03-27,10,Friendlies,Friendly International,CANC,1525,Liberia,1491,Mauritania,,
+1525450,2026-03-27,10,Friendlies,Friendly International,CANC,4,Russia,1500,Mali,,
+1537166,2026-03-27,10,Friendlies,Friendly International,CANC,21058,Kyrgyz Republic U20,17943,Bosnia-Herzegovina U17,,
+1536914,2026-03-28,10,Friendlies,Friendly International,CANC,21466,England U18,19074,Spain U18,,
+1528273,2026-03-30,10,Friendlies,Friendly International,CANC,1563,United Arab Emirates,1098,Faroe Islands,,
+1537187,2026-03-30,10,Friendlies,Friendly International,CANC,21058,Kyrgyz Republic U20,17943,Bosnia-Herzegovina U17,,
+1536920,2026-03-31,10,Friendlies,Friendly International,CANC,1562,Palestine,1491,Mauritania,,
+1514470,2026-03-31,10,Friendlies,Friendly International,CANC,1569,Qatar,26,Argentina,,
+1536921,2026-03-31,10,Friendlies,Friendly International,CANC,22340,Croatia U18,21466,England U18,,
+1545695,2026-05-21,10,Friendlies,Friendly International,CANC,1569,Qatar,1510,Sudan,,
+1539749,2026-05-26,10,Friendlies,Friendly International,CANC,19,Nigeria,1537,India,,
+1539750,2026-05-27,10,Friendlies,Friendly International,CANC,2385,Jamaica,1522,Zimbabwe,,
+1543818,2026-05-29,10,Friendlies,Friendly International,CANC,12513,Mexico W U17,17949,England U17,,
+1546837,2026-05-29,10,Friendlies,Friendly International,CANC,1551,Lebanon,1510,Sudan,,
+1543820,2026-05-31,10,Friendlies,Friendly International,CANC,12513,Mexico W U17,17949,England U17,,
+1545696,2026-06-01,10,Friendlies,Friendly International,CANC,1536,Tajikistan,1562,Palestine,,
+1545698,2026-06-03,10,Friendlies,Friendly International,CANC,1554,Kyrgyzstan,1511,Kenya,,
+1545268,2026-06-04,10,Friendlies,Friendly International,CANC,1528,Burundi,1521,Equatorial Guinea,,
+1546496,2026-06-05,10,Friendlies,Friendly International,CANC,1489,Tanzania,1519,Uganda,,
+1543824,2026-06-05,10,Friendlies,Friendly International,CANC,1529,Angola,1520,Botswana,,
+1545702,2026-06-06,10,Friendlies,Friendly International,CANC,1562,Palestine,1511,Kenya,,
+1545271,2026-06-06,10,Friendlies,Friendly International,CANC,1514,Rwanda,1524,Comoros,,
+1546500,2026-06-08,10,Friendlies,Friendly International,CANC,1519,Uganda,1490,Madagascar,,
+1548455,2026-06-09,10,Friendlies,Friendly International,CANC,1489,Tanzania,1514,Rwanda,,
+1546505,2026-06-09,10,Friendlies,Friendly International,CANC,1491,Mauritania,1525,Liberia,,
+1546504,2026-06-09,10,Friendlies,Friendly International,CANC,1520,Botswana,1505,Niger,,
+1544365,2026-06-09,10,Friendlies,Friendly International,CANC,1552,Oman,1570,Kuwait,,
+1544366,2026-06-09,10,Friendlies,Friendly International,CANC,1547,Bahrain,1565,Syria,,
+1550856,2026-06-11,10,Friendlies,Friendly International,CANC,22,Iran,5533,Grenada,,
+1542184,2026-06-11,10,Friendlies,Friendly International,CANC,775,Austria,5161,Guatemala,,
+1546510,2026-07-11,10,Friendlies,Friendly International,CANC,1615,DC United,1506,Ethiopia,,
+1583652,2026-07-22,10,Friendlies,Friendly International,CANC,16269,Podlasie Biała Podlaska,5526,Antigua and Barbuda,,
+1550834,2026-07-26,10,Friendlies,Friendly International,CANC,1612,Minnesota United FC,1525,Liberia,,
+1638590,2026-09-24,10,Friendlies,Friendly International,CANC,1539,Turkmenistan,4673,New Zealand,,
+1638592,2026-09-28,10,Friendlies,Friendly International,CANC,1539,Turkmenistan,1562,Palestine,,
+1638594,2026-09-30,10,Friendlies,Friendly International,CANC,1497,Mauritius,1535,Djibouti,,
+1637604,2026-10-02,10,Friendlies,Friendly International,CANC,1566,China,1539,Turkmenistan,,
+1638598,2026-10-03,10,Friendlies,Friendly International,CANC,5166,Sri Lanka,1535,Djibouti,,
+1638599,2026-10-03,10,Friendlies,Friendly International,CANC,28,Tunisia,1500,Mali,,
+1640515,2026-10-04,10,Friendlies,Friendly International,CANC,31,Morocco,1504,Ghana,,
+1643005,2026-10-04,10,Friendlies,Friendly International,CANC,2381,Bolivia,1492,Gambia,,
+1643007,2026-10-05,10,Friendlies,Friendly International,CANC,10179,Morocco U23,17127,Tanzania U23,,
+1632358,2026-10-06,10,Friendlies,Friendly International,CANC,10343,Portugal U19,10340,Netherlands U19,,
+1640085,2026-11-13,10,Friendlies,Friendly International,CANC,1548,Jordan,1571,Indonesia,,
+1501830,2026-01-01,10,Friendlies,Friendly International,FT,10938,Jordan U23,10176,Japan U23,1.0,1.0
+1503634,2026-01-07,10,Friendlies,Friendly International,FT,19632,UAE U20,19626,Iraq U20,0.0,1.0
+1503635,2026-01-10,10,Friendlies,Friendly International,FT,19632,UAE U20,19626,Iraq U20,0.0,2.0
+1502444,2026-01-11,10,Friendlies,Friendly International,FT,10351,Turkey U19,27067,Uzbekistan U18,3.0,2.0
+1501806,2026-01-11,10,Friendlies,Friendly International,FT,17971,Portugal U17,17954,Germany U17,2.0,1.0
+1502445,2026-01-14,10,Friendlies,Friendly International,FT,10351,Turkey U19,27067,Uzbekistan U18,0.0,2.0
+1507576,2026-01-14,10,Friendlies,Friendly International,FT,19074,Spain U18,19071,Italy U18,1.0,0.0
+1505759,2026-01-14,10,Friendlies,Friendly International,FT,10338,Italy U19,10349,Spain U19,0.0,1.0
+1501807,2026-01-14,10,Friendlies,Friendly International,FT,17954,Germany U17,17971,Portugal U17,3.0,1.0
+1506411,2026-01-17,10,Friendlies,Friendly International,FT,24054,Fiji U19,12501,Australia U17,0.0,2.0
+1501808,2026-01-18,10,Friendlies,Friendly International,FT,5529,Canada,5161,Guatemala,1.0,0.0
+1501809,2026-01-18,10,Friendlies,Friendly International,FT,2381,Bolivia,11,Panama,1.0,1.0
+1508955,2026-01-18,10,Friendlies,Friendly International,FT,5533,Grenada,2385,Jamaica,0.0,1.0
+1510041,2026-01-20,10,Friendlies,Friendly International,FT,11012,Trinidad and Tobago U20,11010,St. Vincent / Gren. U20,6.0,0.0
+1508956,2026-01-20,10,Friendlies,Friendly International,FT,24059,Solomon Islands U19,12501,Australia U17,2.0,5.0
+1510042,2026-01-20,10,Friendlies,Friendly International,FT,17982,Turkey U17,17967,North Macedonia U17,1.0,0.0
+1511776,2026-01-20,10,Friendlies,Friendly International,FT,12520,Spain U17,12510,Italy U17,2.0,0.0
+1510046,2026-01-21,10,Friendlies,Friendly International,FT,21443,Qatar U17,27409,Rangers U17,2.0,1.0
+1510043,2026-01-21,10,Friendlies,Friendly International,FT,10999,Grenada U20,11010,St. Vincent / Gren. U20,0.0,2.0
+1511730,2026-01-22,10,Friendlies,Friendly International,FT,12520,Spain U17,12510,Italy U17,3.0,0.0
+1510044,2026-01-22,10,Friendlies,Friendly International,FT,17982,Turkey U17,17967,North Macedonia U17,2.0,1.0
+1501810,2026-01-23,10,Friendlies,Friendly International,FT,11,Panama,16,Mexico,0.0,1.0
+1510045,2026-01-24,10,Friendlies,Friendly International,FT,11012,Trinidad and Tobago U20,10999,Grenada U20,1.0,1.0
+1508957,2026-01-24,10,Friendlies,Friendly International,FT,24059,Solomon Islands U19,12501,Australia U17,1.0,3.0
+1501811,2026-01-25,10,Friendlies,Friendly International,FT,2381,Bolivia,16,Mexico,0.0,1.0
+1514473,2026-01-26,10,Friendlies,Friendly International,PEN,21443,Qatar U17,27431,PSG U17,2.0,2.0
+1514069,2026-01-26,10,Friendlies,Friendly International,FT,1568,Uzbekistan,1566,China,2.0,2.0
+1514070,2026-01-30,10,Friendlies,Friendly International,FT,1568,Uzbekistan,2276,FC Urartu,4.0,2.0
+1517962,2026-02-05,10,Friendlies,Friendly International,FT,17262,China PR U20,21061,Uzbekistan U20,1.0,0.0
+1518741,2026-02-05,10,Friendlies,Friendly International,FT,10300,Qatar U20,19632,UAE U20,3.0,1.0
+1519251,2026-02-08,10,Friendlies,Friendly International,FT,10300,Qatar U20,19632,UAE U20,0.0,0.0
+1519252,2026-02-09,10,Friendlies,Friendly International,FT,17262,China PR U20,21061,Uzbekistan U20,1.0,1.0
+1522224,2026-02-10,10,Friendlies,Friendly International,FT,19073,Portugal U18,21460,Austria U18,1.0,0.0
+1520588,2026-02-10,10,Friendlies,Friendly International,FT,10351,Turkey U19,10364,Greece U19,0.0,0.0
+1515772,2026-02-10,10,Friendlies,Friendly International,FT,27062,Luxembourg U18,19075,Turkey U18,2.0,1.0
+1521150,2026-02-11,10,Friendlies,Friendly International,FT,17942,Belgium U17,17947,Czech Republic U17,1.0,2.0
+1522227,2026-02-11,10,Friendlies,Friendly International,FT,17972,Republic of Ireland U17,12509,Hungary U17,1.0,0.0
+1517963,2026-02-11,10,Friendlies,Friendly International,FT,17981,Switzerland U17,12514,Netherlands U17,3.0,3.0
+1522226,2026-02-11,10,Friendlies,Friendly International,FT,17983,Ukraine U17,17956,Greece U17,3.0,1.0
+1520589,2026-02-12,10,Friendlies,Friendly International,FT,10329,Croatia U19,10364,Greece U19,2.0,0.0
+1515773,2026-02-12,10,Friendlies,Friendly International,FT,27062,Luxembourg U18,19075,Turkey U18,0.0,1.0
+1518742,2026-02-13,10,Friendlies,Friendly International,FT,17971,Portugal U17,12520,Spain U17,1.0,1.0
+1522481,2026-02-13,10,Friendlies,Friendly International,FT,25108,Singapore U20,19627,Jordan U20,0.0,2.0
+1520590,2026-02-13,10,Friendlies,Friendly International,FT,10351,Turkey U19,10339,Latvia U19,0.0,0.0
+1521151,2026-02-13,10,Friendlies,Friendly International,FT,19073,Portugal U18,21460,Austria U18,1.0,1.0
+1518743,2026-02-13,10,Friendlies,Friendly International,FT,17954,Germany U17,17952,Finland U17,7.0,0.0
+1522482,2026-02-14,10,Friendlies,Friendly International,FT,17972,Republic of Ireland U17,12509,Hungary U17,1.0,2.0
+1518744,2026-02-15,10,Friendlies,Friendly International,FT,17971,Portugal U17,17952,Finland U17,5.0,0.0
+1520591,2026-02-15,10,Friendlies,Friendly International,FT,10329,Croatia U19,10339,Latvia U19,4.0,2.0
+1501814,2026-02-15,10,Friendlies,Friendly International,FT,12520,Spain U17,17954,Germany U17,3.0,2.0
+1525436,2026-02-16,10,Friendlies,Friendly International,FT,17945,Croatia U17,17983,Ukraine U17,0.0,0.0
+1522483,2026-02-16,10,Friendlies,Friendly International,FT,25108,Singapore U20,19627,Jordan U20,1.0,2.0
+1525443,2026-02-17,10,Friendlies,Friendly International,FT,10359,Bosnia-Herzegovina U19,27263,Montenegro U18,0.0,0.0
+1525438,2026-02-17,10,Friendlies,Friendly International,FT,10360,Cyprus U19,10366,Israel U19,0.0,3.0
+1525488,2026-02-17,10,Friendlies,Friendly International,FT,19071,Italy U18,22343,Ukraine U18,2.0,2.0
+1520592,2026-02-17,10,Friendlies,Friendly International,FT,10330,Czech Republic U19,10351,Turkey U19,1.0,2.0
+1525444,2026-02-17,10,Friendlies,Friendly International,FT,10349,Spain U19,10342,Norway U19,4.0,1.0
+1525489,2026-02-17,10,Friendlies,Friendly International,FT,17963,Luxembourg U17,17964,Malta U17,2.0,0.0
+1525440,2026-02-18,10,Friendlies,Friendly International,FT,17976,Scotland U17,17969,Norway U17,0.0,2.0
+1518745,2026-02-18,10,Friendlies,Friendly International,FT,17952,Finland U17,12520,Spain U17,0.0,7.0
+1501812,2026-02-18,10,Friendlies,Friendly International,FT,17971,Portugal U17,17954,Germany U17,1.0,0.0
+1521153,2026-02-18,10,Friendlies,Friendly International,FT,17970,Poland U17,17950,Estonia U17,2.0,0.0
+1525490,2026-02-18,10,Friendlies,Friendly International,FT,12510,Italy U17,12507,France U17,2.0,0.0
+1525442,2026-02-18,10,Friendlies,Friendly International,FT,17968,Northern Ireland U17,17980,Sweden U17,2.0,1.0
+1525439,2026-02-19,10,Friendlies,Friendly International,FT,10349,Spain U19,10342,Norway U19,2.0,0.0
+1525437,2026-02-19,10,Friendlies,Friendly International,FT,10359,Bosnia-Herzegovina U19,27263,Montenegro U18,1.0,1.0
+1525491,2026-02-19,10,Friendlies,Friendly International,FT,17963,Luxembourg U17,17964,Malta U17,3.0,0.0
+1523960,2026-02-19,10,Friendlies,Friendly International,FT,19071,Italy U18,22343,Ukraine U18,0.0,1.0
+1520593,2026-02-19,10,Friendlies,Friendly International,FT,10329,Croatia U19,10330,Czech Republic U19,0.0,0.0
+1525445,2026-02-19,10,Friendlies,Friendly International,FT,10360,Cyprus U19,10366,Israel U19,1.0,1.0
+1525446,2026-02-20,10,Friendlies,Friendly International,FT,12510,Italy U17,12507,France U17,1.0,2.0
+1525448,2026-02-20,10,Friendlies,Friendly International,FT,17871,Dominican Republic U23,3998,Las Vegas Lights,0.0,1.0
+1525447,2026-02-20,10,Friendlies,Friendly International,FT,17950,Estonia U17,17980,Sweden U17,0.0,2.0
+1521154,2026-02-21,10,Friendlies,Friendly International,FT,17970,Poland U17,17976,Scotland U17,4.0,2.0
+1525449,2026-02-21,10,Friendlies,Friendly International,FT,17968,Northern Ireland U17,17969,Norway U17,1.0,1.0
+1522228,2026-02-21,10,Friendlies,Friendly International,FT,8117,Martinique,2385,Jamaica,0.0,2.0
+1521155,2026-02-23,10,Friendlies,Friendly International,FT,17980,Sweden U17,17970,Poland U17,1.0,1.0
+1528265,2026-02-24,10,Friendlies,Friendly International,FT,17953,Georgia U17,17967,North Macedonia U17,0.0,0.0
+1527852,2026-02-24,10,Friendlies,Friendly International,FT,27551,Egypt U19,27552,Iraq U19,1.0,1.0
+1502468,2026-02-26,10,Friendlies,Friendly International,FT,16,Mexico,18,Iceland,4.0,0.0
+1528266,2026-02-26,10,Friendlies,Friendly International,FT,21472,North Macedonia U18,10328,Bulgaria U19,1.0,2.0
+1528267,2026-02-26,10,Friendlies,Friendly International,FT,17953,Georgia U17,17967,North Macedonia U17,2.0,1.0
+1528268,2026-02-28,10,Friendlies,Friendly International,FT,10328,Bulgaria U19,21472,North Macedonia U18,2.0,0.0
+1527853,2026-02-28,10,Friendlies,Friendly International,FT,27551,Egypt U19,27552,Iraq U19,1.0,0.0
+1528802,2026-03-03,10,Friendlies,Friendly International,FT,21212,Uruguay U17,12500,Argentina U17,1.0,2.0
+1536892,2026-03-05,10,Friendlies,Friendly International,FT,21212,Uruguay U17,12500,Argentina U17,1.0,2.0
+1536893,2026-03-07,10,Friendlies,Friendly International,FT,21212,Uruguay U17,12506,Ecuador U17,0.0,1.0
+1536894,2026-03-08,10,Friendlies,Friendly International,FT,19154,Singapore U19,25102,Maldives U20,3.0,4.0
+1536895,2026-03-10,10,Friendlies,Friendly International,FT,21212,Uruguay U17,12506,Ecuador U17,1.0,0.0
+1536896,2026-03-11,10,Friendlies,Friendly International,FT,19154,Singapore U19,25102,Maldives U20,6.0,2.0
+1536897,2026-03-11,10,Friendlies,Friendly International,FT,27260,North Macedonia U20,8205,Liechtenstein U21,1.0,0.0
+1528269,2026-03-15,10,Friendlies,Friendly International,FT,2381,Bolivia,5168,Trinidad and Tobago,3.0,0.0
+1536898,2026-03-16,10,Friendlies,Friendly International,FT,12505,Chile U17,12511,Japan U17,2.0,1.0
+1536899,2026-03-17,10,Friendlies,Friendly International,FT,12500,Argentina U17,12505,Chile U17,6.0,1.0
+1536900,2026-03-20,10,Friendlies,Friendly International,FT,12500,Argentina U17,12511,Japan U17,2.0,1.0
+1536901,2026-03-25,10,Friendlies,Friendly International,FT,10964,Vietnam U23,10939,Korea DPR U23,1.0,1.0
+1537178,2026-03-25,10,Friendlies,Friendly International,FT,26531,Uzbekistan U19,18982,Japan U19,0.0,1.0
+1536902,2026-03-25,10,Friendlies,Friendly International,FT,10932,China PR U23,10960,Thailand U23,2.0,2.0
+1537177,2026-03-25,10,Friendlies,Friendly International,FT,26079,Bhutan U23,10959,Tajikistan U23,0.0,1.0
+1536904,2026-03-25,10,Friendlies,Friendly International,FT,1554,Kyrgyzstan,1521,Equatorial Guinea,0.0,1.0
+1537176,2026-03-25,10,Friendlies,Friendly International,FT,19073,Portugal U18,19072,Morocco U18,3.0,1.0
+1537175,2026-03-25,10,Friendlies,Friendly International,FT,1508,Congo DR,5158,Bermuda,2.0,0.0
+1537174,2026-03-26,10,Friendlies,Friendly International,FT,10337,Iceland U19,22342,USA U18,1.0,2.0
+1536905,2026-03-26,10,Friendlies,Friendly International,FT,1542,Vietnam,1560,Bangladesh,3.0,0.0
+1537173,2026-03-26,10,Friendlies,Friendly International,FT,10941,Kyrgyz Republic U23,8222,Serbia U21,2.0,2.0
+1514459,2026-03-26,10,Friendlies,Friendly International,FT,1114,Moldova,1097,Lithuania,0.0,2.0
+1502469,2026-03-26,10,Friendlies,Friendly International,FT,1104,Georgia,1116,Israel,2.0,2.0
+1507579,2026-03-26,10,Friendlies,Friendly International,FT,1106,Cyprus,1100,Belarus,0.0,1.0
+1536906,2026-03-26,10,Friendlies,Friendly International,FT,16500,Hungary U21,8200,Israel U21,0.0,1.0
+1537639,2026-03-26,10,Friendlies,Friendly International,FT,10179,Morocco U23,11026,Côte d'Ivoire U20,0.0,0.0
+1501815,2026-03-26,10,Friendlies,Friendly International,FT,6,Brazil,2,France,1.0,2.0
+1512757,2026-03-26,10,Friendlies,Friendly International,FT,8,Colombia,3,Croatia,1.0,2.0
+1537172,2026-03-27,10,Friendlies,Friendly International,FT,23539,Japan U21,27072,USA U21,0.0,2.0
+1527854,2026-03-27,10,Friendlies,Friendly International,FT,22,Iran,19,Nigeria,1.0,2.0
+1537171,2026-03-27,10,Friendlies,Friendly International,FT,11049,Tunisia U20,11038,Mauritania U20,3.0,2.0
+1537168,2026-03-27,10,Friendlies,Friendly International,FT,21058,Kyrgyz Republic U20,10938,Jordan U23,1.0,2.0
+1537170,2026-03-27,10,Friendlies,Friendly International,FT,8219,Russia U21,10963,Uzbekistan U23,2.0,1.0
+1537169,2026-03-27,10,Friendlies,Friendly International,FT,10284,Argentina U20,10306,United States U20,0.0,3.0
+1536908,2026-03-27,10,Friendlies,Friendly International,FT,10289,Italy U20,10309,England U20,3.0,3.0
+1528271,2026-03-27,10,Friendlies,Friendly International,FT,1509,Guinea,1534,Togo,2.0,2.0
+1537640,2026-03-27,10,Friendlies,Friendly International,FT,1516,Benin,1525,Liberia,1.0,0.0
+1537167,2026-03-27,10,Friendlies,Friendly International,FT,21479,Slovakia U18,22437,Serbia U18,3.0,3.0
+1537165,2026-03-27,10,Friendlies,Friendly International,FT,10293,Mexico U20,10308,Costa Rica U20,1.0,0.0
+1537641,2026-03-27,10,Friendlies,Friendly International,FT,11026,Côte d'Ivoire U20,20562,Tunisia U23,2.0,1.0
+1536909,2026-03-27,10,Friendlies,Friendly International,FT,4,Russia,5164,Nicaragua,3.0,1.0
+1511731,2026-03-27,10,Friendlies,Friendly International,FT,775,Austria,1504,Ghana,5.0,1.0
+1527856,2026-03-27,10,Friendlies,Friendly International,FT,1109,Montenegro,1110,Andorra,2.0,0.0
+1527857,2026-03-27,10,Friendlies,Friendly International,FT,1531,South Africa,11,Panama,1.0,1.0
+1537643,2026-03-27,10,Friendlies,Friendly International,FT,10186,Algeria U23,17121,Congo DR U23,1.0,0.0
+1514461,2026-03-27,10,Friendlies,Friendly International,FT,23,Saudi Arabia,32,Egypt,0.0,4.0
+1527855,2026-03-27,10,Friendlies,Friendly International,FT,1548,Jordan,29,Costa Rica,2.0,2.0
+1536907,2026-03-27,10,Friendlies,Friendly International,FT,1526,Libya,1505,Niger,0.0,0.0
+1527858,2026-03-27,10,Friendlies,Friendly International,FT,1117,Greece,2380,Paraguay,0.0,1.0
+1527859,2026-03-27,10,Friendlies,Friendly International,FT,1532,Algeria,5161,Guatemala,7.0,0.0
+1502470,2026-03-27,10,Friendlies,Friendly International,FT,10,England,7,Uruguay,1.0,1.0
+1502471,2026-03-27,10,Friendlies,Friendly International,FT,15,Switzerland,25,Germany,3.0,4.0
+1503005,2026-03-27,10,Friendlies,Friendly International,FT,1118,Netherlands,1090,Norway,2.0,1.0
+1536910,2026-03-27,10,Friendlies,Friendly International,FT,9,Spain,14,Serbia,3.0,0.0
+1522229,2026-03-27,10,Friendlies,Friendly International,FT,31,Morocco,2382,Ecuador,1.0,1.0
+1536911,2026-03-27,10,Friendlies,Friendly International,FT,26,Argentina,1491,Mauritania,2.0,1.0
+1536912,2026-03-28,10,Friendlies,Friendly International,FT,10960,Thailand U23,10964,Vietnam U23,1.0,0.0
+1537202,2026-03-28,10,Friendlies,Friendly International,FT,17262,China PR U20,21056,Australia U20,1.0,0.0
+1537644,2026-03-28,10,Friendlies,Friendly International,FT,12509,Hungary U17,17965,Moldova U17,3.0,1.0
+1537201,2026-03-28,10,Friendlies,Friendly International,FT,10353,Wales U19,25282,USA U19,0.0,4.0
+1536913,2026-03-28,10,Friendlies,Friendly International,FT,10932,China PR U23,10939,Korea DPR U23,1.0,1.0
+1537200,2026-03-28,10,Friendlies,Friendly International,PEN,20563,Zambia U23,1495,Malawi,0.0,0.0
+1537199,2026-03-28,10,Friendlies,Friendly International,FT,10935,India U23,26079,Bhutan U23,5.0,0.0
+1527860,2026-03-28,10,Friendlies,Friendly International,FT,17,South Korea,1501,Ivory Coast,0.0,4.0
+1536916,2026-03-28,10,Friendlies,Friendly International,FT,1115,San Marino,1098,Faroe Islands,1.0,2.0
+1536915,2026-03-28,10,Friendlies,Friendly International,FT,1554,Kyrgyzstan,1490,Madagascar,2.0,5.0
+1537198,2026-03-28,10,Friendlies,Friendly International,FT,19073,Portugal U18,10337,Iceland U19,4.0,0.0
+1527861,2026-03-28,10,Friendlies,Friendly International,FT,13,Senegal,30,Peru,2.0,0.0
+1537197,2026-03-28,10,Friendlies,Friendly International,FT,1520,Botswana,1522,Zimbabwe,0.0,3.0
+1537645,2026-03-28,10,Friendlies,Friendly International,FT,11027,Egypt U20,11017,Algeria U20,2.0,2.0
+1514071,2026-03-28,10,Friendlies,Friendly International,FT,769,Hungary,1091,Slovenia,1.0,0.0
+1511777,2026-03-28,10,Friendlies,Friendly International,FT,1108,Scotland,12,Japan,0.0,1.0
+1512760,2026-03-28,10,Friendlies,Friendly International,FT,5529,Canada,18,Iceland,2.0,2.0
+1537196,2026-03-28,10,Friendlies,Friendly International,FT,1502,Burkina Faso,1513,Guinea-Bissau,5.0,0.0
+1537195,2026-03-28,10,Friendlies,Friendly International,FT,22342,USA U18,19072,Morocco U18,1.0,2.0
+1503003,2026-03-28,10,Friendlies,Friendly International,FT,2384,USA,1,Belgium,2.0,5.0
+1537194,2026-03-28,10,Friendlies,Friendly International,FT,16200,Brazil U20,16202,Paraguay U20,3.0,1.0
+1512761,2026-03-29,10,Friendlies,Friendly International,FT,2386,Haiti,28,Tunisia,0.0,1.0
+1514464,2026-03-29,10,Friendlies,Friendly International,FT,16,Mexico,27,Portugal,0.0,0.0
+1537193,2026-03-29,10,Friendlies,Friendly International,FT,10177,Korea Republic U23,23539,Japan U21,2.0,1.0
+1502472,2026-03-29,10,Friendlies,Friendly International,FT,1097,Lithuania,1104,Georgia,0.0,2.0
+1538299,2026-03-29,10,Friendlies,Friendly International,FT,16201,Chile U20,16203,Peru U20,2.0,1.0
+1514832,2026-03-29,10,Friendlies,Friendly International,FT,1094,Armenia,1100,Belarus,1.0,2.0
+1514465,2026-03-29,10,Friendlies,Friendly International,FT,8,Colombia,2,France,1.0,3.0
+1537191,2026-03-30,10,Friendlies,Friendly International,FT,21479,Slovakia U18,22437,Serbia U18,1.0,1.0
+1537192,2026-03-30,10,Friendlies,Friendly International,PEN,26531,Uzbekistan U19,18982,Japan U19,1.0,1.0
+1537190,2026-03-30,10,Friendlies,Friendly International,FT,8219,Russia U21,10938,Jordan U23,1.0,2.0
+1537188,2026-03-30,10,Friendlies,Friendly International,FT,11049,Tunisia U20,11038,Mauritania U20,3.0,0.0
+1537189,2026-03-30,10,Friendlies,Friendly International,FT,8177,Albania U21,10963,Uzbekistan U23,3.0,2.0
+1538841,2026-03-30,10,Friendlies,Friendly International,FT,10301,Saudi Arabia U20,10300,Qatar U20,1.0,1.0
+1538842,2026-03-30,10,Friendlies,Friendly International,FT,10941,Kyrgyz Republic U23,8222,Serbia U21,0.0,2.0
+1507580,2026-03-30,10,Friendlies,Friendly International,FT,1106,Cyprus,1114,Moldova,3.0,2.0
+1538301,2026-03-30,10,Friendlies,Friendly International,FT,10186,Algeria U23,17121,Congo DR U23,1.0,0.0
+1537186,2026-03-30,10,Friendlies,Friendly International,FT,10293,Mexico U20,10308,Costa Rica U20,1.0,0.0
+1538300,2026-03-30,10,Friendlies,Friendly International,FT,11026,Côte d'Ivoire U20,20562,Tunisia U23,3.0,0.0
+1514833,2026-03-30,10,Friendlies,Friendly International,FT,8211,Netherlands U21,8183,Belgium U21,2.0,1.0
+1538302,2026-03-30,10,Friendlies,Friendly International,FT,10179,Morocco U23,11026,Côte d'Ivoire U20,2.0,2.0
+1501816,2026-03-30,10,Friendlies,Friendly International,FT,25,Germany,1504,Ghana,2.0,1.0
+1536917,2026-03-31,10,Friendlies,Friendly International,FT,10939,Korea DPR U23,10960,Thailand U23,3.0,1.0
+1537181,2026-03-31,10,Friendlies,Friendly International,FT,1521,Equatorial Guinea,1490,Madagascar,1.0,1.0
+1539014,2026-03-31,10,Friendlies,Friendly International,FT,10177,Korea Republic U23,27072,USA U21,1.0,4.0
+1539015,2026-03-31,10,Friendlies,Friendly International,FT,20528,India U17,12512,Korea Republic U17,1.0,2.0
+1536918,2026-03-31,10,Friendlies,Friendly International,FT,10932,China PR U23,10964,Vietnam U23,1.0,0.0
+1537185,2026-03-31,10,Friendlies,Friendly International,FT,17262,China PR U20,21056,Australia U20,2.0,4.0
+1537184,2026-03-31,10,Friendlies,Friendly International,FT,19072,Morocco U18,10337,Iceland U19,2.0,1.0
+1527862,2026-03-31,10,Friendlies,Friendly International,FT,29,Costa Rica,22,Iran,0.0,5.0
+1538303,2026-03-31,10,Friendlies,Friendly International,FT,1520,Botswana,1495,Malawi,1.0,0.0
+1538305,2026-03-31,10,Friendlies,Friendly International,FT,11027,Egypt U20,11017,Algeria U20,0.0,0.0
+1537182,2026-03-31,10,Friendlies,Friendly International,FT,19073,Portugal U18,22342,USA U18,1.0,1.0
+1537183,2026-03-31,10,Friendlies,Friendly International,FT,10935,India U23,10959,Tajikistan U23,0.0,1.0
+1537642,2026-03-31,10,Friendlies,Friendly International,FT,10184,UAE U23,10950,Oman U23,3.0,1.0
+1538304,2026-03-31,10,Friendlies,Friendly International,FT,16201,Chile U20,16203,Peru U20,1.0,1.0
+1536919,2026-03-31,10,Friendlies,Friendly International,FT,1505,Niger,1534,Togo,0.0,1.0
+1528275,2026-03-31,10,Friendlies,Friendly International,FT,1525,Liberia,1526,Libya,2.0,2.0
+1514468,2026-03-31,10,Friendlies,Friendly International,FT,14,Serbia,23,Saudi Arabia,2.0,1.0
+1503006,2026-03-31,10,Friendlies,Friendly International,FT,1090,Norway,15,Switzerland,0.0,0.0
+1514469,2026-03-31,10,Friendlies,Friendly International,FT,1109,Montenegro,1091,Slovenia,2.0,3.0
+1527864,2026-03-31,10,Friendlies,Friendly International,FT,1115,San Marino,1110,Andorra,0.0,0.0
+1538306,2026-03-31,10,Friendlies,Friendly International,FT,1522,Zimbabwe,20563,Zambia U23,1.0,0.0
+1536922,2026-03-31,10,Friendlies,Friendly International,FT,4,Russia,1500,Mali,0.0,0.0
+1514072,2026-03-31,10,Friendlies,Friendly International,FT,769,Hungary,1117,Greece,0.0,0.0
+1528276,2026-03-31,10,Friendlies,Friendly International,FT,1531,South Africa,11,Panama,1.0,2.0
+1527863,2026-03-31,10,Friendlies,Friendly International,FT,1548,Jordan,19,Nigeria,2.0,2.0
+1512764,2026-03-31,10,Friendlies,Friendly International,FT,2386,Haiti,18,Iceland,1.0,1.0
+1528277,2026-03-31,10,Friendlies,Friendly International,FT,30,Peru,4672,Honduras,2.0,2.0
+1522230,2026-03-31,10,Friendlies,Friendly International,FT,31,Morocco,2380,Paraguay,2.0,1.0
+1528274,2026-03-31,10,Friendlies,Friendly International,FT,1509,Guinea,1516,Benin,0.0,1.0
+1528278,2026-03-31,10,Friendlies,Friendly International,FT,1108,Scotland,1501,Ivory Coast,0.0,1.0
+1528280,2026-03-31,10,Friendlies,Friendly International,FT,1532,Algeria,7,Uruguay,0.0,0.0
+1502473,2026-03-31,10,Friendlies,Friendly International,FT,10,England,12,Japan,0.0,1.0
+1538309,2026-03-31,10,Friendlies,Friendly International,FT,767,Wales,771,Northern Ireland,1.0,1.0
+1537646,2026-03-31,10,Friendlies,Friendly International,FT,772,Ukraine,778,Albania,1.0,0.0
+1538308,2026-03-31,10,Friendlies,Friendly International,FT,773,Slovakia,774,Romania,2.0,0.0
+1511732,2026-03-31,10,Friendlies,Friendly International,FT,775,Austria,17,South Korea,1.0,0.0
+1538307,2026-03-31,10,Friendlies,Friendly International,FT,776,Rep. Of Ireland,1105,FYR Macedonia,0.0,0.0
+1503007,2026-03-31,10,Friendlies,Friendly International,FT,1118,Netherlands,2382,Ecuador,1.0,1.0
+1511778,2026-03-31,10,Friendlies,Friendly International,FT,9,Spain,32,Egypt,0.0,0.0
+1528279,2026-03-31,10,Friendlies,Friendly International,FT,13,Senegal,1492,Gambia,3.0,1.0
+1537179,2026-03-31,10,Friendlies,Friendly International,FT,1502,Burkina Faso,1513,Guinea-Bissau,1.0,1.0
+1537180,2026-03-31,10,Friendlies,Friendly International,FT,16200,Brazil U20,16202,Paraguay U20,3.0,1.0
+1503004,2026-03-31,10,Friendlies,Friendly International,FT,2384,USA,27,Portugal,0.0,2.0
+1536923,2026-03-31,10,Friendlies,Friendly International,FT,26,Argentina,1507,Zambia,5.0,0.0
+1512765,2026-03-31,10,Friendlies,Friendly International,FT,5529,Canada,28,Tunisia,0.0,0.0
+1501817,2026-04-01,10,Friendlies,Friendly International,FT,6,Brazil,3,Croatia,3.0,1.0
+1514471,2026-04-01,10,Friendlies,Friendly International,FT,16,Mexico,1,Belgium,1.0,1.0
+1542229,2026-04-21,10,Friendlies,Friendly International,FT,12520,Spain U17,17983,Ukraine U17,4.0,0.0
+1542228,2026-04-23,10,Friendlies,Friendly International,FT,12520,Spain U17,17983,Ukraine U17,3.0,1.0
+1543815,2026-04-30,10,Friendlies,Friendly International,FT,22437,Serbia U18,21472,North Macedonia U18,3.0,0.0
+1545252,2026-05-11,10,Friendlies,Friendly International,FT,10954,Qatar U23,10950,Oman U23,2.0,1.0
+1545031,2026-05-12,10,Friendlies,Friendly International,FT,25089,Afghanistan U20,25112,Turkmenistan U20,1.0,3.0
+1545032,2026-05-12,10,Friendlies,Friendly International,FT,21061,Uzbekistan U20,21058,Kyrgyz Republic U20,2.0,0.0
+1545033,2026-05-13,10,Friendlies,Friendly International,FT,21060,Tajikistan U20,25112,Turkmenistan U20,2.0,1.0
+1544802,2026-05-13,10,Friendlies,Friendly International,FT,19075,Turkey U18,22498,Hungary U18,2.0,1.0
+1545034,2026-05-13,10,Friendlies,Friendly International,FT,25089,Afghanistan U20,21061,Uzbekistan U20,0.0,2.0
+1545253,2026-05-13,10,Friendlies,Friendly International,FT,10954,Qatar U23,10950,Oman U23,1.0,3.0
+1545275,2026-05-14,10,Friendlies,Friendly International,FT,27551,Egypt U19,27755,Oman U19,2.0,1.0
+1545254,2026-05-15,10,Friendlies,Friendly International,FT,21058,Kyrgyz Republic U20,25112,Turkmenistan U20,2.0,1.0
+1545255,2026-05-15,10,Friendlies,Friendly International,FT,21060,Tajikistan U20,25089,Afghanistan U20,2.0,0.0
+1537647,2026-05-16,10,Friendlies,Friendly International,FT,776,Rep. Of Ireland,5533,Grenada,5.0,0.0
+1545256,2026-05-17,10,Friendlies,Friendly International,FT,21058,Kyrgyz Republic U20,25089,Afghanistan U20,0.0,0.0
+1545257,2026-05-17,10,Friendlies,Friendly International,FT,21060,Tajikistan U20,21061,Uzbekistan U20,0.0,3.0
+1545276,2026-05-17,10,Friendlies,Friendly International,FT,27551,Egypt U19,27755,Oman U19,2.0,1.0
+1545258,2026-05-19,10,Friendlies,Friendly International,FT,25112,Turkmenistan U20,21061,Uzbekistan U20,0.0,2.0
+1545259,2026-05-19,10,Friendlies,Friendly International,FT,21060,Tajikistan U20,21058,Kyrgyz Republic U20,0.0,1.0
+1545260,2026-05-20,10,Friendlies,Friendly International,FT,12509,Hungary U17,17939,Austria U17,3.0,3.0
+1548411,2026-05-21,10,Friendlies,Friendly International,FT,19154,Singapore U19,22439,United Arab Emirates U19,0.0,4.0
+1528281,2026-05-23,10,Friendlies,Friendly International,FT,16,Mexico,1504,Ghana,2.0,0.0
+1548412,2026-05-24,10,Friendlies,Friendly International,FT,19154,Singapore U19,22439,United Arab Emirates U19,0.0,4.0
+1545261,2026-05-26,10,Friendlies,Friendly International,FT,31,Morocco,1528,Burundi,5.0,0.0
+1546492,2026-05-26,10,Friendlies,Friendly International,FT,10341,North Macedonia U19,21480,Slovenia U18,1.0,3.0
+1546511,2026-05-26,10,Friendlies,Friendly International,FT,27791,Tunisia U18,23258,Germany U18,2.0,1.0
+1540349,2026-05-26,10,Friendlies,Friendly International,FT,19,Nigeria,1522,Zimbabwe,2.0,0.0
+1546489,2026-05-26,10,Friendlies,Friendly International,FT,10285,Colombia U20,10308,Costa Rica U20,1.0,0.0
+1546490,2026-05-27,10,Friendlies,Friendly International,FT,10360,Cyprus U19,10364,Greece U19,0.0,2.0
+1548413,2026-05-27,10,Friendlies,Friendly International,FT,10347,Slovakia U19,10336,Germany U19,2.0,3.0
+1546491,2026-05-27,10,Friendlies,Friendly International,FT,8198,Greece U21,10954,Qatar U23,1.0,2.0
+1540350,2026-05-27,10,Friendlies,Friendly International,FT,2385,Jamaica,1537,India,2.0,0.0
+1546488,2026-05-28,10,Friendlies,Friendly International,FT,10341,North Macedonia U19,21480,Slovenia U18,0.0,4.0
+1536924,2026-05-28,10,Friendlies,Friendly International,FT,10364,Greece U19,21466,England U18,1.0,2.0
+1543816,2026-05-28,10,Friendlies,Friendly International,FT,32,Egypt,4,Russia,1.0,0.0
+1528282,2026-05-28,10,Friendlies,Friendly International,FT,776,Rep. Of Ireland,1569,Qatar,1.0,0.0
+1546493,2026-05-28,10,Friendlies,Friendly International,FT,10285,Colombia U20,10308,Costa Rica U20,2.0,1.0
+1544803,2026-05-29,10,Friendlies,Friendly International,FT,22,Iran,1492,Gambia,3.0,1.0
+1543817,2026-05-29,10,Friendlies,Friendly International,FT,1531,South Africa,5164,Nicaragua,0.0,0.0
+1544356,2026-05-29,10,Friendlies,Friendly International,FT,1567,Iraq,1110,Andorra,1.0,0.0
+1540947,2026-05-29,10,Friendlies,Friendly International,FT,1113,Bosnia & Herzegovina,1105,FYR Macedonia,0.0,0.0
+1511779,2026-05-30,10,Friendlies,Friendly International,FT,1108,Scotland,5530,Curaçao,4.0,1.0
+1545262,2026-05-30,10,Friendlies,Friendly International,FT,8186,Croatia U21,8198,Greece U21,1.0,1.0
+1548414,2026-05-30,10,Friendlies,Friendly International,FT,1537,India,1522,Zimbabwe,0.0,1.0
+1548415,2026-05-30,10,Friendlies,Friendly International,FT,8185,Bulgaria U21,8212,North Macedonia U21,1.0,0.0
+1548416,2026-05-30,10,Friendlies,Friendly International,FT,2385,Jamaica,19,Nigeria,0.0,3.0
+1540948,2026-05-31,10,Friendlies,Friendly International,FT,2382,Ecuador,23,Saudi Arabia,2.0,1.0
+1545263,2026-05-31,10,Friendlies,Friendly International,FT,17,South Korea,5168,Trinidad and Tobago,5.0,0.0
+1527865,2026-05-31,10,Friendlies,Friendly International,FT,16,Mexico,20,Australia,1.0,0.0
+1540351,2026-05-31,10,Friendlies,Friendly International,FT,12,Japan,18,Iceland,1.0,0.0
+1544804,2026-05-31,10,Friendlies,Friendly International,FT,1546,Singapore,5534,Mongolia,4.0,0.0
+1528283,2026-05-31,10,Friendlies,Friendly International,FT,15,Switzerland,1548,Jordan,4.0,1.0
+1545035,2026-05-31,10,Friendlies,Friendly International,FT,770,Czech Republic,1111,Kosovo,2.0,1.0
+1536925,2026-05-31,10,Friendlies,Friendly International,FT,10360,Cyprus U19,21466,England U18,1.0,6.0
+1543819,2026-05-31,10,Friendlies,Friendly International,FT,1533,Cape Verde Islands,14,Serbia,3.0,0.0
+1544805,2026-05-31,10,Friendlies,Friendly International,FT,24,Poland,772,Ukraine,0.0,2.0
+1501818,2026-05-31,10,Friendlies,Friendly International,FT,25,Germany,1099,Finland,4.0,0.0
+1503008,2026-05-31,10,Friendlies,Friendly International,FT,2384,USA,13,Senegal,3.0,2.0
+1536926,2026-05-31,10,Friendlies,Friendly International,FT,6,Brazil,11,Panama,6.0,2.0
+1548417,2026-06-01,10,Friendlies,Friendly International,FT,5535,Pakistan,10929,Bangladesh U23,0.0,0.0
+1542177,2026-06-01,10,Friendlies,Friendly International,FT,773,Slovakia,1112,Malta,2.0,1.0
+1542176,2026-06-01,10,Friendlies,Friendly International,FT,1103,Bulgaria,1109,Montenegro,0.0,1.0
+1548418,2026-06-01,10,Friendlies,Friendly International,FT,1549,Maldives,1553,Afghanistan,0.0,1.0
+1536927,2026-06-01,10,Friendlies,Friendly International,FT,1090,Norway,5,Sweden,3.0,1.0
+1543821,2026-06-01,10,Friendlies,Friendly International,FT,777,Türkiye,1105,FYR Macedonia,4.0,0.0
+1511733,2026-06-01,10,Friendlies,Friendly International,FT,775,Austria,28,Tunisia,1.0,0.0
+1537648,2026-06-01,10,Friendlies,Friendly International,FT,8,Colombia,29,Costa Rica,3.0,1.0
+1514472,2026-06-02,10,Friendlies,Friendly International,FT,5529,Canada,1568,Uzbekistan,2.0,0.0
+1550821,2026-06-02,10,Friendlies,Friendly International,FT,17977,Serbia U17,17973,Romania U17,1.0,0.0
+1512766,2026-06-02,10,Friendlies,Friendly International,FT,3,Croatia,1,Belgium,0.0,2.0
+1545264,2026-06-02,10,Friendlies,Friendly International,FT,31,Morocco,1490,Madagascar,4.0,0.0
+1536928,2026-06-02,10,Friendlies,Friendly International,FT,1104,Georgia,774,Romania,1.0,1.0
+1536929,2026-06-02,10,Friendlies,Friendly International,FT,767,Wales,1504,Ghana,1.0,1.0
+1544806,2026-06-03,10,Friendlies,Friendly International,FT,2386,Haiti,4673,New Zealand,4.0,0.0
+1548405,2026-06-03,10,Friendlies,Friendly International,FT,22340,Croatia U18,21474,Norway U18,2.0,2.0
+1548406,2026-06-03,10,Friendlies,Friendly International,FT,10177,Korea Republic U23,10184,UAE U23,1.0,1.0
+1545697,2026-06-03,10,Friendlies,Friendly International,FT,1555,Philippines,8119,Guam,5.0,1.0
+1548407,2026-06-03,10,Friendlies,Friendly International,FT,21465,Czech Republic U18,21477,Romania U18,3.0,0.0
+1548408,2026-06-03,10,Friendlies,Friendly International,FT,21058,Kyrgyz Republic U20,19624,Bahrain U20,4.0,0.0
+1548409,2026-06-03,10,Friendlies,Friendly International,FT,10342,Norway U19,10300,Qatar U20,6.0,2.0
+1545265,2026-06-03,10,Friendlies,Friendly International,FT,8186,Croatia U21,10954,Qatar U23,2.0,0.0
+1545266,2026-06-03,10,Friendlies,Friendly International,FT,1093,Gibraltar,8168,British Virgin Islands,4.0,0.0
+1548410,2026-06-03,10,Friendlies,Friendly International,FT,8227,Turkey U21,8203,Kosovo U21,1.0,0.0
+1544357,2026-06-03,10,Friendlies,Friendly International,FT,778,Albania,1116,Israel,0.0,1.0
+1543822,2026-06-03,10,Friendlies,Friendly International,FT,1508,Congo DR,21,Denmark,0.0,0.0
+1545267,2026-06-03,10,Friendlies,Friendly International,FT,8216,Portugal U21,8213,Northern Ireland U21,4.0,0.0
+1539431,2026-06-03,10,Friendlies,Friendly International,FT,24,Poland,19,Nigeria,2.0,2.0
+1540589,2026-06-03,10,Friendlies,Friendly International,FT,1102,Luxembourg,768,Italy,0.0,1.0
+1536930,2026-06-03,10,Friendlies,Friendly International,FT,1118,Netherlands,1532,Algeria,0.0,1.0
+1542891,2026-06-04,10,Friendlies,Friendly International,FT,11,Panama,5532,Dominican Republic,4.0,2.0
+1544807,2026-06-04,10,Friendlies,Friendly International,FT,17,South Korea,5159,El Salvador,1.0,0.0
+1548419,2026-06-04,10,Friendlies,Friendly International,FT,22340,Croatia U18,19075,Turkey U18,3.0,0.0
+1548420,2026-06-04,10,Friendlies,Friendly International,FT,1549,Maldives,5535,Pakistan,0.0,3.0
+1548421,2026-06-04,10,Friendlies,Friendly International,FT,22343,Ukraine U18,21467,Finland U18,0.0,0.0
+1544358,2026-06-04,10,Friendlies,Friendly International,FT,1543,Cambodia,1540,Bhutan,4.0,0.0
+1548423,2026-06-04,10,Friendlies,Friendly International,FT,1518,Lesotho,1511,Kenya,1.0,1.0
+1548422,2026-06-04,10,Friendlies,Friendly International,FT,10301,Saudi Arabia U20,19627,Jordan U20,2.0,0.0
+1548424,2026-06-04,10,Friendlies,Friendly International,FT,10339,Latvia U19,10370,Lithuania U19,0.0,1.0
+1548426,2026-06-04,10,Friendlies,Friendly International,FT,8225,Sweden U21,8193,Finland U21,1.0,3.0
+1548425,2026-06-04,10,Friendlies,Friendly International,FT,10328,Bulgaria U19,10354,Albania U19,1.0,0.0
+1543823,2026-06-04,10,Friendlies,Friendly International,FT,771,Northern Ireland,1509,Guinea,1.0,0.0
+1540352,2026-06-04,10,Friendlies,Friendly International,FT,1091,Slovenia,1106,Cyprus,1.0,1.0
+1548427,2026-06-04,10,Friendlies,Friendly International,FT,1553,Afghanistan,10929,Bangladesh U23,0.0,0.0
+1545269,2026-06-04,10,Friendlies,Friendly International,FT,8209,Moldova U21,8208,Malta U21,3.0,0.0
+1548428,2026-06-04,10,Friendlies,Friendly International,FT,22,Iran,1500,Mali,2.0,0.0
+1542552,2026-06-04,10,Friendlies,Friendly International,FT,5,Sweden,1117,Greece,2.0,2.0
+1542892,2026-06-04,10,Friendlies,Friendly International,FT,1110,Andorra,1107,Liechtenstein,2.0,0.0
+1544359,2026-06-04,10,Friendlies,Friendly International,FT,9,Spain,1567,Iraq,1.0,1.0
+1536931,2026-06-04,10,Friendlies,Friendly International,FT,2,France,1501,Ivory Coast,1.0,2.0
+1542893,2026-06-05,10,Friendlies,Friendly International,FT,770,Czech Republic,5161,Guatemala,3.0,1.0
+1528284,2026-06-05,10,Friendlies,Friendly International,FT,16,Mexico,14,Serbia,5.0,1.0
+1550814,2026-06-05,10,Friendlies,Friendly International,FT,10300,Qatar U20,10353,Wales U19,0.0,2.0
+1550813,2026-06-05,10,Friendlies,Friendly International,FT,17977,Serbia U17,17973,Romania U17,2.0,1.0
+1544809,2026-06-05,10,Friendlies,Friendly International,FT,1546,Singapore,1566,China,1.0,2.0
+1545699,2026-06-05,10,Friendlies,Friendly International,FT,4460,Hong Kong,5534,Mongolia,2.0,0.0
+1544808,2026-06-05,10,Friendlies,Friendly International,FT,1564,Thailand,1570,Kuwait,2.0,2.0
+1543826,2026-06-05,10,Friendlies,Friendly International,FT,1571,Indonesia,1552,Oman,3.0,0.0
+1548430,2026-06-05,10,Friendlies,Friendly International,FT,8182,Belarus U21,8202,Kazakhstan U21,2.0,0.0
+1550815,2026-06-05,10,Friendlies,Friendly International,FT,10963,Uzbekistan U23,23539,Japan U21,0.0,1.0
+1548431,2026-06-05,10,Friendlies,Friendly International,FT,8219,Russia U21,10192,Iraq U23,5.0,1.0
+1550816,2026-06-05,10,Friendlies,Friendly International,FT,10306,United States U20,8195,Georgia U21,1.0,0.0
+1546838,2026-06-05,10,Friendlies,Friendly International,FT,1536,Tajikistan,1537,India,3.0,1.0
+1548429,2026-06-05,10,Friendlies,Friendly International,FT,8210,Montenegro U21,8187,Cyprus U21,1.0,1.0
+1550818,2026-06-05,10,Friendlies,Friendly International,FT,17936,Albania U17,17944,Bulgaria U17,1.0,4.0
+1550817,2026-06-05,10,Friendlies,Friendly International,FT,22342,USA U18,10342,Norway U19,0.0,2.0
+1550819,2026-06-05,10,Friendlies,Friendly International,FT,11049,Tunisia U20,11017,Algeria U20,1.0,0.0
+1543825,2026-06-05,10,Friendlies,Friendly International,FT,1100,Belarus,1565,Syria,4.0,1.0
+1542179,2026-06-05,10,Friendlies,Friendly International,FT,1104,Georgia,1547,Bahrain,2.0,0.0
+1548432,2026-06-05,10,Friendlies,Friendly International,FT,27072,USA U21,8228,Ukraine U21,3.0,1.0
+1542178,2026-06-05,10,Friendlies,Friendly International,FT,773,Slovakia,1109,Montenegro,2.0,2.0
+1543827,2026-06-05,10,Friendlies,Friendly International,FT,4,Russia,1502,Burkina Faso,3.0,0.0
+1540354,2026-06-05,10,Friendlies,Friendly International,FT,1114,Moldova,1103,Bulgaria,2.0,2.0
+1540353,2026-06-05,10,Friendlies,Friendly International,FT,1115,San Marino,1560,Bangladesh,1.0,2.0
+1550820,2026-06-05,10,Friendlies,Friendly International,FT,10186,Algeria U23,20552,Mauritania U23,2.0,0.0
+1523007,2026-06-05,10,Friendlies,Friendly International,FT,769,Hungary,1099,Finland,2.0,1.0
+1544810,2026-06-05,10,Friendlies,Friendly International,FT,1096,Azerbaijan,1112,Malta,0.0,2.0
+1548433,2026-06-05,10,Friendlies,Friendly International,FT,1516,Benin,1505,Niger,1.0,1.0
+1546494,2026-06-05,10,Friendlies,Friendly International,FT,1527,Central African Republic,1534,Togo,1.0,1.0
+1548434,2026-06-05,10,Friendlies,Friendly International,FT,8231,Slovenia U21,8177,Albania U21,1.0,1.0
+1548435,2026-06-05,10,Friendlies,Friendly International,FT,1529,Angola,1491,Mauritania,1.0,1.0
+1543828,2026-06-05,10,Friendlies,Friendly International,FT,2380,Paraguay,5164,Nicaragua,4.0,0.0
+1546497,2026-06-05,10,Friendlies,Friendly International,FT,5539,Puerto Rico,23,Saudi Arabia,0.0,3.0
+1528285,2026-06-05,10,Friendlies,Friendly International,FT,5529,Canada,776,Rep. Of Ireland,1.0,1.0
+1544811,2026-06-06,10,Friendlies,Friendly International,FT,2386,Haiti,30,Peru,1.0,2.0
+1550802,2026-06-06,10,Friendlies,Friendly International,FT,10293,Mexico U20,18982,Japan U19,1.0,3.0
+1548437,2026-06-06,10,Friendlies,Friendly International,FT,5170,Vanuatu,5160,Fiji,2.0,1.0
+1546839,2026-06-06,10,Friendlies,Friendly International,FT,10932,China PR U23,10959,Tajikistan U23,1.0,0.0
+1548436,2026-06-06,10,Friendlies,Friendly International,FT,21465,Czech Republic U18,21477,Romania U18,0.0,1.0
+1550803,2026-06-06,10,Friendlies,Friendly International,FT,22343,Ukraine U18,21474,Norway U18,1.0,1.0
+1550804,2026-06-06,10,Friendlies,Friendly International,FT,10941,Kyrgyz Republic U23,10184,UAE U23,1.0,1.0
+1546498,2026-06-06,10,Friendlies,Friendly International,FT,10960,Thailand U23,10177,Korea Republic U23,2.0,3.0
+1545700,2026-06-06,10,Friendlies,Friendly International,FT,1556,Myanmar,8119,Guam,6.0,1.0
+1512767,2026-06-06,10,Friendlies,Friendly International,FT,1,Belgium,28,Tunisia,5.0,0.0
+1537649,2026-06-06,10,Friendlies,Friendly International,FT,1094,Armenia,1095,Kazakhstan,1.0,1.0
+1548438,2026-06-06,10,Friendlies,Friendly International,FT,8181,Azerbaijan U21,19624,Bahrain U20,3.0,0.0
+1548439,2026-06-06,10,Friendlies,Friendly International,FT,10361,Estonia U19,10370,Lithuania U19,3.0,1.0
+1548440,2026-06-06,10,Friendlies,Friendly International,FT,1554,Kyrgyzstan,1562,Palestine,0.0,0.0
+1545701,2026-06-06,10,Friendlies,Friendly International,FT,1506,Ethiopia,1495,Malawi,1.0,0.0
+1548442,2026-06-06,10,Friendlies,Friendly International,FT,8203,Kosovo U21,8207,Luxembourg U21,0.0,0.0
+1548441,2026-06-06,10,Friendlies,Friendly International,FT,19627,Jordan U20,10297,Panama U20,1.0,2.0
+1545270,2026-06-06,10,Friendlies,Friendly International,FT,8186,Croatia U21,8217,Republic of Ireland U21,2.0,2.0
+1550806,2026-06-06,10,Friendlies,Friendly International,FT,21467,Finland U18,19075,Turkey U18,3.0,1.0
+1548443,2026-06-06,10,Friendlies,Friendly International,FT,1499,Sierra Leone,1525,Liberia,1.0,0.0
+1545272,2026-06-06,10,Friendlies,Friendly International,FT,1093,Gibraltar,8169,Cayman Islands,4.0,1.0
+1550808,2026-06-06,10,Friendlies,Friendly International,FT,8168,British Virgin Islands,10982,Bonaire,2.0,0.0
+1550807,2026-06-06,10,Friendlies,Friendly International,FT,27551,Egypt U19,10344,Russia U19,3.0,1.0
+1528286,2026-06-06,10,Friendlies,Friendly International,FT,27,Portugal,2383,Chile,2.0,1.0
+1542180,2026-06-06,10,Friendlies,Friendly International,FT,774,Romania,767,Wales,2.0,1.0
+1542894,2026-06-06,10,Friendlies,Friendly International,FT,778,Albania,1102,Luxembourg,0.0,1.0
+1502474,2026-06-06,10,Friendlies,Friendly International,FT,2384,USA,25,Germany,1.0,2.0
+1544360,2026-06-06,10,Friendlies,Friendly International,FT,11,Panama,1113,Bosnia & Herzegovina,1.0,1.0
+1542181,2026-06-06,10,Friendlies,Friendly International,FT,15,Switzerland,20,Australia,1.0,1.0
+1583643,2026-06-06,10,Friendlies,Friendly International,FT,10179,Morocco U23,1524,Comoros,2.0,1.0
+1525492,2026-06-06,10,Friendlies,Friendly International,FT,10,England,4673,New Zealand,1.0,0.0
+1546499,2026-06-06,10,Friendlies,Friendly International,FT,1533,Cape Verde Islands,5158,Bermuda,3.0,0.0
+1544361,2026-06-06,10,Friendlies,Friendly International,FT,1569,Qatar,5159,El Salvador,0.0,0.0
+1540949,2026-06-06,10,Friendlies,Friendly International,FT,2381,Bolivia,1108,Scotland,0.0,4.0
+1550809,2026-06-06,10,Friendlies,Friendly International,FT,2385,Jamaica,1531,South Africa,1.0,1.0
+1550810,2026-06-06,10,Friendlies,Friendly International,FT,16201,Chile U20,16200,Brazil U20,0.0,1.0
+1528287,2026-06-06,10,Friendlies,Friendly International,FT,6,Brazil,32,Egypt,2.0,1.0
+1543829,2026-06-06,10,Friendlies,Friendly International,FT,2379,Venezuela,777,Türkiye,1.0,2.0
+1540355,2026-06-07,10,Friendlies,Friendly International,FT,26,Argentina,4672,Honduras,2.0,0.0
+1537650,2026-06-07,10,Friendlies,Friendly International,FT,5530,Curaçao,8167,Aruba,4.0,0.0
+1550805,2026-06-07,10,Friendlies,Friendly International,FT,11004,Jamaica U20,11003,Haiti U20,9.0,0.0
+1550811,2026-06-07,10,Friendlies,Friendly International,FT,10328,Bulgaria U19,10354,Albania U19,3.0,0.0
+1548444,2026-06-07,10,Friendlies,Friendly International,FT,1553,Afghanistan,5535,Pakistan,0.0,2.0
+1544362,2026-06-07,10,Friendlies,Friendly International,FT,1107,Liechtenstein,1106,Cyprus,0.0,2.0
+1548445,2026-06-07,10,Friendlies,Friendly International,FT,1511,Kenya,1518,Lesotho,4.0,0.0
+1548446,2026-06-07,10,Friendlies,Friendly International,FT,1552,Oman,1512,Mozambique,4.0,1.0
+1548447,2026-06-07,10,Friendlies,Friendly International,FT,1549,Maldives,10929,Bangladesh U23,1.0,1.0
+1543830,2026-06-07,10,Friendlies,Friendly International,FT,21,Denmark,772,Ukraine,2.0,1.0
+1545036,2026-06-07,10,Friendlies,Friendly International,FT,1111,Kosovo,1110,Andorra,3.0,0.0
+1512768,2026-06-07,10,Friendlies,Friendly International,FT,3,Croatia,1091,Slovenia,2.0,1.0
+1540950,2026-06-07,10,Friendlies,Friendly International,FT,31,Morocco,1090,Norway,1.0,1.0
+1540590,2026-06-07,10,Friendlies,Friendly International,FT,1117,Greece,768,Italy,0.0,1.0
+1550812,2026-06-07,10,Friendlies,Friendly International,FT,12502,Brazil U17,12522,United States U17,4.0,0.0
+1542182,2026-06-07,10,Friendlies,Friendly International,FT,2382,Ecuador,5161,Guatemala,3.0,0.0
+1528288,2026-06-07,10,Friendlies,Friendly International,FT,8,Colombia,1548,Jordan,2.0,0.0
+1550822,2026-06-08,10,Friendlies,Friendly International,FT,17936,Albania U17,17944,Bulgaria U17,5.0,0.0
+1550823,2026-06-08,10,Friendlies,Friendly International,FT,10342,Norway U19,10353,Wales U19,3.0,1.0
+1550824,2026-06-08,10,Friendlies,Friendly International,FT,5166,Sri Lanka,1540,Bhutan,4.0,1.0
+1550825,2026-06-08,10,Friendlies,Friendly International,FT,8212,North Macedonia U21,10306,United States U20,0.0,2.0
+1548448,2026-06-08,10,Friendlies,Friendly International,FT,23539,Japan U21,8228,Ukraine U21,3.0,0.0
+1548450,2026-06-08,10,Friendlies,Friendly International,FT,10301,Saudi Arabia U20,10297,Panama U20,0.0,0.0
+1548449,2026-06-08,10,Friendlies,Friendly International,FT,10339,Latvia U19,10361,Estonia U19,3.0,2.0
+1548451,2026-06-08,10,Friendlies,Friendly International,FT,8182,Belarus U21,8202,Kazakhstan U21,2.0,1.0
+1548452,2026-06-08,10,Friendlies,Friendly International,FT,19626,Iraq U20,19627,Jordan U20,0.0,0.0
+1550827,2026-06-08,10,Friendlies,Friendly International,FT,22342,USA U18,10300,Qatar U20,2.0,0.0
+1550828,2026-06-08,10,Friendlies,Friendly International,FT,11049,Tunisia U20,11017,Algeria U20,1.0,1.0
+1548453,2026-06-08,10,Friendlies,Friendly International,FT,8214,Norway U21,8193,Finland U21,0.0,2.0
+1550826,2026-06-08,10,Friendlies,Friendly International,FT,27072,USA U21,10963,Uzbekistan U23,0.0,1.0
+1546501,2026-06-08,10,Friendlies,Friendly International,FT,8201,Italy U21,8177,Albania U21,1.0,0.0
+1544812,2026-06-08,10,Friendlies,Friendly International,FT,1118,Netherlands,1568,Uzbekistan,2.0,1.0
+1546495,2026-06-08,10,Friendlies,Friendly International,FT,1505,Niger,1491,Mauritania,0.0,1.0
+1542183,2026-06-08,10,Friendlies,Friendly International,FT,2,France,771,Northern Ireland,3.0,1.0
+1550852,2026-06-08,10,Friendlies,Friendly International,FT,3988,Philadelphia Union II,1501,Ivory Coast,0.0,2.0
+1540356,2026-06-09,10,Friendlies,Friendly International,FT,30,Peru,9,Spain,1.0,3.0
+1548454,2026-06-09,10,Friendlies,Friendly International,FT,5170,Vanuatu,5160,Fiji,2.0,2.0
+1545273,2026-06-09,10,Friendlies,Friendly International,FT,1521,Equatorial Guinea,1524,Comoros,0.0,1.0
+1546503,2026-06-09,10,Friendlies,Friendly International,FT,10960,Thailand U23,10184,UAE U23,2.0,5.0
+1550853,2026-06-09,10,Friendlies,Friendly International,FT,19075,Turkey U18,22343,Ukraine U18,0.0,1.0
+1583644,2026-06-09,10,Friendlies,Friendly International,FT,10177,Korea Republic U23,10941,Kyrgyz Republic U23,0.0,1.0
+1545703,2026-06-09,10,Friendlies,Friendly International,FT,1555,Philippines,1556,Myanmar,5.0,1.0
+1546502,2026-06-09,10,Friendlies,Friendly International,FT,1566,China,1564,Thailand,0.0,0.0
+1546840,2026-06-09,10,Friendlies,Friendly International,FT,10932,China PR U23,10959,Tajikistan U23,3.0,0.0
+1544363,2026-06-09,10,Friendlies,Friendly International,FT,1543,Cambodia,4460,Hong Kong,2.0,0.0
+1546507,2026-06-09,10,Friendlies,Friendly International,FT,1571,Indonesia,1512,Mozambique,1.0,0.0
+1546841,2026-06-09,10,Friendlies,Friendly International,FT,8181,Azerbaijan U21,21058,Kyrgyz Republic U20,1.0,3.0
+1546508,2026-06-09,10,Friendlies,Friendly International,FT,1554,Kyrgyzstan,1562,Palestine,0.0,0.0
+1550829,2026-06-09,10,Friendlies,Friendly International,FT,8219,Russia U21,10192,Iraq U23,1.0,0.0
+1548456,2026-06-09,10,Friendlies,Friendly International,FT,8217,Republic of Ireland U21,10954,Qatar U23,0.0,0.0
+1537651,2026-06-09,10,Friendlies,Friendly International,FT,1094,Armenia,1114,Moldova,1.0,1.0
+1545704,2026-06-09,10,Friendlies,Friendly International,FT,1506,Ethiopia,1495,Malawi,1.0,1.0
+1546842,2026-06-09,10,Friendlies,Friendly International,FT,1536,Tajikistan,1537,India,1.0,1.0
+1550854,2026-06-09,10,Friendlies,Friendly International,FT,25282,USA U19,18982,Japan U19,5.0,2.0
+1544367,2026-06-09,10,Friendlies,Friendly International,FT,1508,Congo DR,2383,Chile,1.0,2.0
+1545274,2026-06-09,10,Friendlies,Friendly International,FT,8209,Moldova U21,8195,Georgia U21,3.0,2.0
+1544364,2026-06-09,10,Friendlies,Friendly International,FT,1100,Belarus,1502,Burkina Faso,2.0,2.0
+1550857,2026-06-09,10,Friendlies,Friendly International,FT,17868,Costa Rica U23,17869,Cuba U23,0.0,0.0
+1543832,2026-06-09,10,Friendlies,Friendly International,FT,4,Russia,5168,Trinidad and Tobago,3.0,0.0
+1525493,2026-06-09,10,Friendlies,Friendly International,FT,769,Hungary,1095,Kazakhstan,3.0,1.0
+1543831,2026-06-09,10,Friendlies,Friendly International,FT,1529,Angola,1527,Central African Republic,3.0,0.0
+1550830,2026-06-09,10,Friendlies,Friendly International,FT,10186,Algeria U23,20552,Mauritania U23,1.0,3.0
+1550831,2026-06-09,10,Friendlies,Friendly International,FT,27551,Egypt U19,10344,Russia U19,2.0,5.0
+1544813,2026-06-09,10,Friendlies,Friendly International,FT,1096,Azerbaijan,1115,San Marino,2.0,1.0
+1546506,2026-06-09,10,Friendlies,Friendly International,FT,1534,Togo,1516,Benin,5.0,1.0
+1548457,2026-06-09,10,Friendlies,Friendly International,FT,1525,Liberia,1499,Sierra Leone,3.0,1.0
+1544368,2026-06-09,10,Friendlies,Friendly International,FT,23,Saudi Arabia,13,Senegal,0.0,0.0
+1540357,2026-06-10,10,Friendlies,Friendly International,FT,26,Argentina,18,Iceland,3.0,0.0
+1546509,2026-06-10,10,Friendlies,Friendly International,FT,1567,Iraq,2379,Venezuela,0.0,2.0
+1550833,2026-06-10,10,Friendlies,Friendly International,FT,5535,Pakistan,1553,Afghanistan,2.0,0.0
+1540358,2026-06-10,10,Friendlies,Friendly International,FT,27,Portugal,19,Nigeria,2.0,1.0
+1525494,2026-06-10,10,Friendlies,Friendly International,FT,10,England,29,Costa Rica,3.0,0.0
+1550832,2026-06-10,10,Friendlies,Friendly International,FT,12502,Brazil U17,12522,United States U17,1.0,0.0
+1548458,2026-06-11,10,Friendlies,Friendly International,FT,2381,Bolivia,1532,Algeria,0.0,4.0
+1550855,2026-06-11,10,Friendlies,Friendly International,FT,17868,Costa Rica U23,17869,Cuba U23,1.0,0.0
+1583645,2026-06-26,10,Friendlies,Friendly International,FT,10998,El Salvador U20,11001,Guatemala U20,0.0,0.0
+1583628,2026-06-28,10,Friendlies,Friendly International,FT,17952,Finland U17,17950,Estonia U17,0.0,0.0
+1583629,2026-06-28,10,Friendlies,Friendly International,FT,17960,Latvia U17,17962,Lithuania U17,5.0,1.0
+1583630,2026-06-28,10,Friendlies,Friendly International,FT,10998,El Salvador U20,11001,Guatemala U20,1.0,1.0
+1583631,2026-06-30,10,Friendlies,Friendly International,FT,17960,Latvia U17,17950,Estonia U17,3.0,0.0
+1583632,2026-06-30,10,Friendlies,Friendly International,FT,17952,Finland U17,17962,Lithuania U17,1.0,1.0
+1583633,2026-07-02,10,Friendlies,Friendly International,FT,17950,Estonia U17,17962,Lithuania U17,1.0,4.0
+1583634,2026-07-02,10,Friendlies,Friendly International,FT,17952,Finland U17,17960,Latvia U17,5.0,1.0
+1583635,2026-07-03,10,Friendlies,Friendly International,FT,19628,Lebanon U20,21059,Syria U20,0.0,0.0
+1583636,2026-07-03,10,Friendlies,Friendly International,FT,1605,Los Angeles Galaxy,5159,El Salvador,0.0,3.0
+1583637,2026-07-04,10,Friendlies,Friendly International,FT,25104,Myanmar U20,25096,"Hong Kong, China U20",2.0,0.0
+1586130,2026-07-05,10,Friendlies,Friendly International,FT,7105,Siheung Citizen,1542,Vietnam,0.0,6.0
+1583638,2026-07-05,10,Friendlies,Friendly International,FT,12516,Nigeria U17,25822,Tanzania U17,2.0,3.0
+1583639,2026-07-05,10,Friendlies,Friendly International,FT,21449,China PR U17,12501,Australia U17,3.0,0.0
+1583640,2026-07-05,10,Friendlies,Friendly International,FT,19628,Lebanon U20,21059,Syria U20,2.0,1.0
+1583641,2026-07-05,10,Friendlies,Friendly International,FT,1616,Los Angeles FC,5159,El Salvador,3.0,0.0
+1583642,2026-07-07,10,Friendlies,Friendly International,FT,25104,Myanmar U20,25096,"Hong Kong, China U20",2.0,0.0
+1586123,2026-07-07,10,Friendlies,Friendly International,FT,10297,Panama U20,10994,Cuba U20,0.0,0.0
+1583647,2026-07-08,10,Friendlies,Friendly International,FT,1542,Vietnam,9171,Yongin City,2.0,1.0
+1583646,2026-07-08,10,Friendlies,Friendly International,FT,12501,Australia U17,12516,Nigeria U17,4.0,2.0
+1583648,2026-07-08,10,Friendlies,Friendly International,FT,21449,China PR U17,25822,Tanzania U17,0.0,2.0
+1586124,2026-07-09,10,Friendlies,Friendly International,FT,19629,Oman U20,21060,Tajikistan U20,2.0,1.0
+1586125,2026-07-09,10,Friendlies,Friendly International,FT,19624,Bahrain U20,19630,Palestine U20,1.0,0.0
+1586126,2026-07-10,10,Friendlies,Friendly International,FT,10297,Panama U20,10994,Cuba U20,7.0,2.0
+1586127,2026-07-10,10,Friendlies,Friendly International,FT,2280,Club Tijuana,5159,El Salvador,2.0,2.0
+1583649,2026-07-11,10,Friendlies,Friendly International,FT,25822,Tanzania U17,12501,Australia U17,5.0,3.0
+1583650,2026-07-11,10,Friendlies,Friendly International,FT,21449,China PR U17,12516,Nigeria U17,1.0,1.0
+1586128,2026-07-12,10,Friendlies,Friendly International,FT,19629,Oman U20,21060,Tajikistan U20,1.0,2.0
+1586129,2026-07-12,10,Friendlies,Friendly International,FT,19624,Bahrain U20,19630,Palestine U20,0.0,2.0
+1583651,2026-07-13,10,Friendlies,Friendly International,FT,1542,Vietnam,2746,Gangwon FC,2.0,1.0
+1586131,2026-07-15,10,Friendlies,Friendly International,FT,19624,Bahrain U20,19630,Palestine U20,3.0,2.0
+1610869,2026-07-17,10,Friendlies,Friendly International,FT,19627,Jordan U20,21061,Uzbekistan U20,1.0,2.0
+1586132,2026-07-18,10,Friendlies,Friendly International,FT,1542,Vietnam,1556,Myanmar,4.0,0.0
+1610870,2026-07-19,10,Friendlies,Friendly International,FT,11048,Togo U20,11019,Benin U20,2.0,0.0
+1610871,2026-07-20,10,Friendlies,Friendly International,FT,19627,Jordan U20,21061,Uzbekistan U20,1.0,1.0
+1610872,2026-07-22,10,Friendlies,Friendly International,FT,19629,Oman U20,19624,Bahrain U20,1.0,1.0
+1610873,2026-07-25,10,Friendlies,Friendly International,FT,19629,Oman U20,19624,Bahrain U20,1.0,1.0
+1583653,2026-07-26,10,Friendlies,Friendly International,FT,4000,Louisville City,5168,Trinidad and Tobago,1.0,0.0
+1610874,2026-07-28,10,Friendlies,Friendly International,FT,11027,Egypt U20,19627,Jordan U20,2.0,0.0
+1610875,2026-07-31,10,Friendlies,Friendly International,FT,11027,Egypt U20,19627,Jordan U20,3.0,0.0
+1628979,2026-08-03,10,Friendlies,Friendly International,FT,25097,India U20,25108,Singapore U20,3.0,0.0
+1628980,2026-08-05,10,Friendlies,Friendly International,FT,19624,Bahrain U20,21059,Syria U20,1.0,0.0
+1628981,2026-08-06,10,Friendlies,Friendly International,FT,25097,India U20,25108,Singapore U20,1.0,0.0
+1628982,2026-08-08,10,Friendlies,Friendly International,FT,25098,Kuwait U20,19627,Jordan U20,0.0,1.0
+1628983,2026-08-09,10,Friendlies,Friendly International,FT,16200,Brazil U20,16199,Bolivia U20,2.0,0.0
+1628984,2026-08-09,10,Friendlies,Friendly International,FT,19624,Bahrain U20,21059,Syria U20,1.0,0.0
+1628985,2026-08-09,10,Friendlies,Friendly International,FT,10295,Nigeria U20,11021,Burkina Faso U20,1.0,4.0
+1628986,2026-08-11,10,Friendlies,Friendly International,FT,25098,Kuwait U20,19627,Jordan U20,0.0,1.0
+1628987,2026-08-12,10,Friendlies,Friendly International,FT,16200,Brazil U20,16199,Bolivia U20,2.0,0.0
+1628988,2026-08-13,10,Friendlies,Friendly International,FT,19629,Oman U20,21059,Syria U20,1.0,1.0
+1628989,2026-08-16,10,Friendlies,Friendly International,FT,19629,Oman U20,21059,Syria U20,1.0,2.0
+1632337,2026-08-17,10,Friendlies,Friendly International,FT,10301,Saudi Arabia U20,19630,Palestine U20,4.0,0.0
+1632338,2026-08-19,10,Friendlies,Friendly International,FT,25098,Kuwait U20,19626,Iraq U20,0.0,1.0
+1628990,2026-08-20,10,Friendlies,Friendly International,FT,25097,India U20,19633,Yemen U20,0.0,0.0
+1628991,2026-08-20,10,Friendlies,Friendly International,FT,12502,Brazil U17,21213,Venezuela U17,2.0,1.0
+1632339,2026-08-20,10,Friendlies,Friendly International,FT,10301,Saudi Arabia U20,19627,Jordan U20,2.0,1.0
+1632340,2026-08-21,10,Friendlies,Friendly International,FT,21057,Indonesia U20,19632,UAE U20,0.0,0.0
+1632341,2026-08-21,10,Friendlies,Friendly International,FT,19628,Lebanon U20,21060,Tajikistan U20,0.0,1.0
+1644676,2026-08-21,10,Friendlies,Friendly International,FT,10300,Qatar U20,19630,Palestine U20,2.0,2.0
+1644677,2026-08-22,10,Friendlies,Friendly International,FT,21057,Indonesia U20,19626,Iraq U20,1.0,2.0
+1628992,2026-08-23,10,Friendlies,Friendly International,FT,25097,India U20,19633,Yemen U20,1.0,0.0
+1628993,2026-08-23,10,Friendlies,Friendly International,FT,12502,Brazil U17,21213,Venezuela U17,3.0,0.0
+1632342,2026-08-24,10,Friendlies,Friendly International,FT,25098,Kuwait U20,19632,UAE U20,1.0,0.0
+1632343,2026-08-24,10,Friendlies,Friendly International,FT,19628,Lebanon U20,21060,Tajikistan U20,2.0,2.0
+1632345,2026-08-24,10,Friendlies,Friendly International,FT,10300,Qatar U20,19624,Bahrain U20,0.0,0.0
+1632344,2026-08-24,10,Friendlies,Friendly International,FT,10301,Saudi Arabia U20,21059,Syria U20,4.0,0.0
+1644678,2026-08-25,10,Friendlies,Friendly International,FT,10312,Iran U20,19626,Iraq U20,0.0,0.0
+1632346,2026-08-25,10,Friendlies,Friendly International,FT,10307,Uruguay U20,16202,Paraguay U20,0.0,2.0
+1644679,2026-08-26,10,Friendlies,Friendly International,FT,12510,Italy U17,17982,Turkey U17,3.0,3.0
+1632347,2026-08-27,10,Friendlies,Friendly International,FT,10307,Uruguay U20,16202,Paraguay U20,2.0,3.0
+1644680,2026-08-28,10,Friendlies,Friendly International,FT,17982,Turkey U17,12509,Hungary U17,2.0,0.0
+1644682,2026-08-30,10,Friendlies,Friendly International,FT,12509,Hungary U17,12510,Italy U17,1.0,3.0
+1644681,2026-08-30,10,Friendlies,Friendly International,FT,17982,Turkey U17,21444,Saudi Arabia U17,4.0,0.0
+1644683,2026-09-09,10,Friendlies,Friendly International,FT,22498,Hungary U18,21461,Bosnia & Herzegovina U18,2.0,0.0
+1644684,2026-09-10,10,Friendlies,Friendly International,FT,10932,China PR U23,10963,Uzbekistan U23,2.0,0.0
+1644685,2026-09-18,10,Friendlies,Friendly International,FT,8175,Papua New Guinea,5170,Vanuatu,2.0,1.0
+1644686,2026-09-18,10,Friendlies,Friendly International,FT,5160,Fiji,5165,Solomon Islands,3.0,3.0
+1644687,2026-09-18,10,Friendlies,Friendly International,FT,1570,Kuwait,1550,Yemen,1.0,2.0
+1644688,2026-09-20,10,Friendlies,Friendly International,FT,20541,Botswana U23,20544,Eswatini U23,5.0,1.0
+1640499,2026-09-21,10,Friendlies,Friendly International,FT,5163,New Caledonia,5165,Solomon Islands,0.0,2.0
+1640500,2026-09-21,10,Friendlies,Friendly International,FT,5160,Fiji,5170,Vanuatu,0.0,1.0
+1644689,2026-09-21,10,Friendlies,Friendly International,FT,20541,Botswana U23,20544,Eswatini U23,1.0,2.0
+1640822,2026-09-21,10,Friendlies,Friendly International,FT,5531,Dominica,8150,Anguilla,1.0,0.0
+1640053,2026-09-23,10,Friendlies,Friendly International,FT,22431,Japan U18,22343,Ukraine U18,2.0,1.0
+1640058,2026-09-23,10,Friendlies,Friendly International,FT,17952,Finland U17,12507,France U17,3.0,1.0
+1640055,2026-09-23,10,Friendlies,Friendly International,FT,1093,Gibraltar,1494,Sao Tome and Principe,0.0,0.0
+1610876,2026-09-23,10,Friendlies,Friendly International,FT,1096,Azerbaijan,1536,Tajikistan,1.0,0.0
+1640823,2026-09-23,10,Friendlies,Friendly International,PEN,8194,France U21,21460,Austria U18,1.0,1.0
+1638589,2026-09-23,10,Friendlies,Friendly International,FT,17949,England U17,17972,Republic of Ireland U17,5.0,1.0
+1640501,2026-09-24,10,Friendlies,Friendly International,FT,5165,Solomon Islands,5170,Vanuatu,3.0,3.0
+1640502,2026-09-24,10,Friendlies,Friendly International,FT,8175,Papua New Guinea,5163,New Caledonia,1.0,2.0
+1644646,2026-09-24,10,Friendlies,Friendly International,FT,10345,Scotland U19,10333,Finland U19,3.0,1.0
+1640056,2026-09-24,10,Friendlies,Friendly International,FT,1562,Palestine,4673,New Zealand,2.0,2.0
+1628995,2026-09-24,10,Friendlies,Friendly International,FT,12,Japan,7,Uruguay,3.0,1.0
+1628994,2026-09-24,10,Friendlies,Friendly International,FT,17,South Korea,2382,Ecuador,3.0,0.0
+1632348,2026-09-24,10,Friendlies,Friendly International,FT,10340,Netherlands U19,10327,Belgium U19,1.0,1.0
+1640057,2026-09-24,10,Friendlies,Friendly International,FT,1566,China,1549,Maldives,3.0,0.0
+1644647,2026-09-24,10,Friendlies,Friendly International,FT,10380,Sweden U19,10352,Ukraine U19,2.0,1.0
+1638591,2026-09-24,10,Friendlies,Friendly International,FT,1568,Uzbekistan,22,Iran,3.0,1.0
+1644648,2026-09-24,10,Friendlies,Friendly International,FT,10346,Serbia U19,10328,Bulgaria U19,1.0,1.0
+1640503,2026-09-24,10,Friendlies,Friendly International,FT,10378,Romania U19,10365,Hungary U19,1.0,2.0
+1644649,2026-09-24,10,Friendlies,Friendly International,FT,25809,ABFF U19,10344,Russia U19,0.0,1.0
+1644650,2026-09-24,10,Friendlies,Friendly International,FT,20561,Togo U23,20540,Benin U23,0.0,2.0
+1640054,2026-09-25,10,Friendlies,Friendly International,FT,17952,Finland U17,12507,France U17,1.0,0.0
+1640059,2026-09-25,10,Friendlies,Friendly International,FT,17970,Poland U17,17947,Czechia U17,4.0,1.0
+1640060,2026-09-25,10,Friendlies,Friendly International,FT,10376,Poland U19,10350,Switzerland U19,0.0,1.0
+1583655,2026-09-25,10,Friendlies,Friendly International,FT,20,Australia,6,Brazil,1.0,1.0
+1644651,2026-09-25,10,Friendlies,Friendly International,PEN,17953,Georgia U17,17972,Republic of Ireland U17,2.0,2.0
+1640824,2026-09-25,10,Friendlies,Friendly International,FT,21460,Austria U18,22431,Japan U18,2.0,1.0
+1644652,2026-09-25,10,Friendlies,Friendly International,FT,10334,France U19,10338,Italy U19,1.0,2.0
+1637600,2026-09-25,10,Friendlies,Friendly International,FT,1537,India,11,Panama,1.0,1.0
+1640825,2026-09-25,10,Friendlies,Friendly International,FT,22437,Serbia U18,25280,Russia U18,3.0,2.0
+1644653,2026-09-25,10,Friendlies,Friendly International,FT,10347,Slovakia U19,10367,Kazakhstan U19,1.0,1.0
+1644654,2026-09-25,10,Friendlies,Friendly International,FT,8222,Serbia U21,10192,Iraq U23,3.0,0.0
+1640061,2026-09-25,10,Friendlies,Friendly International,FT,8194,France U21,22343,Ukraine U18,1.0,0.0
+1637599,2026-09-25,10,Friendlies,Friendly International,FT,10332,England U19,10377,Republic of Ireland U19,1.0,0.0
+1644655,2026-09-26,10,Friendlies,Friendly International,FT,12505,Chile U17,19071,Italy U18,1.0,2.0
+1644656,2026-09-26,10,Friendlies,Friendly International,FT,12510,Italy U17,17982,Turkey U17,3.0,3.0
+1644657,2026-09-26,10,Friendlies,Friendly International,FT,10346,Serbia U19,10378,Romania U19,1.0,3.0
+1640504,2026-09-26,10,Friendlies,Friendly International,FT,10365,Hungary U19,10328,Bulgaria U19,1.0,1.0
+1644658,2026-09-26,10,Friendlies,Friendly International,FT,10369,Liechtenstein U19,10372,Malta U19,0.0,3.0
+1628997,2026-09-26,10,Friendlies,Friendly International,FT,2384,USA,30,Peru,4.0,1.0
+1610877,2026-09-26,10,Friendlies,Friendly International,FT,5529,Canada,2383,Chile,1.0,0.0
+1628996,2026-09-27,10,Friendlies,Friendly International,FT,16,Mexico,8,Colombia,1.0,1.0
+1640505,2026-09-27,10,Friendlies,Friendly International,FT,5170,Vanuatu,5163,New Caledonia,4.0,1.0
+1640062,2026-09-27,10,Friendlies,Friendly International,FT,8174,Cook Islands,5167,Tahiti,1.0,3.0
+1640506,2026-09-27,10,Friendlies,Friendly International,FT,5160,Fiji,8175,Papua New Guinea,2.0,0.0
+1640063,2026-09-27,10,Friendlies,Friendly International,FT,17970,Poland U17,17972,Republic of Ireland U17,2.0,1.0
+1644659,2026-09-27,10,Friendlies,Friendly International,FT,25809,ABFF U19,10344,Russia U19,1.0,1.0
+1637601,2026-09-27,10,Friendlies,Friendly International,FT,1566,China,4673,New Zealand,0.0,3.0
+1640064,2026-09-27,10,Friendlies,Friendly International,FT,1515,Seychelles,5166,Sri Lanka,0.0,3.0
+1644660,2026-09-27,10,Friendlies,Friendly International,FT,10373,Moldova U19,10360,Cyprus U19,2.0,1.0
+1640065,2026-09-27,10,Friendlies,Friendly International,FT,22343,Ukraine U18,21460,Austria U18,4.0,1.0
+1644662,2026-09-27,10,Friendlies,Friendly International,FT,10345,Scotland U19,10330,Czechia U19,0.0,5.0
+1644661,2026-09-27,10,Friendlies,Friendly International,FT,10380,Sweden U19,10333,Finland U19,2.0,2.0
+1644663,2026-09-27,10,Friendlies,Friendly International,FT,17947,Czechia U17,17953,Georgia U17,3.0,2.0
+1644664,2026-09-27,10,Friendlies,Friendly International,FT,10336,Germany U19,10352,Ukraine U19,0.0,0.0
+1640826,2026-09-27,10,Friendlies,Friendly International,FT,8194,France U21,22431,Japan U18,1.0,3.0
+1628998,2026-09-27,10,Friendlies,Friendly International,FT,1112,Malta,1107,Liechtenstein,2.0,0.0
+1640066,2026-09-27,10,Friendlies,Friendly International,FT,1548,Jordan,1565,Syria,1.0,1.0
+1637602,2026-09-27,10,Friendlies,Friendly International,FT,2381,Bolivia,2380,Paraguay,0.0,2.0
+1644666,2026-09-28,10,Friendlies,Friendly International,FT,10362,Faroe Islands U19,10377,Republic of Ireland U19,0.0,5.0
+1644665,2026-09-28,10,Friendlies,Friendly International,FT,17981,Switzerland U17,17980,Sweden U17,2.0,3.0
+1644667,2026-09-28,10,Friendlies,Friendly International,FT,10367,Kazakhstan U19,10350,Switzerland U19,1.0,2.0
+1629000,2026-09-28,10,Friendlies,Friendly International,FT,12,Japan,2379,Venezuela,2.0,1.0
+1628999,2026-09-28,10,Friendlies,Friendly International,FT,17,South Korea,7,Uruguay,1.0,4.0
+1638596,2026-09-28,10,Friendlies,Friendly International,FT,1536,Tajikistan,1562,Palestine,2.0,4.0
+1644669,2026-09-28,10,Friendlies,Friendly International,FT,10329,Croatia U19,10334,France U19,1.0,2.0
+1644668,2026-09-28,10,Friendlies,Friendly International,FT,10338,Italy U19,10351,Turkey U19,3.0,0.0
+1640067,2026-09-28,10,Friendlies,Friendly International,FT,1554,Kyrgyzstan,1549,Maldives,5.0,0.0
+1644670,2026-09-28,10,Friendlies,Friendly International,FT,8212,North Macedonia U21,8219,Russia U21,2.0,3.0
+1644671,2026-09-28,10,Friendlies,Friendly International,FT,10369,Liechtenstein U19,10372,Malta U19,0.0,4.0
+1638593,2026-09-28,10,Friendlies,Friendly International,FT,17949,England U17,18914,Israel U17,2.0,1.0
+1640827,2026-09-28,10,Friendlies,Friendly International,FT,22437,Serbia U18,25280,Russia U18,0.0,2.0
+1644672,2026-09-28,10,Friendlies,Friendly International,FT,10348,Slovenia U19,22439,United Arab Emirates U19,3.0,0.0
+1640068,2026-09-28,10,Friendlies,Friendly International,FT,10347,Slovakia U19,10376,Poland U19,1.0,2.0
+1644673,2026-09-28,10,Friendlies,Friendly International,FT,8222,Serbia U21,10192,Iraq U23,3.0,0.0
+1644674,2026-09-28,10,Friendlies,Friendly International,FT,16200,Brazil U20,22429,Denmark U20,4.0,1.0
+1583654,2026-09-29,10,Friendlies,Friendly International,FT,20,Australia,6,Brazil,2.0,4.0
+1642967,2026-09-29,10,Friendlies,Friendly International,FT,21477,Romania U18,19075,Turkey U18,2.0,0.0
+1640828,2026-09-29,10,Friendlies,Friendly International,FT,25282,USA U19,10353,Wales U19,2.0,0.0
+1642969,2026-09-29,10,Friendlies,Friendly International,FT,17983,Ukraine U17,17982,Turkey U17,0.0,2.0
+1642968,2026-09-29,10,Friendlies,Friendly International,FT,19071,Italy U18,22428,Denmark U18,3.0,1.0
+1644675,2026-09-29,10,Friendlies,Friendly International,FT,22340,Croatia U18,19068,Algeria U18,3.0,0.0
+1632349,2026-09-29,10,Friendlies,Friendly International,FT,12514,Netherlands U17,12522,United States U17,1.0,2.0
+1642970,2026-09-29,10,Friendlies,Friendly International,FT,10373,Moldova U19,10360,Cyprus U19,0.0,1.0
+1642971,2026-09-29,10,Friendlies,Friendly International,FT,10328,Bulgaria U19,10378,Romania U19,0.0,1.0
+1637603,2026-09-29,10,Friendlies,Friendly International,FT,10332,England U19,10342,Norway U19,2.0,1.0
+1640508,2026-09-29,10,Friendlies,Friendly International,FT,10346,Serbia U19,10365,Hungary U19,0.0,4.0
+1632350,2026-09-29,10,Friendlies,Friendly International,FT,4,Russia,22,Iran,2.0,0.0
+1642972,2026-09-29,10,Friendlies,Friendly International,FT,19073,Portugal U18,27067,Uzbekistan U18,2.0,0.0
+1629002,2026-09-30,10,Friendlies,Friendly International,FT,2384,USA,2383,Chile,4.0,2.0
+1629001,2026-09-30,10,Friendlies,Friendly International,FT,16,Mexico,30,Peru,1.0,1.0
+1640509,2026-09-30,10,Friendlies,Friendly International,FT,8175,Papua New Guinea,5165,Solomon Islands,1.0,1.0
+1640510,2026-09-30,10,Friendlies,Friendly International,FT,5160,Fiji,5163,New Caledonia,2.0,1.0
+1642975,2026-09-30,10,Friendlies,Friendly International,FT,10345,Scotland U19,10352,Ukraine U19,0.0,2.0
+1642976,2026-09-30,10,Friendlies,Friendly International,FT,10380,Sweden U19,10330,Czechia U19,2.0,1.0
+1640069,2026-09-30,10,Friendlies,Friendly International,FT,17970,Poland U17,17953,Georgia U17,3.0,1.0
+1642974,2026-09-30,10,Friendlies,Friendly International,FT,17972,Republic of Ireland U17,17947,Czechia U17,3.0,2.0
+1632351,2026-09-30,10,Friendlies,Friendly International,FT,22592,South Korea U18,21466,England U18,1.0,2.0
+1642973,2026-09-30,10,Friendlies,Friendly International,FT,10333,Finland U19,10336,Germany U19,1.0,2.0
+1643188,2026-09-30,10,Friendlies,Friendly International,FT,22342,USA U18,27060,Ireland U18,1.0,1.0
+1642977,2026-09-30,10,Friendlies,Friendly International,FT,10326,Austria U19,10331,Denmark U19,1.0,0.0
+1640070,2026-09-30,10,Friendlies,Friendly International,FT,1515,Seychelles,5166,Sri Lanka,0.0,2.0
+1642978,2026-09-30,10,Friendlies,Friendly International,FT,10354,Albania U19,10370,Lithuania U19,3.0,2.0
+1643189,2026-09-30,10,Friendlies,Friendly International,FT,10195,South Africa U23,10290,Japan U20,0.0,1.0
+1642979,2026-09-30,10,Friendlies,Friendly International,FT,20541,Botswana U23,20554,Mozambique U23,0.0,2.0
+1642980,2026-09-30,10,Friendlies,Friendly International,FT,22435,Netherlands U18,21474,Norway U18,2.0,1.0
+1642981,2026-09-30,10,Friendlies,Friendly International,FT,26529,Canada U18,19074,Spain U18,0.0,2.0
+1610878,2026-09-30,10,Friendlies,Friendly International,FT,1097,Lithuania,1110,Andorra,3.0,0.0
+1642982,2026-09-30,10,Friendlies,Friendly International,FT,10343,Portugal U19,10340,Netherlands U19,6.0,1.0
+1643190,2026-09-30,10,Friendlies,Friendly International,FT,607,Konyaspor,1562,Palestine,2.0,2.0
+1643191,2026-09-30,10,Friendlies,Friendly International,FT,10371,Luxembourg U19,10341,North Macedonia U19,1.0,0.0
+1643192,2026-09-30,10,Friendlies,Friendly International,FT,26086,Spain U20,10293,Mexico U20,2.0,0.0
+1640511,2026-10-01,10,Friendlies,Friendly International,FT,26,Argentina,2381,Bolivia,4.0,0.0
+1640071,2026-10-01,10,Friendlies,Friendly International,FT,8174,Cook Islands,5167,Tahiti,3.0,2.0
+1642983,2026-10-01,10,Friendlies,Friendly International,FT,10347,Slovakia U19,10350,Switzerland U19,2.0,1.0
+1640072,2026-10-01,10,Friendlies,Friendly International,FT,10376,Poland U19,10367,Kazakhstan U19,3.0,0.0
+1638595,2026-10-01,10,Friendlies,Friendly International,FT,21213,Venezuela U17,17949,England U17,0.0,1.0
+1642984,2026-10-01,10,Friendlies,Friendly International,FT,10334,France U19,10351,Turkey U19,2.0,1.0
+1648279,2026-10-01,10,Friendlies,Friendly International,FT,17262,China PR U20,21057,Indonesia U20,2.0,1.0
+1643193,2026-10-01,10,Friendlies,Friendly International,FT,10329,Croatia U19,10338,Italy U19,0.0,1.0
+1640073,2026-10-01,10,Friendlies,Friendly International,FT,1549,Maldives,1551,Lebanon,0.0,6.0
+1640512,2026-10-01,10,Friendlies,Friendly International,FT,1568,Uzbekistan,1565,Syria,4.0,1.0
+1642986,2026-10-01,10,Friendlies,Friendly International,FT,10342,Norway U19,27068,Uruguay U18,1.0,2.0
+1642985,2026-10-01,10,Friendlies,Friendly International,FT,10362,Faroe Islands U19,10348,Slovenia U19,1.0,2.0
+1643194,2026-10-01,10,Friendlies,Friendly International,FT,17954,Germany U17,18914,Israel U17,3.0,2.0
+1642988,2026-10-01,10,Friendlies,Friendly International,FT,10179,Morocco U23,20551,Mali U23,1.0,1.0
+1644634,2026-10-01,10,Friendlies,Friendly International,FT,10302,Senegal U20,11024,Congo DR U20,2.0,1.0
+1642987,2026-10-01,10,Friendlies,Friendly International,FT,16200,Brazil U20,10306,United States U20,2.0,0.0
+1644635,2026-10-02,10,Friendlies,Friendly International,FT,21478,Russia U20,10301,Saudi Arabia U20,3.0,1.0
+1640829,2026-10-02,10,Friendlies,Friendly International,FT,10353,Wales U19,10342,Norway U19,0.0,2.0
+1642989,2026-10-02,10,Friendlies,Friendly International,FT,19075,Turkey U18,27067,Uzbekistan U18,2.0,0.0
+1644636,2026-10-02,10,Friendlies,Friendly International,FT,17983,Ukraine U17,12510,Italy U17,2.0,3.0
+1642990,2026-10-02,10,Friendlies,Friendly International,FT,22340,Croatia U18,22428,Denmark U18,4.0,2.0
+1640513,2026-10-02,10,Friendlies,Friendly International,FT,22498,Hungary U18,19068,Algeria U18,0.0,1.0
+1629003,2026-10-02,10,Friendlies,Friendly International,FT,17,South Korea,2379,Venezuela,0.0,0.0
+1637598,2026-10-02,10,Friendlies,Friendly International,FT,1566,China,1562,Palestine,0.0,5.0
+1644637,2026-10-02,10,Friendlies,Friendly International,FT,10356,Armenia U19,10361,Estonia U19,1.0,1.0
+1640074,2026-10-02,10,Friendlies,Friendly International,FT,1508,Congo DR,1519,Uganda,0.0,2.0
+1644638,2026-10-02,10,Friendlies,Friendly International,FT,10327,Belgium U19,10375,Northern Ireland U19,2.0,1.0
+1642991,2026-10-02,10,Friendlies,Friendly International,FT,10354,Albania U19,10370,Lithuania U19,2.0,1.0
+1642992,2026-10-02,10,Friendlies,Friendly International,FT,17982,Turkey U17,12512,Korea Republic U17,6.0,3.0
+1644639,2026-10-02,10,Friendlies,Friendly International,FT,10335,Georgia U19,10339,Latvia U19,2.0,2.0
+1643195,2026-10-02,10,Friendlies,Friendly International,FT,10374,Montenegro U19,10366,Israel U19,0.0,2.0
+1642993,2026-10-02,10,Friendlies,Friendly International,FT,27070,Saudi Arabia U18,19071,Italy U18,0.0,2.0
+1642994,2026-10-02,10,Friendlies,Friendly International,FT,1497,Mauritius,5166,Sri Lanka,3.0,0.0
+1642995,2026-10-02,10,Friendlies,Friendly International,FT,8222,Serbia U21,8219,Russia U21,1.0,3.0
+1637605,2026-10-02,10,Friendlies,Friendly International,FT,10332,England U19,25282,USA U19,2.0,1.0
+1642996,2026-10-02,10,Friendlies,Friendly International,FT,19073,Portugal U18,21477,Romania U18,2.0,2.0
+1643196,2026-10-02,10,Friendlies,Friendly International,FT,10371,Luxembourg U19,10341,North Macedonia U19,4.0,1.0
+1638597,2026-10-03,10,Friendlies,Friendly International,FT,8,Colombia,2380,Paraguay,0.0,1.0
+1644640,2026-10-03,10,Friendlies,Friendly International,FT,5160,Fiji,5170,Vanuatu,1.0,0.0
+1642997,2026-10-03,10,Friendlies,Friendly International,FT,10927,Australia U23,10177,Korea Republic U23,1.0,2.0
+1642998,2026-10-03,10,Friendlies,Friendly International,FT,10336,Germany U19,10330,Czechia U19,1.0,1.0
+1644641,2026-10-03,10,Friendlies,Friendly International,FT,10348,Slovenia U19,10377,Republic of Ireland U19,1.0,2.0
+1648280,2026-10-03,10,Friendlies,Friendly International,FT,12507,France U17,12522,United States U17,4.0,1.0
+1642999,2026-10-03,10,Friendlies,Friendly International,FT,21467,Finland U18,21481,Wales U18,3.0,2.0
+1643197,2026-10-03,10,Friendlies,Friendly International,FT,21474,Norway U18,22342,USA U18,3.0,2.0
+1632352,2026-10-03,10,Friendlies,Friendly International,FT,10340,Netherlands U19,10326,Austria U19,0.0,1.0
+1632356,2026-10-03,10,Friendlies,Friendly International,FT,12514,Netherlands U17,17942,Belgium U17,1.0,5.0
+1644642,2026-10-03,10,Friendlies,Friendly International,FT,10360,Cyprus U19,10372,Malta U19,3.0,0.0
+1640075,2026-10-03,10,Friendlies,Friendly International,FT,10342,Norway U19,21476,Poland U18,4.0,1.0
+1632355,2026-10-03,10,Friendlies,Friendly International,FT,1537,India,6,Brazil,0.0,4.0
+1643000,2026-10-03,10,Friendlies,Friendly International,FT,27060,Ireland U18,22435,Netherlands U18,0.0,1.0
+1648281,2026-10-03,10,Friendlies,Friendly International,FT,10950,Oman U23,10959,Tajikistan U23,2.0,0.0
+1640076,2026-10-03,10,Friendlies,Friendly International,FT,4,Russia,1493,Namibia,6.0,0.0
+1644643,2026-10-03,10,Friendlies,Friendly International,FT,21466,England U18,19074,Spain U18,0.0,2.0
+1643001,2026-10-03,10,Friendlies,Friendly International,FT,27068,Uruguay U18,22425,Belgium U18,1.0,0.0
+1644644,2026-10-03,10,Friendlies,Friendly International,FT,10181,Senegal U23,20545,Gambia U23,3.0,1.0
+1643002,2026-10-03,10,Friendlies,Friendly International,FT,10343,Portugal U19,10331,Denmark U19,3.0,3.0
+1610879,2026-10-03,10,Friendlies,Friendly International,FT,5529,Canada,30,Peru,2.0,0.0
+1640077,2026-10-03,10,Friendlies,Friendly International,FT,1501,Ivory Coast,1530,Cameroon,0.0,1.0
+1644645,2026-10-03,10,Friendlies,Friendly International,FT,10286,Ecuador U20,16203,Peru U20,3.0,2.0
+1640514,2026-10-04,10,Friendlies,Friendly International,FT,26,Argentina,1502,Burkina Faso,7.0,0.0
+1629004,2026-10-04,10,Friendlies,Friendly International,FT,2384,USA,16,Mexico,3.0,0.0
+1643004,2026-10-04,10,Friendlies,Friendly International,FT,16200,Brazil U20,10293,Mexico U20,4.0,0.0
+1643199,2026-10-04,10,Friendlies,Friendly International,FT,10362,Faroe Islands U19,22439,United Arab Emirates U19,2.0,4.0
+1644624,2026-10-04,10,Friendlies,Friendly International,FT,10329,Croatia U19,10351,Turkey U19,2.0,0.0
+1638600,2026-10-04,10,Friendlies,Friendly International,FT,17954,Germany U17,17949,England U17,3.0,2.0
+1644409,2026-10-04,10,Friendlies,Friendly International,FT,21472,North Macedonia U18,27263,Montenegro U18,0.0,1.0
+1648283,2026-10-04,10,Friendlies,Friendly International,FT,17262,China PR U20,21057,Indonesia U20,1.0,0.0
+1644625,2026-10-04,10,Friendlies,Friendly International,PEN,21061,Uzbekistan U20,10301,Saudi Arabia U20,2.0,2.0
+1643003,2026-10-04,10,Friendlies,Friendly International,FT,22429,Denmark U20,10306,United States U20,3.0,3.0
+1640830,2026-10-04,10,Friendlies,Friendly International,FT,1524,Comoros,13,Senegal,0.0,1.0
+1643198,2026-10-04,10,Friendlies,Friendly International,FT,10195,South Africa U23,10186,Algeria U23,1.0,1.0
+1640507,2026-10-04,10,Friendlies,Friendly International,FT,1554,Kyrgyzstan,1551,Lebanon,3.0,1.0
+1644626,2026-10-04,10,Friendlies,Friendly International,FT,10302,Senegal U20,11024,Congo DR U20,3.0,0.0
+1644627,2026-10-04,10,Friendlies,Friendly International,FT,31,Morocco,1500,Mali,1.0,1.0
+1638601,2026-10-04,10,Friendlies,Friendly International,FT,32,Egypt,1531,South Africa,0.0,1.0
+1640516,2026-10-05,10,Friendlies,Friendly International,FT,22498,Hungary U18,19071,Italy U18,1.0,3.0
+1640831,2026-10-05,10,Friendlies,Friendly International,FT,10353,Wales U19,10375,Northern Ireland U19,0.0,0.0
+1643006,2026-10-05,10,Friendlies,Friendly International,FT,21467,Finland U18,21481,Wales U18,2.0,0.0
+1644628,2026-10-05,10,Friendlies,Friendly International,FT,25282,USA U19,10342,Norway U19,4.0,3.0
+1643200,2026-10-05,10,Friendlies,Friendly International,FT,22340,Croatia U18,12505,Chile U17,0.0,1.0
+1637606,2026-10-05,10,Friendlies,Friendly International,FT,10332,England U19,10327,Belgium U19,0.0,1.0
+1644629,2026-10-05,10,Friendlies,Friendly International,FT,10356,Armenia U19,10361,Estonia U19,1.0,3.0
+1644630,2026-10-05,10,Friendlies,Friendly International,FT,10360,Cyprus U19,10372,Malta U19,1.0,1.0
+1640078,2026-10-05,10,Friendlies,Friendly International,FT,1519,Uganda,1508,Congo DR,1.0,1.0
+1640832,2026-10-05,10,Friendlies,Friendly International,FT,8228,Ukraine U21,8177,Albania U21,2.0,2.0
+1644631,2026-10-05,10,Friendlies,Friendly International,FT,10335,Georgia U19,10339,Latvia U19,1.0,1.0
+1643201,2026-10-05,10,Friendlies,Friendly International,FT,10374,Montenegro U19,10366,Israel U19,0.0,1.0
+1643008,2026-10-05,10,Friendlies,Friendly International,FT,22428,Denmark U18,27070,Saudi Arabia U18,6.0,2.0
+1638602,2026-10-05,10,Friendlies,Friendly International,FT,1497,Mauritius,5166,Sri Lanka,2.0,3.0
+1644633,2026-10-05,10,Friendlies,Friendly International,FT,1514,Rwanda,1511,Kenya,0.0,0.0
+1643010,2026-10-05,10,Friendlies,Friendly International,FT,8222,Serbia U21,8219,Russia U21,2.0,1.0
+1644632,2026-10-05,10,Friendlies,Friendly International,FT,10181,Senegal U23,20545,Gambia U23,2.0,1.0
+1643009,2026-10-05,10,Friendlies,Friendly International,FT,19073,Portugal U18,19075,Turkey U18,3.0,2.0
+1643011,2026-10-05,10,Friendlies,Friendly International,FT,27067,Uzbekistan U18,21477,Romania U18,0.0,1.0
+1610880,2026-10-05,10,Friendlies,Friendly International,FT,1107,Liechtenstein,1093,Gibraltar,0.0,2.0
+1643012,2026-10-06,10,Friendlies,Friendly International,FT,10927,Australia U23,10177,Korea Republic U23,2.0,2.0
+1640079,2026-10-06,10,Friendlies,Friendly International,FT,21476,Poland U18,27068,Uruguay U18,0.0,1.0
+1648282,2026-10-06,10,Friendlies,Friendly International,FT,21472,North Macedonia U18,27263,Montenegro U18,1.0,0.0
+1643014,2026-10-06,10,Friendlies,Friendly International,PEN,22342,USA U18,22435,Netherlands U18,2.0,2.0
+1643013,2026-10-06,10,Friendlies,Friendly International,FT,22425,Belgium U18,10342,Norway U19,0.0,0.0
+1648274,2026-10-06,10,Friendlies,Friendly International,FT,17945,Croatia U17,12510,Italy U17,0.0,1.0
+1629005,2026-10-06,10,Friendlies,Friendly International,FT,17,South Korea,1568,Uzbekistan,2.0,0.0
+1632354,2026-10-06,10,Friendlies,Friendly International,FT,10331,Denmark U19,10340,Netherlands U19,1.0,1.0
+1643202,2026-10-06,10,Friendlies,Friendly International,FT,27060,Ireland U18,21474,Norway U18,1.0,1.0
+1632357,2026-10-06,10,Friendlies,Friendly International,FT,12507,France U17,12514,Netherlands U17,1.0,5.0
+1638603,2026-10-06,10,Friendlies,Friendly International,FT,1566,China,1536,Tajikistan,0.0,1.0
+1648275,2026-10-06,10,Friendlies,Friendly International,FT,17971,Portugal U17,17948,Denmark U17,1.0,0.0
+1644410,2026-10-06,10,Friendlies,Friendly International,FT,21061,Uzbekistan U20,21478,Russia U20,1.0,2.0
+1638604,2026-10-06,10,Friendlies,Friendly International,FT,1537,India,7,Uruguay,1.0,6.0
+1643015,2026-10-06,10,Friendlies,Friendly International,FT,10343,Portugal U19,10326,Austria U19,4.0,0.0
+1648276,2026-10-06,10,Friendlies,Friendly International,FT,10950,Oman U23,10959,Tajikistan U23,1.0,0.0
+1644411,2026-10-06,10,Friendlies,Friendly International,FT,10286,Ecuador U20,16203,Peru U20,1.0,1.0
+1640080,2026-10-06,10,Friendlies,Friendly International,FT,4,Russia,19,Nigeria,3.0,3.0
+1640082,2026-10-06,10,Friendlies,Friendly International,FT,1532,Algeria,1505,Niger,2.0,1.0
+1640081,2026-10-06,10,Friendlies,Friendly International,FT,1548,Jordan,2379,Venezuela,0.0,0.0
+1640517,2026-10-06,10,Friendlies,Friendly International,FT,26,Argentina,1516,Benin,3.0,0.0
+1632359,2026-10-06,10,Friendlies,Friendly International,FT,8,Colombia,30,Peru,2.0,0.0
+1629007,2026-10-07,10,Friendlies,Friendly International,FT,2384,USA,5529,Canada,1.0,0.0
+1629006,2026-10-07,10,Friendlies,Friendly International,FT,16,Mexico,2383,Chile,0.0,2.0
+1648277,2026-10-27,10,Friendlies,Friendly International,FT,17946,Cyprus U17,12511,Japan U17,3.0,4.0
+1648278,2026-10-30,10,Friendlies,Friendly International,FT,17973,Romania U17,12511,Japan U17,1.0,1.0
+1648284,2026-11-02,10,Friendlies,Friendly International,FT,17951,Faroe Islands U17,12511,Japan U17,0.0,4.0
+1647633,2026-11-04,10,Friendlies,Friendly International,FT,21479,Slovakia U18,22498,Hungary U18,2.0,2.0
+1649005,2026-11-10,10,Friendlies,Friendly International,FT,10954,Qatar U23,10956,Singapore U23,0.0,0.0
+1649006,2026-11-10,10,Friendlies,Friendly International,FT,10964,Vietnam U23,10960,Thailand U23,3.0,0.0
+1649540,2026-11-11,10,Friendlies,Friendly International,FT,10985,Sint Maarten,8150,Anguilla,5.0,1.0
+1647634,2026-11-11,10,Friendlies,Friendly International,FT,25359,China U19,19157,Vietnam U19,3.0,1.0
+1647357,2026-11-11,10,Friendlies,Friendly International,FT,1542,Vietnam,1557,Chinese Taipei,2.0,0.0
+1647635,2026-11-11,10,Friendlies,Friendly International,FT,21466,England U18,22435,Netherlands U18,3.0,2.0
+1649007,2026-11-11,10,Friendlies,Friendly International,FT,22341,Switzerland U18,10342,Norway U19,2.0,1.0
+1586134,2026-11-12,10,Friendlies,Friendly International,FT,4673,New Zealand,1537,India,5.0,0.0
+1649008,2026-11-12,10,Friendlies,Friendly International,FT,10960,Thailand U23,10954,Qatar U23,1.0,2.0
+1649009,2026-11-12,10,Friendlies,Friendly International,FT,10956,Singapore U23,10964,Vietnam U23,0.0,1.0
+1649010,2026-11-12,10,Friendlies,Friendly International,FT,8221,Scotland U21,8228,Ukraine U21,4.0,0.0
+1647358,2026-11-12,10,Friendlies,Friendly International,FT,1568,Uzbekistan,4,Russia,2.0,3.0
+1649541,2026-11-12,10,Friendlies,Friendly International,FT,10287,France U20,22429,Denmark U20,0.0,1.0
+1649011,2026-11-12,10,Friendlies,Friendly International,FT,1097,Lithuania,8171,Suriname,0.0,0.0
+1647359,2026-11-12,10,Friendlies,Friendly International,FT,1112,Malta,2995,Eswatini,1.0,1.0
+1649012,2026-11-13,10,Friendlies,Friendly International,FT,21465,Czechia U18,21476,Poland U18,0.0,3.0
+1640083,2026-11-13,10,Friendlies,Friendly International,FT,1546,Singapore,2380,Paraguay,1.0,4.0
+1647636,2026-11-13,10,Friendlies,Friendly International,FT,1563,United Arab Emirates,4672,Honduras,3.0,1.0
+1647361,2026-11-13,10,Friendlies,Friendly International,FT,23,Saudi Arabia,17,South Korea,3.0,2.0
+1640084,2026-11-13,10,Friendlies,Friendly International,FT,1569,Qatar,20,Australia,0.0,3.0
+1649542,2026-11-13,10,Friendlies,Friendly International,FT,1570,Kuwait,1565,Syria,3.0,0.0
+1649543,2026-11-13,10,Friendlies,Friendly International,FT,8215,Poland U21,8214,Norway U21,2.0,0.0
+1649013,2026-11-13,10,Friendlies,Friendly International,FT,8196,Germany U21,8183,Belgium U21,1.0,2.0
+1647637,2026-11-13,10,Friendlies,Friendly International,FT,8194,France U21,8201,Italy U21,1.0,2.0
+1649014,2026-11-13,10,Friendlies,Friendly International,FT,8177,Albania U21,8207,Luxembourg U21,3.0,1.0
+1649544,2026-11-13,10,Friendlies,Friendly International,FT,8224,Spain U21,23539,Japan U21,2.0,0.0
+1649015,2026-11-13,10,Friendlies,Friendly International,FT,16201,Chile U20,10293,Mexico U20,1.0,1.0
+1646120,2026-11-13,10,Friendlies,Friendly International,FT,8190,England U21,8216,Portugal U21,0.0,1.0
+1647362,2026-11-13,10,Friendlies,Friendly International,FT,26,Argentina,7,Uruguay,1.0,2.0
+1649545,2026-11-13,10,Friendlies,Friendly International,FT,16200,Brazil U20,16203,Peru U20,2.0,0.0
+1640518,2026-11-14,10,Friendlies,Friendly International,FT,8,Colombia,2383,Chile,1.0,0.0
+1647363,2026-11-14,10,Friendlies,Friendly International,FT,2382,Ecuador,29,Costa Rica,2.0,0.0
+1647364,2026-11-14,10,Friendlies,Friendly International,FT,30,Peru,2381,Bolivia,2.0,0.0
+1647638,2026-11-14,10,Friendlies,Friendly International,FT,1547,Bahrain,1550,Yemen,3.0,1.0
+1649016,2026-11-14,10,Friendlies,Friendly International,FT,23540,Korea Republic U21,10178,Mexico U23,0.0,0.0
+1649017,2026-11-14,10,Friendlies,Friendly International,FT,10960,Thailand U23,10956,Singapore U23,3.0,1.0
+1640086,2026-11-14,10,Friendlies,Friendly International,FT,12,Japan,6,Brazil,3.0,2.0
+1647639,2026-11-14,10,Friendlies,Friendly International,FT,21466,England U18,10342,Norway U19,0.0,3.0
+1647640,2026-11-14,10,Friendlies,Friendly International,FT,22435,Netherlands U18,22341,Switzerland U18,1.0,1.0
+1647360,2026-11-14,10,Friendlies,Friendly International,FT,1557,Chinese Taipei,1554,Kyrgyzstan,0.0,3.0
+1647365,2026-11-14,10,Friendlies,Friendly International,FT,1566,China,1538,Malaysia,2.0,0.0
+1649019,2026-11-14,10,Friendlies,Friendly International,FT,10964,Vietnam U23,10954,Qatar U23,1.0,1.0
+1649018,2026-11-14,10,Friendlies,Friendly International,FT,19075,Turkey U18,23258,Germany U18,0.0,2.0
+1648285,2026-11-14,10,Friendlies,Friendly International,FT,1562,Palestine,22,Iran,0.0,2.0
+1647641,2026-11-14,10,Friendlies,Friendly International,FT,23263,Basque Country,2379,Venezuela,1.0,0.0
+1586133,2026-11-15,10,Friendlies,Friendly International,FT,4673,New Zealand,1537,India,3.0,0.0
+1649546,2026-11-15,10,Friendlies,Friendly International,FT,10287,France U20,22429,Denmark U20,3.0,2.0
+1649021,2026-11-16,10,Friendlies,Friendly International,FT,21476,Poland U18,21465,Czechia U18,1.0,0.0
+1649022,2026-11-16,10,Friendlies,Friendly International,FT,16201,Chile U20,10293,Mexico U20,2.0,2.0
+1649547,2026-11-16,10,Friendlies,Friendly International,FT,8203,Kosovo U21,8207,Luxembourg U21,0.0,2.0
+1647642,2026-11-16,10,Friendlies,Friendly International,FT,22341,Switzerland U18,21466,England U18,2.0,1.0
+1649548,2026-11-16,10,Friendlies,Friendly International,FT,8201,Italy U21,8183,Belgium U21,2.0,2.0
+1638605,2026-11-16,10,Friendlies,Friendly International,FT,1110,Andorra,1096,Azerbaijan,1.0,3.0
+1646121,2026-11-16,10,Friendlies,Friendly International,FT,8190,England U21,8194,France U21,3.0,2.0
+1649549,2026-11-16,10,Friendlies,Friendly International,FT,16200,Brazil U20,16203,Peru U20,9.0,0.0
+1647367,2026-11-17,10,Friendlies,Friendly International,FT,1550,Yemen,1538,Malaysia,1.0,2.0
+1640087,2026-11-17,10,Friendlies,Friendly International,FT,1546,Singapore,6,Brazil,0.0,7.0
+1649024,2026-11-17,10,Friendlies,Friendly International,FT,23540,Korea Republic U21,10178,Mexico U23,0.0,0.0
+1649025,2026-11-17,10,Friendlies,Friendly International,FT,10342,Norway U19,22435,Netherlands U18,1.0,3.0
+1647366,2026-11-17,10,Friendlies,Friendly International,FT,1554,Kyrgyzstan,1542,Vietnam,2.0,1.0
+1647368,2026-11-17,10,Friendlies,Friendly International,FT,1566,China,1547,Bahrain,2.0,2.0
+1649026,2026-11-17,10,Friendlies,Friendly International,FT,8228,Ukraine U21,27072,USA U21,0.0,3.0
+1640088,2026-11-17,10,Friendlies,Friendly International,FT,12,Japan,2380,Paraguay,1.0,2.0
+1647369,2026-11-17,10,Friendlies,Friendly International,FT,1569,Qatar,17,South Korea,0.0,1.0
+1649023,2026-11-17,10,Friendlies,Friendly International,FT,19075,Turkey U18,23258,Germany U18,1.0,4.0
+1650001,2026-11-17,10,Friendlies,Friendly International,FT,1563,United Arab Emirates,1565,Syria,4.0,2.0
+1647370,2026-11-17,10,Friendlies,Friendly International,FT,23,Saudi Arabia,1568,Uzbekistan,1.0,2.0
+1647371,2026-11-17,10,Friendlies,Friendly International,FT,4,Russia,2379,Venezuela,2.0,0.0
+1640089,2026-11-17,10,Friendlies,Friendly International,FT,1548,Jordan,20,Australia,2.0,0.0
+1649551,2026-11-17,10,Friendlies,Friendly International,PEN,23538,Egypt U21,23539,Japan U21,0.0,0.0
+1649550,2026-11-17,10,Friendlies,Friendly International,FT,1567,Iraq,22,Iran,1.0,1.0
+1647643,2026-11-17,10,Friendlies,Friendly International,FT,1570,Kuwait,4672,Honduras,0.0,2.0
+1647644,2026-11-17,10,Friendlies,Friendly International,FT,8186,Croatia U21,8196,Germany U21,3.0,2.0
+1649552,2026-11-17,10,Friendlies,Friendly International,FT,8215,Poland U21,8222,Serbia U21,1.0,0.0
+1648288,2026-11-17,10,Friendlies,Friendly International,FT,17981,Switzerland U17,17947,Czechia U17,2.0,2.0
+1649027,2026-11-17,10,Friendlies,Friendly International,FT,8216,Portugal U21,8214,Norway U21,1.0,0.0
+1649028,2026-11-17,10,Friendlies,Friendly International,FT,8177,Albania U21,8224,Spain U21,0.0,0.0
+1647372,2026-11-17,10,Friendlies,Friendly International,FT,26,Argentina,29,Costa Rica,7.0,0.0
+1640519,2026-11-17,10,Friendlies,Friendly International,FT,2383,Chile,8,Colombia,0.0,0.0
+1648287,2026-11-17,10,Friendlies,Friendly International,FT,7,Uruguay,5532,Dominican Republic,5.0,0.0
+1647373,2026-11-17,10,Friendlies,Friendly International,FT,2382,Ecuador,2381,Bolivia,2.0,0.0
+1648286,2026-11-19,10,Friendlies,Friendly International,FT,17981,Switzerland U17,17947,Czechia U17,4.0,0.0
+1649020,2026-11-15,10,Friendlies,Friendly International,NS,8221,Scotland U21,27072,USA U21,,
+1651624,2026-12-09,10,Friendlies,Friendly International,NS,30,Peru,11,Panama,,
+1650874,2026-12-13,10,Friendlies,Friendly International,NS,2384,USA,2385,Jamaica,,

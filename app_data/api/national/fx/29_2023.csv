@@ -1,0 +1,274 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1125859,2023-11-16,29,World Cup - Qualification Africa,Group Stage - 1,CANC,31,Morocco,1498,Eritrea,,
+1125885,2023-11-20,29,World Cup - Qualification Africa,Group Stage - 2,CANC,1498,Eritrea,1517,Congo,,
+1125912,2024-06-03,29,World Cup - Qualification Africa,Group Stage - 3,CANC,1489,Tanzania,1498,Eritrea,,
+1125941,2024-06-10,29,World Cup - Qualification Africa,Group Stage - 4,CANC,1498,Eritrea,1505,Niger,,
+1125966,2025-03-17,29,World Cup - Qualification Africa,Group Stage - 5,CANC,1507,Zambia,1498,Eritrea,,
+1125995,2025-03-24,29,World Cup - Qualification Africa,Group Stage - 6,CANC,1505,Niger,1498,Eritrea,,
+1126021,2025-09-03,29,World Cup - Qualification Africa,Group Stage - 7,CANC,1498,Eritrea,1507,Zambia,,
+1126048,2025-09-06,29,World Cup - Qualification Africa,Group Stage - 8,CANC,1517,Congo,1498,Eritrea,,
+1126074,2025-10-08,29,World Cup - Qualification Africa,Group Stage - 9,CANC,1498,Eritrea,31,Morocco,,
+1126102,2025-10-11,29,World Cup - Qualification Africa,Group Stage - 10,CANC,1498,Eritrea,1489,Tanzania,,
+1125854,2023-11-15,29,World Cup - Qualification Africa,Group Stage - 1,FT,1514,Rwanda,1522,Zimbabwe,0.0,0.0
+1125849,2023-11-15,29,World Cup - Qualification Africa,Group Stage - 1,FT,1508,Congo DR,1491,Mauritania,2.0,0.0
+1125848,2023-11-15,29,World Cup - Qualification Africa,Group Stage - 1,FT,1506,Ethiopia,1499,Sierra Leone,0.0,0.0
+1125866,2023-11-16,29,World Cup - Qualification Africa,Group Stage - 1,FT,1520,Botswana,1512,Mozambique,2.0,3.0
+1125863,2023-11-16,29,World Cup - Qualification Africa,Group Stage - 1,FT,1528,Burundi,1492,Gambia,3.0,2.0
+1125853,2023-11-16,29,World Cup - Qualification Africa,Group Stage - 1,FT,19,Nigeria,1518,Lesotho,1.0,1.0
+1125847,2023-11-16,29,World Cup - Qualification Africa,Group Stage - 1,FT,32,Egypt,1535,Djibouti,6.0,0.0
+1125861,2023-11-16,29,World Cup - Qualification Africa,Group Stage - 1,FT,1503,Gabon,1511,Kenya,2.0,1.0
+1125851,2023-11-16,29,World Cup - Qualification Africa,Group Stage - 1,FT,1510,Sudan,1534,Togo,1.0,1.0
+1125865,2023-11-16,29,World Cup - Qualification Africa,Group Stage - 1,FT,1532,Algeria,8050,Somalia,3.0,1.0
+1125855,2023-11-16,29,World Cup - Qualification Africa,Group Stage - 1,FT,1533,Cape Verde Islands,1529,Angola,0.0,0.0
+1125864,2023-11-17,29,World Cup - Qualification Africa,Group Stage - 1,FT,1509,Guinea,1519,Uganda,2.0,1.0
+1125872,2023-11-17,29,World Cup - Qualification Africa,Group Stage - 1,FT,1524,Comoros,1527,Central African Republic,4.0,2.0
+1125857,2023-11-17,29,World Cup - Qualification Africa,Group Stage - 1,FT,2995,Eswatini,1526,Libya,0.0,1.0
+1125870,2023-11-17,29,World Cup - Qualification Africa,Group Stage - 1,FT,1504,Ghana,1490,Madagascar,1.0,0.0
+1125858,2023-11-17,29,World Cup - Qualification Africa,Group Stage - 1,FT,1507,Zambia,1517,Congo,4.0,2.0
+1125869,2023-11-17,29,World Cup - Qualification Africa,Group Stage - 1,FT,1525,Liberia,1495,Malawi,0.0,1.0
+1125868,2023-11-17,29,World Cup - Qualification Africa,Group Stage - 1,FT,28,Tunisia,1494,Sao Tome and Principe,4.0,0.0
+1125871,2023-11-17,29,World Cup - Qualification Africa,Group Stage - 1,FT,1500,Mali,1523,Chad,3.0,1.0
+1125862,2023-11-17,29,World Cup - Qualification Africa,Group Stage - 1,FT,1501,Ivory Coast,1515,Seychelles,9.0,0.0
+1125846,2023-11-17,29,World Cup - Qualification Africa,Group Stage - 1,FT,1502,Burkina Faso,1513,Guinea-Bissau,1.0,1.0
+1125856,2023-11-17,29,World Cup - Qualification Africa,Group Stage - 1,FT,1530,Cameroon,1497,Mauritius,3.0,0.0
+1125852,2023-11-18,29,World Cup - Qualification Africa,Group Stage - 1,FT,1531,South Africa,1516,Benin,2.0,1.0
+1125860,2023-11-18,29,World Cup - Qualification Africa,Group Stage - 1,FT,1505,Niger,1489,Tanzania,0.0,1.0
+1125850,2023-11-18,29,World Cup - Qualification Africa,Group Stage - 1,FT,13,Senegal,1496,South Sudan,4.0,0.0
+1125892,2023-11-19,29,World Cup - Qualification Africa,Group Stage - 2,FT,1512,Mozambique,1532,Algeria,0.0,2.0
+1125880,2023-11-19,29,World Cup - Qualification Africa,Group Stage - 2,FT,1522,Zimbabwe,19,Nigeria,1.0,1.0
+1125890,2023-11-19,29,World Cup - Qualification Africa,Group Stage - 2,FT,1528,Burundi,1503,Gabon,1.0,2.0
+1125874,2023-11-19,29,World Cup - Qualification Africa,Group Stage - 2,FT,1499,Sierra Leone,32,Egypt,0.0,2.0
+1125878,2023-11-19,29,World Cup - Qualification Africa,Group Stage - 2,FT,1510,Sudan,1508,Congo DR,1.0,0.0
+1125873,2023-11-20,29,World Cup - Qualification Africa,Group Stage - 2,FT,1535,Djibouti,1513,Guinea-Bissau,0.0,1.0
+1125889,2023-11-20,29,World Cup - Qualification Africa,Group Stage - 2,FT,1492,Gambia,1501,Ivory Coast,0.0,2.0
+1126006,2023-11-20,29,World Cup - Qualification Africa,Group Stage - 2,FT,1500,Mali,1527,Central African Republic,1.0,1.0
+1125888,2023-11-20,29,World Cup - Qualification Africa,Group Stage - 2,FT,1515,Seychelles,1511,Kenya,0.0,5.0
+1125897,2023-11-20,29,World Cup - Qualification Africa,Group Stage - 2,FT,1523,Chad,1490,Madagascar,0.0,3.0
+1125895,2023-11-21,29,World Cup - Qualification Africa,Group Stage - 2,FT,1495,Malawi,28,Tunisia,0.0,1.0
+1125875,2023-11-21,29,World Cup - Qualification Africa,Group Stage - 2,FT,1506,Ethiopia,1502,Burkina Faso,0.0,3.0
+1125881,2023-11-21,29,World Cup - Qualification Africa,Group Stage - 2,FT,1514,Rwanda,1531,South Africa,2.0,0.0
+1125879,2023-11-21,29,World Cup - Qualification Africa,Group Stage - 2,FT,1518,Lesotho,1516,Benin,0.0,0.0
+1125893,2023-11-21,29,World Cup - Qualification Africa,Group Stage - 2,FT,1520,Botswana,1509,Guinea,1.0,0.0
+1125884,2023-11-21,29,World Cup - Qualification Africa,Group Stage - 2,FT,2995,Eswatini,1533,Cape Verde Islands,0.0,2.0
+1125891,2023-11-21,29,World Cup - Qualification Africa,Group Stage - 2,FT,8050,Somalia,1519,Uganda,0.0,1.0
+1125894,2023-11-21,29,World Cup - Qualification Africa,Group Stage - 2,FT,1494,Sao Tome and Principe,1493,Namibia,0.0,2.0
+1125876,2023-11-21,29,World Cup - Qualification Africa,Group Stage - 2,FT,1496,South Sudan,1491,Mauritania,0.0,0.0
+1125882,2023-11-21,29,World Cup - Qualification Africa,Group Stage - 2,FT,1497,Mauritius,1529,Angola,0.0,0.0
+1125899,2023-11-21,29,World Cup - Qualification Africa,Group Stage - 2,FT,1524,Comoros,1504,Ghana,1.0,0.0
+1125883,2023-11-21,29,World Cup - Qualification Africa,Group Stage - 2,FT,1526,Libya,1530,Cameroon,1.0,1.0
+1125877,2023-11-21,29,World Cup - Qualification Africa,Group Stage - 2,FT,1534,Togo,13,Senegal,0.0,0.0
+1125886,2023-11-21,29,World Cup - Qualification Africa,Group Stage - 2,FT,1489,Tanzania,31,Morocco,0.0,2.0
+1125887,2023-11-21,29,World Cup - Qualification Africa,Group Stage - 2,FT,1505,Niger,1507,Zambia,2.0,1.0
+1125922,2024-06-05,29,World Cup - Qualification Africa,Group Stage - 3,FT,1493,Namibia,1525,Liberia,1.0,1.0
+1125900,2024-06-05,29,World Cup - Qualification Africa,Group Stage - 3,FT,1499,Sierra Leone,1535,Djibouti,2.0,1.0
+1125924,2024-06-05,29,World Cup - Qualification Africa,Group Stage - 3,FT,1527,Central African Republic,1523,Chad,1.0,0.0
+1125903,2024-06-05,29,World Cup - Qualification Africa,Group Stage - 3,FT,1534,Togo,1496,South Sudan,1.0,1.0
+1125923,2024-06-05,29,World Cup - Qualification Africa,Group Stage - 3,FT,28,Tunisia,1521,Equatorial Guinea,1.0,0.0
+1125921,2024-06-06,29,World Cup - Qualification Africa,Group Stage - 3,FT,1495,Malawi,1494,Sao Tome and Principe,3.0,1.0
+1125904,2024-06-06,29,World Cup - Qualification Africa,Group Stage - 3,FT,1491,Mauritania,1510,Sudan,0.0,2.0
+1125901,2024-06-06,29,World Cup - Qualification Africa,Group Stage - 3,FT,1513,Guinea-Bissau,1506,Ethiopia,0.0,0.0
+1125909,2024-06-06,29,World Cup - Qualification Africa,Group Stage - 3,FT,1526,Libya,1497,Mauritius,2.0,1.0
+1125905,2024-06-06,29,World Cup - Qualification Africa,Group Stage - 3,FT,13,Senegal,1508,Congo DR,1.0,1.0
+1125902,2024-06-06,29,World Cup - Qualification Africa,Group Stage - 3,FT,32,Egypt,1502,Burkina Faso,2.0,1.0
+1125926,2024-06-06,29,World Cup - Qualification Africa,Group Stage - 3,FT,1500,Mali,1504,Ghana,1.0,2.0
+1125907,2024-06-06,29,World Cup - Qualification Africa,Group Stage - 3,FT,1516,Benin,1514,Rwanda,1.0,0.0
+1125920,2024-06-06,29,World Cup - Qualification Africa,Group Stage - 3,FT,1532,Algeria,1509,Guinea,1.0,2.0
+1125916,2024-06-07,29,World Cup - Qualification Africa,Group Stage - 3,FT,1511,Kenya,1528,Burundi,1.0,1.0
+1125918,2024-06-07,29,World Cup - Qualification Africa,Group Stage - 3,FT,1512,Mozambique,8050,Somalia,2.0,1.0
+1125906,2024-06-07,29,World Cup - Qualification Africa,Group Stage - 3,FT,1522,Zimbabwe,1518,Lesotho,0.0,2.0
+1125925,2024-06-07,29,World Cup - Qualification Africa,Group Stage - 3,FT,1490,Madagascar,1524,Comoros,2.0,1.0
+1125919,2024-06-07,29,World Cup - Qualification Africa,Group Stage - 3,FT,1519,Uganda,1520,Botswana,1.0,0.0
+1125910,2024-06-07,29,World Cup - Qualification Africa,Group Stage - 3,FT,1529,Angola,2995,Eswatini,1.0,0.0
+1125908,2024-06-07,29,World Cup - Qualification Africa,Group Stage - 3,FT,19,Nigeria,1531,South Africa,1.0,1.0
+1125914,2024-06-07,29,World Cup - Qualification Africa,Group Stage - 3,FT,31,Morocco,1507,Zambia,2.0,1.0
+1125917,2024-06-07,29,World Cup - Qualification Africa,Group Stage - 3,FT,1501,Ivory Coast,1503,Gabon,1.0,0.0
+1125911,2024-06-08,29,World Cup - Qualification Africa,Group Stage - 3,FT,1530,Cameroon,1533,Cape Verde Islands,4.0,1.0
+1125915,2024-06-08,29,World Cup - Qualification Africa,Group Stage - 3,FT,1492,Gambia,1515,Seychelles,5.0,1.0
+1125950,2024-06-09,29,World Cup - Qualification Africa,Group Stage - 4,FT,1494,Sao Tome and Principe,1525,Liberia,0.0,1.0
+1125931,2024-06-09,29,World Cup - Qualification Africa,Group Stage - 4,FT,1491,Mauritania,13,Senegal,0.0,1.0
+1125949,2024-06-09,29,World Cup - Qualification Africa,Group Stage - 4,FT,1493,Namibia,28,Tunisia,0.0,0.0
+1125930,2024-06-09,29,World Cup - Qualification Africa,Group Stage - 4,FT,1508,Congo DR,1534,Togo,1.0,0.0
+1125929,2024-06-09,29,World Cup - Qualification Africa,Group Stage - 4,FT,1535,Djibouti,1506,Ethiopia,1.0,1.0
+1125948,2024-06-10,29,World Cup - Qualification Africa,Group Stage - 4,FT,1521,Equatorial Guinea,1495,Malawi,1.0,0.0
+1125947,2024-06-10,29,World Cup - Qualification Africa,Group Stage - 4,FT,8050,Somalia,1520,Botswana,1.0,3.0
+1125928,2024-06-10,29,World Cup - Qualification Africa,Group Stage - 4,FT,1513,Guinea-Bissau,32,Egypt,1.0,1.0
+1125934,2024-06-10,29,World Cup - Qualification Africa,Group Stage - 4,FT,1516,Benin,19,Nigeria,2.0,1.0
+1125946,2024-06-10,29,World Cup - Qualification Africa,Group Stage - 4,FT,1519,Uganda,1532,Algeria,1.0,2.0
+1125927,2024-06-10,29,World Cup - Qualification Africa,Group Stage - 4,FT,1502,Burkina Faso,1499,Sierra Leone,2.0,2.0
+1125951,2024-06-10,29,World Cup - Qualification Africa,Group Stage - 4,FT,1504,Ghana,1527,Central African Republic,4.0,3.0
+1125945,2024-06-10,29,World Cup - Qualification Africa,Group Stage - 4,FT,1509,Guinea,1512,Mozambique,0.0,1.0
+1125952,2024-06-11,29,World Cup - Qualification Africa,Group Stage - 4,FT,1490,Madagascar,1500,Mali,0.0,0.0
+1125932,2024-06-11,29,World Cup - Qualification Africa,Group Stage - 4,FT,1496,South Sudan,1510,Sudan,0.0,3.0
+1125938,2024-06-11,29,World Cup - Qualification Africa,Group Stage - 4,FT,1497,Mauritius,2995,Eswatini,2.0,1.0
+1125943,2024-06-11,29,World Cup - Qualification Africa,Group Stage - 4,FT,1511,Kenya,1501,Ivory Coast,0.0,0.0
+1125939,2024-06-11,29,World Cup - Qualification Africa,Group Stage - 4,FT,1507,Zambia,1489,Tanzania,0.0,1.0
+1125935,2024-06-11,29,World Cup - Qualification Africa,Group Stage - 4,FT,1518,Lesotho,1514,Rwanda,0.0,1.0
+1125953,2024-06-11,29,World Cup - Qualification Africa,Group Stage - 4,FT,1523,Chad,1524,Comoros,0.0,2.0
+1125933,2024-06-11,29,World Cup - Qualification Africa,Group Stage - 4,FT,1531,South Africa,1522,Zimbabwe,3.0,1.0
+1125936,2024-06-11,29,World Cup - Qualification Africa,Group Stage - 4,FT,1533,Cape Verde Islands,1526,Libya,1.0,0.0
+1125942,2024-06-11,29,World Cup - Qualification Africa,Group Stage - 4,FT,1503,Gabon,1492,Gambia,3.0,2.0
+1125944,2024-06-11,29,World Cup - Qualification Africa,Group Stage - 4,FT,1515,Seychelles,1528,Burundi,1.0,3.0
+1125940,2024-06-11,29,World Cup - Qualification Africa,Group Stage - 4,FT,1517,Congo,31,Morocco,0.0,6.0
+1125937,2024-06-11,29,World Cup - Qualification Africa,Group Stage - 4,FT,1529,Angola,1530,Cameroon,1.0,1.0
+1125977,2025-03-19,29,World Cup - Qualification Africa,Group Stage - 5,FT,1525,Liberia,28,Tunisia,0.0,1.0
+1125979,2025-03-19,29,World Cup - Qualification Africa,Group Stage - 5,FT,1527,Central African Republic,1490,Madagascar,1.0,4.0
+1125965,2025-03-19,29,World Cup - Qualification Africa,Group Stage - 5,FT,2995,Eswatini,1530,Cameroon,0.0,0.0
+1125973,2025-03-20,29,World Cup - Qualification Africa,Group Stage - 5,FT,1512,Mozambique,1519,Uganda,3.0,1.0
+1125976,2025-03-20,29,World Cup - Qualification Africa,Group Stage - 5,FT,1495,Malawi,1493,Namibia,0.0,1.0
+1125955,2025-03-20,29,World Cup - Qualification Africa,Group Stage - 5,FT,1499,Sierra Leone,1513,Guinea-Bissau,3.0,1.0
+1125961,2025-03-20,29,World Cup - Qualification Africa,Group Stage - 5,FT,1522,Zimbabwe,1516,Benin,2.0,2.0
+1125963,2025-03-20,29,World Cup - Qualification Africa,Group Stage - 5,FT,1533,Cape Verde Islands,1497,Mauritius,1.0,0.0
+1125970,2025-03-20,29,World Cup - Qualification Africa,Group Stage - 5,FT,1492,Gambia,1511,Kenya,3.0,3.0
+1125969,2025-03-20,29,World Cup - Qualification Africa,Group Stage - 5,FT,1503,Gabon,1515,Seychelles,3.0,0.0
+1125964,2025-03-20,29,World Cup - Qualification Africa,Group Stage - 5,FT,1526,Libya,1529,Angola,1.0,1.0
+1125980,2025-03-20,29,World Cup - Qualification Africa,Group Stage - 5,FT,1524,Comoros,1500,Mali,0.0,3.0
+1125974,2025-03-21,29,World Cup - Qualification Africa,Group Stage - 5,FT,1520,Botswana,1532,Algeria,1.0,3.0
+1125975,2025-03-21,29,World Cup - Qualification Africa,Group Stage - 5,FT,1521,Equatorial Guinea,1494,Sao Tome and Principe,2.0,0.0
+1125954,2025-03-21,29,World Cup - Qualification Africa,Group Stage - 5,FT,1502,Burkina Faso,1535,Djibouti,4.0,1.0
+1125957,2025-03-21,29,World Cup - Qualification Africa,Group Stage - 5,FT,1508,Congo DR,1496,South Sudan,1.0,0.0
+1125962,2025-03-21,29,World Cup - Qualification Africa,Group Stage - 5,FT,1514,Rwanda,19,Nigeria,0.0,2.0
+1125978,2025-03-21,29,World Cup - Qualification Africa,Group Stage - 5,FT,1504,Ghana,1523,Chad,5.0,0.0
+1125971,2025-03-21,29,World Cup - Qualification Africa,Group Stage - 5,FT,1528,Burundi,1501,Ivory Coast,0.0,1.0
+1125956,2025-03-21,29,World Cup - Qualification Africa,Group Stage - 5,FT,1506,Ethiopia,32,Egypt,0.0,2.0
+1125972,2025-03-21,29,World Cup - Qualification Africa,Group Stage - 5,FT,1509,Guinea,8050,Somalia,0.0,0.0
+1125968,2025-03-21,29,World Cup - Qualification Africa,Group Stage - 5,FT,1505,Niger,31,Morocco,1.0,2.0
+1125958,2025-03-22,29,World Cup - Qualification Africa,Group Stage - 5,FT,1534,Togo,1491,Mauritania,2.0,2.0
+1125959,2025-03-22,29,World Cup - Qualification Africa,Group Stage - 5,FT,1510,Sudan,13,Senegal,0.0,0.0
+1125996,2025-03-23,29,World Cup - Qualification Africa,Group Stage - 6,FT,1511,Kenya,1503,Gabon,1.0,2.0
+1125992,2025-03-23,29,World Cup - Qualification Africa,Group Stage - 6,FT,2995,Eswatini,1497,Mauritius,3.0,3.0
+1126002,2025-03-24,29,World Cup - Qualification Africa,Group Stage - 6,FT,1493,Namibia,1521,Equatorial Guinea,1.0,1.0
+1125981,2025-03-24,29,World Cup - Qualification Africa,Group Stage - 6,FT,1513,Guinea-Bissau,1502,Burkina Faso,1.0,2.0
+1126004,2025-03-24,29,World Cup - Qualification Africa,Group Stage - 6,FT,1525,Liberia,1494,Sao Tome and Principe,2.0,1.0
+1125898,2025-03-24,29,World Cup - Qualification Africa,Group Stage - 6,FT,1527,Central African Republic,1500,Mali,0.0,0.0
+1126005,2025-03-24,29,World Cup - Qualification Africa,Group Stage - 6,FT,1490,Madagascar,1504,Ghana,0.0,3.0
+1125997,2025-03-24,29,World Cup - Qualification Africa,Group Stage - 6,FT,1501,Ivory Coast,1492,Gambia,1.0,0.0
+1126003,2025-03-24,29,World Cup - Qualification Africa,Group Stage - 6,FT,28,Tunisia,1495,Malawi,2.0,0.0
+1125983,2025-03-24,29,World Cup - Qualification Africa,Group Stage - 6,FT,1506,Ethiopia,1535,Djibouti,6.0,1.0
+1125988,2025-03-25,29,World Cup - Qualification Africa,Group Stage - 6,FT,19,Nigeria,1522,Zimbabwe,1.0,1.0
+1125989,2025-03-25,29,World Cup - Qualification Africa,Group Stage - 6,FT,1514,Rwanda,1518,Lesotho,1.0,1.0
+1125987,2025-03-25,29,World Cup - Qualification Africa,Group Stage - 6,FT,1516,Benin,1531,South Africa,0.0,2.0
+1125999,2025-03-25,29,World Cup - Qualification Africa,Group Stage - 6,FT,1519,Uganda,1509,Guinea,1.0,0.0
+1125990,2025-03-25,29,World Cup - Qualification Africa,Group Stage - 6,FT,1529,Angola,1533,Cape Verde Islands,1.0,2.0
+1125982,2025-03-25,29,World Cup - Qualification Africa,Group Stage - 6,FT,32,Egypt,1499,Sierra Leone,1.0,0.0
+1125986,2025-03-25,29,World Cup - Qualification Africa,Group Stage - 6,FT,1510,Sudan,1496,South Sudan,1.0,1.0
+1126001,2025-03-25,29,World Cup - Qualification Africa,Group Stage - 6,FT,1520,Botswana,8050,Somalia,2.0,0.0
+1125998,2025-03-25,29,World Cup - Qualification Africa,Group Stage - 6,FT,1528,Burundi,1515,Seychelles,5.0,0.0
+1125991,2025-03-25,29,World Cup - Qualification Africa,Group Stage - 6,FT,1530,Cameroon,1526,Libya,3.0,1.0
+1125985,2025-03-25,29,World Cup - Qualification Africa,Group Stage - 6,FT,13,Senegal,1534,Togo,2.0,0.0
+1125984,2025-03-25,29,World Cup - Qualification Africa,Group Stage - 6,FT,1491,Mauritania,1508,Congo DR,0.0,2.0
+1126007,2025-03-25,29,World Cup - Qualification Africa,Group Stage - 6,FT,1524,Comoros,1523,Chad,1.0,0.0
+1126000,2025-03-25,29,World Cup - Qualification Africa,Group Stage - 6,FT,1532,Algeria,1512,Mozambique,5.0,1.0
+1125994,2025-03-25,29,World Cup - Qualification Africa,Group Stage - 6,FT,31,Morocco,1489,Tanzania,2.0,0.0
+1126024,2025-09-03,29,World Cup - Qualification Africa,Group Stage - 7,FT,1515,Seychelles,1503,Gabon,0.0,4.0
+1126033,2025-09-04,29,World Cup - Qualification Africa,Group Stage - 7,FT,1523,Chad,1504,Ghana,1.0,1.0
+1126032,2025-09-04,29,World Cup - Qualification Africa,Group Stage - 7,FT,1490,Madagascar,1527,Central African Republic,2.0,0.0
+1126030,2025-09-04,29,World Cup - Qualification Africa,Group Stage - 7,FT,1494,Sao Tome and Principe,1521,Equatorial Guinea,2.0,3.0
+1126018,2025-09-04,29,World Cup - Qualification Africa,Group Stage - 7,FT,1497,Mauritius,1533,Cape Verde Islands,0.0,2.0
+1126008,2025-09-04,29,World Cup - Qualification Africa,Group Stage - 7,FT,1513,Guinea-Bissau,1499,Sierra Leone,1.0,1.0
+1126017,2025-09-04,29,World Cup - Qualification Africa,Group Stage - 7,FT,1529,Angola,1526,Libya,0.0,1.0
+1126031,2025-09-04,29,World Cup - Qualification Africa,Group Stage - 7,FT,28,Tunisia,1525,Liberia,3.0,0.0
+1126034,2025-09-04,29,World Cup - Qualification Africa,Group Stage - 7,FT,1500,Mali,1524,Comoros,3.0,0.0
+1126019,2025-09-04,29,World Cup - Qualification Africa,Group Stage - 7,FT,1530,Cameroon,2995,Eswatini,3.0,0.0
+1126028,2025-09-04,29,World Cup - Qualification Africa,Group Stage - 7,FT,1532,Algeria,1520,Botswana,3.0,1.0
+1126027,2025-09-05,29,World Cup - Qualification Africa,Group Stage - 7,FT,8050,Somalia,1509,Guinea,0.0,3.0
+1126029,2025-09-05,29,World Cup - Qualification Africa,Group Stage - 7,FT,1493,Namibia,1495,Malawi,1.0,2.0
+1126012,2025-09-05,29,World Cup - Qualification Africa,Group Stage - 7,FT,1496,South Sudan,1508,Congo DR,1.0,4.0
+1126023,2025-09-05,29,World Cup - Qualification Africa,Group Stage - 7,FT,1511,Kenya,1492,Gambia,1.0,3.0
+1126014,2025-09-05,29,World Cup - Qualification Africa,Group Stage - 7,FT,1516,Benin,1522,Zimbabwe,1.0,0.0
+1126020,2025-09-05,29,World Cup - Qualification Africa,Group Stage - 7,FT,1517,Congo,1489,Tanzania,1.0,1.0
+1126015,2025-09-05,29,World Cup - Qualification Africa,Group Stage - 7,FT,1518,Lesotho,1531,South Africa,0.0,3.0
+1126026,2025-09-05,29,World Cup - Qualification Africa,Group Stage - 7,FT,1519,Uganda,1512,Mozambique,4.0,0.0
+1126009,2025-09-05,29,World Cup - Qualification Africa,Group Stage - 7,FT,1535,Djibouti,1502,Burkina Faso,0.0,6.0
+1126013,2025-09-05,29,World Cup - Qualification Africa,Group Stage - 7,FT,13,Senegal,1510,Sudan,2.0,0.0
+1126022,2025-09-05,29,World Cup - Qualification Africa,Group Stage - 7,FT,31,Morocco,1505,Niger,5.0,0.0
+1126010,2025-09-05,29,World Cup - Qualification Africa,Group Stage - 7,FT,32,Egypt,1506,Ethiopia,2.0,0.0
+1126011,2025-09-05,29,World Cup - Qualification Africa,Group Stage - 7,FT,1491,Mauritania,1534,Togo,2.0,0.0
+1126025,2025-09-05,29,World Cup - Qualification Africa,Group Stage - 7,FT,1501,Ivory Coast,1528,Burundi,1.0,0.0
+1126016,2025-09-06,29,World Cup - Qualification Africa,Group Stage - 7,FT,19,Nigeria,1514,Rwanda,1.0,0.0
+1126061,2025-09-07,29,World Cup - Qualification Africa,Group Stage - 8,FT,1527,Central African Republic,1524,Comoros,0.0,2.0
+1126047,2025-09-08,29,World Cup - Qualification Africa,Group Stage - 8,FT,1507,Zambia,31,Morocco,0.0,2.0
+1126055,2025-09-08,29,World Cup - Qualification Africa,Group Stage - 8,FT,1512,Mozambique,1520,Botswana,2.0,0.0
+1126056,2025-09-08,29,World Cup - Qualification Africa,Group Stage - 8,FT,1521,Equatorial Guinea,28,Tunisia,0.0,1.0
+1126060,2025-09-08,29,World Cup - Qualification Africa,Group Stage - 8,FT,1490,Madagascar,1523,Chad,3.0,1.0
+1126058,2025-09-08,29,World Cup - Qualification Africa,Group Stage - 8,FT,1495,Malawi,1525,Liberia,2.0,2.0
+1126053,2025-09-08,29,World Cup - Qualification Africa,Group Stage - 8,FT,1509,Guinea,1532,Algeria,0.0,0.0
+1126036,2025-09-08,29,World Cup - Qualification Africa,Group Stage - 8,FT,1513,Guinea-Bissau,1535,Djibouti,2.0,0.0
+1126054,2025-09-08,29,World Cup - Qualification Africa,Group Stage - 8,FT,1519,Uganda,8050,Somalia,2.0,0.0
+1126059,2025-09-08,29,World Cup - Qualification Africa,Group Stage - 8,FT,1504,Ghana,1500,Mali,1.0,0.0
+1126046,2025-09-08,29,World Cup - Qualification Africa,Group Stage - 8,FT,1526,Libya,2995,Eswatini,2.0,0.0
+1126049,2025-09-09,29,World Cup - Qualification Africa,Group Stage - 8,FT,1489,Tanzania,1505,Niger,0.0,1.0
+1126057,2025-09-09,29,World Cup - Qualification Africa,Group Stage - 8,FT,1493,Namibia,1494,Sao Tome and Principe,3.0,0.0
+1126037,2025-09-09,29,World Cup - Qualification Africa,Group Stage - 8,FT,1499,Sierra Leone,1506,Ethiopia,2.0,0.0
+1126051,2025-09-09,29,World Cup - Qualification Africa,Group Stage - 8,FT,1511,Kenya,1515,Seychelles,5.0,0.0
+1126043,2025-09-09,29,World Cup - Qualification Africa,Group Stage - 8,FT,1522,Zimbabwe,1514,Rwanda,0.0,1.0
+1126035,2025-09-09,29,World Cup - Qualification Africa,Group Stage - 8,FT,1502,Burkina Faso,32,Egypt,0.0,0.0
+1126038,2025-09-09,29,World Cup - Qualification Africa,Group Stage - 8,FT,1508,Congo DR,13,Senegal,2.0,3.0
+1126041,2025-09-09,29,World Cup - Qualification Africa,Group Stage - 8,FT,1531,South Africa,19,Nigeria,1.0,1.0
+1126044,2025-09-09,29,World Cup - Qualification Africa,Group Stage - 8,FT,1533,Cape Verde Islands,1530,Cameroon,1.0,0.0
+1126040,2025-09-09,29,World Cup - Qualification Africa,Group Stage - 8,FT,1534,Togo,1510,Sudan,1.0,0.0
+1126039,2025-09-09,29,World Cup - Qualification Africa,Group Stage - 8,FT,1491,Mauritania,1496,South Sudan,0.0,0.0
+1126052,2025-09-09,29,World Cup - Qualification Africa,Group Stage - 8,FT,1492,Gambia,1528,Burundi,2.0,0.0
+1126050,2025-09-09,29,World Cup - Qualification Africa,Group Stage - 8,FT,1503,Gabon,1501,Ivory Coast,0.0,0.0
+1126042,2025-09-09,29,World Cup - Qualification Africa,Group Stage - 8,FT,1516,Benin,1518,Lesotho,4.0,0.0
+1126045,2025-09-09,29,World Cup - Qualification Africa,Group Stage - 8,FT,1529,Angola,1497,Mauritius,3.0,1.0
+1126071,2025-10-08,29,World Cup - Qualification Africa,Group Stage - 9,FT,1497,Mauritius,1530,Cameroon,0.0,2.0
+1126064,2025-10-08,29,World Cup - Qualification Africa,Group Stage - 9,FT,1506,Ethiopia,1513,Guinea-Bissau,1.0,0.0
+1126072,2025-10-08,29,World Cup - Qualification Africa,Group Stage - 9,FT,1526,Libya,1533,Cape Verde Islands,3.0,3.0
+1126073,2025-10-08,29,World Cup - Qualification Africa,Group Stage - 9,FT,2995,Eswatini,1529,Angola,2.0,2.0
+1126063,2025-10-08,29,World Cup - Qualification Africa,Group Stage - 9,FT,1499,Sierra Leone,1502,Burkina Faso,0.0,1.0
+1126086,2025-10-08,29,World Cup - Qualification Africa,Group Stage - 9,FT,1523,Chad,1500,Mali,0.0,2.0
+1126088,2025-10-08,29,World Cup - Qualification Africa,Group Stage - 9,FT,1524,Comoros,1490,Madagascar,1.0,2.0
+1126087,2025-10-08,29,World Cup - Qualification Africa,Group Stage - 9,FT,1527,Central African Republic,1504,Ghana,0.0,5.0
+1126062,2025-10-08,29,World Cup - Qualification Africa,Group Stage - 9,FT,1535,Djibouti,32,Egypt,0.0,3.0
+1126075,2025-10-08,29,World Cup - Qualification Africa,Group Stage - 9,FT,1489,Tanzania,1507,Zambia,0.0,1.0
+1126076,2025-10-08,29,World Cup - Qualification Africa,Group Stage - 9,FT,1505,Niger,1517,Congo,3.0,1.0
+1126079,2025-10-09,29,World Cup - Qualification Africa,Group Stage - 9,FT,1528,Burundi,1511,Kenya,0.0,1.0
+1126081,2025-10-09,29,World Cup - Qualification Africa,Group Stage - 9,FT,1512,Mozambique,1509,Guinea,1.0,2.0
+1126082,2025-10-09,29,World Cup - Qualification Africa,Group Stage - 9,FT,1520,Botswana,1519,Uganda,0.0,1.0
+1126085,2025-10-09,29,World Cup - Qualification Africa,Group Stage - 9,FT,1525,Liberia,1493,Namibia,3.0,1.0
+1126080,2025-10-09,29,World Cup - Qualification Africa,Group Stage - 9,FT,8050,Somalia,1532,Algeria,0.0,3.0
+1126078,2025-10-10,29,World Cup - Qualification Africa,Group Stage - 9,FT,1492,Gambia,1503,Gabon,3.0,4.0
+1126065,2025-10-10,29,World Cup - Qualification Africa,Group Stage - 9,FT,1496,South Sudan,13,Senegal,0.0,5.0
+1126067,2025-10-10,29,World Cup - Qualification Africa,Group Stage - 9,FT,1510,Sudan,1491,Mauritania,0.0,0.0
+1126077,2025-10-10,29,World Cup - Qualification Africa,Group Stage - 9,FT,1515,Seychelles,1501,Ivory Coast,0.0,7.0
+1126066,2025-10-10,29,World Cup - Qualification Africa,Group Stage - 9,FT,1534,Togo,1508,Congo DR,0.0,1.0
+1126083,2025-10-10,29,World Cup - Qualification Africa,Group Stage - 9,FT,1494,Sao Tome and Principe,28,Tunisia,0.0,6.0
+1126070,2025-10-10,29,World Cup - Qualification Africa,Group Stage - 9,FT,1514,Rwanda,1516,Benin,0.0,1.0
+1126068,2025-10-10,29,World Cup - Qualification Africa,Group Stage - 9,FT,1518,Lesotho,19,Nigeria,1.0,2.0
+1126069,2025-10-10,29,World Cup - Qualification Africa,Group Stage - 9,FT,1522,Zimbabwe,1531,South Africa,0.0,0.0
+1126101,2025-10-12,29,World Cup - Qualification Africa,Group Stage - 10,FT,1507,Zambia,1505,Niger,0.0,1.0
+1126114,2025-10-12,29,World Cup - Qualification Africa,Group Stage - 10,FT,1523,Chad,1527,Central African Republic,2.0,3.0
+1126091,2025-10-12,29,World Cup - Qualification Africa,Group Stage - 10,FT,32,Egypt,1513,Guinea-Bissau,1.0,0.0
+1126115,2025-10-12,29,World Cup - Qualification Africa,Group Stage - 10,FT,1500,Mali,1490,Madagascar,4.0,1.0
+1126089,2025-10-12,29,World Cup - Qualification Africa,Group Stage - 10,FT,1502,Burkina Faso,1506,Ethiopia,3.0,1.0
+1126113,2025-10-12,29,World Cup - Qualification Africa,Group Stage - 10,FT,1504,Ghana,1524,Comoros,1.0,0.0
+1126090,2025-10-12,29,World Cup - Qualification Africa,Group Stage - 10,FT,1535,Djibouti,1499,Sierra Leone,1.0,2.0
+1126112,2025-10-13,29,World Cup - Qualification Africa,Group Stage - 10,FT,28,Tunisia,1493,Namibia,3.0,0.0
+1126111,2025-10-13,29,World Cup - Qualification Africa,Group Stage - 10,FT,1494,Sao Tome and Principe,1495,Malawi,1.0,0.0
+1126093,2025-10-13,29,World Cup - Qualification Africa,Group Stage - 10,FT,1496,South Sudan,1534,Togo,0.0,0.0
+1126110,2025-10-13,29,World Cup - Qualification Africa,Group Stage - 10,FT,1521,Equatorial Guinea,1525,Liberia,1.0,1.0
+1126099,2025-10-13,29,World Cup - Qualification Africa,Group Stage - 10,FT,1497,Mauritius,1526,Libya,0.0,0.0
+1126096,2025-10-13,29,World Cup - Qualification Africa,Group Stage - 10,FT,1518,Lesotho,1522,Zimbabwe,1.0,0.0
+1126100,2025-10-13,29,World Cup - Qualification Africa,Group Stage - 10,FT,1530,Cameroon,1529,Angola,0.0,0.0
+1126098,2025-10-13,29,World Cup - Qualification Africa,Group Stage - 10,FT,1533,Cape Verde Islands,2995,Eswatini,3.0,0.0
+1126105,2025-10-14,29,World Cup - Qualification Africa,Group Stage - 10,FT,1515,Seychelles,1492,Gambia,0.0,7.0
+1126097,2025-10-14,29,World Cup - Qualification Africa,Group Stage - 10,FT,19,Nigeria,1516,Benin,4.0,0.0
+1126107,2025-10-14,29,World Cup - Qualification Africa,Group Stage - 10,FT,1509,Guinea,1520,Botswana,2.0,2.0
+1126095,2025-10-14,29,World Cup - Qualification Africa,Group Stage - 10,FT,1531,South Africa,1514,Rwanda,3.0,0.0
+1126109,2025-10-14,29,World Cup - Qualification Africa,Group Stage - 10,FT,1532,Algeria,1519,Uganda,2.0,1.0
+1126108,2025-10-14,29,World Cup - Qualification Africa,Group Stage - 10,FT,8050,Somalia,1512,Mozambique,0.0,1.0
+1126094,2025-10-14,29,World Cup - Qualification Africa,Group Stage - 10,FT,13,Senegal,1491,Mauritania,4.0,0.0
+1126103,2025-10-14,29,World Cup - Qualification Africa,Group Stage - 10,FT,31,Morocco,1517,Congo,1.0,0.0
+1126106,2025-10-14,29,World Cup - Qualification Africa,Group Stage - 10,FT,1501,Ivory Coast,1511,Kenya,3.0,0.0
+1126104,2025-10-14,29,World Cup - Qualification Africa,Group Stage - 10,FT,1503,Gabon,1528,Burundi,2.0,0.0
+1126092,2025-10-14,29,World Cup - Qualification Africa,Group Stage - 10,FT,1508,Congo DR,1510,Sudan,1.0,0.0
+1483273,2025-11-13,29,World Cup - Qualification Africa,Semi-Finals,AET,19,Nigeria,1503,Gabon,4.0,1.0
+1483272,2025-11-13,29,World Cup - Qualification Africa,Semi-Finals,FT,1530,Cameroon,1508,Congo DR,0.0,1.0
+1486230,2025-11-16,29,World Cup - Qualification Africa,Final,PEN,19,Nigeria,1508,Congo DR,1.0,1.0
+1125867,2023-11-15,29,World Cup - Qualification Africa,Group Stage - 1,AWD,1521,Equatorial Guinea,1493,Namibia,0.0,3.0
+1125896,2023-11-20,29,World Cup - Qualification Africa,Group Stage - 2,AWD,1525,Liberia,1521,Equatorial Guinea,3.0,0.0
+1125913,2024-06-06,29,World Cup - Qualification Africa,Group Stage - 3,AWD,1517,Congo,1505,Niger,0.0,3.0
+1125967,2025-03-19,29,World Cup - Qualification Africa,Group Stage - 5,AWD,1489,Tanzania,1517,Congo,3.0,0.0
+1125960,2025-03-21,29,World Cup - Qualification Africa,Group Stage - 5,AWD,1531,South Africa,1518,Lesotho,0.0,3.0
+1125993,2025-03-22,29,World Cup - Qualification Africa,Group Stage - 6,AWD,1517,Congo,1507,Zambia,0.0,3.0
+1126084,2025-10-09,29,World Cup - Qualification Africa,Group Stage - 9,AWD,1495,Malawi,1521,Equatorial Guinea,3.0,0.0

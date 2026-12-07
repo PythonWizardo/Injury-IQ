@@ -1,0 +1,159 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+256087,2019-09-04,29,World Cup - Qualification Africa,1st Round,FT,1494,Sao Tome and Principe,1513,Guinea-Bissau,0,1
+256081,2019-09-04,29,World Cup - Qualification Africa,1st Round,FT,1496,South Sudan,1521,Equatorial Guinea,1,1
+256083,2019-09-04,29,World Cup - Qualification Africa,1st Round,FT,1497,Mauritius,1512,Mozambique,0,1
+256079,2019-09-04,29,World Cup - Qualification Africa,1st Round,FT,1498,Eritrea,1493,Namibia,1,2
+256075,2019-09-04,29,World Cup - Qualification Africa,1st Round,FT,1506,Ethiopia,1518,Lesotho,0,0
+256089,2019-09-04,29,World Cup - Qualification Africa,1st Round,FT,1525,Liberia,1499,Sierra Leone,3,1
+256077,2019-09-04,29,World Cup - Qualification Africa,1st Round,FT,1528,Burundi,1489,Tanzania,1,1
+256085,2019-09-04,29,World Cup - Qualification Africa,1st Round,FT,1535,Djibouti,2995,Eswatini,2,1
+256091,2019-09-05,29,World Cup - Qualification Africa,1st Round,FT,1515,Seychelles,1514,Rwanda,0,3
+256093,2019-09-05,29,World Cup - Qualification Africa,1st Round,FT,1523,Chad,1510,Sudan,1,3
+256095,2019-09-05,29,World Cup - Qualification Africa,1st Round,FT,8050,Somalia,1522,Zimbabwe,1,0
+256099,2019-09-06,29,World Cup - Qualification Africa,1st Round,FT,1492,Gambia,1529,Angola,0,1
+256097,2019-09-06,29,World Cup - Qualification Africa,1st Round,FT,1524,Comoros,1534,Togo,1,1
+256101,2019-09-07,29,World Cup - Qualification Africa,1st Round,FT,1520,Botswana,1495,Malawi,0,0
+256078,2019-09-08,29,World Cup - Qualification Africa,1st Round,AET,1489,Tanzania,1528,Burundi,1,1
+256090,2019-09-08,29,World Cup - Qualification Africa,1st Round,FT,1499,Sierra Leone,1525,Liberia,1,0
+256076,2019-09-08,29,World Cup - Qualification Africa,1st Round,FT,1518,Lesotho,1506,Ethiopia,1,1
+256082,2019-09-08,29,World Cup - Qualification Africa,1st Round,FT,1521,Equatorial Guinea,1496,South Sudan,1,0
+256080,2019-09-10,29,World Cup - Qualification Africa,1st Round,FT,1493,Namibia,1498,Eritrea,2,0
+256102,2019-09-10,29,World Cup - Qualification Africa,1st Round,FT,1495,Malawi,1520,Botswana,1,0
+256094,2019-09-10,29,World Cup - Qualification Africa,1st Round,FT,1510,Sudan,1523,Chad,0,0
+256084,2019-09-10,29,World Cup - Qualification Africa,1st Round,FT,1512,Mozambique,1497,Mauritius,2,0
+256088,2019-09-10,29,World Cup - Qualification Africa,1st Round,FT,1513,Guinea-Bissau,1494,Sao Tome and Principe,2,1
+256092,2019-09-10,29,World Cup - Qualification Africa,1st Round,FT,1514,Rwanda,1515,Seychelles,7,0
+256096,2019-09-10,29,World Cup - Qualification Africa,1st Round,FT,1522,Zimbabwe,8050,Somalia,3,1
+256100,2019-09-10,29,World Cup - Qualification Africa,1st Round,FT,1529,Angola,1492,Gambia,2,1
+256098,2019-09-10,29,World Cup - Qualification Africa,1st Round,FT,1534,Togo,1524,Comoros,2,0
+256086,2019-09-10,29,World Cup - Qualification Africa,1st Round,FT,2995,Eswatini,1535,Djibouti,0,0
+701035,2021-09-01,29,World Cup - Qualification Africa,Group C - 1,FT,1527,Central African Republic,1533,Cape Verde Islands,1,1
+701044,2021-09-01,29,World Cup - Qualification Africa,Group H - 1,FT,13,Senegal,1534,Togo,2,0
+701047,2021-09-01,29,World Cup - Qualification Africa,Group I - 1,FT,1513,Guinea-Bissau,1509,Guinea,1,1
+701040,2021-09-01,29,World Cup - Qualification Africa,Group F - 1,FT,32,Egypt,1529,Angola,1,0
+701038,2021-09-01,29,World Cup - Qualification Africa,Group E - 1,FT,1500,Mali,1514,Rwanda,1,0
+701041,2021-09-01,29,World Cup - Qualification Africa,Group F - 1,FT,1526,Libya,1503,Gabon,2,1
+701048,2021-09-02,29,World Cup - Qualification Africa,Group J - 1,FT,1508,Congo DR,1489,Tanzania,1,1
+701039,2021-09-02,29,World Cup - Qualification Africa,Group E - 1,FT,1511,Kenya,1519,Uganda,0,0
+701049,2021-09-02,29,World Cup - Qualification Africa,Group J - 1,FT,1490,Madagascar,1516,Benin,0,1
+701045,2021-09-02,29,World Cup - Qualification Africa,Group H - 1,FT,1493,Namibia,1517,Congo,1,1
+701031,2021-09-02,29,World Cup - Qualification Africa,Group A - 1,FT,1505,Niger,1502,Burkina Faso,0,2
+701046,2021-09-02,29,World Cup - Qualification Africa,Group I - 1,FT,31,Morocco,1510,Sudan,2,0
+701050,2021-09-02,29,World Cup - Qualification Africa,Group A - 1,FT,1532,Algeria,1535,Djibouti,8,0
+701037,2021-09-03,29,World Cup - Qualification Africa,Group D - 1,FT,1512,Mozambique,1501,Ivory Coast,0,0
+701043,2021-09-03,29,World Cup - Qualification Africa,Group G - 1,FT,1522,Zimbabwe,1531,South Africa,0,0
+701034,2021-09-03,29,World Cup - Qualification Africa,Group C - 1,FT,19,Nigeria,1525,Liberia,2,0
+701033,2021-09-03,29,World Cup - Qualification Africa,Group B - 1,FT,1491,Mauritania,1507,Zambia,1,2
+701032,2021-09-03,29,World Cup - Qualification Africa,Group B - 1,FT,28,Tunisia,1521,Equatorial Guinea,3,0
+701042,2021-09-03,29,World Cup - Qualification Africa,Group G - 1,FT,1504,Ghana,1506,Ethiopia,1,0
+701036,2021-09-03,29,World Cup - Qualification Africa,Group D - 1,FT,1530,Cameroon,1495,Malawi,2,0
+701060,2021-09-05,29,World Cup - Qualification Africa,Group E - 2,FT,1514,Rwanda,1511,Kenya,1,1
+701066,2021-09-05,29,World Cup - Qualification Africa,Group H - 2,FT,1534,Togo,1493,Namibia,0,1
+701061,2021-09-05,29,World Cup - Qualification Africa,Group F - 2,FT,1503,Gabon,32,Egypt,1,1
+701069,2021-09-06,29,World Cup - Qualification Africa,Group J - 2,FT,1516,Benin,1508,Congo DR,1,1
+701059,2021-09-06,29,World Cup - Qualification Africa,Group E - 2,FT,1519,Uganda,1500,Mali,0,0
+701052,2021-09-06,29,World Cup - Qualification Africa,Group A - 2,FT,1535,Djibouti,1505,Niger,2,4
+701056,2021-09-06,29,World Cup - Qualification Africa,Group C - 2,FT,1527,Central African Republic,1525,Liberia,0,1
+701063,2021-09-06,29,World Cup - Qualification Africa,Group G - 2,FT,1531,South Africa,1504,Ghana,1,0
+701057,2021-09-06,29,World Cup - Qualification Africa,Group D - 2,FT,1501,Ivory Coast,1530,Cameroon,2,1
+701070,2021-09-07,29,World Cup - Qualification Africa,Group J - 2,FT,1489,Tanzania,1490,Madagascar,3,2
+701058,2021-09-07,29,World Cup - Qualification Africa,Group D - 2,FT,1495,Malawi,1512,Mozambique,1,0
+701064,2021-09-07,29,World Cup - Qualification Africa,Group G - 2,FT,1506,Ethiopia,1522,Zimbabwe,1,0
+701053,2021-09-07,29,World Cup - Qualification Africa,Group B - 2,FT,1507,Zambia,28,Tunisia,0,2
+701065,2021-09-07,29,World Cup - Qualification Africa,Group H - 2,FT,1517,Congo,13,Senegal,1,3
+701054,2021-09-07,29,World Cup - Qualification Africa,Group B - 2,FT,1521,Equatorial Guinea,1491,Mauritania,1,0
+701055,2021-09-07,29,World Cup - Qualification Africa,Group C - 2,FT,1533,Cape Verde Islands,19,Nigeria,1,2
+701051,2021-09-07,29,World Cup - Qualification Africa,Group A - 2,FT,1502,Burkina Faso,1532,Algeria,1,1
+701068,2021-09-07,29,World Cup - Qualification Africa,Group I - 2,FT,1510,Sudan,1513,Guinea-Bissau,2,4
+701062,2021-09-07,29,World Cup - Qualification Africa,Group F - 2,FT,1529,Angola,1526,Libya,0,1
+701088,2021-10-06,29,World Cup - Qualification Africa,Group I - 3,FT,1510,Sudan,1509,Guinea,1,1
+701087,2021-10-06,29,World Cup - Qualification Africa,Group I - 3,FT,31,Morocco,1513,Guinea-Bissau,5,0
+701090,2021-10-07,29,World Cup - Qualification Africa,Group J - 3,FT,1489,Tanzania,1516,Benin,0,1
+701089,2021-10-07,29,World Cup - Qualification Africa,Group J - 3,FT,1508,Congo DR,1490,Madagascar,2,0
+701076,2021-10-07,29,World Cup - Qualification Africa,Group C - 3,FT,1525,Liberia,1533,Cape Verde Islands,1,2
+701075,2021-10-07,29,World Cup - Qualification Africa,Group C - 3,FT,19,Nigeria,1527,Central African Republic,0,1
+701080,2021-10-07,29,World Cup - Qualification Africa,Group E - 3,FT,1514,Rwanda,1519,Uganda,0,1
+701074,2021-10-07,29,World Cup - Qualification Africa,Group B - 3,FT,1521,Equatorial Guinea,1507,Zambia,2,0
+701073,2021-10-07,29,World Cup - Qualification Africa,Group B - 3,FT,28,Tunisia,1491,Mauritania,3,0
+701079,2021-10-07,29,World Cup - Qualification Africa,Group E - 3,FT,1500,Mali,1511,Kenya,5,0
+701078,2021-10-08,29,World Cup - Qualification Africa,Group D - 3,FT,1495,Malawi,1501,Ivory Coast,0,3
+701082,2021-10-08,29,World Cup - Qualification Africa,Group F - 3,FT,1529,Angola,1503,Gabon,3,1
+701077,2021-10-08,29,World Cup - Qualification Africa,Group D - 3,FT,1530,Cameroon,1512,Mozambique,3,1
+701081,2021-10-08,29,World Cup - Qualification Africa,Group F - 3,FT,32,Egypt,1526,Libya,1,0
+701071,2021-10-08,29,World Cup - Qualification Africa,Group A - 3,FT,1532,Algeria,1505,Niger,6,1
+701072,2021-10-08,29,World Cup - Qualification Africa,Group A - 3,FT,1535,Djibouti,1502,Burkina Faso,0,4
+701084,2021-10-09,29,World Cup - Qualification Africa,Group G - 3,FT,1506,Ethiopia,1531,South Africa,1,3
+701108,2021-10-09,29,World Cup - Qualification Africa,Group I - 4,FT,1509,Guinea,1510,Sudan,2,2
+701083,2021-10-09,29,World Cup - Qualification Africa,Group G - 3,FT,1504,Ghana,1522,Zimbabwe,3,1
+701086,2021-10-09,29,World Cup - Qualification Africa,Group H - 3,FT,1534,Togo,1517,Congo,1,1
+701085,2021-10-09,29,World Cup - Qualification Africa,Group H - 3,FT,13,Senegal,1493,Namibia,4,1
+701107,2021-10-09,29,World Cup - Qualification Africa,Group I - 4,FT,1513,Guinea-Bissau,31,Morocco,0,3
+701099,2021-10-10,29,World Cup - Qualification Africa,Group E - 4,FT,1511,Kenya,1500,Mali,0,1
+701110,2021-10-10,29,World Cup - Qualification Africa,Group J - 4,FT,1516,Benin,1489,Tanzania,0,1
+701100,2021-10-10,29,World Cup - Qualification Africa,Group E - 4,FT,1519,Uganda,1514,Rwanda,1,0
+701095,2021-10-10,29,World Cup - Qualification Africa,Group C - 4,FT,1527,Central African Republic,19,Nigeria,0,2
+701109,2021-10-10,29,World Cup - Qualification Africa,Group J - 4,FT,1490,Madagascar,1508,Congo DR,1,0
+701094,2021-10-10,29,World Cup - Qualification Africa,Group B - 4,FT,1507,Zambia,1521,Equatorial Guinea,1,1
+701096,2021-10-10,29,World Cup - Qualification Africa,Group C - 4,FT,1533,Cape Verde Islands,1525,Liberia,1,0
+701093,2021-10-10,29,World Cup - Qualification Africa,Group B - 4,FT,1491,Mauritania,28,Tunisia,0,0
+701102,2021-10-11,29,World Cup - Qualification Africa,Group F - 4,FT,1503,Gabon,1529,Angola,2,0
+701097,2021-10-11,29,World Cup - Qualification Africa,Group D - 4,FT,1512,Mozambique,1530,Cameroon,0,1
+701098,2021-10-11,29,World Cup - Qualification Africa,Group D - 4,FT,1501,Ivory Coast,1495,Malawi,2,1
+701092,2021-10-11,29,World Cup - Qualification Africa,Group A - 4,FT,1502,Burkina Faso,1535,Djibouti,2,0
+701101,2021-10-11,29,World Cup - Qualification Africa,Group F - 4,FT,1526,Libya,32,Egypt,0,3
+701105,2021-10-12,29,World Cup - Qualification Africa,Group H - 4,FT,1493,Namibia,13,Senegal,1,3
+701103,2021-10-12,29,World Cup - Qualification Africa,Group G - 4,FT,1522,Zimbabwe,1504,Ghana,0,1
+701091,2021-10-12,29,World Cup - Qualification Africa,Group A - 4,FT,1505,Niger,1532,Algeria,0,4
+701106,2021-10-12,29,World Cup - Qualification Africa,Group H - 4,FT,1517,Congo,1534,Togo,1,2
+701104,2021-10-12,29,World Cup - Qualification Africa,Group G - 4,FT,1531,South Africa,1506,Ethiopia,1,0
+701067,2021-10-12,29,World Cup - Qualification Africa,Group I - 2,FT,1509,Guinea,31,Morocco,1,4
+701129,2021-11-11,29,World Cup - Qualification Africa,Group J - 5,FT,1489,Tanzania,1508,Congo DR,0,3
+701123,2021-11-11,29,World Cup - Qualification Africa,Group G - 5,FT,1506,Ethiopia,1504,Ghana,1,1
+701120,2021-11-11,29,World Cup - Qualification Africa,Group E - 5,FT,1519,Uganda,1511,Kenya,1,1
+701119,2021-11-11,29,World Cup - Qualification Africa,Group E - 5,FT,1514,Rwanda,1500,Mali,0,3
+701130,2021-11-11,29,World Cup - Qualification Africa,Group J - 5,FT,1516,Benin,1490,Madagascar,2,0
+701126,2021-11-11,29,World Cup - Qualification Africa,Group H - 5,FT,1517,Congo,1493,Namibia,1,1
+701124,2021-11-11,29,World Cup - Qualification Africa,Group G - 5,FT,1531,South Africa,1522,Zimbabwe,1,0
+701125,2021-11-11,29,World Cup - Qualification Africa,Group H - 5,FT,1534,Togo,13,Senegal,1,1
+701112,2021-11-12,29,World Cup - Qualification Africa,Group A - 5,FT,1502,Burkina Faso,1505,Niger,1,1
+701111,2021-11-12,29,World Cup - Qualification Africa,Group A - 5,FT,1535,Djibouti,1532,Algeria,0,4
+701122,2021-11-12,29,World Cup - Qualification Africa,Group F - 5,FT,1503,Gabon,1526,Libya,1,0
+701128,2021-11-12,29,World Cup - Qualification Africa,Group I - 5,FT,1509,Guinea,1513,Guinea-Bissau,0,0
+701127,2021-11-12,29,World Cup - Qualification Africa,Group I - 5,FT,1510,Sudan,31,Morocco,0,3
+701121,2021-11-12,29,World Cup - Qualification Africa,Group F - 5,FT,1529,Angola,32,Egypt,2,2
+701117,2021-11-13,29,World Cup - Qualification Africa,Group D - 5,FT,1495,Malawi,1530,Cameroon,0,4
+701114,2021-11-13,29,World Cup - Qualification Africa,Group B - 5,FT,1507,Zambia,1491,Mauritania,4,0
+701113,2021-11-13,29,World Cup - Qualification Africa,Group B - 5,FT,1521,Equatorial Guinea,28,Tunisia,1,0
+701115,2021-11-13,29,World Cup - Qualification Africa,Group C - 5,FT,1525,Liberia,19,Nigeria,0,2
+701116,2021-11-13,29,World Cup - Qualification Africa,Group C - 5,FT,1533,Cape Verde Islands,1527,Central African Republic,2,1
+701118,2021-11-13,29,World Cup - Qualification Africa,Group D - 5,FT,1501,Ivory Coast,1512,Mozambique,3,0
+701150,2021-11-14,29,World Cup - Qualification Africa,Group J - 6,FT,1490,Madagascar,1489,Tanzania,1,1
+701149,2021-11-14,29,World Cup - Qualification Africa,Group J - 6,FT,1508,Congo DR,1516,Benin,2,0
+701144,2021-11-14,29,World Cup - Qualification Africa,Group G - 6,FT,1522,Zimbabwe,1506,Ethiopia,1,1
+701139,2021-11-14,29,World Cup - Qualification Africa,Group E - 6,FT,1500,Mali,1519,Uganda,1,0
+701145,2021-11-14,29,World Cup - Qualification Africa,Group H - 6,FT,13,Senegal,1517,Congo,2,0
+701143,2021-11-14,29,World Cup - Qualification Africa,Group G - 6,FT,1504,Ghana,1531,South Africa,1,0
+701146,2021-11-15,29,World Cup - Qualification Africa,Group H - 6,FT,1493,Namibia,1534,Togo,0,1
+701140,2021-11-15,29,World Cup - Qualification Africa,Group E - 6,FT,1511,Kenya,1514,Rwanda,2,1
+701132,2021-11-15,29,World Cup - Qualification Africa,Group A - 6,FT,1505,Niger,1535,Djibouti,7,2
+701148,2021-11-15,29,World Cup - Qualification Africa,Group I - 6,FT,1513,Guinea-Bissau,1510,Sudan,0,0
+701141,2021-11-16,29,World Cup - Qualification Africa,Group F - 6,FT,32,Egypt,1503,Gabon,2,1
+701138,2021-11-16,29,World Cup - Qualification Africa,Group D - 6,FT,1512,Mozambique,1495,Malawi,1,0
+701142,2021-11-16,29,World Cup - Qualification Africa,Group F - 6,FT,1526,Libya,1529,Angola,1,1
+701135,2021-11-16,29,World Cup - Qualification Africa,Group C - 6,FT,19,Nigeria,1533,Cape Verde Islands,1,1
+701136,2021-11-16,29,World Cup - Qualification Africa,Group C - 6,FT,1525,Liberia,1527,Central African Republic,3,1
+701131,2021-11-16,29,World Cup - Qualification Africa,Group A - 6,FT,1532,Algeria,1502,Burkina Faso,2,2
+701133,2021-11-16,29,World Cup - Qualification Africa,Group B - 6,FT,28,Tunisia,1507,Zambia,3,1
+701147,2021-11-16,29,World Cup - Qualification Africa,Group I - 6,FT,31,Morocco,1509,Guinea,3,0
+701134,2021-11-16,29,World Cup - Qualification Africa,Group B - 6,FT,1491,Mauritania,1521,Equatorial Guinea,1,1
+701137,2021-11-16,29,World Cup - Qualification Africa,Group D - 6,FT,1530,Cameroon,1501,Ivory Coast,1,0
+828187,2022-03-25,29,World Cup - Qualification Africa,3rd Round,FT,1508,Congo DR,31,Morocco,1,1
+828189,2022-03-25,29,World Cup - Qualification Africa,3rd Round,FT,1500,Mali,28,Tunisia,0,1
+828183,2022-03-25,29,World Cup - Qualification Africa,3rd Round,FT,1530,Cameroon,1532,Algeria,0,1
+828181,2022-03-25,29,World Cup - Qualification Africa,3rd Round,FT,32,Egypt,13,Senegal,1,0
+828185,2022-03-25,29,World Cup - Qualification Africa,3rd Round,FT,1504,Ghana,19,Nigeria,0,0
+828182,2022-03-29,29,World Cup - Qualification Africa,3rd Round,PEN,13,Senegal,32,Egypt,1,0
+828186,2022-03-29,29,World Cup - Qualification Africa,3rd Round,FT,19,Nigeria,1504,Ghana,1,1
+828190,2022-03-29,29,World Cup - Qualification Africa,3rd Round,FT,28,Tunisia,1500,Mali,0,0
+828188,2022-03-29,29,World Cup - Qualification Africa,3rd Round,FT,31,Morocco,1508,Congo DR,4,1
+828184,2022-03-29,29,World Cup - Qualification Africa,3rd Round,AET,1532,Algeria,1530,Cameroon,1,2

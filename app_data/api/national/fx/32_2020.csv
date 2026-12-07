@@ -1,0 +1,260 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+813706,2022-03-24,32,World Cup - Qualification Europe,Play-offs - Semi-finals,CANC,4,Russia,24,Poland,,
+650913,2021-03-24,32,World Cup - Qualification Europe,Group Stage - 1,FT,777,Türkiye,1118,Netherlands,4.0,2.0
+650910,2021-03-24,32,World Cup - Qualification Europe,Group Stage - 1,FT,1,Belgium,767,Wales,3.0,1.0
+650908,2021-03-24,32,World Cup - Qualification Europe,Group Stage - 1,FT,2,France,772,Ukraine,1.0,1.0
+650906,2021-03-24,32,World Cup - Qualification Europe,Group Stage - 1,FT,14,Serbia,776,Rep. Of Ireland,3.0,2.0
+650905,2021-03-24,32,World Cup - Qualification Europe,Group Stage - 1,FT,27,Portugal,1096,Azerbaijan,1.0,0.0
+650916,2021-03-24,32,World Cup - Qualification Europe,Group Stage - 1,FT,1091,Slovenia,3,Croatia,1.0,0.0
+650912,2021-03-24,32,World Cup - Qualification Europe,Group Stage - 1,FT,1092,Latvia,1109,Montenegro,1.0,2.0
+650911,2021-03-24,32,World Cup - Qualification Europe,Group Stage - 1,FT,1093,Gibraltar,1090,Norway,0.0,3.0
+650907,2021-03-24,32,World Cup - Qualification Europe,Group Stage - 1,FT,1099,Finland,1113,Bosnia & Herzegovina,2.0,2.0
+650909,2021-03-24,32,World Cup - Qualification Europe,Group Stage - 1,FT,1101,Estonia,770,Czech Republic,2.0,6.0
+650914,2021-03-24,32,World Cup - Qualification Europe,Group Stage - 1,FT,1106,Cyprus,773,Slovakia,0.0,0.0
+650915,2021-03-24,32,World Cup - Qualification Europe,Group Stage - 1,FT,1112,Malta,4,Russia,1.0,3.0
+650919,2021-03-25,32,World Cup - Qualification Europe,Group Stage - 1,FT,1103,Bulgaria,15,Switzerland,1.0,3.0
+650921,2021-03-25,32,World Cup - Qualification Europe,Group Stage - 1,FT,1116,Israel,21,Denmark,0.0,2.0
+650918,2021-03-25,32,World Cup - Qualification Europe,Group Stage - 1,FT,5,Sweden,1104,Georgia,1.0,0.0
+650917,2021-03-25,32,World Cup - Qualification Europe,Group Stage - 1,FT,9,Spain,1117,Greece,1.0,1.0
+650925,2021-03-25,32,World Cup - Qualification Europe,Group Stage - 1,FT,10,England,1115,San Marino,5.0,0.0
+650927,2021-03-25,32,World Cup - Qualification Europe,Group Stage - 1,FT,25,Germany,18,Iceland,3.0,0.0
+650920,2021-03-25,32,World Cup - Qualification Europe,Group Stage - 1,FT,768,Italy,771,Northern Ireland,2.0,0.0
+650926,2021-03-25,32,World Cup - Qualification Europe,Group Stage - 1,FT,769,Hungary,24,Poland,3.0,3.0
+650929,2021-03-25,32,World Cup - Qualification Europe,Group Stage - 1,FT,774,Romania,1105,FYR Macedonia,3.0,2.0
+650928,2021-03-25,32,World Cup - Qualification Europe,Group Stage - 1,FT,1107,Liechtenstein,1094,Armenia,0.0,1.0
+650923,2021-03-25,32,World Cup - Qualification Europe,Group Stage - 1,FT,1108,Scotland,775,Austria,2.0,2.0
+650924,2021-03-25,32,World Cup - Qualification Europe,Group Stage - 1,FT,1110,andorra,778,Albania,0.0,1.0
+650922,2021-03-25,32,World Cup - Qualification Europe,Group Stage - 1,FT,1114,Moldova,1098,Faroe Islands,1.0,1.0
+650932,2021-03-27,32,World Cup - Qualification Europe,Group Stage - 2,FT,4,Russia,1091,Slovenia,2.0,1.0
+650931,2021-03-27,32,World Cup - Qualification Europe,Group Stage - 2,FT,1109,Montenegro,1093,Gibraltar,4.0,1.0
+650934,2021-03-27,32,World Cup - Qualification Europe,Group Stage - 2,FT,3,Croatia,1106,Cyprus,1.0,0.0
+650933,2021-03-27,32,World Cup - Qualification Europe,Group Stage - 2,FT,1090,Norway,777,Türkiye,0.0,3.0
+650930,2021-03-27,32,World Cup - Qualification Europe,Group Stage - 2,FT,1100,Belarus,1101,Estonia,4.0,2.0
+650938,2021-03-27,32,World Cup - Qualification Europe,Group Stage - 2,FT,1118,Netherlands,1092,Latvia,2.0,0.0
+650935,2021-03-27,32,World Cup - Qualification Europe,Group Stage - 2,FT,14,Serbia,27,Portugal,2.0,2.0
+650937,2021-03-27,32,World Cup - Qualification Europe,Group Stage - 2,FT,770,Czech Republic,1,Belgium,1.0,1.0
+650939,2021-03-27,32,World Cup - Qualification Europe,Group Stage - 2,FT,773,Slovakia,1112,Malta,2.0,2.0
+650936,2021-03-27,32,World Cup - Qualification Europe,Group Stage - 2,FT,776,Rep. Of Ireland,1102,Luxembourg,0.0,1.0
+650940,2021-03-28,32,World Cup - Qualification Europe,Group Stage - 2,FT,1095,Kazakhstan,2,France,0.0,2.0
+650942,2021-03-28,32,World Cup - Qualification Europe,Group Stage - 2,FT,21,Denmark,1114,Moldova,8.0,0.0
+650943,2021-03-28,32,World Cup - Qualification Europe,Group Stage - 2,FT,778,Albania,10,England,0.0,2.0
+650944,2021-03-28,32,World Cup - Qualification Europe,Group Stage - 2,FT,1094,Armenia,18,Iceland,2.0,0.0
+650941,2021-03-28,32,World Cup - Qualification Europe,Group Stage - 2,FT,1104,Georgia,9,Spain,1.0,2.0
+650947,2021-03-28,32,World Cup - Qualification Europe,Group Stage - 2,FT,15,Switzerland,1097,Lithuania,1.0,0.0
+650951,2021-03-28,32,World Cup - Qualification Europe,Group Stage - 2,FT,24,Poland,1110,andorra,3.0,0.0
+650948,2021-03-28,32,World Cup - Qualification Europe,Group Stage - 2,FT,772,Ukraine,1099,Finland,1.0,1.0
+650954,2021-03-28,32,World Cup - Qualification Europe,Group Stage - 2,FT,774,Romania,25,Germany,0.0,1.0
+650949,2021-03-28,32,World Cup - Qualification Europe,Group Stage - 2,FT,775,Austria,1098,Faroe Islands,3.0,1.0
+650946,2021-03-28,32,World Cup - Qualification Europe,Group Stage - 2,FT,1103,Bulgaria,768,Italy,0.0,2.0
+650953,2021-03-28,32,World Cup - Qualification Europe,Group Stage - 2,FT,1105,FYR Macedonia,1107,Liechtenstein,5.0,0.0
+650945,2021-03-28,32,World Cup - Qualification Europe,Group Stage - 2,FT,1111,Kosovo,5,Sweden,0.0,3.0
+650952,2021-03-28,32,World Cup - Qualification Europe,Group Stage - 2,FT,1115,San Marino,769,Hungary,0.0,3.0
+650950,2021-03-28,32,World Cup - Qualification Europe,Group Stage - 2,FT,1116,Israel,1108,Scotland,1.0,1.0
+650955,2021-03-30,32,World Cup - Qualification Europe,Group Stage - 3,FT,1096,Azerbaijan,14,Serbia,1.0,2.0
+650963,2021-03-30,32,World Cup - Qualification Europe,Group Stage - 3,FT,1106,Cyprus,1091,Slovenia,1.0,0.0
+650957,2021-03-30,32,World Cup - Qualification Europe,Group Stage - 3,FT,1,Belgium,1100,Belarus,8.0,0.0
+650962,2021-03-30,32,World Cup - Qualification Europe,Group Stage - 3,FT,3,Croatia,1112,Malta,3.0,0.0
+650958,2021-03-30,32,World Cup - Qualification Europe,Group Stage - 3,FT,767,Wales,770,Czech Republic,1.0,0.0
+650964,2021-03-30,32,World Cup - Qualification Europe,Group Stage - 3,FT,773,Slovakia,4,Russia,2.0,1.0
+650961,2021-03-30,32,World Cup - Qualification Europe,Group Stage - 3,FT,777,Türkiye,1092,Latvia,3.0,3.0
+650959,2021-03-30,32,World Cup - Qualification Europe,Group Stage - 3,FT,1093,Gibraltar,1118,Netherlands,0.0,7.0
+650956,2021-03-30,32,World Cup - Qualification Europe,Group Stage - 3,FT,1102,Luxembourg,27,Portugal,1.0,3.0
+650960,2021-03-30,32,World Cup - Qualification Europe,Group Stage - 3,FT,1109,Montenegro,1090,Norway,0.0,1.0
+650965,2021-03-31,32,World Cup - Qualification Europe,Group Stage - 3,FT,1094,Armenia,774,Romania,3.0,2.0
+650967,2021-03-31,32,World Cup - Qualification Europe,Group Stage - 3,FT,9,Spain,1111,Kosovo,3.0,1.0
+650976,2021-03-31,32,World Cup - Qualification Europe,Group Stage - 3,FT,10,England,24,Poland,2.0,1.0
+650978,2021-03-31,32,World Cup - Qualification Europe,Group Stage - 3,FT,25,Germany,1105,FYR Macedonia,1.0,2.0
+650969,2021-03-31,32,World Cup - Qualification Europe,Group Stage - 3,FT,771,Northern Ireland,1103,Bulgaria,0.0,0.0
+650971,2021-03-31,32,World Cup - Qualification Europe,Group Stage - 3,FT,772,Ukraine,1095,Kazakhstan,1.0,1.0
+650972,2021-03-31,32,World Cup - Qualification Europe,Group Stage - 3,FT,775,Austria,21,Denmark,0.0,4.0
+650968,2021-03-31,32,World Cup - Qualification Europe,Group Stage - 3,FT,1097,Lithuania,768,Italy,0.0,2.0
+650979,2021-03-31,32,World Cup - Qualification Europe,Group Stage - 3,FT,1107,Liechtenstein,18,Iceland,1.0,4.0
+650974,2021-03-31,32,World Cup - Qualification Europe,Group Stage - 3,FT,1108,Scotland,1098,Faroe Islands,4.0,0.0
+650975,2021-03-31,32,World Cup - Qualification Europe,Group Stage - 3,FT,1110,andorra,769,Hungary,1.0,4.0
+650970,2021-03-31,32,World Cup - Qualification Europe,Group Stage - 3,FT,1113,Bosnia & Herzegovina,2,France,0.0,1.0
+650973,2021-03-31,32,World Cup - Qualification Europe,Group Stage - 3,FT,1114,Moldova,1116,Israel,1.0,4.0
+650977,2021-03-31,32,World Cup - Qualification Europe,Group Stage - 3,FT,1115,San Marino,778,Albania,0.0,2.0
+650966,2021-03-31,32,World Cup - Qualification Europe,Group Stage - 3,FT,1117,Greece,1104,Georgia,1.0,1.0
+650980,2021-09-01,32,World Cup - Qualification Europe,Group Stage - 4,FT,1095,Kazakhstan,772,Ukraine,2.0,2.0
+650983,2021-09-01,32,World Cup - Qualification Europe,Group Stage - 4,FT,2,France,1113,Bosnia & Herzegovina,1.0,1.0
+650991,2021-09-01,32,World Cup - Qualification Europe,Group Stage - 4,FT,4,Russia,3,Croatia,0.0,0.0
+650984,2021-09-01,32,World Cup - Qualification Europe,Group Stage - 4,FT,21,Denmark,1108,Scotland,2.0,0.0
+650982,2021-09-01,32,World Cup - Qualification Europe,Group Stage - 4,FT,27,Portugal,776,Rep. Of Ireland,2.0,1.0
+650989,2021-09-01,32,World Cup - Qualification Europe,Group Stage - 4,FT,777,Türkiye,1109,Montenegro,2.0,2.0
+650988,2021-09-01,32,World Cup - Qualification Europe,Group Stage - 4,FT,1090,Norway,1118,Netherlands,1.0,1.0
+650992,2021-09-01,32,World Cup - Qualification Europe,Group Stage - 4,FT,1091,Slovenia,773,Slovakia,1.0,1.0
+650987,2021-09-01,32,World Cup - Qualification Europe,Group Stage - 4,FT,1092,Latvia,1093,Gibraltar,3.0,1.0
+650985,2021-09-01,32,World Cup - Qualification Europe,Group Stage - 4,FT,1098,Faroe Islands,1116,Israel,0.0,4.0
+650981,2021-09-01,32,World Cup - Qualification Europe,Group Stage - 4,FT,1102,Luxembourg,1096,Azerbaijan,2.0,1.0
+650990,2021-09-01,32,World Cup - Qualification Europe,Group Stage - 4,FT,1112,Malta,1106,Cyprus,3.0,0.0
+650986,2021-09-01,32,World Cup - Qualification Europe,Group Stage - 4,FT,1114,Moldova,775,Austria,0.0,2.0
+650993,2021-09-02,32,World Cup - Qualification Europe,Group Stage - 4,FT,1104,Georgia,1111,Kosovo,0.0,1.0
+650994,2021-09-02,32,World Cup - Qualification Europe,Group Stage - 4,FT,5,Sweden,9,Spain,2.0,1.0
+651002,2021-09-02,32,World Cup - Qualification Europe,Group Stage - 4,FT,18,Iceland,774,Romania,0.0,2.0
+651001,2021-09-02,32,World Cup - Qualification Europe,Group Stage - 4,FT,24,Poland,778,Albania,4.0,1.0
+650995,2021-09-02,32,World Cup - Qualification Europe,Group Stage - 4,FT,768,Italy,1103,Bulgaria,1.0,1.0
+651000,2021-09-02,32,World Cup - Qualification Europe,Group Stage - 4,FT,769,Hungary,10,England,0.0,4.0
+650997,2021-09-02,32,World Cup - Qualification Europe,Group Stage - 4,FT,770,Czech Republic,1100,Belarus,1.0,0.0
+650996,2021-09-02,32,World Cup - Qualification Europe,Group Stage - 4,FT,1097,Lithuania,771,Northern Ireland,1.0,4.0
+650998,2021-09-02,32,World Cup - Qualification Europe,Group Stage - 4,FT,1101,Estonia,1,Belgium,2.0,5.0
+651004,2021-09-02,32,World Cup - Qualification Europe,Group Stage - 4,FT,1105,FYR Macedonia,1094,Armenia,0.0,0.0
+651003,2021-09-02,32,World Cup - Qualification Europe,Group Stage - 4,FT,1107,Liechtenstein,25,Germany,0.0,2.0
+650999,2021-09-02,32,World Cup - Qualification Europe,Group Stage - 4,FT,1110,andorra,1115,San Marino,2.0,0.0
+651008,2021-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,1099,Finland,1095,Kazakhstan,1.0,0.0
+651007,2021-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,14,Serbia,1102,Luxembourg,4.0,1.0
+651006,2021-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,776,Rep. Of Ireland,1096,Azerbaijan,1.0,1.0
+651011,2021-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,1091,Slovenia,1112,Malta,1.0,0.0
+651010,2021-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,1092,Latvia,1090,Norway,0.0,2.0
+651005,2021-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,1106,Cyprus,4,Russia,0.0,2.0
+651009,2021-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,772,Ukraine,2,France,1.0,1.0
+651017,2021-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,773,Slovakia,3,Croatia,0.0,1.0
+651015,2021-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,1093,Gibraltar,777,Türkiye,0.0,3.0
+651012,2021-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,1098,Faroe Islands,21,Denmark,0.0,1.0
+651014,2021-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,1108,Scotland,1114,Moldova,1.0,0.0
+651013,2021-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,1116,Israel,775,Austria,5.0,2.0
+651016,2021-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,1118,Netherlands,1109,Montenegro,4.0,0.0
+651018,2021-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,1100,Belarus,767,Wales,2.0,3.0
+651021,2021-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,10,England,1110,andorra,4.0,0.0
+651022,2021-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,18,Iceland,1105,FYR Macedonia,2.0,2.0
+651020,2021-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,778,Albania,769,Hungary,1.0,0.0
+651019,2021-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,1103,Bulgaria,1097,Lithuania,1.0,0.0
+651026,2021-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,1,Belgium,770,Czech Republic,3.0,0.0
+651024,2021-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,9,Spain,1104,Georgia,4.0,0.0
+651025,2021-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,15,Switzerland,768,Italy,0.0,0.0
+651028,2021-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,25,Germany,1094,Armenia,6.0,0.0
+651029,2021-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,774,Romania,1107,Liechtenstein,2.0,0.0
+651023,2021-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,1111,Kosovo,1117,Greece,1.0,1.0
+651027,2021-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,1115,San Marino,24,Poland,1.0,7.0
+651030,2021-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,1096,Azerbaijan,27,Portugal,0.0,3.0
+651033,2021-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,2,France,1099,Finland,2.0,0.0
+651040,2021-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,3,Croatia,1091,Slovenia,3.0,0.0
+651041,2021-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,4,Russia,1112,Malta,2.0,0.0
+651035,2021-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,21,Denmark,1116,Israel,5.0,0.0
+651042,2021-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,773,Slovakia,1106,Cyprus,2.0,0.0
+651034,2021-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,775,Austria,1108,Scotland,0.0,1.0
+651031,2021-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,776,Rep. Of Ireland,14,Serbia,1.0,1.0
+651039,2021-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,1090,Norway,1093,Gibraltar,5.0,1.0
+651036,2021-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,1098,Faroe Islands,1114,Moldova,2.0,1.0
+651037,2021-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,1109,Montenegro,1092,Latvia,0.0,0.0
+651032,2021-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,1113,Bosnia & Herzegovina,1095,Kazakhstan,2.0,2.0
+651038,2021-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,1118,Netherlands,777,Türkiye,6.0,1.0
+651043,2021-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,1094,Armenia,1107,Liechtenstein,1.0,1.0
+651053,2021-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,18,Iceland,25,Germany,0.0,4.0
+651052,2021-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,24,Poland,10,England,1.0,1.0
+651049,2021-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,767,Wales,1101,Estonia,0.0,0.0
+651046,2021-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,768,Italy,1097,Lithuania,5.0,0.0
+651051,2021-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,769,Hungary,1110,andorra,2.0,1.0
+651047,2021-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,771,Northern Ireland,15,Switzerland,0.0,0.0
+651050,2021-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,778,Albania,1115,San Marino,5.0,0.0
+651048,2021-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,1100,Belarus,1,Belgium,0.0,1.0
+651054,2021-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,1105,FYR Macedonia,774,Romania,0.0,0.0
+651045,2021-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,1111,Kosovo,9,Spain,0.0,2.0
+651044,2021-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,1117,Greece,5,Sweden,2.0,1.0
+651062,2021-10-08,32,World Cup - Qualification Europe,Group Stage - 7,FT,4,Russia,773,Slovakia,1.0,0.0
+651064,2021-10-08,32,World Cup - Qualification Europe,Group Stage - 7,FT,18,Iceland,1094,Armenia,1.0,1.0
+651063,2021-10-08,32,World Cup - Qualification Europe,Group Stage - 7,FT,25,Germany,774,Romania,2.0,1.0
+651055,2021-10-08,32,World Cup - Qualification Europe,Group Stage - 7,FT,770,Czech Republic,767,Wales,2.0,2.0
+651059,2021-10-08,32,World Cup - Qualification Europe,Group Stage - 7,FT,777,Türkiye,1090,Norway,1.0,1.0
+651057,2021-10-08,32,World Cup - Qualification Europe,Group Stage - 7,FT,1092,Latvia,1118,Netherlands,0.0,1.0
+651058,2021-10-08,32,World Cup - Qualification Europe,Group Stage - 7,FT,1093,Gibraltar,1109,Montenegro,0.0,3.0
+651056,2021-10-08,32,World Cup - Qualification Europe,Group Stage - 7,FT,1101,Estonia,1100,Belarus,2.0,0.0
+651060,2021-10-08,32,World Cup - Qualification Europe,Group Stage - 7,FT,1106,Cyprus,3,Croatia,0.0,3.0
+651065,2021-10-08,32,World Cup - Qualification Europe,Group Stage - 7,FT,1107,Liechtenstein,1105,FYR Macedonia,0.0,4.0
+651061,2021-10-08,32,World Cup - Qualification Europe,Group Stage - 7,FT,1112,Malta,1091,Slovenia,0.0,4.0
+651067,2021-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,1095,Kazakhstan,1113,Bosnia & Herzegovina,0.0,2.0
+651066,2021-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,1097,Lithuania,1103,Bulgaria,3.0,1.0
+651070,2021-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,5,Sweden,1111,Kosovo,3.0,0.0
+651068,2021-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,1096,Azerbaijan,776,Rep. Of Ireland,0.0,3.0
+651071,2021-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,1099,Finland,772,Ukraine,1.0,2.0
+651069,2021-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,1104,Georgia,1117,Greece,0.0,2.0
+651072,2021-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,1108,Scotland,1116,Israel,3.0,2.0
+651074,2021-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,15,Switzerland,771,Northern Ireland,2.0,0.0
+651079,2021-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,24,Poland,1115,San Marino,5.0,0.0
+651078,2021-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,769,Hungary,778,Albania,0.0,1.0
+651075,2021-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,1098,Faroe Islands,775,Austria,0.0,2.0
+651073,2021-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,1102,Luxembourg,14,Serbia,0.0,1.0
+651077,2021-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,1110,andorra,10,England,0.0,5.0
+651076,2021-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,1114,Moldova,21,Denmark,0.0,4.0
+651086,2021-10-11,32,World Cup - Qualification Europe,Group Stage - 8,FT,1106,Cyprus,1112,Malta,2.0,2.0
+651085,2021-10-11,32,World Cup - Qualification Europe,Group Stage - 8,FT,3,Croatia,773,Slovakia,2.0,2.0
+651088,2021-10-11,32,World Cup - Qualification Europe,Group Stage - 8,FT,18,Iceland,1107,Liechtenstein,4.0,0.0
+651090,2021-10-11,32,World Cup - Qualification Europe,Group Stage - 8,FT,774,Romania,1094,Armenia,1.0,0.0
+651084,2021-10-11,32,World Cup - Qualification Europe,Group Stage - 8,FT,1090,Norway,1109,Montenegro,2.0,0.0
+651087,2021-10-11,32,World Cup - Qualification Europe,Group Stage - 8,FT,1091,Slovenia,4,Russia,1.0,2.0
+651082,2021-10-11,32,World Cup - Qualification Europe,Group Stage - 8,FT,1092,Latvia,777,Türkiye,1.0,2.0
+651080,2021-10-11,32,World Cup - Qualification Europe,Group Stage - 8,FT,1100,Belarus,770,Czech Republic,0.0,2.0
+651081,2021-10-11,32,World Cup - Qualification Europe,Group Stage - 8,FT,1101,Estonia,767,Wales,0.0,1.0
+651089,2021-10-11,32,World Cup - Qualification Europe,Group Stage - 8,FT,1105,FYR Macedonia,25,Germany,0.0,4.0
+651083,2021-10-11,32,World Cup - Qualification Europe,Group Stage - 8,FT,1118,Netherlands,1093,Gibraltar,6.0,0.0
+651091,2021-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,1095,Kazakhstan,1099,Finland,0.0,2.0
+651095,2021-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,5,Sweden,1117,Greece,2.0,0.0
+651103,2021-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,10,England,769,Hungary,1.0,1.0
+651093,2021-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,14,Serbia,1096,Azerbaijan,3.0,1.0
+651099,2021-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,21,Denmark,775,Austria,1.0,0.0
+651092,2021-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,27,Portugal,1102,Luxembourg,5.0,0.0
+651098,2021-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,772,Ukraine,1113,Bosnia & Herzegovina,1.0,1.0
+651102,2021-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,778,Albania,24,Poland,0.0,1.0
+651097,2021-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,1097,Lithuania,15,Switzerland,0.0,4.0
+651100,2021-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,1098,Faroe Islands,1108,Scotland,0.0,1.0
+651096,2021-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,1103,Bulgaria,771,Northern Ireland,2.0,1.0
+651094,2021-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,1111,Kosovo,1104,Georgia,1.0,2.0
+651104,2021-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,1115,San Marino,1110,andorra,0.0,3.0
+651101,2021-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,1116,Israel,1114,Moldova,2.0,1.0
+651107,2021-11-11,32,World Cup - Qualification Europe,Group Stage - 9,FT,4,Russia,1106,Cyprus,6.0,0.0
+651108,2021-11-11,32,World Cup - Qualification Europe,Group Stage - 9,FT,1094,Armenia,1105,FYR Macedonia,0.0,5.0
+651105,2021-11-11,32,World Cup - Qualification Europe,Group Stage - 9,FT,1096,Azerbaijan,1102,Luxembourg,1.0,3.0
+651106,2021-11-11,32,World Cup - Qualification Europe,Group Stage - 9,FT,1104,Georgia,5,Sweden,2.0,0.0
+651113,2021-11-11,32,World Cup - Qualification Europe,Group Stage - 9,FT,25,Germany,1107,Liechtenstein,9.0,0.0
+651112,2021-11-11,32,World Cup - Qualification Europe,Group Stage - 9,FT,773,Slovakia,1091,Slovenia,2.0,2.0
+651114,2021-11-11,32,World Cup - Qualification Europe,Group Stage - 9,FT,774,Romania,18,Iceland,0.0,0.0
+651109,2021-11-11,32,World Cup - Qualification Europe,Group Stage - 9,FT,776,Rep. Of Ireland,27,Portugal,0.0,0.0
+651111,2021-11-11,32,World Cup - Qualification Europe,Group Stage - 9,FT,1112,Malta,3,Croatia,1.0,7.0
+651110,2021-11-11,32,World Cup - Qualification Europe,Group Stage - 9,FT,1117,Greece,9,Spain,0.0,1.0
+651119,2021-11-12,32,World Cup - Qualification Europe,Group Stage - 9,FT,1114,Moldova,1108,Scotland,0.0,2.0
+651121,2021-11-12,32,World Cup - Qualification Europe,Group Stage - 9,FT,10,England,778,Albania,5.0,0.0
+651118,2021-11-12,32,World Cup - Qualification Europe,Group Stage - 9,FT,21,Denmark,1098,Faroe Islands,3.0,1.0
+651115,2021-11-12,32,World Cup - Qualification Europe,Group Stage - 9,FT,768,Italy,15,Switzerland,1.0,1.0
+651122,2021-11-12,32,World Cup - Qualification Europe,Group Stage - 9,FT,769,Hungary,1115,San Marino,4.0,0.0
+651116,2021-11-12,32,World Cup - Qualification Europe,Group Stage - 9,FT,771,Northern Ireland,1097,Lithuania,1.0,0.0
+651117,2021-11-12,32,World Cup - Qualification Europe,Group Stage - 9,FT,775,Austria,1116,Israel,4.0,2.0
+651120,2021-11-12,32,World Cup - Qualification Europe,Group Stage - 9,FT,1110,andorra,24,Poland,1.0,4.0
+651123,2021-11-13,32,World Cup - Qualification Europe,Group Stage - 9,FT,1113,Bosnia & Herzegovina,1099,Finland,1.0,3.0
+651125,2021-11-13,32,World Cup - Qualification Europe,Group Stage - 9,FT,777,Türkiye,1093,Gibraltar,6.0,0.0
+651124,2021-11-13,32,World Cup - Qualification Europe,Group Stage - 9,FT,1090,Norway,1092,Latvia,0.0,0.0
+651127,2021-11-13,32,World Cup - Qualification Europe,Group Stage - 9,FT,1,Belgium,1101,Estonia,3.0,1.0
+651126,2021-11-13,32,World Cup - Qualification Europe,Group Stage - 9,FT,2,France,1095,Kazakhstan,8.0,0.0
+651128,2021-11-13,32,World Cup - Qualification Europe,Group Stage - 9,FT,767,Wales,1100,Belarus,5.0,1.0
+651129,2021-11-13,32,World Cup - Qualification Europe,Group Stage - 9,FT,1109,Montenegro,1118,Netherlands,2.0,2.0
+651130,2021-11-14,32,World Cup - Qualification Europe,Group Stage - 10,FT,3,Croatia,4,Russia,1.0,0.0
+651132,2021-11-14,32,World Cup - Qualification Europe,Group Stage - 10,FT,1091,Slovenia,1106,Cyprus,2.0,1.0
+651131,2021-11-14,32,World Cup - Qualification Europe,Group Stage - 10,FT,1112,Malta,773,Slovakia,0.0,6.0
+651133,2021-11-14,32,World Cup - Qualification Europe,Group Stage - 10,FT,1094,Armenia,25,Germany,1.0,4.0
+651135,2021-11-14,32,World Cup - Qualification Europe,Group Stage - 10,FT,1105,FYR Macedonia,18,Iceland,3.0,1.0
+651134,2021-11-14,32,World Cup - Qualification Europe,Group Stage - 10,FT,1107,Liechtenstein,774,Romania,0.0,2.0
+651139,2021-11-14,32,World Cup - Qualification Europe,Group Stage - 10,FT,9,Spain,5,Sweden,1.0,0.0
+651136,2021-11-14,32,World Cup - Qualification Europe,Group Stage - 10,FT,27,Portugal,14,Serbia,1.0,2.0
+651137,2021-11-14,32,World Cup - Qualification Europe,Group Stage - 10,FT,1102,Luxembourg,776,Rep. Of Ireland,0.0,3.0
+651138,2021-11-14,32,World Cup - Qualification Europe,Group Stage - 10,FT,1117,Greece,1111,Kosovo,1.0,1.0
+651141,2021-11-15,32,World Cup - Qualification Europe,Group Stage - 10,FT,15,Switzerland,1103,Bulgaria,4.0,0.0
+651146,2021-11-15,32,World Cup - Qualification Europe,Group Stage - 10,FT,24,Poland,769,Hungary,1.0,2.0
+651140,2021-11-15,32,World Cup - Qualification Europe,Group Stage - 10,FT,771,Northern Ireland,768,Italy,0.0,0.0
+651142,2021-11-15,32,World Cup - Qualification Europe,Group Stage - 10,FT,775,Austria,1114,Moldova,4.0,1.0
+651145,2021-11-15,32,World Cup - Qualification Europe,Group Stage - 10,FT,778,Albania,1110,andorra,1.0,0.0
+651144,2021-11-15,32,World Cup - Qualification Europe,Group Stage - 10,FT,1108,Scotland,21,Denmark,2.0,0.0
+651147,2021-11-15,32,World Cup - Qualification Europe,Group Stage - 10,FT,1115,San Marino,10,England,0.0,10.0
+651143,2021-11-15,32,World Cup - Qualification Europe,Group Stage - 10,FT,1116,Israel,1098,Faroe Islands,3.0,2.0
+651151,2021-11-16,32,World Cup - Qualification Europe,Group Stage - 10,FT,767,Wales,1,Belgium,1.0,1.0
+651150,2021-11-16,32,World Cup - Qualification Europe,Group Stage - 10,FT,770,Czech Republic,1101,Estonia,2.0,0.0
+651152,2021-11-16,32,World Cup - Qualification Europe,Group Stage - 10,FT,1093,Gibraltar,1092,Latvia,1.0,3.0
+651149,2021-11-16,32,World Cup - Qualification Europe,Group Stage - 10,FT,1099,Finland,2,France,0.0,2.0
+651153,2021-11-16,32,World Cup - Qualification Europe,Group Stage - 10,FT,1109,Montenegro,777,Türkiye,1.0,2.0
+651148,2021-11-16,32,World Cup - Qualification Europe,Group Stage - 10,FT,1113,Bosnia & Herzegovina,772,Ukraine,0.0,2.0
+651154,2021-11-16,32,World Cup - Qualification Europe,Group Stage - 10,FT,1118,Netherlands,1090,Norway,2.0,0.0
+813709,2022-03-24,32,World Cup - Qualification Europe,Play-offs - Semi-finals,AET,5,Sweden,770,Czech Republic,1.0,0.0
+813711,2022-03-24,32,World Cup - Qualification Europe,Play-offs - Semi-finals,FT,27,Portugal,777,Türkiye,3.0,1.0
+813708,2022-03-24,32,World Cup - Qualification Europe,Play-offs - Semi-finals,FT,767,Wales,775,Austria,2.0,1.0
+813710,2022-03-24,32,World Cup - Qualification Europe,Play-offs - Semi-finals,FT,768,Italy,1105,FYR Macedonia,0.0,1.0
+853287,2022-03-29,32,World Cup - Qualification Europe,Play-offs - Finals,FT,24,Poland,5,Sweden,2.0,0.0
+853288,2022-03-29,32,World Cup - Qualification Europe,Play-offs - Finals,FT,27,Portugal,1105,FYR Macedonia,2.0,0.0
+813707,2022-06-01,32,World Cup - Qualification Europe,Play-offs - Semi-finals,FT,1108,Scotland,772,Ukraine,1.0,3.0
+864476,2022-06-05,32,World Cup - Qualification Europe,Play-offs - Finals,FT,767,Wales,772,Ukraine,1.0,0.0

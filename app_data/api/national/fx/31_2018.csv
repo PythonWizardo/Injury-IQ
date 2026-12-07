@@ -1,0 +1,113 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+256373,2015-03-23,31,World Cup - Qualification CONCACAF,1st Round,FT,5527,Barbados,8172,US Virgin Islands,0,1
+256377,2015-03-24,31,World Cup - Qualification CONCACAF,1st Round,FT,5164,Nicaragua,8150,Anguilla,5,0
+256375,2015-03-24,31,World Cup - Qualification CONCACAF,1st Round,FT,5536,St. Kitts and Nevis,5169,Turks and Caicos Islands,6,2
+256379,2015-03-25,31,World Cup - Qualification CONCACAF,1st Round,FT,5157,Bahamas,5158,Bermuda,0,5
+256381,2015-03-26,31,World Cup - Qualification CONCACAF,1st Round,FT,5528,Belize,8169,Cayman Islands,0,0
+256374,2015-03-26,31,World Cup - Qualification CONCACAF,1st Round,FT,8172,US Virgin Islands,5527,Barbados,0,4
+256376,2015-03-27,31,World Cup - Qualification CONCACAF,1st Round,FT,5169,Turks and Caicos Islands,5536,St. Kitts and Nevis,2,6
+256383,2015-03-27,31,World Cup - Qualification CONCACAF,1st Round,FT,8168,British Virgin Islands,5531,Dominica,2,3
+256385,2015-03-28,31,World Cup - Qualification CONCACAF,1st Round,FT,5530,Curaçao,8170,Montserrat,2,1
+256380,2015-03-29,31,World Cup - Qualification CONCACAF,1st Round,FT,5158,Bermuda,5157,Bahamas,3,0
+256384,2015-03-29,31,World Cup - Qualification CONCACAF,1st Round,FT,5531,Dominica,8168,British Virgin Islands,0,0
+256378,2015-03-29,31,World Cup - Qualification CONCACAF,1st Round,FT,8150,Anguilla,5164,Nicaragua,0,3
+256382,2015-03-30,31,World Cup - Qualification CONCACAF,1st Round,FT,8169,Cayman Islands,5528,Belize,1,1
+256386,2015-03-31,31,World Cup - Qualification CONCACAF,1st Round,FT,8170,Montserrat,5530,Curaçao,2,2
+256353,2015-06-08,31,World Cup - Qualification CONCACAF,2nd Round,FT,5164,Nicaragua,8171,Suriname,1,0
+256355,2015-06-10,31,World Cup - Qualification CONCACAF,2nd Round,FT,5541,St. Vincent / Grenadines,5162,Guyana,2,2
+256357,2015-06-10,31,World Cup - Qualification CONCACAF,2nd Round,FT,5526,Antigua and Barbuda,5540,St. Lucia,1,3
+256359,2015-06-11,31,World Cup - Qualification CONCACAF,2nd Round,FT,5530,Curaçao,2388,Cuba,0,0
+256361,2015-06-11,31,World Cup - Qualification CONCACAF,2nd Round,FT,8167,Aruba,5527,Barbados,0,2
+256363,2015-06-11,31,World Cup - Qualification CONCACAF,2nd Round,FT,5532,Dominican Republic,5528,Belize,1,2
+256365,2015-06-11,31,World Cup - Qualification CONCACAF,2nd Round,FT,5531,Dominica,5529,Canada,0,2
+256367,2015-06-12,31,World Cup - Qualification CONCACAF,2nd Round,FT,5536,St. Kitts and Nevis,5159,El Salvador,2,2
+256369,2015-06-13,31,World Cup - Qualification CONCACAF,2nd Round,FT,5539,Puerto Rico,5533,Grenada,1,0
+256371,2015-06-13,31,World Cup - Qualification CONCACAF,2nd Round,FT,5161,Guatemala,5158,Bermuda,0,0
+256360,2015-06-14,31,World Cup - Qualification CONCACAF,2nd Round,FT,2388,Cuba,5530,Curaçao,1,1
+256356,2015-06-14,31,World Cup - Qualification CONCACAF,2nd Round,FT,5162,Guyana,5541,St. Vincent / Grenadines,4,4
+256358,2015-06-14,31,World Cup - Qualification CONCACAF,2nd Round,FT,5540,St. Lucia,5526,Antigua and Barbuda,1,4
+256362,2015-06-14,31,World Cup - Qualification CONCACAF,2nd Round,FT,5527,Barbados,8167,Aruba,0,3
+256364,2015-06-15,31,World Cup - Qualification CONCACAF,2nd Round,FT,5528,Belize,5532,Dominican Republic,3,0
+256372,2015-06-15,31,World Cup - Qualification CONCACAF,2nd Round,FT,5158,Bermuda,5161,Guatemala,0,1
+256354,2015-06-16,31,World Cup - Qualification CONCACAF,2nd Round,FT,8171,Suriname,5164,Nicaragua,1,3
+256370,2015-06-16,31,World Cup - Qualification CONCACAF,2nd Round,FT,5533,Grenada,5539,Puerto Rico,2,0
+256366,2015-06-16,31,World Cup - Qualification CONCACAF,2nd Round,FT,5529,Canada,5531,Dominica,4,0
+256368,2015-06-17,31,World Cup - Qualification CONCACAF,2nd Round,FT,5159,El Salvador,5536,St. Kitts and Nevis,4,1
+256341,2015-09-04,31,World Cup - Qualification CONCACAF,3rd Round,FT,5541,St. Vincent / Grenadines,8167,Aruba,2,0
+256343,2015-09-04,31,World Cup - Qualification CONCACAF,3rd Round,FT,5533,Grenada,2386,Haiti,1,3
+256345,2015-09-04,31,World Cup - Qualification CONCACAF,3rd Round,FT,5530,Curaçao,5159,El Salvador,0,1
+256347,2015-09-04,31,World Cup - Qualification CONCACAF,3rd Round,FT,5529,Canada,5528,Belize,3,0
+256349,2015-09-05,31,World Cup - Qualification CONCACAF,3rd Round,FT,5526,Antigua and Barbuda,5161,Guatemala,1,0
+256351,2015-09-05,31,World Cup - Qualification CONCACAF,3rd Round,FT,2385,Jamaica,5164,Nicaragua,2,3
+256344,2015-09-08,31,World Cup - Qualification CONCACAF,3rd Round,FT,2386,Haiti,5533,Grenada,3,0
+256342,2015-09-09,31,World Cup - Qualification CONCACAF,3rd Round,FT,8167,Aruba,5541,St. Vincent / Grenadines,2,1
+256348,2015-09-09,31,World Cup - Qualification CONCACAF,3rd Round,FT,5528,Belize,5529,Canada,1,1
+256352,2015-09-09,31,World Cup - Qualification CONCACAF,3rd Round,FT,5164,Nicaragua,2385,Jamaica,0,2
+256346,2015-09-09,31,World Cup - Qualification CONCACAF,3rd Round,FT,5159,El Salvador,5530,Curaçao,1,0
+256350,2015-09-09,31,World Cup - Qualification CONCACAF,3rd Round,FT,5161,Guatemala,5526,Antigua and Barbuda,2,0
+256305,2015-11-13,31,World Cup - Qualification CONCACAF,4th Round - 1,FT,2384,USA,5541,St. Vincent / Grenadines,6,1
+256306,2015-11-14,31,World Cup - Qualification CONCACAF,4th Round - 1,FT,5161,Guatemala,5168,Trinidad and Tobago,1,2
+256307,2015-11-14,31,World Cup - Qualification CONCACAF,4th Round - 1,FT,16,Mexico,5159,El Salvador,3,0
+256308,2015-11-14,31,World Cup - Qualification CONCACAF,4th Round - 1,FT,29,Costa Rica,2386,Haiti,1,0
+256309,2015-11-14,31,World Cup - Qualification CONCACAF,4th Round - 1,FT,2385,Jamaica,11,Panama,0,2
+256310,2015-11-14,31,World Cup - Qualification CONCACAF,4th Round - 1,FT,5529,Canada,4672,Honduras,1,0
+256311,2015-11-17,31,World Cup - Qualification CONCACAF,4th Round - 2,FT,5541,St. Vincent / Grenadines,5161,Guatemala,0,4
+256312,2015-11-17,31,World Cup - Qualification CONCACAF,4th Round - 2,FT,4672,Honduras,16,Mexico,0,2
+256313,2015-11-17,31,World Cup - Qualification CONCACAF,4th Round - 2,FT,5168,Trinidad and Tobago,2384,USA,0,0
+256314,2015-11-18,31,World Cup - Qualification CONCACAF,4th Round - 2,FT,2386,Haiti,2385,Jamaica,0,1
+256316,2015-11-18,31,World Cup - Qualification CONCACAF,4th Round - 2,FT,11,Panama,29,Costa Rica,1,2
+256315,2015-11-18,31,World Cup - Qualification CONCACAF,4th Round - 2,FT,5159,El Salvador,5529,Canada,0,0
+256317,2016-03-25,31,World Cup - Qualification CONCACAF,4th Round - 3,FT,5541,St. Vincent / Grenadines,5168,Trinidad and Tobago,2,3
+256318,2016-03-26,31,World Cup - Qualification CONCACAF,4th Round - 3,FT,2385,Jamaica,29,Costa Rica,1,1
+256319,2016-03-26,31,World Cup - Qualification CONCACAF,4th Round - 3,FT,2386,Haiti,11,Panama,0,0
+256320,2016-03-26,31,World Cup - Qualification CONCACAF,4th Round - 3,FT,5159,El Salvador,4672,Honduras,2,2
+256321,2016-03-26,31,World Cup - Qualification CONCACAF,4th Round - 3,FT,5161,Guatemala,2384,USA,2,0
+256322,2016-03-26,31,World Cup - Qualification CONCACAF,4th Round - 3,FT,5529,Canada,16,Mexico,0,3
+256323,2016-03-30,31,World Cup - Qualification CONCACAF,4th Round - 4,FT,5168,Trinidad and Tobago,5541,St. Vincent / Grenadines,6,0
+256324,2016-03-30,31,World Cup - Qualification CONCACAF,4th Round - 4,FT,2384,USA,5161,Guatemala,4,0
+256325,2016-03-30,31,World Cup - Qualification CONCACAF,4th Round - 4,FT,4672,Honduras,5159,El Salvador,2,0
+256326,2016-03-30,31,World Cup - Qualification CONCACAF,4th Round - 4,FT,11,Panama,2386,Haiti,1,0
+256327,2016-03-30,31,World Cup - Qualification CONCACAF,4th Round - 4,FT,29,Costa Rica,2385,Jamaica,3,0
+256328,2016-03-30,31,World Cup - Qualification CONCACAF,4th Round - 4,FT,16,Mexico,5529,Canada,2,0
+256329,2016-09-02,31,World Cup - Qualification CONCACAF,4th Round - 5,FT,5541,St. Vincent / Grenadines,2384,USA,0,6
+256330,2016-09-02,31,World Cup - Qualification CONCACAF,4th Round - 5,FT,4672,Honduras,5529,Canada,2,1
+256331,2016-09-02,31,World Cup - Qualification CONCACAF,4th Round - 5,FT,5168,Trinidad and Tobago,5161,Guatemala,2,2
+256332,2016-09-03,31,World Cup - Qualification CONCACAF,4th Round - 5,FT,2386,Haiti,29,Costa Rica,0,1
+256333,2016-09-03,31,World Cup - Qualification CONCACAF,4th Round - 5,FT,11,Panama,2385,Jamaica,2,0
+256334,2016-09-03,31,World Cup - Qualification CONCACAF,4th Round - 5,FT,5159,El Salvador,16,Mexico,1,3
+256335,2016-09-07,31,World Cup - Qualification CONCACAF,4th Round - 6,FT,2384,USA,5168,Trinidad and Tobago,4,0
+256336,2016-09-07,31,World Cup - Qualification CONCACAF,4th Round - 6,FT,5161,Guatemala,5541,St. Vincent / Grenadines,9,3
+256337,2016-09-07,31,World Cup - Qualification CONCACAF,4th Round - 6,FT,29,Costa Rica,11,Panama,3,1
+256338,2016-09-07,31,World Cup - Qualification CONCACAF,4th Round - 6,FT,2385,Jamaica,2386,Haiti,0,2
+256339,2016-09-07,31,World Cup - Qualification CONCACAF,4th Round - 6,FT,16,Mexico,4672,Honduras,0,0
+256340,2016-09-07,31,World Cup - Qualification CONCACAF,4th Round - 6,FT,5529,Canada,5159,El Salvador,3,1
+256275,2016-11-11,31,World Cup - Qualification CONCACAF,5th Round - 1,FT,4672,Honduras,11,Panama,0,1
+256276,2016-11-11,31,World Cup - Qualification CONCACAF,5th Round - 1,FT,5168,Trinidad and Tobago,29,Costa Rica,0,2
+256277,2016-11-12,31,World Cup - Qualification CONCACAF,5th Round - 1,FT,2384,USA,16,Mexico,1,2
+256278,2016-11-15,31,World Cup - Qualification CONCACAF,5th Round - 2,FT,4672,Honduras,5168,Trinidad and Tobago,3,1
+256280,2016-11-16,31,World Cup - Qualification CONCACAF,5th Round - 2,FT,11,Panama,16,Mexico,0,0
+256279,2016-11-16,31,World Cup - Qualification CONCACAF,5th Round - 2,FT,29,Costa Rica,2384,USA,4,0
+256281,2017-03-24,31,World Cup - Qualification CONCACAF,5th Round - 3,FT,5168,Trinidad and Tobago,11,Panama,1,0
+256282,2017-03-25,31,World Cup - Qualification CONCACAF,5th Round - 3,FT,16,Mexico,29,Costa Rica,2,0
+256283,2017-03-25,31,World Cup - Qualification CONCACAF,5th Round - 3,FT,2384,USA,4672,Honduras,6,0
+256284,2017-03-28,31,World Cup - Qualification CONCACAF,5th Round - 4,FT,4672,Honduras,29,Costa Rica,1,1
+256285,2017-03-29,31,World Cup - Qualification CONCACAF,5th Round - 4,FT,5168,Trinidad and Tobago,16,Mexico,0,1
+256286,2017-03-29,31,World Cup - Qualification CONCACAF,5th Round - 4,FT,11,Panama,2384,USA,1,1
+256287,2017-06-09,31,World Cup - Qualification CONCACAF,5th Round - 5,FT,2384,USA,5168,Trinidad and Tobago,2,0
+256288,2017-06-09,31,World Cup - Qualification CONCACAF,5th Round - 5,FT,16,Mexico,4672,Honduras,3,0
+256289,2017-06-09,31,World Cup - Qualification CONCACAF,5th Round - 5,FT,29,Costa Rica,11,Panama,0,0
+256290,2017-06-12,31,World Cup - Qualification CONCACAF,5th Round - 6,FT,16,Mexico,2384,USA,1,1
+256291,2017-06-14,31,World Cup - Qualification CONCACAF,5th Round - 6,FT,11,Panama,4672,Honduras,2,2
+256292,2017-06-14,31,World Cup - Qualification CONCACAF,5th Round - 6,FT,29,Costa Rica,5168,Trinidad and Tobago,2,1
+256293,2017-09-01,31,World Cup - Qualification CONCACAF,5th Round - 7,FT,2384,USA,29,Costa Rica,0,2
+256294,2017-09-02,31,World Cup - Qualification CONCACAF,5th Round - 7,FT,5168,Trinidad and Tobago,4672,Honduras,1,2
+256295,2017-09-02,31,World Cup - Qualification CONCACAF,5th Round - 7,FT,16,Mexico,11,Panama,1,0
+256296,2017-09-05,31,World Cup - Qualification CONCACAF,5th Round - 8,FT,4672,Honduras,2384,USA,1,1
+256298,2017-09-06,31,World Cup - Qualification CONCACAF,5th Round - 8,FT,11,Panama,5168,Trinidad and Tobago,3,0
+256297,2017-09-06,31,World Cup - Qualification CONCACAF,5th Round - 8,FT,29,Costa Rica,16,Mexico,1,1
+256299,2017-10-06,31,World Cup - Qualification CONCACAF,5th Round - 9,FT,2384,USA,11,Panama,4,0
+256300,2017-10-07,31,World Cup - Qualification CONCACAF,5th Round - 9,FT,16,Mexico,5168,Trinidad and Tobago,3,1
+256301,2017-10-08,31,World Cup - Qualification CONCACAF,5th Round - 9,FT,29,Costa Rica,4672,Honduras,1,1
+256304,2017-10-11,31,World Cup - Qualification CONCACAF,5th Round - 10,FT,11,Panama,29,Costa Rica,2,1
+256303,2017-10-11,31,World Cup - Qualification CONCACAF,5th Round - 10,FT,4672,Honduras,16,Mexico,3,2
+256302,2017-10-11,31,World Cup - Qualification CONCACAF,5th Round - 10,FT,5168,Trinidad and Tobago,2384,USA,2,1

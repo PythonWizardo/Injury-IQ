@@ -1,0 +1,227 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+257127,2015-03-12,30,World Cup - Qualification Asia,1st Round,FT,5537,Timor-Leste,5534,Mongolia,4,1
+257129,2015-03-12,30,World Cup - Qualification Asia,1st Round,FT,1543,Cambodia,1544,Macau,3,0
+257131,2015-03-12,30,World Cup - Qualification Asia,1st Round,FT,5166,Sri Lanka,1540,Bhutan,0,1
+257133,2015-03-12,30,World Cup - Qualification Asia,1st Round,FT,1557,Chinese Taipei,5538,Brunei,0,1
+257135,2015-03-12,30,World Cup - Qualification Asia,1st Round,FT,1537,India,1545,Nepal,2,0
+257137,2015-03-12,30,World Cup - Qualification Asia,1st Round,FT,1550,Yemen,5535,Pakistan,3,1
+257128,2015-03-17,30,World Cup - Qualification Asia,1st Round,FT,5534,Mongolia,5537,Timor-Leste,0,1
+257136,2015-03-17,30,World Cup - Qualification Asia,1st Round,FT,1545,Nepal,1537,India,0,0
+257132,2015-03-17,30,World Cup - Qualification Asia,1st Round,FT,1540,Bhutan,5166,Sri Lanka,2,1
+257130,2015-03-17,30,World Cup - Qualification Asia,1st Round,FT,1544,Macau,1543,Cambodia,1,1
+257134,2015-03-17,30,World Cup - Qualification Asia,1st Round,FT,5538,Brunei,1557,Chinese Taipei,0,2
+257138,2015-03-23,30,World Cup - Qualification Asia,1st Round,FT,5535,Pakistan,1550,Yemen,0,0
+256975,2015-05-24,30,World Cup - Qualification Asia,2nd Round - 1,FT,1564,Thailand,1542,Vietnam,1,0
+256976,2015-06-11,30,World Cup - Qualification Asia,2nd Round - 1,FT,8119,Guam,1539,Turkmenistan,1,0
+256977,2015-06-11,30,World Cup - Qualification Asia,2nd Round - 1,FT,1560,Bangladesh,1554,Kyrgyzstan,1,3
+256978,2015-06-11,30,World Cup - Qualification Asia,2nd Round - 1,FT,1543,Cambodia,1546,Singapore,0,4
+256981,2015-06-11,30,World Cup - Qualification Asia,2nd Round - 1,FT,1555,Philippines,1547,Bahrain,2,1
+256980,2015-06-11,30,World Cup - Qualification Asia,2nd Round - 1,FT,1558,Laos,1556,Myanmar,2,2
+256979,2015-06-11,30,World Cup - Qualification Asia,2nd Round - 1,FT,4460,Hong Kong,1540,Bhutan,7,0
+256982,2015-06-11,30,World Cup - Qualification Asia,2nd Round - 1,FT,1538,Malaysia,5537,Timor-Leste,1,1
+256983,2015-06-11,30,World Cup - Qualification Asia,2nd Round - 1,FT,1537,India,1552,Oman,1,2
+256984,2015-06-11,30,World Cup - Qualification Asia,2nd Round - 1,FT,1551,Lebanon,1570,Kuwait,0,1
+256985,2015-06-11,30,World Cup - Qualification Asia,2nd Round - 1,FT,1536,Tajikistan,1548,Jordan,1,3
+256986,2015-06-11,30,World Cup - Qualification Asia,2nd Round - 1,FT,1553,Afghanistan,1565,Syria,0,6
+256987,2015-06-11,30,World Cup - Qualification Asia,2nd Round - 1,FT,1549,Maldives,1569,Qatar,0,1
+256988,2015-06-11,30,World Cup - Qualification Asia,2nd Round - 1,FT,1550,Yemen,1561,North Korea,0,3
+256989,2015-06-11,30,World Cup - Qualification Asia,2nd Round - 1,FT,23,Saudi Arabia,1562,Palestine,3,2
+256990,2015-06-16,30,World Cup - Qualification Asia,2nd Round - 2,FT,8119,Guam,1537,India,2,1
+256992,2015-06-16,30,World Cup - Qualification Asia,2nd Round - 2,FT,1561,North Korea,1568,Uzbekistan,4,2
+256991,2015-06-16,30,World Cup - Qualification Asia,2nd Round - 2,FT,5537,Timor-Leste,1563,United Arab Emirates,0,1
+256993,2015-06-16,30,World Cup - Qualification Asia,2nd Round - 2,FT,12,Japan,1546,Singapore,0,0
+256994,2015-06-16,30,World Cup - Qualification Asia,2nd Round - 2,FT,1560,Bangladesh,1536,Tajikistan,1,1
+256995,2015-06-16,30,World Cup - Qualification Asia,2nd Round - 2,FT,1543,Cambodia,1553,Afghanistan,0,1
+256996,2015-06-16,30,World Cup - Qualification Asia,2nd Round - 2,FT,1557,Chinese Taipei,1564,Thailand,0,2
+256998,2015-06-16,30,World Cup - Qualification Asia,2nd Round - 2,FT,1540,Bhutan,1566,China,0,6
+257000,2015-06-16,30,World Cup - Qualification Asia,2nd Round - 2,FT,1556,Myanmar,17,South Korea,0,2
+256999,2015-06-16,30,World Cup - Qualification Asia,2nd Round - 2,FT,1558,Laos,1551,Lebanon,0,2
+256997,2015-06-16,30,World Cup - Qualification Asia,2nd Round - 2,FT,4460,Hong Kong,1549,Maldives,2,0
+257001,2015-06-16,30,World Cup - Qualification Asia,2nd Round - 2,FT,1538,Malaysia,1562,Palestine,0,6
+257002,2015-06-16,30,World Cup - Qualification Asia,2nd Round - 2,FT,1539,Turkmenistan,22,Iran,1,1
+257003,2015-06-16,30,World Cup - Qualification Asia,2nd Round - 2,FT,1554,Kyrgyzstan,20,Australia,1,2
+257004,2015-06-16,30,World Cup - Qualification Asia,2nd Round - 2,FT,1550,Yemen,1555,Philippines,0,2
+257005,2015-09-03,30,World Cup - Qualification Asia,2nd Round - 3,FT,12,Japan,1543,Cambodia,3,0
+257007,2015-09-03,30,World Cup - Qualification Asia,2nd Round - 3,FT,17,South Korea,1558,Laos,8,0
+257006,2015-09-03,30,World Cup - Qualification Asia,2nd Round - 3,FT,20,Australia,1560,Bangladesh,5,0
+257008,2015-09-03,30,World Cup - Qualification Asia,2nd Round - 3,FT,1566,China,4460,Hong Kong,0,0
+257009,2015-09-03,30,World Cup - Qualification Asia,2nd Round - 3,FT,1567,Iraq,1557,Chinese Taipei,5,1
+257010,2015-09-03,30,World Cup - Qualification Asia,2nd Round - 3,FT,1568,Uzbekistan,1550,Yemen,1,0
+257011,2015-09-03,30,World Cup - Qualification Asia,2nd Round - 3,FT,22,Iran,8119,Guam,6,0
+257012,2015-09-03,30,World Cup - Qualification Asia,2nd Round - 3,FT,1552,Oman,1539,Turkmenistan,3,1
+257013,2015-09-03,30,World Cup - Qualification Asia,2nd Round - 3,FT,1563,United Arab Emirates,1538,Malaysia,10,0
+257014,2015-09-03,30,World Cup - Qualification Asia,2nd Round - 3,FT,1547,Bahrain,1561,North Korea,0,1
+257015,2015-09-03,30,World Cup - Qualification Asia,2nd Round - 3,FT,1548,Jordan,1554,Kyrgyzstan,0,0
+257017,2015-09-03,30,World Cup - Qualification Asia,2nd Round - 3,FT,1565,Syria,1546,Singapore,1,0
+257016,2015-09-03,30,World Cup - Qualification Asia,2nd Round - 3,FT,1569,Qatar,1540,Bhutan,15,0
+257018,2015-09-03,30,World Cup - Qualification Asia,2nd Round - 3,FT,1570,Kuwait,1556,Myanmar,9,0
+257019,2015-09-03,30,World Cup - Qualification Asia,2nd Round - 3,FT,23,Saudi Arabia,5537,Timor-Leste,7,0
+257020,2015-09-08,30,World Cup - Qualification Asia,2nd Round - 4,FT,8119,Guam,1552,Oman,0,0
+257022,2015-09-08,30,World Cup - Qualification Asia,2nd Round - 4,FT,1557,Chinese Taipei,1542,Vietnam,1,2
+257021,2015-09-08,30,World Cup - Qualification Asia,2nd Round - 4,FT,1560,Bangladesh,1548,Jordan,0,4
+257023,2015-09-08,30,World Cup - Qualification Asia,2nd Round - 4,FT,1543,Cambodia,1565,Syria,0,6
+257024,2015-09-08,30,World Cup - Qualification Asia,2nd Round - 4,FT,1549,Maldives,1566,China,0,3
+257028,2015-09-08,30,World Cup - Qualification Asia,2nd Round - 4,FT,1555,Philippines,1568,Uzbekistan,1,5
+257027,2015-09-08,30,World Cup - Qualification Asia,2nd Round - 4,FT,1558,Laos,1570,Kuwait,0,2
+257026,2015-09-08,30,World Cup - Qualification Asia,2nd Round - 4,FT,1564,Thailand,1567,Iraq,2,2
+257025,2015-09-08,30,World Cup - Qualification Asia,2nd Round - 4,FT,4460,Hong Kong,1569,Qatar,2,3
+257029,2015-09-08,30,World Cup - Qualification Asia,2nd Round - 4,FT,1553,Afghanistan,12,Japan,0,6
+257030,2015-09-08,30,World Cup - Qualification Asia,2nd Round - 4,FT,1538,Malaysia,23,Saudi Arabia,0,3
+257031,2015-09-08,30,World Cup - Qualification Asia,2nd Round - 4,FT,1536,Tajikistan,20,Australia,0,3
+257032,2015-09-08,30,World Cup - Qualification Asia,2nd Round - 4,FT,1537,India,22,Iran,0,3
+257034,2015-09-08,30,World Cup - Qualification Asia,2nd Round - 4,FT,1551,Lebanon,17,South Korea,0,3
+257033,2015-09-08,30,World Cup - Qualification Asia,2nd Round - 4,FT,1562,Palestine,1563,United Arab Emirates,0,0
+257035,2015-09-08,30,World Cup - Qualification Asia,2nd Round - 4,FT,1550,Yemen,1547,Bahrain,0,4
+257036,2015-10-08,30,World Cup - Qualification Asia,2nd Round - 5,FT,5537,Timor-Leste,1562,Palestine,1,1
+257037,2015-10-08,30,World Cup - Qualification Asia,2nd Round - 5,FT,1561,North Korea,1555,Philippines,0,0
+257038,2015-10-08,30,World Cup - Qualification Asia,2nd Round - 5,FT,1540,Bhutan,1549,Maldives,3,4
+257040,2015-10-08,30,World Cup - Qualification Asia,2nd Round - 5,FT,1542,Vietnam,1567,Iraq,1,1
+257039,2015-10-08,30,World Cup - Qualification Asia,2nd Round - 5,FT,1546,Singapore,1553,Afghanistan,1,0
+257041,2015-10-08,30,World Cup - Qualification Asia,2nd Round - 5,FT,1556,Myanmar,1551,Lebanon,0,2
+257042,2015-10-08,30,World Cup - Qualification Asia,2nd Round - 5,FT,1539,Turkmenistan,1537,India,2,1
+257043,2015-10-08,30,World Cup - Qualification Asia,2nd Round - 5,FT,1565,Syria,12,Japan,0,3
+257044,2015-10-08,30,World Cup - Qualification Asia,2nd Round - 5,FT,1548,Jordan,20,Australia,2,0
+257045,2015-10-08,30,World Cup - Qualification Asia,2nd Round - 5,FT,1554,Kyrgyzstan,1536,Tajikistan,2,2
+257046,2015-10-08,30,World Cup - Qualification Asia,2nd Round - 5,FT,1552,Oman,22,Iran,1,1
+257047,2015-10-08,30,World Cup - Qualification Asia,2nd Round - 5,FT,1570,Kuwait,17,South Korea,0,1
+257048,2015-10-08,30,World Cup - Qualification Asia,2nd Round - 5,FT,1547,Bahrain,1568,Uzbekistan,0,4
+257049,2015-10-08,30,World Cup - Qualification Asia,2nd Round - 5,FT,1569,Qatar,1566,China,1,0
+257050,2015-10-08,30,World Cup - Qualification Asia,2nd Round - 5,FT,23,Saudi Arabia,1563,United Arab Emirates,2,1
+257051,2015-10-13,30,World Cup - Qualification Asia,2nd Round - 6,FT,5537,Timor-Leste,1538,Malaysia,0,1
+257052,2015-10-13,30,World Cup - Qualification Asia,2nd Round - 6,FT,1561,North Korea,1550,Yemen,1,0
+257053,2015-10-13,30,World Cup - Qualification Asia,2nd Round - 6,FT,1540,Bhutan,4460,Hong Kong,0,1
+257055,2015-10-13,30,World Cup - Qualification Asia,2nd Round - 6,FT,1542,Vietnam,1564,Thailand,0,3
+257054,2015-10-13,30,World Cup - Qualification Asia,2nd Round - 6,FT,1546,Singapore,1543,Cambodia,2,1
+257056,2015-10-13,30,World Cup - Qualification Asia,2nd Round - 6,FT,1556,Myanmar,1558,Laos,3,1
+257057,2015-10-13,30,World Cup - Qualification Asia,2nd Round - 6,FT,1539,Turkmenistan,8119,Guam,1,0
+257058,2015-10-13,30,World Cup - Qualification Asia,2nd Round - 6,FT,1554,Kyrgyzstan,1560,Bangladesh,2,0
+257059,2015-10-13,30,World Cup - Qualification Asia,2nd Round - 6,FT,1552,Oman,1537,India,3,0
+257060,2015-10-13,30,World Cup - Qualification Asia,2nd Round - 6,FT,1547,Bahrain,1555,Philippines,2,0
+257061,2015-10-13,30,World Cup - Qualification Asia,2nd Round - 6,FT,1569,Qatar,1549,Maldives,4,0
+257062,2015-10-13,30,World Cup - Qualification Asia,2nd Round - 6,FT,1548,Jordan,1536,Tajikistan,3,0
+257063,2015-10-13,30,World Cup - Qualification Asia,2nd Round - 6,FT,1565,Syria,1553,Afghanistan,5,2
+257064,2015-10-13,30,World Cup - Qualification Asia,2nd Round - 6,FT,1570,Kuwait,1551,Lebanon,0,0
+257065,2015-11-09,30,World Cup - Qualification Asia,2nd Round - 6,FT,1562,Palestine,23,Saudi Arabia,0,0
+257066,2015-11-12,30,World Cup - Qualification Asia,2nd Round - 7,FT,20,Australia,1554,Kyrgyzstan,3,0
+257067,2015-11-12,30,World Cup - Qualification Asia,2nd Round - 7,FT,1549,Maldives,4460,Hong Kong,0,1
+257068,2015-11-12,30,World Cup - Qualification Asia,2nd Round - 7,FT,17,South Korea,1556,Myanmar,4,0
+257069,2015-11-12,30,World Cup - Qualification Asia,2nd Round - 7,FT,1546,Singapore,12,Japan,0,3
+257070,2015-11-12,30,World Cup - Qualification Asia,2nd Round - 7,FT,22,Iran,1539,Turkmenistan,3,1
+257071,2015-11-12,30,World Cup - Qualification Asia,2nd Round - 7,FT,1553,Afghanistan,1543,Cambodia,3,0
+257072,2015-11-12,30,World Cup - Qualification Asia,2nd Round - 7,FT,1566,China,1540,Bhutan,12,0
+257073,2015-11-12,30,World Cup - Qualification Asia,2nd Round - 7,FT,1536,Tajikistan,1560,Bangladesh,5,0
+257075,2015-11-12,30,World Cup - Qualification Asia,2nd Round - 7,FT,1555,Philippines,1550,Yemen,0,1
+257074,2015-11-12,30,World Cup - Qualification Asia,2nd Round - 7,FT,1564,Thailand,1557,Chinese Taipei,4,2
+257076,2015-11-12,30,World Cup - Qualification Asia,2nd Round - 7,FT,1568,Uzbekistan,1561,North Korea,3,1
+257077,2015-11-12,30,World Cup - Qualification Asia,2nd Round - 7,FT,1537,India,8119,Guam,1,0
+257078,2015-11-12,30,World Cup - Qualification Asia,2nd Round - 7,FT,1562,Palestine,1538,Malaysia,6,0
+257079,2015-11-12,30,World Cup - Qualification Asia,2nd Round - 7,FT,1563,United Arab Emirates,5537,Timor-Leste,8,0
+257080,2015-11-12,30,World Cup - Qualification Asia,2nd Round - 7,FT,1551,Lebanon,1558,Laos,7,0
+257081,2015-11-17,30,World Cup - Qualification Asia,2nd Round - 8,FT,8119,Guam,22,Iran,0,6
+257082,2015-11-17,30,World Cup - Qualification Asia,2nd Round - 8,FT,1561,North Korea,1547,Bahrain,2,0
+257083,2015-11-17,30,World Cup - Qualification Asia,2nd Round - 8,FT,5537,Timor-Leste,23,Saudi Arabia,0,10
+257084,2015-11-17,30,World Cup - Qualification Asia,2nd Round - 8,FT,1557,Chinese Taipei,1567,Iraq,0,2
+257085,2015-11-17,30,World Cup - Qualification Asia,2nd Round - 8,FT,1560,Bangladesh,20,Australia,0,4
+257086,2015-11-17,30,World Cup - Qualification Asia,2nd Round - 8,FT,1540,Bhutan,1569,Qatar,0,3
+257088,2015-11-17,30,World Cup - Qualification Asia,2nd Round - 8,FT,1546,Singapore,1565,Syria,1,2
+257090,2015-11-17,30,World Cup - Qualification Asia,2nd Round - 8,FT,1556,Myanmar,1570,Kuwait,3,0
+257089,2015-11-17,30,World Cup - Qualification Asia,2nd Round - 8,FT,1558,Laos,17,South Korea,0,5
+257087,2015-11-17,30,World Cup - Qualification Asia,2nd Round - 8,FT,4460,Hong Kong,1566,China,0,0
+257091,2015-11-17,30,World Cup - Qualification Asia,2nd Round - 8,FT,1543,Cambodia,12,Japan,0,2
+257092,2015-11-17,30,World Cup - Qualification Asia,2nd Round - 8,FT,1538,Malaysia,1563,United Arab Emirates,1,2
+257093,2015-11-17,30,World Cup - Qualification Asia,2nd Round - 8,FT,1539,Turkmenistan,1552,Oman,2,1
+257094,2015-11-17,30,World Cup - Qualification Asia,2nd Round - 8,FT,1554,Kyrgyzstan,1548,Jordan,1,0
+257095,2015-11-17,30,World Cup - Qualification Asia,2nd Round - 8,FT,1550,Yemen,1568,Uzbekistan,1,3
+257096,2016-03-24,30,World Cup - Qualification Asia,2nd Round - 9,FT,20,Australia,1536,Tajikistan,7,0
+257097,2016-03-24,30,World Cup - Qualification Asia,2nd Round - 9,FT,12,Japan,1553,Afghanistan,5,0
+257098,2016-03-24,30,World Cup - Qualification Asia,2nd Round - 9,FT,17,South Korea,1551,Lebanon,1,0
+257099,2016-03-24,30,World Cup - Qualification Asia,2nd Round - 9,FT,1566,China,1549,Maldives,4,0
+257100,2016-03-24,30,World Cup - Qualification Asia,2nd Round - 9,FT,1542,Vietnam,1557,Chinese Taipei,4,1
+257101,2016-03-24,30,World Cup - Qualification Asia,2nd Round - 9,FT,1548,Jordan,1560,Bangladesh,8,0
+257102,2016-03-24,30,World Cup - Qualification Asia,2nd Round - 9,FT,1568,Uzbekistan,1555,Philippines,1,0
+257103,2016-03-24,30,World Cup - Qualification Asia,2nd Round - 9,FT,1567,Iraq,1564,Thailand,2,2
+257104,2016-03-24,30,World Cup - Qualification Asia,2nd Round - 9,FT,22,Iran,1537,India,4,0
+257106,2016-03-24,30,World Cup - Qualification Asia,2nd Round - 9,FT,1552,Oman,8119,Guam,1,0
+257105,2016-03-24,30,World Cup - Qualification Asia,2nd Round - 9,FT,1563,United Arab Emirates,1562,Palestine,2,0
+257107,2016-03-24,30,World Cup - Qualification Asia,2nd Round - 9,FT,1547,Bahrain,1550,Yemen,3,0
+257108,2016-03-24,30,World Cup - Qualification Asia,2nd Round - 9,FT,1570,Kuwait,1558,Laos,0,3
+257110,2016-03-24,30,World Cup - Qualification Asia,2nd Round - 9,FT,1565,Syria,1543,Cambodia,6,0
+257109,2016-03-24,30,World Cup - Qualification Asia,2nd Round - 9,FT,1569,Qatar,4460,Hong Kong,2,0
+257111,2016-03-24,30,World Cup - Qualification Asia,2nd Round - 9,FT,23,Saudi Arabia,1538,Malaysia,2,0
+257112,2016-03-29,30,World Cup - Qualification Asia,2nd Round - 10,FT,20,Australia,1548,Jordan,5,1
+257113,2016-03-29,30,World Cup - Qualification Asia,2nd Round - 10,FT,1553,Afghanistan,1546,Singapore,2,1
+257114,2016-03-29,30,World Cup - Qualification Asia,2nd Round - 10,FT,12,Japan,1565,Syria,5,0
+257115,2016-03-29,30,World Cup - Qualification Asia,2nd Round - 10,FT,17,South Korea,1570,Kuwait,3,0
+257116,2016-03-29,30,World Cup - Qualification Asia,2nd Round - 10,FT,1551,Lebanon,1556,Myanmar,1,1
+257117,2016-03-29,30,World Cup - Qualification Asia,2nd Round - 10,FT,1555,Philippines,1561,North Korea,3,2
+257118,2016-03-29,30,World Cup - Qualification Asia,2nd Round - 10,FT,1566,China,1569,Qatar,2,0
+257119,2016-03-29,30,World Cup - Qualification Asia,2nd Round - 10,FT,1537,India,1539,Turkmenistan,1,2
+257120,2016-03-29,30,World Cup - Qualification Asia,2nd Round - 10,FT,1536,Tajikistan,1554,Kyrgyzstan,0,1
+257121,2016-03-29,30,World Cup - Qualification Asia,2nd Round - 10,FT,1568,Uzbekistan,1547,Bahrain,1,0
+257122,2016-03-29,30,World Cup - Qualification Asia,2nd Round - 10,FT,1562,Palestine,5537,Timor-Leste,7,0
+257123,2016-03-29,30,World Cup - Qualification Asia,2nd Round - 10,FT,1567,Iraq,1542,Vietnam,1,0
+257124,2016-03-29,30,World Cup - Qualification Asia,2nd Round - 10,FT,22,Iran,1552,Oman,2,0
+257125,2016-03-29,30,World Cup - Qualification Asia,2nd Round - 10,FT,1563,United Arab Emirates,23,Saudi Arabia,1,1
+257126,2016-03-29,30,World Cup - Qualification Asia,2nd Round - 10,FT,1549,Maldives,1540,Bhutan,4,2
+256915,2016-09-01,30,World Cup - Qualification Asia,3rd Round - 1,FT,20,Australia,1567,Iraq,2,0
+256916,2016-09-01,30,World Cup - Qualification Asia,3rd Round - 1,FT,12,Japan,1563,United Arab Emirates,1,2
+256917,2016-09-01,30,World Cup - Qualification Asia,3rd Round - 1,FT,17,South Korea,1566,China,3,2
+256918,2016-09-01,30,World Cup - Qualification Asia,3rd Round - 1,FT,1568,Uzbekistan,1565,Syria,1,0
+256919,2016-09-01,30,World Cup - Qualification Asia,3rd Round - 1,FT,22,Iran,1569,Qatar,2,0
+256920,2016-09-01,30,World Cup - Qualification Asia,3rd Round - 1,FT,23,Saudi Arabia,1564,Thailand,1,0
+256921,2016-09-06,30,World Cup - Qualification Asia,3rd Round - 2,FT,1567,Iraq,23,Saudi Arabia,1,2
+256922,2016-09-06,30,World Cup - Qualification Asia,3rd Round - 2,FT,1566,China,22,Iran,0,0
+256923,2016-09-06,30,World Cup - Qualification Asia,3rd Round - 2,FT,1565,Syria,17,South Korea,0,0
+256924,2016-09-06,30,World Cup - Qualification Asia,3rd Round - 2,FT,1564,Thailand,12,Japan,0,2
+256925,2016-09-06,30,World Cup - Qualification Asia,3rd Round - 2,FT,1563,United Arab Emirates,20,Australia,0,1
+256926,2016-09-06,30,World Cup - Qualification Asia,3rd Round - 2,FT,1569,Qatar,1568,Uzbekistan,0,1
+256927,2016-10-06,30,World Cup - Qualification Asia,3rd Round - 3,FT,12,Japan,1567,Iraq,2,1
+256928,2016-10-06,30,World Cup - Qualification Asia,3rd Round - 3,FT,17,South Korea,1569,Qatar,3,2
+256929,2016-10-06,30,World Cup - Qualification Asia,3rd Round - 3,FT,1566,China,1565,Syria,0,1
+256930,2016-10-06,30,World Cup - Qualification Asia,3rd Round - 3,FT,1568,Uzbekistan,22,Iran,0,1
+256931,2016-10-06,30,World Cup - Qualification Asia,3rd Round - 3,FT,1563,United Arab Emirates,1564,Thailand,3,1
+256932,2016-10-06,30,World Cup - Qualification Asia,3rd Round - 3,FT,23,Saudi Arabia,20,Australia,2,2
+256933,2016-10-11,30,World Cup - Qualification Asia,3rd Round - 4,FT,20,Australia,12,Japan,1,1
+256934,2016-10-11,30,World Cup - Qualification Asia,3rd Round - 4,FT,1567,Iraq,1564,Thailand,4,0
+256935,2016-10-11,30,World Cup - Qualification Asia,3rd Round - 4,FT,1568,Uzbekistan,1566,China,2,0
+256936,2016-10-11,30,World Cup - Qualification Asia,3rd Round - 4,FT,22,Iran,17,South Korea,1,0
+256937,2016-10-11,30,World Cup - Qualification Asia,3rd Round - 4,FT,1569,Qatar,1565,Syria,1,0
+256938,2016-10-11,30,World Cup - Qualification Asia,3rd Round - 4,FT,23,Saudi Arabia,1563,United Arab Emirates,3,0
+256939,2016-11-15,30,World Cup - Qualification Asia,3rd Round - 5,FT,12,Japan,23,Saudi Arabia,2,1
+256940,2016-11-15,30,World Cup - Qualification Asia,3rd Round - 5,FT,17,South Korea,1568,Uzbekistan,2,1
+256941,2016-11-15,30,World Cup - Qualification Asia,3rd Round - 5,FT,1566,China,1569,Qatar,0,0
+256942,2016-11-15,30,World Cup - Qualification Asia,3rd Round - 5,FT,1564,Thailand,20,Australia,2,2
+256943,2016-11-15,30,World Cup - Qualification Asia,3rd Round - 5,FT,1565,Syria,22,Iran,0,0
+256944,2016-11-15,30,World Cup - Qualification Asia,3rd Round - 5,FT,1563,United Arab Emirates,1567,Iraq,2,0
+256945,2017-03-23,30,World Cup - Qualification Asia,3rd Round - 6,FT,1566,China,17,South Korea,1,0
+256948,2017-03-23,30,World Cup - Qualification Asia,3rd Round - 6,FT,1564,Thailand,23,Saudi Arabia,0,3
+256946,2017-03-23,30,World Cup - Qualification Asia,3rd Round - 6,FT,1565,Syria,1568,Uzbekistan,1,0
+256947,2017-03-23,30,World Cup - Qualification Asia,3rd Round - 6,FT,1567,Iraq,20,Australia,1,1
+256949,2017-03-23,30,World Cup - Qualification Asia,3rd Round - 6,FT,1563,United Arab Emirates,12,Japan,0,2
+256950,2017-03-23,30,World Cup - Qualification Asia,3rd Round - 6,FT,1569,Qatar,22,Iran,0,1
+256951,2017-03-28,30,World Cup - Qualification Asia,3rd Round - 7,FT,20,Australia,1563,United Arab Emirates,2,0
+256952,2017-03-28,30,World Cup - Qualification Asia,3rd Round - 7,FT,12,Japan,1564,Thailand,4,0
+256953,2017-03-28,30,World Cup - Qualification Asia,3rd Round - 7,FT,17,South Korea,1565,Syria,1,0
+256954,2017-03-28,30,World Cup - Qualification Asia,3rd Round - 7,FT,22,Iran,1566,China,1,0
+256955,2017-03-28,30,World Cup - Qualification Asia,3rd Round - 7,FT,1568,Uzbekistan,1569,Qatar,1,0
+256956,2017-03-28,30,World Cup - Qualification Asia,3rd Round - 7,FT,23,Saudi Arabia,1567,Iraq,1,0
+256957,2017-06-08,30,World Cup - Qualification Asia,3rd Round - 8,FT,20,Australia,23,Saudi Arabia,3,2
+256958,2017-06-12,30,World Cup - Qualification Asia,3rd Round - 8,FT,22,Iran,1568,Uzbekistan,2,0
+256959,2017-06-13,30,World Cup - Qualification Asia,3rd Round - 8,FT,1564,Thailand,1563,United Arab Emirates,1,1
+256960,2017-06-13,30,World Cup - Qualification Asia,3rd Round - 8,FT,1567,Iraq,12,Japan,1,1
+256961,2017-06-13,30,World Cup - Qualification Asia,3rd Round - 8,FT,1565,Syria,1566,China,2,2
+256962,2017-06-13,30,World Cup - Qualification Asia,3rd Round - 8,FT,1569,Qatar,17,South Korea,3,2
+256963,2017-08-29,30,World Cup - Qualification Asia,3rd Round - 9,FT,1563,United Arab Emirates,23,Saudi Arabia,2,1
+256964,2017-08-31,30,World Cup - Qualification Asia,3rd Round - 9,FT,12,Japan,20,Australia,2,0
+256967,2017-08-31,30,World Cup - Qualification Asia,3rd Round - 9,FT,17,South Korea,22,Iran,0,0
+256968,2017-08-31,30,World Cup - Qualification Asia,3rd Round - 9,FT,1564,Thailand,1567,Iraq,1,2
+256965,2017-08-31,30,World Cup - Qualification Asia,3rd Round - 9,FT,1565,Syria,1569,Qatar,3,1
+256966,2017-08-31,30,World Cup - Qualification Asia,3rd Round - 9,FT,1566,China,1568,Uzbekistan,1,0
+256969,2017-09-05,30,World Cup - Qualification Asia,3rd Round - 10,FT,20,Australia,1564,Thailand,2,1
+256970,2017-09-05,30,World Cup - Qualification Asia,3rd Round - 10,FT,1567,Iraq,1563,United Arab Emirates,1,0
+256972,2017-09-05,30,World Cup - Qualification Asia,3rd Round - 10,FT,22,Iran,1565,Syria,2,2
+256973,2017-09-05,30,World Cup - Qualification Asia,3rd Round - 10,FT,1568,Uzbekistan,17,South Korea,0,0
+256971,2017-09-05,30,World Cup - Qualification Asia,3rd Round - 10,FT,1569,Qatar,1566,China,1,2
+256974,2017-09-05,30,World Cup - Qualification Asia,3rd Round - 10,FT,23,Saudi Arabia,12,Japan,1,0
+256913,2017-10-05,30,World Cup - Qualification Asia,4th Round,FT,1565,Syria,20,Australia,1,1
+256914,2017-10-10,30,World Cup - Qualification Asia,4th Round,AET,20,Australia,1565,Syria,2,1

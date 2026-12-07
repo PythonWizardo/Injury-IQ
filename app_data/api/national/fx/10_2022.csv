@@ -1,0 +1,398 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+821435,2022-01-01,10,Friendlies,Friendlies 3,CANC,1491,Mauritania,1519,Uganda,,
+821408,2022-01-01,10,Friendlies,Friendlies 1,CANC,1532,Algeria,1492,Gambia,,
+821409,2022-01-03,10,Friendlies,Friendlies 1,CANC,1514,Rwanda,13,Senegal,,
+821438,2022-01-03,10,Friendlies,Friendlies 3,CANC,1508,Congo DR,1502,Burkina Faso,,
+821439,2022-01-04,10,Friendlies,Friendlies 3,CANC,1495,Malawi,1500,Mali,,
+821441,2022-01-05,10,Friendlies,Friendlies 3,CANC,1492,Gambia,1565,Syria,,
+821411,2022-01-06,10,Friendlies,Friendlies 1,CANC,1514,Rwanda,13,Senegal,,
+821412,2022-01-09,10,Friendlies,Friendlies 1,CANC,5,Sweden,1099,Finland,,
+821413,2022-01-12,10,Friendlies,Friendlies 1,CANC,5,Sweden,1099,Finland,,
+821420,2022-01-23,10,Friendlies,Friendlies 1,CANC,5161,Guatemala,5529,Canada,,
+824911,2022-01-24,10,Friendlies,Friendlies 1,CANC,1571,Indonesia,1560,Bangladesh,,
+824915,2022-01-27,10,Friendlies,Friendlies 2,CANC,5164,Nicaragua,5532,Dominican Republic,,
+824912,2022-01-27,10,Friendlies,Friendlies 1,CANC,1571,Indonesia,1560,Bangladesh,,
+847820,2022-01-29,10,Friendlies,Friendlies 2,CANC,5164,Nicaragua,5528,Belize,,
+825180,2022-01-30,10,Friendlies,Friendlies 2,CANC,5528,Belize,5161,Guatemala,,
+828061,2022-01-30,10,Friendlies,Friendlies 2,CANC,5162,Guyana,5527,Barbados,,
+824916,2022-02-02,10,Friendlies,Friendlies 2,CANC,5164,Nicaragua,5528,Belize,,
+821433,2022-02-02,10,Friendlies,Friendlies 2,CANC,4673,New Zealand,1568,Uzbekistan,,
+848768,2022-03-24,10,Friendlies,Friendlies 3,CANC,1490,Madagascar,1553,Afghanistan,,
+851848,2022-03-26,10,Friendlies,Friendlies 1,CANC,1489,Tanzania,1520,Botswana,,
+821426,2022-03-29,10,Friendlies,Friendlies 1,CANC,1091,Slovenia,1,Belgium,,
+849852,2022-03-29,10,Friendlies,Friendlies 1,CANC,1507,Zambia,1509,Guinea,,
+857607,2022-05-01,10,Friendlies,Friendlies 1,CANC,5159,El Salvador,11,Panama,,
+861479,2022-05-24,10,Friendlies,Friendlies 1,CANC,1564,Thailand,1547,Bahrain,,
+858425,2022-05-25,10,Friendlies,Friendlies 3,CANC,1545,Nepal,1553,Afghanistan,,
+861480,2022-05-25,10,Friendlies,Friendlies 1,CANC,1537,India,1507,Zambia,,
+857610,2022-05-27,10,Friendlies,Friendlies 3,CANC,1538,Malaysia,1556,Myanmar,,
+858426,2022-05-29,10,Friendlies,Friendlies 3,CANC,1545,Nepal,1553,Afghanistan,,
+864292,2022-06-05,10,Friendlies,Friendlies 1,CANC,5529,Canada,11,Panama,,
+861762,2022-06-05,10,Friendlies,Friendlies 1,CANC,5529,Canada,22,Iran,,
+858938,2022-06-11,10,Friendlies,Friendlies 1,CANC,6,Brazil,26,Argentina,,
+860358,2022-06-11,10,Friendlies,Friendlies 1,CANC,7,Uruguay,2385,Jamaica,,
+942685,2022-09-02,10,Friendlies,Friendlies 3,Canc,8175,Papua New Guinea,1546,Singapore,,
+942686,2022-09-05,10,Friendlies,Friendlies 3,Canc,8175,Papua New Guinea,1546,Singapore,,
+961012,2022-09-20,10,Friendlies,Friendlies 1,CANC,1569,Qatar,2381,Bolivia,,
+948278,2022-09-21,10,Friendlies,Friendlies 1,CANC,1526,Libya,1507,Zambia,,
+945816,2022-09-22,10,Friendlies,Friendlies 2,CANC,5539,Puerto Rico,5532,Dominican Republic,,
+942147,2022-09-24,10,Friendlies,Friendlies 1,CANC,4672,Honduras,5159,El Salvador,,
+961015,2022-09-26,10,Friendlies,Friendlies 1,CANC,1500,Mali,1507,Zambia,,
+946607,2022-09-27,10,Friendlies,Friendlies 3,CANC,1526,Libya,1500,Mali,,
+945815,2022-11-15,10,Friendlies,Friendlies 1,CANC,1567,Iraq,1,Belgium,,
+971839,2022-11-17,10,Friendlies,Friendlies 3,CANC,1492,Gambia,1508,Congo DR,,
+965471,2022-11-17,10,Friendlies,Friendlies 1,CANC,1567,Iraq,29,Costa Rica,,
+960220,2022-11-19,10,Friendlies,Friendlies 1,CANC,4,Russia,1113,Bosnia & Herzegovina,,
+973267,2022-11-20,10,Friendlies,Friendlies 1,CANC,1492,Gambia,1489,Tanzania,,
+971840,2022-11-20,10,Friendlies,Friendlies 3,CANC,1492,Gambia,1525,Liberia,,
+970022,2022-11-21,10,Friendlies,Friendlies 1,CANC,1567,Iraq,2379,Venezuela,,
+822699,2022-01-02,10,Friendlies,Friendlies 3,FT,1503,Gabon,1502,Burkina Faso,0.0,3.0
+821436,2022-01-02,10,Friendlies,Friendlies 3,FT,1522,Zimbabwe,1510,Sudan,0.0,0.0
+821437,2022-01-03,10,Friendlies,Friendlies 3,FT,1509,Guinea,1514,Rwanda,0.0,3.0
+821440,2022-01-04,10,Friendlies,Friendlies 3,FT,1491,Mauritania,1503,Gabon,1.0,1.0
+821410,2022-01-05,10,Friendlies,Friendlies 1,FT,1532,Algeria,1504,Ghana,3.0,0.0
+821442,2022-01-06,10,Friendlies,Friendlies 3,FT,1514,Rwanda,1509,Guinea,0.0,2.0
+821414,2022-01-12,10,Friendlies,Friendlies 1,FT,18,Iceland,1519,Uganda,1.0,1.0
+821415,2022-01-15,10,Friendlies,Friendlies 1,FT,18,Iceland,17,South Korea,1.0,5.0
+821417,2022-01-16,10,Friendlies,Friendlies 1,FT,30,Peru,11,Panama,1.0,1.0
+821416,2022-01-16,10,Friendlies,Friendlies 1,FT,8,Colombia,4672,Honduras,2.0,1.0
+821431,2022-01-18,10,Friendlies,Friendlies 2,FT,1114,Moldova,1519,Uganda,2.0,3.0
+821419,2022-01-21,10,Friendlies,Friendlies 1,FT,30,Peru,2385,Jamaica,3.0,0.0
+821418,2022-01-21,10,Friendlies,Friendlies 1,FT,17,South Korea,1114,Moldova,4.0,0.0
+823572,2022-01-21,10,Friendlies,Friendlies 3,FT,1567,Iraq,1519,Uganda,1.0,0.0
+825178,2022-01-21,10,Friendlies,Friendlies 1,FT,2381,Bolivia,5168,Trinidad and Tobago,5.0,0.0
+828035,2022-01-27,10,Friendlies,Friendlies 1,FT,1571,Indonesia,5537,Timor-Leste,4.0,1.0
+823573,2022-01-27,10,Friendlies,Friendlies 3,FT,1547,Bahrain,1519,Uganda,3.0,1.0
+821432,2022-01-28,10,Friendlies,Friendlies 2,FT,1548,Jordan,4673,New Zealand,3.0,1.0
+826946,2022-01-28,10,Friendlies,Friendlies 2,FT,8171,Suriname,5527,Barbados,1.0,0.0
+821443,2022-01-29,10,Friendlies,Friendlies 3,FT,1545,Nepal,1497,Mauritius,1.0,0.0
+828062,2022-01-29,10,Friendlies,Friendlies 3,FT,1570,Kuwait,1526,Libya,2.0,0.0
+826947,2022-01-30,10,Friendlies,Friendlies 2,FT,5164,Nicaragua,5528,Belize,4.0,0.0
+828036,2022-01-30,10,Friendlies,Friendlies 1,FT,1571,Indonesia,5537,Timor-Leste,3.0,0.0
+821445,2022-02-01,10,Friendlies,Friendlies 3,FT,1545,Nepal,1497,Mauritius,1.0,0.0
+828063,2022-02-01,10,Friendlies,Friendlies 3,FT,1570,Kuwait,1526,Libya,0.0,2.0
+821444,2022-02-01,10,Friendlies,Friendlies 3,FT,1508,Congo DR,1547,Bahrain,0.0,1.0
+826948,2022-02-01,10,Friendlies,Friendlies 2,FT,8171,Suriname,5162,Guyana,2.0,1.0
+848767,2022-03-18,10,Friendlies,Friendlies 1,FT,1567,Iraq,1507,Zambia,3.0,1.0
+849944,2022-03-19,10,Friendlies,Friendlies 3,FT,1497,Mauritius,1515,Seychelles,0.0,0.0
+852225,2022-03-23,10,Friendlies,Friendlies 3,FT,1513,Guinea-Bissau,1521,Equatorial Guinea,3.0,0.0
+849945,2022-03-23,10,Friendlies,Friendlies 3,FT,1558,Laos,5534,Mongolia,1.0,0.0
+847833,2022-03-23,10,Friendlies,Friendlies 3,FT,1538,Malaysia,1555,Philippines,2.0,0.0
+850210,2022-03-23,10,Friendlies,Friendlies 1,FT,1489,Tanzania,1527,Central African Republic,3.0,1.0
+847821,2022-03-23,10,Friendlies,Friendlies 2,FT,1547,Bahrain,1537,India,2.0,1.0
+829110,2022-03-23,10,Friendlies,Friendlies 2,FT,1093,Gibraltar,5533,Grenada,0.0,0.0
+848007,2022-03-23,10,Friendlies,Friendlies 3,FT,1512,Mozambique,1505,Niger,1.0,1.0
+847813,2022-03-24,10,Friendlies,Friendlies 1,FT,1564,Thailand,1545,Nepal,2.0,0.0
+850213,2022-03-24,10,Friendlies,Friendlies 3,FT,1525,Liberia,1516,Benin,0.0,4.0
+825990,2022-03-24,10,Friendlies,Friendlies 2,FT,1094,Armenia,1109,Montenegro,1.0,0.0
+850212,2022-03-24,10,Friendlies,Friendlies 3,FT,1534,Togo,1499,Sierra Leone,3.0,0.0
+847834,2022-03-24,10,Friendlies,Friendlies 3,FT,1549,Maldives,1560,Bangladesh,2.0,0.0
+847822,2022-03-24,10,Friendlies,Friendlies 2,FT,1111,Kosovo,1502,Burkina Faso,5.0,0.0
+825229,2022-03-24,10,Friendlies,Friendlies 1,FT,769,Hungary,14,Serbia,0.0,1.0
+849943,2022-03-24,10,Friendlies,Friendlies 1,FT,1108,Scotland,24,Poland,1.0,1.0
+847823,2022-03-25,10,Friendlies,Friendlies 2,FT,5161,Guatemala,2388,Cuba,1.0,0.0
+848008,2022-03-25,10,Friendlies,Friendlies 3,PEN,1519,Uganda,1536,Tajikistan,1.0,1.0
+847824,2022-03-25,10,Friendlies,Friendlies 2,FT,1092,Latvia,1570,Kuwait,1.0,1.0
+852224,2022-03-25,10,Friendlies,Friendlies 1,FT,1507,Zambia,1517,Congo,3.0,1.0
+851152,2022-03-25,10,Friendlies,Friendlies 3,FT,1524,Comoros,1506,Ethiopia,2.0,1.0
+848009,2022-03-25,10,Friendlies,Friendlies 3,FT,1568,Uzbekistan,1554,Kyrgyzstan,3.0,1.0
+832031,2022-03-25,10,Friendlies,Friendlies 2,FT,1107,Liechtenstein,1533,Cape Verde Islands,0.0,6.0
+821422,2022-03-25,10,Friendlies,Friendlies 1,FT,1090,Norway,773,Slovakia,2.0,0.0
+848006,2022-03-25,10,Friendlies,Friendlies 1,FT,1531,South Africa,1509,Guinea,0.0,0.0
+847825,2022-03-25,10,Friendlies,Friendlies 2,FT,1112,Malta,1096,Azerbaijan,1.0,0.0
+825230,2022-03-25,10,Friendlies,Friendlies 1,FT,774,Romania,1117,Greece,0.0,1.0
+825179,2022-03-25,10,Friendlies,Friendlies 1,FT,1102,Luxembourg,771,Northern Ireland,1.0,3.0
+847826,2022-03-25,10,Friendlies,Friendlies 2,FT,1110,andorra,5536,St. Kitts and Nevis,1.0,0.0
+824913,2022-03-25,10,Friendlies,Friendlies 1,FT,1113,Bosnia & Herzegovina,1104,Georgia,0.0,1.0
+821434,2022-03-25,10,Friendlies,Friendlies 2,FT,1115,San Marino,1097,Lithuania,1.0,2.0
+847814,2022-03-25,10,Friendlies,Friendlies 1,FT,2,France,1501,Ivory Coast,2.0,1.0
+852087,2022-03-25,10,Friendlies,Friendlies 2,FT,5168,Trinidad and Tobago,5527,Barbados,9.0,0.0
+852226,2022-03-26,10,Friendlies,Friendlies 3,FT,1513,Guinea-Bissau,1529,Angola,3.0,2.0
+847835,2022-03-26,10,Friendlies,Friendlies 3,FT,1546,Singapore,1538,Malaysia,2.0,1.0
+851314,2022-03-26,10,Friendlies,Friendlies 3,FT,1510,Sudan,1527,Central African Republic,0.0,0.0
+847815,2022-03-26,10,Friendlies,Friendlies 1,FT,3,Croatia,1091,Slovenia,1.0,1.0
+822698,2022-03-26,10,Friendlies,Friendlies 1,FT,1099,Finland,18,Iceland,1.0,1.0
+848010,2022-03-26,10,Friendlies,Friendlies 3,FT,1505,Niger,1526,Libya,1.0,2.0
+847827,2022-03-26,10,Friendlies,Friendlies 2,FT,1537,India,1100,Belarus,0.0,3.0
+847836,2022-03-26,10,Friendlies,Friendlies 3,FT,1547,Bahrain,1528,Burundi,1.0,0.0
+828605,2022-03-26,10,Friendlies,Friendlies 1,FT,776,Rep. Of Ireland,1,Belgium,2.0,2.0
+829111,2022-03-26,10,Friendlies,Friendlies 2,FT,1093,Gibraltar,1098,Faroe Islands,0.0,0.0
+826024,2022-03-26,10,Friendlies,Friendlies 1,FT,10,England,15,Switzerland,2.0,1.0
+828608,2022-03-26,10,Friendlies,Friendlies 1,FT,1569,Qatar,1103,Bulgaria,2.0,1.0
+821424,2022-03-26,10,Friendlies,Friendlies 1,FT,9,Spain,778,Albania,2.0,1.0
+848011,2022-03-26,10,Friendlies,Friendlies 3,FT,1491,Mauritania,1512,Mozambique,2.0,1.0
+821423,2022-03-26,10,Friendlies,Friendlies 1,FT,25,Germany,1116,Israel,2.0,0.0
+825231,2022-03-26,10,Friendlies,Friendlies 1,FT,1118,Netherlands,21,Denmark,4.0,2.0
+849946,2022-03-27,10,Friendlies,Friendlies 3,FT,1558,Laos,5538,Brunei,3.0,2.0
+850214,2022-03-27,10,Friendlies,Friendlies 3,FT,1525,Liberia,1499,Sierra Leone,0.0,1.0
+847816,2022-03-27,10,Friendlies,Friendlies 1,FT,1564,Thailand,8171,Suriname,1.0,0.0
+853289,2022-03-27,10,Friendlies,Friendlies 1,FT,1507,Zambia,1516,Benin,1.0,2.0
+847828,2022-03-27,10,Friendlies,Friendlies 2,FT,5161,Guatemala,2386,Haiti,2.0,1.0
+852089,2022-03-27,10,Friendlies,Friendlies 2,FT,5162,Guyana,5527,Barbados,5.0,0.0
+851151,2022-03-28,10,Friendlies,Friendlies 2,FT,1115,San Marino,1533,Cape Verde Islands,0.0,2.0
+825232,2022-03-28,10,Friendlies,Friendlies 1,FT,1109,Montenegro,1117,Greece,1.0,0.0
+847829,2022-03-28,10,Friendlies,Friendlies 2,FT,1110,andorra,5533,Grenada,1.0,0.0
+852088,2022-03-28,10,Friendlies,Friendlies 2,FT,5528,Belize,2388,Cuba,0.0,3.0
+853951,2022-03-29,10,Friendlies,Friendlies 3,FT,1536,Tajikistan,1554,Kyrgyzstan,1.0,0.0
+847830,2022-03-29,10,Friendlies,Friendlies 2,FT,1096,Azerbaijan,1092,Latvia,0.0,1.0
+847837,2022-03-29,10,Friendlies,Friendlies 3,FT,1560,Bangladesh,5534,Mongolia,0.0,0.0
+849766,2022-03-29,10,Friendlies,Friendlies 3,FT,1525,Liberia,1528,Burundi,1.0,2.0
+850216,2022-03-29,10,Friendlies,Friendlies 3,FT,1546,Singapore,1555,Philippines,2.0,0.0
+852227,2022-03-29,10,Friendlies,Friendlies 3,FT,1517,Congo,1499,Sierra Leone,1.0,2.0
+828606,2022-03-29,10,Friendlies,Friendlies 1,FT,3,Croatia,1103,Bulgaria,2.0,1.0
+853952,2022-03-29,10,Friendlies,Friendlies 3,FT,1568,Uzbekistan,1519,Uganda,4.0,2.0
+829112,2022-03-29,10,Friendlies,Friendlies 2,FT,1107,Liechtenstein,1098,Faroe Islands,0.0,1.0
+826025,2022-03-29,10,Friendlies,Friendlies 1,FT,15,Switzerland,1111,Kosovo,1.0,1.0
+825234,2022-03-29,10,Friendlies,Friendlies 1,FT,21,Denmark,14,Serbia,3.0,0.0
+824917,2022-03-29,10,Friendlies,Friendlies 2,FT,778,Albania,1104,Georgia,0.0,0.0
+821428,2022-03-29,10,Friendlies,Friendlies 1,FT,1099,Finland,773,Slovakia,0.0,2.0
+850211,2022-03-29,10,Friendlies,Friendlies 1,FT,1489,Tanzania,1510,Sudan,1.0,1.0
+853953,2022-03-29,10,Friendlies,Friendlies 3,FT,1521,Equatorial Guinea,1529,Angola,0.0,0.0
+850215,2022-03-29,10,Friendlies,Friendlies 3,FT,1534,Togo,1516,Benin,1.0,1.0
+847831,2022-03-29,10,Friendlies,Friendlies 2,FT,1547,Bahrain,1100,Belarus,0.0,1.0
+821427,2022-03-29,10,Friendlies,Friendlies 1,FT,1090,Norway,1094,Armenia,9.0,0.0
+847832,2022-03-29,10,Friendlies,Friendlies 2,FT,1112,Malta,1570,Kuwait,2.0,0.0
+821421,2022-03-29,10,Friendlies,Friendlies 1,FT,1569,Qatar,1091,Slovenia,0.0,0.0
+821425,2022-03-29,10,Friendlies,Friendlies 1,FT,1116,Israel,774,Romania,2.0,2.0
+847817,2022-03-29,10,Friendlies,Friendlies 1,FT,1,Belgium,1502,Burkina Faso,3.0,0.0
+821429,2022-03-29,10,Friendlies,Friendlies 1,FT,9,Spain,18,Iceland,5.0,0.0
+827602,2022-03-29,10,Friendlies,Friendlies 1,FT,10,England,1501,Ivory Coast,3.0,0.0
+852622,2022-03-29,10,Friendlies,Friendlies 1,FT,767,Wales,770,Czech Republic,1.0,1.0
+825235,2022-03-29,10,Friendlies,Friendlies 1,FT,771,Northern Ireland,769,Hungary,0.0,1.0
+852621,2022-03-29,10,Friendlies,Friendlies 1,FT,775,Austria,1108,Scotland,2.0,2.0
+828607,2022-03-29,10,Friendlies,Friendlies 1,FT,776,Rep. Of Ireland,1097,Lithuania,1.0,0.0
+852620,2022-03-29,10,Friendlies,Friendlies 1,FT,777,Türkiye,768,Italy,2.0,3.0
+824914,2022-03-29,10,Friendlies,Friendlies 1,FT,1113,Bosnia & Herzegovina,1102,Luxembourg,1.0,0.0
+825233,2022-03-29,10,Friendlies,Friendlies 1,FT,1118,Netherlands,25,Germany,1.0,1.0
+848012,2022-03-29,10,Friendlies,Friendlies 3,FT,1491,Mauritania,1526,Libya,2.0,0.0
+847818,2022-03-29,10,Friendlies,Friendlies 1,FT,2,France,1531,South Africa,5.0,0.0
+852090,2022-03-30,10,Friendlies,Friendlies 2,FT,5168,Trinidad and Tobago,5162,Guyana,1.0,1.0
+857609,2022-04-24,10,Friendlies,Friendlies 2,FT,5159,El Salvador,5161,Guatemala,0.0,4.0
+847819,2022-04-28,10,Friendlies,Friendlies 1,FT,16,Mexico,5161,Guatemala,0.0,0.0
+861637,2022-05-12,10,Friendlies,Friendlies 3,FT,5531,Dominica,5541,St. Vincent / Grenadines,2.0,1.0
+862049,2022-05-13,10,Friendlies,Friendlies 2,FT,5157,Bahamas,5169,Turks and Caicos Islands,4.0,2.0
+862050,2022-05-14,10,Friendlies,Friendlies 2,FT,5157,Bahamas,5169,Turks and Caicos Islands,1.0,2.0
+861638,2022-05-15,10,Friendlies,Friendlies 3,FT,5531,Dominica,5541,St. Vincent / Grenadines,3.0,1.0
+862530,2022-05-24,10,Friendlies,Friendlies 3,FT,1512,Mozambique,2995,Eswatini,0.0,1.0
+861481,2022-05-27,10,Friendlies,Friendlies 1,FT,1564,Thailand,1539,Turkmenistan,1.0,0.0
+862599,2022-05-27,10,Friendlies,Friendlies 3,FT,1547,Bahrain,1556,Myanmar,2.0,0.0
+862600,2022-05-27,10,Friendlies,Friendlies 3,FT,1538,Malaysia,5538,Brunei,4.0,0.0
+863035,2022-05-28,10,Friendlies,Friendlies 3,FT,1506,Ethiopia,1518,Lesotho,1.0,1.0
+861492,2022-05-28,10,Friendlies,Friendlies 2,FT,1537,India,1548,Jordan,0.0,2.0
+863036,2022-05-28,10,Friendlies,Friendlies 3,FT,5537,Timor-Leste,1545,Nepal,2.0,2.0
+857896,2022-05-29,10,Friendlies,Friendlies 1,FT,16,Mexico,19,Nigeria,2.0,1.0
+861636,2022-05-29,10,Friendlies,Friendlies 2,FT,1563,United Arab Emirates,1492,Gambia,1.0,1.0
+863037,2022-05-31,10,Friendlies,Friendlies 3,FT,1506,Ethiopia,1518,Lesotho,1.0,1.0
+861482,2022-05-31,10,Friendlies,Friendlies 1,FT,1564,Thailand,1547,Bahrain,1.0,2.0
+861493,2022-06-01,10,Friendlies,Friendlies 3,FT,1542,Vietnam,1553,Afghanistan,2.0,0.0
+857611,2022-06-01,10,Friendlies,Friendlies 3,FT,1538,Malaysia,4460,Hong Kong,2.0,0.0
+862597,2022-06-01,10,Friendlies,Friendlies 1,FT,1571,Indonesia,1560,Bangladesh,0.0,0.0
+861764,2022-06-01,10,Friendlies,Friendlies 3,FT,1570,Kuwait,1546,Singapore,2.0,0.0
+864085,2022-06-01,10,Friendlies,Friendlies 3,FT,1565,Syria,1536,Tajikistan,1.0,0.0
+863033,2022-06-01,10,Friendlies,Friendlies 1,FT,1112,Malta,2379,Venezuela,0.0,1.0
+861483,2022-06-01,10,Friendlies,Friendlies 1,FT,20,Australia,1548,Jordan,2.0,1.0
+821430,2022-06-01,10,Friendlies,Friendlies 1,FT,768,Italy,26,Argentina,0.0,3.0
+858424,2022-06-01,10,Friendlies,Friendlies 1,FT,2384,USA,31,Morocco,3.0,0.0
+861484,2022-06-02,10,Friendlies,Friendlies 1,FT,12,Japan,2380,Paraguay,4.0,1.0
+861485,2022-06-02,10,Friendlies,Friendlies 1,FT,17,South Korea,6,Brazil,1.0,5.0
+863038,2022-06-02,10,Friendlies,Friendlies 3,FT,1543,Cambodia,5537,Timor-Leste,2.0,1.0
+858020,2022-06-03,10,Friendlies,Friendlies 1,FT,2382,Ecuador,19,Nigeria,1.0,0.0
+857608,2022-06-03,10,Friendlies,Friendlies 1,FT,16,Mexico,7,Uruguay,0.0,3.0
+863039,2022-06-03,10,Friendlies,Friendlies 3,FT,1545,Nepal,1552,Oman,0.0,2.0
+859036,2022-06-05,10,Friendlies,Friendlies 1,FT,30,Peru,4673,New Zealand,1.0,0.0
+861486,2022-06-05,10,Friendlies,Friendlies 1,FT,23,Saudi Arabia,8,Colombia,0.0,1.0
+864291,2022-06-05,10,Friendlies,Friendlies 1,FT,26,Argentina,1101,Estonia,5.0,0.0
+860181,2022-06-05,10,Friendlies,Friendlies 1,FT,2384,USA,7,Uruguay,0.0,0.0
+857897,2022-06-05,10,Friendlies,Friendlies 1,FT,16,Mexico,2382,Ecuador,0.0,0.0
+860591,2022-06-06,10,Friendlies,Friendlies 1,FT,12,Japan,6,Brazil,0.0,1.0
+861487,2022-06-06,10,Friendlies,Friendlies 1,FT,17,South Korea,2383,Chile,2.0,0.0
+861488,2022-06-09,10,Friendlies,Friendlies 1,FT,23,Saudi Arabia,2379,Venezuela,0.0,1.0
+863034,2022-06-09,10,Friendlies,Friendlies 2,FT,1552,Oman,4673,New Zealand,0.0,0.0
+861763,2022-06-09,10,Friendlies,Friendlies 1,FT,1115,San Marino,18,Iceland,0.0,1.0
+861489,2022-06-10,10,Friendlies,Friendlies 1,FT,17,South Korea,2380,Paraguay,2.0,2.0
+865799,2022-06-11,10,Friendlies,Friendlies 1,FT,7,Uruguay,11,Panama,5.0,0.0
+861490,2022-06-12,10,Friendlies,Friendlies 1,FT,2382,Ecuador,1500,Mali,1.0,0.0
+866555,2022-06-12,10,Friendlies,Friendlies 1,FT,22,Iran,1532,Algeria,1.0,2.0
+862598,2022-06-13,10,Friendlies,Friendlies 2,FT,778,Albania,1101,Estonia,0.0,0.0
+863632,2022-06-14,10,Friendlies,Friendlies 1,FT,17,South Korea,32,Egypt,4.0,1.0
+942169,2022-07-18,10,Friendlies,Friendlies 3,FT,1497,Mauritius,1515,Seychelles,2.0,0.0
+942170,2022-08-15,10,Friendlies,Friendlies 3,FT,1491,Mauritania,1500,Mali,1.0,0.0
+942171,2022-08-18,10,Friendlies,Friendlies 3,FT,1491,Mauritania,1500,Mali,1.0,1.0
+942682,2022-08-20,10,Friendlies,Friendlies 1,FT,1569,Qatar,31,Morocco,2.0,2.0
+945817,2022-08-21,10,Friendlies,Friendlies 3,FT,1506,Ethiopia,1519,Uganda,0.0,0.0
+945818,2022-08-22,10,Friendlies,Friendlies 3,FT,1500,Mali,1509,Guinea,0.0,0.0
+942683,2022-08-23,10,Friendlies,Friendlies 1,FT,1569,Qatar,1504,Ghana,2.0,1.0
+942684,2022-08-26,10,Friendlies,Friendlies 1,FT,1569,Qatar,2385,Jamaica,1.0,1.0
+857898,2022-09-01,10,Friendlies,Friendlies 1,FT,16,Mexico,2380,Paraguay,0.0,1.0
+962284,2022-09-21,10,Friendlies,Friendlies 3,FT,5538,Brunei,1549,Maldives,0.0,3.0
+942172,2022-09-21,10,Friendlies,Friendlies 3,FT,1542,Vietnam,1546,Singapore,4.0,0.0
+953174,2022-09-21,10,Friendlies,Friendlies 3,FT,4460,Hong Kong,1556,Myanmar,2.0,0.0
+962285,2022-09-21,10,Friendlies,Friendlies 3,FT,1526,Libya,1519,Uganda,0.0,0.0
+942166,2022-09-21,10,Friendlies,Friendlies 2,FT,1115,San Marino,1515,Seychelles,0.0,0.0
+942142,2022-09-22,10,Friendlies,Friendlies 1,FT,20,Australia,4673,New Zealand,1.0,0.0
+945954,2022-09-22,10,Friendlies,Friendlies 3,FT,1543,Cambodia,1560,Bangladesh,0.0,1.0
+962413,2022-09-22,10,Friendlies,Friendlies 1,FT,1524,Comoros,28,Tunisia,0.0,1.0
+961013,2022-09-22,10,Friendlies,Friendlies 1,FT,2379,Venezuela,18,Iceland,0.0,1.0
+948656,2022-09-22,10,Friendlies,Friendlies 2,FT,8171,Suriname,5164,Nicaragua,2.0,1.0
+945950,2022-09-23,10,Friendlies,Friendlies 1,FT,1530,Cameroon,1568,Uzbekistan,0.0,2.0
+945951,2022-09-23,10,Friendlies,Friendlies 1,FT,17,South Korea,29,Costa Rica,2.0,2.0
+942148,2022-09-23,10,Friendlies,Friendlies 1,FT,12,Japan,2384,USA,2.0,0.0
+962707,2022-09-23,10,Friendlies,Friendlies 3,PEN,1567,Iraq,1552,Oman,1.0,1.0
+945819,2022-09-23,10,Friendlies,Friendlies 3,FT,1547,Bahrain,1533,Cape Verde Islands,1.0,2.0
+942143,2022-09-23,10,Friendlies,Friendlies 1,FT,22,Iran,7,Uruguay,1.0,0.0
+959548,2022-09-23,10,Friendlies,Friendlies 3,FT,1508,Congo DR,1502,Burkina Faso,0.0,1.0
+962047,2022-09-23,10,Friendlies,Friendlies 3,FT,1521,Equatorial Guinea,1514,Rwanda,0.0,0.0
+942145,2022-09-23,10,Friendlies,Friendlies 1,FT,2380,Paraguay,1563,United Arab Emirates,1.0,0.0
+942144,2022-09-23,10,Friendlies,Friendlies 1,FT,1569,Qatar,5529,Canada,0.0,2.0
+861491,2022-09-23,10,Friendlies,Friendlies 1,FT,23,Saudi Arabia,2382,Ecuador,0.0,0.0
+958777,2022-09-23,10,Friendlies,Friendlies 1,FT,32,Egypt,1505,Niger,3.0,0.0
+960604,2022-09-23,10,Friendlies,Friendlies 3,FT,1548,Jordan,1565,Syria,2.0,0.0
+944079,2022-09-23,10,Friendlies,Friendlies 1,FT,6,Brazil,1504,Ghana,3.0,0.0
+942146,2022-09-23,10,Friendlies,Friendlies 1,FT,31,Morocco,2383,Chile,2.0,0.0
+946604,2022-09-23,10,Friendlies,Friendlies 1,FT,1500,Mali,1507,Zambia,1.0,0.0
+945811,2022-09-23,10,Friendlies,Friendlies 1,FT,1532,Algeria,1509,Guinea,1.0,0.0
+945810,2022-09-24,10,Friendlies,Friendlies 1,FT,26,Argentina,4672,Honduras,3.0,0.0
+943105,2022-09-24,10,Friendlies,Friendlies 3,FT,1558,Laos,1549,Maldives,1.0,3.0
+942167,2022-09-24,10,Friendlies,Friendlies 2,FT,1537,India,1546,Singapore,1.0,1.0
+953175,2022-09-24,10,Friendlies,Friendlies 3,FT,4460,Hong Kong,1556,Myanmar,0.0,0.0
+961014,2022-09-24,10,Friendlies,Friendlies 1,FT,1531,South Africa,1499,Sierra Leone,4.0,0.0
+959543,2022-09-24,10,Friendlies,Friendlies 1,FT,1571,Indonesia,5530,Curaçao,3.0,2.0
+958852,2022-09-24,10,Friendlies,Friendlies 1,FT,1554,Kyrgyzstan,4,Russia,1.0,2.0
+960483,2022-09-24,10,Friendlies,Friendlies 1,FT,1501,Ivory Coast,1534,Togo,2.0,1.0
+945812,2022-09-24,10,Friendlies,Friendlies 1,FT,2381,Bolivia,13,Senegal,0.0,2.0
+962282,2022-09-24,10,Friendlies,Friendlies 1,FT,1489,Tanzania,1519,Uganda,1.0,0.0
+962105,2022-09-24,10,Friendlies,Friendlies 3,FT,5533,Grenada,5541,St. Vincent / Grenadines,1.0,3.0
+942149,2022-09-24,10,Friendlies,Friendlies 1,FT,8,Colombia,5161,Guatemala,4.0,1.0
+942150,2022-09-25,10,Friendlies,Friendlies 1,FT,16,Mexico,30,Peru,1.0,0.0
+865800,2022-09-25,10,Friendlies,Friendlies 1,FT,4673,New Zealand,20,Australia,0.0,2.0
+961017,2022-09-25,10,Friendlies,Friendlies 3,FT,1505,Niger,1525,Liberia,0.0,0.0
+963021,2022-09-26,10,Friendlies,Friendlies 3,FT,1565,Syria,1567,Iraq,0.0,1.0
+963022,2022-09-26,10,Friendlies,Friendlies 3,FT,1548,Jordan,1552,Oman,1.0,0.0
+943106,2022-09-27,10,Friendlies,Friendlies 3,FT,5538,Brunei,1558,Laos,1.0,0.0
+945953,2022-09-27,10,Friendlies,Friendlies 1,FT,17,South Korea,1530,Cameroon,1.0,0.0
+942173,2022-09-27,10,Friendlies,Friendlies 3,FT,1545,Nepal,1560,Bangladesh,3.0,1.0
+942157,2022-09-27,10,Friendlies,Friendlies 1,FT,12,Japan,2382,Ecuador,0.0,0.0
+959549,2022-09-27,10,Friendlies,Friendlies 3,FT,1508,Congo DR,1499,Sierra Leone,3.0,0.0
+942168,2022-09-27,10,Friendlies,Friendlies 2,FT,1542,Vietnam,1537,India,3.0,0.0
+959544,2022-09-27,10,Friendlies,Friendlies 1,FT,1571,Indonesia,5530,Curaçao,2.0,1.0
+961018,2022-09-27,10,Friendlies,Friendlies 3,FT,1521,Equatorial Guinea,1534,Togo,2.0,2.0
+960603,2022-09-27,10,Friendlies,Friendlies 1,FT,13,Senegal,22,Iran,1.0,1.0
+959545,2022-09-27,10,Friendlies,Friendlies 1,FT,1563,United Arab Emirates,2379,Venezuela,0.0,4.0
+945813,2022-09-27,10,Friendlies,Friendlies 1,FT,1547,Bahrain,11,Panama,0.0,2.0
+961505,2022-09-27,10,Friendlies,Friendlies 1,FT,1531,South Africa,1520,Botswana,1.0,0.0
+942152,2022-09-27,10,Friendlies,Friendlies 1,FT,5529,Canada,7,Uruguay,0.0,2.0
+962286,2022-09-27,10,Friendlies,Friendlies 3,FT,1502,Burkina Faso,1524,Comoros,2.0,1.0
+962283,2022-09-27,10,Friendlies,Friendlies 1,FT,1526,Libya,1489,Tanzania,2.0,1.0
+942156,2022-09-27,10,Friendlies,Friendlies 1,FT,1569,Qatar,2383,Chile,2.0,2.0
+942155,2022-09-27,10,Friendlies,Friendlies 1,FT,23,Saudi Arabia,2384,USA,0.0,0.0
+958778,2022-09-27,10,Friendlies,Friendlies 1,FT,32,Egypt,1525,Liberia,3.0,0.0
+958779,2022-09-27,10,Friendlies,Friendlies 1,FT,1501,Ivory Coast,1509,Guinea,3.0,1.0
+945952,2022-09-27,10,Friendlies,Friendlies 1,FT,1568,Uzbekistan,29,Costa Rica,1.0,2.0
+946605,2022-09-27,10,Friendlies,Friendlies 1,FT,5164,Nicaragua,1504,Ghana,0.0,1.0
+944080,2022-09-27,10,Friendlies,Friendlies 1,FT,6,Brazil,28,Tunisia,5.0,1.0
+946606,2022-09-27,10,Friendlies,Friendlies 2,FT,1112,Malta,1116,Israel,2.0,1.0
+945814,2022-09-27,10,Friendlies,Friendlies 1,FT,1532,Algeria,19,Nigeria,2.0,1.0
+942154,2022-09-27,10,Friendlies,Friendlies 1,FT,2380,Paraguay,31,Morocco,0.0,0.0
+948279,2022-09-28,10,Friendlies,Friendlies 1,FT,26,Argentina,2385,Jamaica,3.0,0.0
+958780,2022-09-28,10,Friendlies,Friendlies 1,FT,5159,El Salvador,30,Peru,1.0,4.0
+942153,2022-09-28,10,Friendlies,Friendlies 1,FT,4672,Honduras,5161,Guatemala,2.0,1.0
+942151,2022-09-28,10,Friendlies,Friendlies 1,FT,16,Mexico,8,Colombia,2.0,3.0
+962106,2022-10-01,10,Friendlies,Friendlies 3,FT,5541,St. Vincent / Grenadines,5533,Grenada,1.0,5.0
+963368,2022-10-22,10,Friendlies,Friendlies 1,FT,23,Saudi Arabia,1105,FYR Macedonia,1.0,0.0
+964618,2022-10-23,10,Friendlies,Friendlies 1,FT,1569,Qatar,5161,Guatemala,2.0,0.0
+961016,2022-10-26,10,Friendlies,Friendlies 1,FT,23,Saudi Arabia,778,Albania,1.0,1.0
+966969,2022-10-27,10,Friendlies,Friendlies 1,FT,1569,Qatar,4672,Honduras,1.0,0.0
+942158,2022-10-30,10,Friendlies,Friendlies 1,FT,23,Saudi Arabia,4672,Honduras,0.0,0.0
+966908,2022-11-05,10,Friendlies,Friendlies 1,FT,1569,Qatar,11,Panama,2.0,1.0
+865399,2022-11-06,10,Friendlies,Friendlies 1,FT,23,Saudi Arabia,18,Iceland,1.0,0.0
+965547,2022-11-09,10,Friendlies,Friendlies 1,FT,1530,Cameroon,2385,Jamaica,1.0,1.0
+971144,2022-11-09,10,Friendlies,Friendlies 1,FT,1569,Qatar,778,Albania,1.0,0.0
+942159,2022-11-09,10,Friendlies,Friendlies 1,FT,16,Mexico,1567,Iraq,4.0,0.0
+965469,2022-11-10,10,Friendlies,Friendlies 1,FT,29,Costa Rica,19,Nigeria,2.0,0.0
+942160,2022-11-10,10,Friendlies,Friendlies 1,FT,11,Panama,23,Saudi Arabia,1.0,1.0
+968263,2022-11-10,10,Friendlies,Friendlies 1,FT,22,Iran,5164,Nicaragua,1.0,0.0
+968264,2022-11-11,10,Friendlies,Friendlies 1,FT,17,South Korea,18,Iceland,1.0,0.0
+967962,2022-11-11,10,Friendlies,Friendlies 1,FT,1547,Bahrain,5529,Canada,2.0,2.0
+965470,2022-11-12,10,Friendlies,Friendlies 1,FT,2382,Ecuador,1567,Iraq,0.0,0.0
+973239,2022-11-15,10,Friendlies,Friendlies 1,FT,2379,Venezuela,11,Panama,2.0,2.0
+970752,2022-11-15,10,Friendlies,Friendlies 2,FT,5532,Dominican Republic,2388,Cuba,2.0,4.0
+970194,2022-11-16,10,Friendlies,Friendlies 3,FT,1545,Nepal,5535,Pakistan,1.0,0.0
+863678,2022-11-16,10,Friendlies,Friendlies 1,FT,23,Saudi Arabia,3,Croatia,0.0,1.0
+965675,2022-11-16,10,Friendlies,Friendlies 2,FT,1568,Uzbekistan,1095,Kazakhstan,2.0,0.0
+959546,2022-11-16,10,Friendlies,Friendlies 1,FT,1563,United Arab Emirates,26,Argentina,0.0,5.0
+971145,2022-11-16,10,Friendlies,Friendlies 1,FT,1501,Ivory Coast,1528,Burundi,4.0,0.0
+964619,2022-11-16,10,Friendlies,Friendlies 1,FT,24,Poland,2383,Chile,1.0,0.0
+958853,2022-11-16,10,Friendlies,Friendlies 1,FT,770,Czech Republic,1098,Faroe Islands,5.0,0.0
+965672,2022-11-16,10,Friendlies,Friendlies 1,FT,777,Türkiye,1108,Scotland,2.0,1.0
+962098,2022-11-16,10,Friendlies,Friendlies 1,FT,1110,Andorra,775,Austria,0.0,1.0
+968151,2022-11-16,10,Friendlies,Friendlies 2,FT,1111,Kosovo,1094,Armenia,2.0,2.0
+962103,2022-11-16,10,Friendlies,Friendlies 2,FT,1114,Moldova,1096,Azerbaijan,1.0,2.0
+961506,2022-11-16,10,Friendlies,Friendlies 1,FT,1552,Oman,25,Germany,0.0,1.0
+968266,2022-11-16,10,Friendlies,Friendlies 2,FT,1093,Gibraltar,1107,Liechtenstein,2.0,0.0
+953171,2022-11-16,10,Friendlies,Friendlies 1,FT,1106,Cyprus,1103,Bulgaria,0.0,2.0
+942161,2022-11-16,10,Friendlies,Friendlies 1,FT,16,Mexico,5,Sweden,1.0,2.0
+971941,2022-11-16,10,Friendlies,Friendlies 1,FT,1532,Algeria,1500,Mali,1.0,1.0
+962099,2022-11-16,10,Friendlies,Friendlies 1,FT,778,Albania,768,Italy,1.0,3.0
+966909,2022-11-16,10,Friendlies,Friendlies 2,FT,5540,St. Lucia,1115,San Marino,1.0,1.0
+965673,2022-11-17,10,Friendlies,Friendlies 1,FT,30,Peru,2380,Paraguay,1.0,0.0
+970023,2022-11-17,10,Friendlies,Friendlies 2,FT,5164,Nicaragua,5159,El Salvador,1.0,0.0
+942162,2022-11-17,10,Friendlies,Friendlies 1,FT,1504,Ghana,15,Switzerland,2.0,0.0
+973268,2022-11-17,10,Friendlies,Friendlies 3,FT,1529,Angola,1520,Botswana,1.0,0.0
+959633,2022-11-17,10,Friendlies,Friendlies 1,FT,12,Japan,5529,Canada,1.0,2.0
+970021,2022-11-17,10,Friendlies,Friendlies 1,FT,1536,Tajikistan,4,Russia,0.0,0.0
+970751,2022-11-17,10,Friendlies,Friendlies 1,FT,31,Morocco,1104,Georgia,3.0,0.0
+973379,2022-11-17,10,Friendlies,Friendlies 3,FT,1514,Rwanda,1510,Sudan,0.0,0.0
+962101,2022-11-17,10,Friendlies,Friendlies 1,FT,1548,Jordan,9,Spain,1.0,3.0
+968565,2022-11-17,10,Friendlies,Friendlies 2,FT,1565,Syria,1100,Belarus,0.0,1.0
+942163,2022-11-17,10,Friendlies,Friendlies 1,FT,774,Romania,1091,Slovenia,1.0,2.0
+962100,2022-11-17,10,Friendlies,Friendlies 1,FT,1105,FYR Macedonia,1099,Finland,1.0,1.0
+961132,2022-11-17,10,Friendlies,Friendlies 1,FT,1109,Montenegro,773,Slovakia,2.0,2.0
+968265,2022-11-17,10,Friendlies,Friendlies 1,FT,1112,Malta,1117,Greece,2.0,2.0
+973546,2022-11-17,10,Friendlies,Friendlies 3,FT,1513,Guinea-Bissau,1503,Gabon,1.0,3.0
+967578,2022-11-17,10,Friendlies,Friendlies 1,FT,1116,Israel,1507,Zambia,4.0,2.0
+971146,2022-11-17,10,Friendlies,Friendlies 1,FT,1531,South Africa,1512,Mozambique,2.0,1.0
+959634,2022-11-17,10,Friendlies,Friendlies 1,FT,27,Portugal,19,Nigeria,4.0,0.0
+953399,2022-11-17,10,Friendlies,Friendlies 1,FT,1102,Luxembourg,769,Hungary,2.0,2.0
+962524,2022-11-17,10,Friendlies,Friendlies 1,FT,776,Rep. Of Ireland,1090,Norway,1.0,2.0
+965548,2022-11-18,10,Friendlies,Friendlies 1,FT,1530,Cameroon,11,Panama,1.0,1.0
+958281,2022-11-18,10,Friendlies,Friendlies 1,FT,1,Belgium,32,Egypt,1.0,2.0
+943408,2022-11-18,10,Friendlies,Friendlies 1,FT,1547,Bahrain,14,Serbia,1.0,5.0
+970753,2022-11-18,10,Friendlies,Friendlies 2,FT,5532,Dominican Republic,2388,Cuba,1.0,1.0
+973380,2022-11-19,10,Friendlies,Friendlies 3,FT,1510,Sudan,1514,Rwanda,0.0,1.0
+966912,2022-11-19,10,Friendlies,Friendlies 3,FT,1570,Kuwait,1551,Lebanon,2.0,0.0
+959547,2022-11-19,10,Friendlies,Friendlies 2,FT,1563,United Arab Emirates,1095,Kazakhstan,2.0,1.0
+971147,2022-11-19,10,Friendlies,Friendlies 1,FT,1502,Burkina Faso,1501,Ivory Coast,2.0,1.0
+968152,2022-11-19,10,Friendlies,Friendlies 2,FT,778,Albania,1094,Armenia,2.0,0.0
+965502,2022-11-19,10,Friendlies,Friendlies 1,FT,777,Türkiye,770,Czech Republic,2.0,1.0
+968267,2022-11-19,10,Friendlies,Friendlies 2,FT,1093,Gibraltar,1110,Andorra,1.0,0.0
+967581,2022-11-19,10,Friendlies,Friendlies 2,FT,1111,Kosovo,1098,Faroe Islands,1.0,1.0
+969023,2022-11-19,10,Friendlies,Friendlies 1,FT,5,Sweden,1532,Algeria,2.0,0.0
+965674,2022-11-20,10,Friendlies,Friendlies 1,FT,30,Peru,2381,Bolivia,1.0,0.0
+967579,2022-11-20,10,Friendlies,Friendlies 1,FT,8,Colombia,2380,Paraguay,2.0,0.0
+967582,2022-11-20,10,Friendlies,Friendlies 2,FT,5161,Guatemala,5164,Nicaragua,3.0,1.0
+971942,2022-11-20,10,Friendlies,Friendlies 1,FT,1568,Uzbekistan,4,Russia,0.0,0.0
+967580,2022-11-20,10,Friendlies,Friendlies 1,FT,773,Slovakia,2383,Chile,0.0,0.0
+962414,2022-11-20,10,Friendlies,Friendlies 1,FT,1090,Norway,1099,Finland,1.0,1.0
+962104,2022-11-20,10,Friendlies,Friendlies 2,FT,1105,FYR Macedonia,1096,Azerbaijan,1.0,3.0
+973547,2022-11-20,10,Friendlies,Friendlies 3,FT,1513,Guinea-Bissau,1492,Gambia,0.0,0.0
+971148,2022-11-20,10,Friendlies,Friendlies 1,FT,1531,South Africa,1529,Angola,1.0,1.0
+942165,2022-11-20,10,Friendlies,Friendlies 1,FT,1091,Slovenia,1109,Montenegro,1.0,0.0
+953172,2022-11-20,10,Friendlies,Friendlies 1,FT,1102,Luxembourg,1103,Bulgaria,0.0,0.0
+971893,2022-11-20,10,Friendlies,Friendlies 2,FT,1552,Oman,1100,Belarus,2.0,0.0
+966910,2022-11-20,10,Friendlies,Friendlies 2,FT,1116,Israel,1106,Cyprus,2.0,3.0
+973240,2022-11-20,10,Friendlies,Friendlies 1,FT,1565,Syria,2379,Venezuela,1.0,2.0
+942164,2022-11-20,10,Friendlies,Friendlies 1,FT,1114,Moldova,774,Romania,0.0,5.0
+962525,2022-11-20,10,Friendlies,Friendlies 1,FT,1112,Malta,776,Rep. Of Ireland,0.0,1.0
+953173,2022-11-20,10,Friendlies,Friendlies 1,FT,769,Hungary,1117,Greece,2.0,1.0
+962102,2022-11-20,10,Friendlies,Friendlies 1,FT,775,Austria,768,Italy,2.0,0.0
+966911,2022-11-20,10,Friendlies,Friendlies 2,FT,5540,St. Lucia,1115,San Marino,1.0,0.0
+970024,2022-12-09,10,Friendlies,Friendlies 3,FT,1538,Malaysia,1543,Cambodia,4.0,0.0
+972953,2022-12-11,10,Friendlies,Friendlies 1,FT,1564,Thailand,1556,Myanmar,6.0,0.0
+978613,2022-12-14,10,Friendlies,Friendlies 3,FT,1542,Vietnam,1555,Philippines,1.0,0.0
+971894,2022-12-14,10,Friendlies,Friendlies 3,FT,1538,Malaysia,1549,Maldives,3.0,0.0
+972954,2022-12-14,10,Friendlies,Friendlies 1,FT,1564,Thailand,1557,Chinese Taipei,0.0,1.0
+972182,2022-12-17,10,Friendlies,Friendlies 3,FT,1546,Singapore,1549,Maldives,3.0,1.0
+969914,2022-12-23,10,Friendlies,Friendlies 3,FT,1552,Oman,1565,Syria,2.0,1.0
+984410,2022-12-30,10,Friendlies,Friendlies 3,FT,1567,Iraq,1570,Kuwait,1.0,0.0
+969915,2022-12-30,10,Friendlies,Friendlies 3,FT,1565,Syria,1552,Oman,0.0,1.0
+978093,2022-12-30,10,Friendlies,Friendlies 2,FT,1563,United Arab Emirates,1551,Lebanon,1.0,0.0

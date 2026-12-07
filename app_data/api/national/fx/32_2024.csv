@@ -1,0 +1,205 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1323239,2025-03-21,32,World Cup - Qualification Europe,Group Stage - 1,FT,1106,Cyprus,1115,San Marino,2,0
+1323242,2025-03-21,32,World Cup - Qualification Europe,Group Stage - 1,FT,10,England,778,Albania,2,0
+1323238,2025-03-21,32,World Cup - Qualification Europe,Group Stage - 1,FT,24,Poland,1097,Lithuania,1,0
+1323240,2025-03-21,32,World Cup - Qualification Europe,Group Stage - 1,FT,774,Romania,1113,Bosnia & Herzegovina,0,1
+1323241,2025-03-21,32,World Cup - Qualification Europe,Group Stage - 1,FT,1110,Andorra,1092,Latvia,0,1
+1323237,2025-03-21,32,World Cup - Qualification Europe,Group Stage - 1,FT,1112,Malta,1099,Finland,0,1
+1323243,2025-03-22,32,World Cup - Qualification Europe,Group Stage - 1,FT,1107,Liechtenstein,1105,FYR Macedonia,0,3
+1323245,2025-03-22,32,World Cup - Qualification Europe,Group Stage - 1,FT,1109,Montenegro,1093,Gibraltar,3,1
+1323244,2025-03-22,32,World Cup - Qualification Europe,Group Stage - 1,FT,1114,Moldova,1090,Norway,0,5
+1323247,2025-03-22,32,World Cup - Qualification Europe,Group Stage - 1,FT,767,Wales,1095,Kazakhstan,3,1
+1323248,2025-03-22,32,World Cup - Qualification Europe,Group Stage - 1,FT,770,Czech Republic,1098,Faroe Islands,2,1
+1323246,2025-03-22,32,World Cup - Qualification Europe,Group Stage - 1,FT,1116,Israel,1101,Estonia,2,1
+1323249,2025-03-24,32,World Cup - Qualification Europe,Group Stage - 2,FT,1097,Lithuania,1099,Finland,2,2
+1323254,2025-03-24,32,World Cup - Qualification Europe,Group Stage - 2,FT,10,England,1092,Latvia,3,0
+1323250,2025-03-24,32,World Cup - Qualification Europe,Group Stage - 2,FT,24,Poland,1112,Malta,2,0
+1323253,2025-03-24,32,World Cup - Qualification Europe,Group Stage - 2,FT,778,Albania,1110,Andorra,3,0
+1323251,2025-03-24,32,World Cup - Qualification Europe,Group Stage - 2,FT,1113,Bosnia & Herzegovina,1106,Cyprus,2,1
+1323252,2025-03-24,32,World Cup - Qualification Europe,Group Stage - 2,FT,1115,San Marino,774,Romania,1,5
+1323256,2025-03-25,32,World Cup - Qualification Europe,Group Stage - 2,FT,1114,Moldova,1101,Estonia,2,3
+1323259,2025-03-25,32,World Cup - Qualification Europe,Group Stage - 2,FT,1093,Gibraltar,770,Czech Republic,0,4
+1323258,2025-03-25,32,World Cup - Qualification Europe,Group Stage - 2,FT,1105,FYR Macedonia,767,Wales,1,1
+1323257,2025-03-25,32,World Cup - Qualification Europe,Group Stage - 2,FT,1107,Liechtenstein,1095,Kazakhstan,0,2
+1323260,2025-03-25,32,World Cup - Qualification Europe,Group Stage - 2,FT,1109,Montenegro,1098,Faroe Islands,1,0
+1323255,2025-03-25,32,World Cup - Qualification Europe,Group Stage - 2,FT,1116,Israel,1090,Norway,2,4
+1323263,2025-06-06,32,World Cup - Qualification Europe,Group Stage - 3,FT,767,Wales,1107,Liechtenstein,3,0
+1323264,2025-06-06,32,World Cup - Qualification Europe,Group Stage - 3,FT,770,Czech Republic,1109,Montenegro,2,0
+1366273,2025-06-06,32,World Cup - Qualification Europe,Group Stage - 3,FT,1090,Norway,768,Italy,3,0
+1366274,2025-06-06,32,World Cup - Qualification Europe,Group Stage - 3,FT,1093,Gibraltar,3,Croatia,0,7
+1323261,2025-06-06,32,World Cup - Qualification Europe,Group Stage - 3,FT,1101,Estonia,1116,Israel,1,3
+1323262,2025-06-06,32,World Cup - Qualification Europe,Group Stage - 3,FT,1105,FYR Macedonia,1,Belgium,1,1
+1323265,2025-06-07,32,World Cup - Qualification Europe,Group Stage - 3,FT,1113,Bosnia & Herzegovina,1115,San Marino,1,0
+1323267,2025-06-07,32,World Cup - Qualification Europe,Group Stage - 3,FT,1110,Andorra,10,England,0,1
+1323266,2025-06-07,32,World Cup - Qualification Europe,Group Stage - 3,FT,1112,Malta,1097,Lithuania,0,0
+1323268,2025-06-07,32,World Cup - Qualification Europe,Group Stage - 3,FT,775,Austria,774,Romania,2,1
+1323269,2025-06-07,32,World Cup - Qualification Europe,Group Stage - 3,FT,778,Albania,14,Serbia,0,0
+1366275,2025-06-07,32,World Cup - Qualification Europe,Group Stage - 3,FT,1099,Finland,1118,Netherlands,0,2
+1323270,2025-06-09,32,World Cup - Qualification Europe,Group Stage - 4,FT,1095,Kazakhstan,1105,FYR Macedonia,0,1
+1323272,2025-06-09,32,World Cup - Qualification Europe,Group Stage - 4,FT,1,Belgium,767,Wales,4,3
+1366277,2025-06-09,32,World Cup - Qualification Europe,Group Stage - 4,FT,3,Croatia,770,Czech Republic,5,1
+1366276,2025-06-09,32,World Cup - Qualification Europe,Group Stage - 4,FT,768,Italy,1114,Moldova,2,0
+1323273,2025-06-09,32,World Cup - Qualification Europe,Group Stage - 4,FT,1098,Faroe Islands,1093,Gibraltar,2,1
+1323271,2025-06-09,32,World Cup - Qualification Europe,Group Stage - 4,FT,1101,Estonia,1090,Norway,0,1
+1323278,2025-06-10,32,World Cup - Qualification Europe,Group Stage - 4,FT,14,Serbia,1110,Andorra,3,0
+1323275,2025-06-10,32,World Cup - Qualification Europe,Group Stage - 4,FT,774,Romania,1106,Cyprus,2,0
+1323277,2025-06-10,32,World Cup - Qualification Europe,Group Stage - 4,FT,1092,Latvia,778,Albania,1,1
+1323274,2025-06-10,32,World Cup - Qualification Europe,Group Stage - 4,FT,1099,Finland,24,Poland,2,1
+1323276,2025-06-10,32,World Cup - Qualification Europe,Group Stage - 4,FT,1115,San Marino,775,Austria,0,4
+1366278,2025-06-10,32,World Cup - Qualification Europe,Group Stage - 4,FT,1118,Netherlands,1112,Malta,8,0
+1323279,2025-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,1095,Kazakhstan,767,Wales,0,1
+1323282,2025-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,1097,Lithuania,1112,Malta,1,1
+1323280,2025-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,1104,Georgia,777,Türkiye,2,3
+1366279,2025-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,773,Slovakia,25,Germany,2,0
+1323281,2025-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,1102,Luxembourg,771,Northern Ireland,1,3
+1366280,2025-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,1103,Bulgaria,9,Spain,0,3
+1323283,2025-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,1107,Liechtenstein,1,Belgium,0,6
+1366281,2025-09-04,32,World Cup - Qualification Europe,Group Stage - 5,FT,1118,Netherlands,24,Poland,1,1
+1323285,2025-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,15,Switzerland,1111,Kosovo,4,0
+1323287,2025-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,18,Iceland,1096,Azerbaijan,5,0
+1366282,2025-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,21,Denmark,1108,Scotland,0,0
+1366284,2025-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,768,Italy,1101,Estonia,5,0
+1366283,2025-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,772,Ukraine,2,France,0,2
+1323284,2025-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,1091,Slovenia,5,Sweden,2,2
+1366285,2025-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,1098,Faroe Islands,3,Croatia,0,1
+1323289,2025-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,1109,Montenegro,770,Czech Republic,0,2
+1323288,2025-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,1114,Moldova,1116,Israel,0,4
+1323286,2025-09-05,32,World Cup - Qualification Europe,Group Stage - 5,FT,1117,Greece,1100,Belarus,5,1
+1323290,2025-09-06,32,World Cup - Qualification Europe,Group Stage - 5,FT,1092,Latvia,14,Serbia,0,1
+1323291,2025-09-06,32,World Cup - Qualification Europe,Group Stage - 5,FT,10,England,1110,Andorra,2,0
+1366286,2025-09-06,32,World Cup - Qualification Europe,Group Stage - 5,FT,1094,Armenia,27,Portugal,0,5
+1323293,2025-09-06,32,World Cup - Qualification Europe,Group Stage - 5,FT,775,Austria,1106,Cyprus,1,0
+1323292,2025-09-06,32,World Cup - Qualification Europe,Group Stage - 5,FT,776,Rep. Of Ireland,769,Hungary,2,2
+1323294,2025-09-06,32,World Cup - Qualification Europe,Group Stage - 5,FT,1115,San Marino,1113,Bosnia & Herzegovina,0,6
+1323295,2025-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,1104,Georgia,1103,Bulgaria,3,0
+1366287,2025-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,1097,Lithuania,1118,Netherlands,2,3
+1323296,2025-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,1105,FYR Macedonia,1107,Liechtenstein,5,0
+1323299,2025-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,1,Belgium,1095,Kazakhstan,6,0
+1323298,2025-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,24,Poland,1099,Finland,3,1
+1366288,2025-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,25,Germany,771,Northern Ireland,3,1
+1366289,2025-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,777,Türkiye,9,Spain,0,6
+1323297,2025-09-07,32,World Cup - Qualification Europe,Group Stage - 6,FT,1102,Luxembourg,773,Slovakia,0,1
+1366292,2025-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,3,Croatia,1109,Montenegro,4,0
+1323301,2025-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,15,Switzerland,1091,Slovenia,3,0
+1323304,2025-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,1093,Gibraltar,1098,Faroe Islands,0,1
+1323302,2025-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,1100,Belarus,1108,Scotland,0,2
+1323300,2025-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,1111,Kosovo,5,Sweden,2,0
+1366291,2025-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,1116,Israel,768,Italy,4,5
+1366290,2025-09-08,32,World Cup - Qualification Europe,Group Stage - 6,FT,1117,Greece,21,Denmark,0,3
+1323306,2025-09-09,32,World Cup - Qualification Europe,Group Stage - 6,FT,1094,Armenia,776,Rep. Of Ireland,2,1
+1323305,2025-09-09,32,World Cup - Qualification Europe,Group Stage - 6,FT,1096,Azerbaijan,772,Ukraine,1,1
+1366293,2025-09-09,32,World Cup - Qualification Europe,Group Stage - 6,FT,2,France,18,Iceland,2,1
+1323310,2025-09-09,32,World Cup - Qualification Europe,Group Stage - 6,FT,14,Serbia,10,England,0,5
+1366294,2025-09-09,32,World Cup - Qualification Europe,Group Stage - 6,FT,769,Hungary,27,Portugal,2,3
+1323309,2025-09-09,32,World Cup - Qualification Europe,Group Stage - 6,FT,778,Albania,1092,Latvia,1,0
+1323303,2025-09-09,32,World Cup - Qualification Europe,Group Stage - 6,FT,1090,Norway,1114,Moldova,11,1
+1323308,2025-09-09,32,World Cup - Qualification Europe,Group Stage - 6,FT,1106,Cyprus,774,Romania,2,2
+1323307,2025-09-09,32,World Cup - Qualification Europe,Group Stage - 6,FT,1113,Bosnia & Herzegovina,775,Austria,1,2
+1323312,2025-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,1099,Finland,1097,Lithuania,2,1
+1366297,2025-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,770,Czech Republic,3,Croatia,0,0
+1323313,2025-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,775,Austria,1115,San Marino,10,0
+1323315,2025-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,1098,Faroe Islands,1109,Montenegro,4,0
+1366295,2025-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,1100,Belarus,21,Denmark,0,6
+1323314,2025-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,1106,Cyprus,1113,Bosnia & Herzegovina,2,2
+1323311,2025-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,1108,Scotland,1117,Greece,3,1
+1366296,2025-10-09,32,World Cup - Qualification Europe,Group Stage - 7,FT,1112,Malta,1118,Netherlands,0,4
+1323316,2025-10-10,32,World Cup - Qualification Europe,Group Stage - 7,FT,1095,Kazakhstan,1107,Liechtenstein,4,0
+1323321,2025-10-10,32,World Cup - Qualification Europe,Group Stage - 7,FT,1,Belgium,1105,FYR Macedonia,0,0
+1366299,2025-10-10,32,World Cup - Qualification Europe,Group Stage - 7,FT,2,France,1096,Azerbaijan,3,0
+1323319,2025-10-10,32,World Cup - Qualification Europe,Group Stage - 7,FT,5,Sweden,15,Switzerland,0,2
+1323320,2025-10-10,32,World Cup - Qualification Europe,Group Stage - 7,FT,18,Iceland,772,Ukraine,3,5
+1366298,2025-10-10,32,World Cup - Qualification Europe,Group Stage - 7,FT,25,Germany,1102,Luxembourg,4,0
+1323317,2025-10-10,32,World Cup - Qualification Europe,Group Stage - 7,FT,771,Northern Ireland,773,Slovakia,2,0
+1323318,2025-10-10,32,World Cup - Qualification Europe,Group Stage - 7,FT,1111,Kosovo,1091,Slovenia,0,0
+1323322,2025-10-11,32,World Cup - Qualification Europe,Group Stage - 7,FT,1092,Latvia,1110,Andorra,2,2
+1323323,2025-10-11,32,World Cup - Qualification Europe,Group Stage - 7,FT,769,Hungary,1094,Armenia,2,0
+1323324,2025-10-11,32,World Cup - Qualification Europe,Group Stage - 7,FT,1090,Norway,1116,Israel,5,0
+1366300,2025-10-11,32,World Cup - Qualification Europe,Group Stage - 7,FT,9,Spain,1104,Georgia,2,0
+1323326,2025-10-11,32,World Cup - Qualification Europe,Group Stage - 7,FT,14,Serbia,778,Albania,0,1
+1366301,2025-10-11,32,World Cup - Qualification Europe,Group Stage - 7,FT,27,Portugal,776,Rep. Of Ireland,1,0
+1366302,2025-10-11,32,World Cup - Qualification Europe,Group Stage - 7,FT,1101,Estonia,768,Italy,1,3
+1323325,2025-10-11,32,World Cup - Qualification Europe,Group Stage - 7,FT,1103,Bulgaria,777,Türkiye,1,6
+1323327,2025-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,1115,San Marino,1106,Cyprus,0,4
+1323329,2025-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,1098,Faroe Islands,770,Czech Republic,2,1
+1323328,2025-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,1108,Scotland,1100,Belarus,2,1
+1366303,2025-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,1118,Netherlands,1099,Finland,4,0
+1366305,2025-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,3,Croatia,1093,Gibraltar,3,0
+1366304,2025-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,21,Denmark,1117,Greece,3,1
+1323331,2025-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,774,Romania,775,Austria,1,0
+1323330,2025-10-12,32,World Cup - Qualification Europe,Group Stage - 8,FT,1097,Lithuania,24,Poland,0,2
+1323334,2025-10-13,32,World Cup - Qualification Europe,Group Stage - 8,FT,5,Sweden,1111,Kosovo,0,1
+1366307,2025-10-13,32,World Cup - Qualification Europe,Group Stage - 8,FT,18,Iceland,2,France,2,2
+1323337,2025-10-13,32,World Cup - Qualification Europe,Group Stage - 8,FT,767,Wales,1,Belgium,2,4
+1366306,2025-10-13,32,World Cup - Qualification Europe,Group Stage - 8,FT,771,Northern Ireland,25,Germany,0,1
+1323335,2025-10-13,32,World Cup - Qualification Europe,Group Stage - 8,FT,772,Ukraine,1096,Azerbaijan,2,1
+1323332,2025-10-13,32,World Cup - Qualification Europe,Group Stage - 8,FT,773,Slovakia,1102,Luxembourg,2,0
+1323333,2025-10-13,32,World Cup - Qualification Europe,Group Stage - 8,FT,1091,Slovenia,15,Switzerland,0,0
+1323336,2025-10-13,32,World Cup - Qualification Europe,Group Stage - 8,FT,1105,FYR Macedonia,1095,Kazakhstan,1,1
+1323340,2025-10-14,32,World Cup - Qualification Europe,Group Stage - 8,FT,1101,Estonia,1114,Moldova,1,1
+1366308,2025-10-14,32,World Cup - Qualification Europe,Group Stage - 8,FT,9,Spain,1103,Bulgaria,4,0
+1366309,2025-10-14,32,World Cup - Qualification Europe,Group Stage - 8,FT,27,Portugal,769,Hungary,2,2
+1366310,2025-10-14,32,World Cup - Qualification Europe,Group Stage - 8,FT,768,Italy,1116,Israel,3,0
+1323339,2025-10-14,32,World Cup - Qualification Europe,Group Stage - 8,FT,776,Rep. Of Ireland,1094,Armenia,1,0
+1323338,2025-10-14,32,World Cup - Qualification Europe,Group Stage - 8,FT,777,Türkiye,1104,Georgia,4,1
+1323342,2025-10-14,32,World Cup - Qualification Europe,Group Stage - 8,FT,1092,Latvia,10,England,0,5
+1323341,2025-10-14,32,World Cup - Qualification Europe,Group Stage - 8,FT,1110,Andorra,14,Serbia,1,3
+1323345,2025-11-13,32,World Cup - Qualification Europe,Group Stage - 9,FT,1090,Norway,1101,Estonia,4,1
+1323344,2025-11-13,32,World Cup - Qualification Europe,Group Stage - 9,FT,1094,Armenia,769,Hungary,0,1
+1323343,2025-11-13,32,World Cup - Qualification Europe,Group Stage - 9,FT,1096,Azerbaijan,18,Iceland,0,2
+1366311,2025-11-13,32,World Cup - Qualification Europe,Group Stage - 9,FT,2,France,772,Ukraine,4,0
+1323347,2025-11-13,32,World Cup - Qualification Europe,Group Stage - 9,FT,10,England,14,Serbia,2,0
+1366312,2025-11-13,32,World Cup - Qualification Europe,Group Stage - 9,FT,776,Rep. Of Ireland,27,Portugal,2,0
+1323346,2025-11-13,32,World Cup - Qualification Europe,Group Stage - 9,FT,1110,Andorra,778,Albania,0,1
+1366313,2025-11-13,32,World Cup - Qualification Europe,Group Stage - 9,FT,1114,Moldova,768,Italy,0,2
+1323348,2025-11-14,32,World Cup - Qualification Europe,Group Stage - 9,FT,1099,Finland,1112,Malta,0,1
+1366316,2025-11-14,32,World Cup - Qualification Europe,Group Stage - 9,FT,3,Croatia,1098,Faroe Islands,3,1
+1366315,2025-11-14,32,World Cup - Qualification Europe,Group Stage - 9,FT,24,Poland,1118,Netherlands,1,1
+1323349,2025-11-14,32,World Cup - Qualification Europe,Group Stage - 9,FT,773,Slovakia,771,Northern Ireland,1,0
+1323350,2025-11-14,32,World Cup - Qualification Europe,Group Stage - 9,FT,1093,Gibraltar,1109,Montenegro,1,2
+1366314,2025-11-14,32,World Cup - Qualification Europe,Group Stage - 9,FT,1102,Luxembourg,25,Germany,0,2
+1323351,2025-11-15,32,World Cup - Qualification Europe,Group Stage - 9,FT,1095,Kazakhstan,1,Belgium,1,1
+1323352,2025-11-15,32,World Cup - Qualification Europe,Group Stage - 9,FT,777,Türkiye,1103,Bulgaria,2,0
+1366317,2025-11-15,32,World Cup - Qualification Europe,Group Stage - 9,FT,1104,Georgia,9,Spain,0,4
+1323353,2025-11-15,32,World Cup - Qualification Europe,Group Stage - 9,FT,1106,Cyprus,775,Austria,0,2
+1323354,2025-11-15,32,World Cup - Qualification Europe,Group Stage - 9,FT,1107,Liechtenstein,767,Wales,0,1
+1323356,2025-11-15,32,World Cup - Qualification Europe,Group Stage - 9,FT,15,Switzerland,5,Sweden,4,1
+1366318,2025-11-15,32,World Cup - Qualification Europe,Group Stage - 9,FT,21,Denmark,1100,Belarus,2,2
+1323355,2025-11-15,32,World Cup - Qualification Europe,Group Stage - 9,FT,1091,Slovenia,1111,Kosovo,0,2
+1323358,2025-11-15,32,World Cup - Qualification Europe,Group Stage - 9,FT,1113,Bosnia & Herzegovina,774,Romania,3,1
+1323357,2025-11-15,32,World Cup - Qualification Europe,Group Stage - 9,FT,1117,Greece,1108,Scotland,3,2
+1366319,2025-11-16,32,World Cup - Qualification Europe,Group Stage - 10,FT,27,Portugal,1094,Armenia,9,1
+1323359,2025-11-16,32,World Cup - Qualification Europe,Group Stage - 10,FT,769,Hungary,776,Rep. Of Ireland,2,3
+1323362,2025-11-16,32,World Cup - Qualification Europe,Group Stage - 10,FT,14,Serbia,1092,Latvia,2,1
+1323360,2025-11-16,32,World Cup - Qualification Europe,Group Stage - 10,FT,772,Ukraine,18,Iceland,2,0
+1323361,2025-11-16,32,World Cup - Qualification Europe,Group Stage - 10,FT,778,Albania,10,England,0,2
+1366320,2025-11-16,32,World Cup - Qualification Europe,Group Stage - 10,FT,1096,Azerbaijan,2,France,1,3
+1366321,2025-11-16,32,World Cup - Qualification Europe,Group Stage - 10,FT,768,Italy,1090,Norway,1,4
+1323363,2025-11-16,32,World Cup - Qualification Europe,Group Stage - 10,FT,1116,Israel,1114,Moldova,4,1
+1366322,2025-11-17,32,World Cup - Qualification Europe,Group Stage - 10,FT,25,Germany,773,Slovakia,6,0
+1323366,2025-11-17,32,World Cup - Qualification Europe,Group Stage - 10,FT,770,Czech Republic,1093,Gibraltar,6,0
+1323364,2025-11-17,32,World Cup - Qualification Europe,Group Stage - 10,FT,771,Northern Ireland,1102,Luxembourg,1,0
+1366324,2025-11-17,32,World Cup - Qualification Europe,Group Stage - 10,FT,1109,Montenegro,3,Croatia,2,3
+1323365,2025-11-17,32,World Cup - Qualification Europe,Group Stage - 10,FT,1112,Malta,24,Poland,2,3
+1366323,2025-11-17,32,World Cup - Qualification Europe,Group Stage - 10,FT,1118,Netherlands,1097,Lithuania,4,0
+1323373,2025-11-18,32,World Cup - Qualification Europe,Group Stage - 10,FT,1,Belgium,1107,Liechtenstein,7,0
+1323368,2025-11-18,32,World Cup - Qualification Europe,Group Stage - 10,FT,5,Sweden,1091,Slovenia,1,1
+1366326,2025-11-18,32,World Cup - Qualification Europe,Group Stage - 10,FT,9,Spain,777,Türkiye,2,2
+1323374,2025-11-18,32,World Cup - Qualification Europe,Group Stage - 10,FT,767,Wales,1105,FYR Macedonia,7,1
+1323372,2025-11-18,32,World Cup - Qualification Europe,Group Stage - 10,FT,774,Romania,1115,San Marino,7,1
+1323371,2025-11-18,32,World Cup - Qualification Europe,Group Stage - 10,FT,775,Austria,1113,Bosnia & Herzegovina,1,1
+1323369,2025-11-18,32,World Cup - Qualification Europe,Group Stage - 10,FT,1100,Belarus,1117,Greece,0,0
+1323370,2025-11-18,32,World Cup - Qualification Europe,Group Stage - 10,FT,1103,Bulgaria,1104,Georgia,2,1
+1366325,2025-11-18,32,World Cup - Qualification Europe,Group Stage - 10,FT,1108,Scotland,21,Denmark,4,2
+1323367,2025-11-18,32,World Cup - Qualification Europe,Group Stage - 10,FT,1111,Kosovo,15,Switzerland,1,1
+1487922,2026-03-26,32,World Cup - Qualification Europe,Semi-finals,FT,777,Türkiye,774,Romania,1,0
+1487924,2026-03-26,32,World Cup - Qualification Europe,Semi-finals,FT,21,Denmark,1105,FYR Macedonia,4,0
+1487926,2026-03-26,32,World Cup - Qualification Europe,Semi-finals,FT,24,Poland,778,Albania,2,1
+1487929,2026-03-26,32,World Cup - Qualification Europe,Semi-finals,PEN,767,Wales,1113,Bosnia & Herzegovina,1,1
+1487925,2026-03-26,32,World Cup - Qualification Europe,Semi-finals,FT,768,Italy,771,Northern Ireland,2,0
+1487923,2026-03-26,32,World Cup - Qualification Europe,Semi-finals,PEN,770,Czech Republic,776,Rep. Of Ireland,2,2
+1487928,2026-03-26,32,World Cup - Qualification Europe,Semi-finals,FT,772,Ukraine,5,Sweden,1,3
+1487927,2026-03-26,32,World Cup - Qualification Europe,Semi-finals,FT,773,Slovakia,1111,Kosovo,3,4
+1537581,2026-03-31,32,World Cup - Qualification Europe,Final,FT,5,Sweden,24,Poland,3,2
+1537579,2026-03-31,32,World Cup - Qualification Europe,Final,PEN,770,Czech Republic,21,Denmark,1,1
+1537580,2026-03-31,32,World Cup - Qualification Europe,Final,FT,1111,Kosovo,777,Türkiye,0,1
+1537578,2026-03-31,32,World Cup - Qualification Europe,Final,PEN,1113,Bosnia & Herzegovina,768,Italy,1,1

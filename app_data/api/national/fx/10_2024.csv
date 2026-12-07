@@ -1,0 +1,395 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1155246,2024-01-07,10,Friendlies,Friendlies 1,CANC,31,Morocco,1492,Gambia,,
+1155248,2024-01-08,10,Friendlies,Friendlies 1,CANC,1504,Ghana,1520,Botswana,,
+1155247,2024-01-08,10,Friendlies,Friendlies 1,CANC,1530,Cameroon,1521,Equatorial Guinea,,
+1189527,2024-03-21,10,Friendlies,World: Friendly International,CANC,10316,Zambia U20,16198,Zimbabwe U20,,
+1189576,2024-03-24,10,Friendlies,World: Friendly International,CANC,21467,Finland U18,23257,Georgia U18,,
+1174681,2024-03-25,10,Friendlies,Friendlies 1,CANC,4,Russia,2380,Paraguay,,
+1189614,2024-03-26,10,Friendlies,World: Friendly International,CANC,19075,Turkey U18,21472,North Macedonia U18,,
+1189621,2024-03-26,10,Friendlies,World: Friendly International,CANC,30,Peru,5532,Dominican Republic,,
+1189623,2024-04-02,10,Friendlies,World: Friendly International,CANC,10954,Qatar U23,10932,China PR U23,,
+1296256,2024-08-31,10,Friendlies,Friendlies 3,CANC,5170,Vanuatu,5163,New Caledonia,,
+1293946,2024-09-07,10,Friendlies,Friendlies 1,CANC,4,Russia,1564,Thailand,,
+1223560,2024-10-09,10,Friendlies,Friendlies 2,CANC,1542,Vietnam,1537,India,,
+1308571,2024-10-10,10,Friendlies,Friendlies 2,CANC,1112,Malta,1539,Turkmenistan,,
+1223561,2024-10-12,10,Friendlies,Friendlies 2,CANC,1537,India,1551,Lebanon,,
+1223562,2024-10-15,10,Friendlies,Friendlies 2,CANC,1542,Vietnam,1551,Lebanon,,
+1155234,2024-01-01,10,Friendlies,Friendlies 1,FT,12,Japan,1564,Thailand,5.0,0.0
+1155235,2024-01-01,10,Friendlies,Friendlies 1,FT,1566,China,4460,Hong Kong,1.0,2.0
+1155236,2024-01-02,10,Friendlies,Friendlies 1,FT,1571,Indonesia,1526,Libya,0.0,4.0
+1155288,2024-01-04,10,Friendlies,Friendlies 3,FT,4460,Hong Kong,1536,Tajikistan,1.0,2.0
+1155237,2024-01-04,10,Friendlies,Friendlies 1,FT,23,Saudi Arabia,1551,Lebanon,1.0,0.0
+1155239,2024-01-05,10,Friendlies,Friendlies 1,FT,1571,Indonesia,1526,Libya,1.0,2.0
+1155240,2024-01-05,10,Friendlies,Friendlies 1,FT,22,Iran,1502,Burkina Faso,2.0,1.0
+1155289,2024-01-05,10,Friendlies,Friendlies 3,FT,1565,Syria,1554,Kyrgyzstan,1.0,1.0
+1155238,2024-01-05,10,Friendlies,Friendlies 1,FT,1569,Qatar,1548,Jordan,1.0,2.0
+1155291,2024-01-06,10,Friendlies,Friendlies 3,FT,1508,Congo DR,1529,Angola,0.0,0.0
+1155241,2024-01-06,10,Friendlies,Friendlies 1,FT,1567,Iraq,17,South Korea,0.0,1.0
+1155290,2024-01-06,10,Friendlies,Friendlies 3,FT,1512,Mozambique,1518,Lesotho,2.0,0.0
+1155242,2024-01-06,10,Friendlies,Friendlies 1,FT,1547,Bahrain,20,Australia,0.0,2.0
+1155283,2024-01-06,10,Friendlies,Friendlies 2,FT,1563,United Arab Emirates,1552,Oman,0.0,1.0
+1155243,2024-01-06,10,Friendlies,Friendlies 1,FT,1501,Ivory Coast,1499,Sierra Leone,5.0,1.0
+1155244,2024-01-06,10,Friendlies,Friendlies 1,FT,28,Tunisia,1491,Mauritania,0.0,0.0
+1155292,2024-01-06,10,Friendlies,Friendlies 3,FT,1500,Mali,1513,Guinea-Bissau,6.0,2.0
+1155293,2024-01-07,10,Friendlies,Friendlies 3,FT,1562,Palestine,1568,Uzbekistan,0.0,1.0
+1155245,2024-01-07,10,Friendlies,Friendlies 1,FT,32,Egypt,1489,Tanzania,2.0,0.0
+1155316,2024-01-08,10,Friendlies,Friendlies 1,FT,1509,Guinea,19,Nigeria,2.0,0.0
+1155294,2024-01-08,10,Friendlies,Friendlies 3,FT,1565,Syria,1538,Malaysia,2.0,2.0
+1155284,2024-01-08,10,Friendlies,Friendlies 3,FT,1520,Botswana,1512,Mozambique,1.0,1.0
+1155249,2024-01-08,10,Friendlies,Friendlies 1,FT,13,Senegal,1505,Niger,1.0,0.0
+1155250,2024-01-08,10,Friendlies,Friendlies 1,FT,1504,Ghana,1493,Namibia,0.0,0.0
+1155251,2024-01-09,10,Friendlies,Friendlies 1,FT,12,Japan,1548,Jordan,6.0,1.0
+1155253,2024-01-09,10,Friendlies,Friendlies 1,FT,1507,Zambia,1530,Cameroon,1.0,1.0
+1155295,2024-01-09,10,Friendlies,Friendlies 3,FT,1554,Kyrgyzstan,1542,Vietnam,2.0,1.0
+1155296,2024-01-09,10,Friendlies,Friendlies 3,FT,1521,Equatorial Guinea,1535,Djibouti,1.0,1.0
+1155254,2024-01-09,10,Friendlies,Friendlies 1,FT,1528,Burundi,1532,Algeria,0.0,4.0
+1155255,2024-01-09,10,Friendlies,Friendlies 1,FT,23,Saudi Arabia,1562,Palestine,0.0,0.0
+1155252,2024-01-09,10,Friendlies,Friendlies 1,FT,1571,Indonesia,22,Iran,0.0,5.0
+1155258,2024-01-10,10,Friendlies,Friendlies 1,FT,1531,South Africa,1518,Lesotho,0.0,0.0
+1155297,2024-01-10,10,Friendlies,Friendlies 3,FT,1508,Congo DR,1502,Burkina Faso,1.0,2.0
+1155257,2024-01-10,10,Friendlies,Friendlies 1,FT,23,Saudi Arabia,4460,Hong Kong,2.0,0.0
+1155256,2024-01-10,10,Friendlies,Friendlies 1,FT,28,Tunisia,1533,Cape Verde Islands,2.0,0.0
+1155678,2024-01-11,10,Friendlies,Friendlies 1,FT,31,Morocco,1499,Sierra Leone,3.0,1.0
+1155298,2024-01-12,10,Friendlies,Friendlies 3,FT,1570,Kuwait,1526,Libya,1.0,3.0
+1155259,2024-01-12,10,Friendlies,Friendlies 1,FT,5,Sweden,1101,Estonia,2.0,1.0
+1155260,2024-01-13,10,Friendlies,Friendlies 1,FT,5161,Guatemala,18,Iceland,0.0,1.0
+1155261,2024-01-18,10,Friendlies,Friendlies 1,FT,4672,Honduras,18,Iceland,0.0,2.0
+1155299,2024-01-19,10,Friendlies,Friendlies 3,FT,1570,Kuwait,1519,Uganda,0.0,2.0
+1155262,2024-01-20,10,Friendlies,Friendlies 1,FT,2384,USA,1091,Slovenia,0.0,1.0
+1155263,2024-02-03,10,Friendlies,Friendlies 1,FT,29,Costa Rica,5159,El Salvador,2.0,0.0
+1179655,2024-03-01,10,Friendlies,Friendlies 2,FT,5168,Trinidad and Tobago,2385,Jamaica,0.0,1.0
+1179656,2024-03-03,10,Friendlies,Friendlies 2,FT,5168,Trinidad and Tobago,2385,Jamaica,0.0,0.0
+1169679,2024-03-14,10,Friendlies,Friendlies 2,FT,1095,Kazakhstan,1539,Turkmenistan,2.0,0.0
+1184429,2024-03-15,10,Friendlies,Friendlies 3,FT,1538,Malaysia,1545,Nepal,5.0,1.0
+1184430,2024-03-18,10,Friendlies,Friendlies 3,FT,5165,Solomon Islands,5160,Fiji,2.0,1.0
+1189518,2024-03-19,10,Friendlies,World: Friendly International,FT,19627,Jordan U20,21059,Syria U20,4.0,1.0
+1189519,2024-03-20,10,Friendlies,World: Friendly International,FT,21465,Czech Republic U18,21466,England U18,1.0,2.0
+1189520,2024-03-20,10,Friendlies,World: Friendly International,FT,11037,Malawi U20,16198,Zimbabwe U20,3.0,2.0
+1189521,2024-03-20,10,Friendlies,World: Friendly International,FT,23259,Hungary U20,23260,Iceland U20,2.0,0.0
+1189523,2024-03-20,10,Friendlies,World: Friendly International,FT,10959,Tajikistan U23,10964,Vietnam U23,0.0,1.0
+1189522,2024-03-20,10,Friendlies,World: Friendly International,FT,21474,Norway U18,10342,Norway U19,3.0,2.0
+1189524,2024-03-20,10,Friendlies,World: Friendly International,FT,22435,Netherlands U18,23258,Germany U18,0.0,1.0
+1189525,2024-03-20,10,Friendlies,World: Friendly International,FT,10372,Malta U19,10354,Albania U19,0.0,1.0
+1155285,2024-03-20,10,Friendlies,Friendlies 2,FT,1115,San Marino,5536,St. Kitts and Nevis,1.0,3.0
+1189526,2024-03-20,10,Friendlies,World: Friendly International,FT,11017,Algeria U20,11027,Egypt U20,2.0,1.0
+1179657,2024-03-20,10,Friendlies,Friendlies 2,FT,5159,El Salvador,10982,Bonaire,1.0,1.0
+1184431,2024-03-21,10,Friendlies,Friendlies 3,FT,5165,Solomon Islands,5160,Fiji,0.0,2.0
+1184787,2024-03-21,10,Friendlies,Friendlies 3,FT,1506,Ethiopia,1518,Lesotho,1.0,2.0
+1189529,2024-03-21,10,Friendlies,World: Friendly International,FT,64,Hull City,5530,Curaçao,0.0,1.0
+1189528,2024-03-21,10,Friendlies,World: Friendly International,FT,23256,Cyprus U18,21476,Poland U18,0.0,1.0
+1189530,2024-03-21,10,Friendlies,World: Friendly International,FT,19071,Italy U18,21460,Austria U18,2.0,1.0
+1189531,2024-03-21,10,Friendlies,World: Friendly International,FT,8188,Czech Republic U21,8213,Northern Ireland U21,3.0,0.0
+1155264,2024-03-21,10,Friendlies,Friendlies 1,FT,4,Russia,14,Serbia,4.0,0.0
+1169680,2024-03-21,10,Friendlies,Friendlies 2,FT,1100,Belarus,1109,Montenegro,0.0,2.0
+1155286,2024-03-21,10,Friendlies,Friendlies 2,FT,1106,Cyprus,1092,Latvia,1.0,1.0
+1189532,2024-03-21,10,Friendlies,World: Friendly International,FT,16500,Hungary U21,8209,Moldova U21,2.0,0.0
+1165953,2024-03-21,10,Friendlies,Friendlies 1,FT,1112,Malta,1091,Slovenia,2.0,2.0
+1189534,2024-03-21,10,Friendlies,World: Friendly International,FT,8224,Spain U21,8223,Slovakia U21,0.0,2.0
+1175759,2024-03-21,10,Friendlies,Friendlies 3,FT,1509,Guinea,5170,Vanuatu,6.0,0.0
+1178425,2024-03-21,10,Friendlies,Friendlies 2,FT,1533,Cape Verde Islands,5162,Guyana,1.0,0.0
+1189535,2024-03-21,10,Friendlies,World: Friendly International,FT,8211,Netherlands U21,8214,Norway U21,1.0,2.0
+1155265,2024-03-21,10,Friendlies,Friendlies 1,FT,27,Portugal,5,Sweden,5.0,2.0
+1171087,2024-03-21,10,Friendlies,Friendlies 1,FT,768,Italy,2379,Venezuela,2.0,1.0
+1189536,2024-03-21,10,Friendlies,Friendlies 1,FT,1110,Andorra,1531,South Africa,1.0,1.0
+1189537,2024-03-21,10,Friendlies,World: Friendly International,FT,11049,Tunisia U20,11038,Mauritania U20,3.0,1.0
+1171088,2024-03-22,10,Friendlies,Friendlies 1,FT,2382,Ecuador,5161,Guatemala,2.0,0.0
+1160562,2024-03-22,10,Friendlies,Friendlies 2,FT,5528,Belize,5539,Puerto Rico,1.0,1.0
+1172563,2024-03-22,10,Friendlies,Friendlies 3,FT,1527,Central African Republic,1540,Bhutan,6.0,0.0
+1183794,2024-03-22,10,Friendlies,Friendlies 3,FT,1490,Madagascar,1528,Burundi,1.0,0.0
+1189539,2024-03-22,10,Friendlies,World: Friendly International,FT,10176,Japan U23,20551,Mali U23,1.0,3.0
+1189540,2024-03-22,10,Friendlies,World: Friendly International,FT,21466,England U18,23258,Germany U18,0.0,0.0
+1165954,2024-03-22,10,Friendlies,Friendlies 1,FT,1489,Tanzania,1103,Bulgaria,0.0,1.0
+1182788,2024-03-22,10,Friendlies,Friendlies 3,FT,1520,Botswana,1514,Rwanda,0.0,0.0
+1189542,2024-03-22,10,Friendlies,World: Friendly International,FT,16198,Zimbabwe U20,11034,Kenya U20,1.0,3.0
+1189543,2024-03-22,10,Friendlies,World: Friendly International,FT,8187,Cyprus U21,8225,Sweden U21,1.0,6.0
+1189544,2024-03-22,10,Friendlies,World: Friendly International,FT,21057,Indonesia U20,17262,China PR U20,1.0,1.0
+1189545,2024-03-22,10,Friendlies,World: Friendly International,FT,10310,Germany U20,10287,France U20,3.0,1.0
+1189546,2024-03-22,10,Friendlies,World: Friendly International,FT,10945,Malaysia U23,10935,India U23,2.0,1.0
+1189547,2024-03-22,10,Friendlies,World: Friendly International,FT,22930,Tunisia U17,21302,Morocco U17,0.0,1.0
+1174092,2024-03-22,10,Friendlies,Friendlies 2,FT,1105,FYR Macedonia,1114,Moldova,1.0,1.0
+1189548,2024-03-22,10,Friendlies,World: Friendly International,FT,21467,Finland U18,22341,Switzerland U18,3.0,0.0
+1189549,2024-03-22,10,Friendlies,World: Friendly International,FT,23259,Hungary U20,23260,Iceland U20,4.0,0.0
+1189551,2024-03-22,10,Friendlies,World: Friendly International,FT,10342,Norway U19,21477,Romania U18,1.0,0.0
+1189552,2024-03-22,10,Friendlies,World: Friendly International,FT,17883,United States U23,20547,Guinea U23,3.0,0.0
+1189550,2024-03-22,10,Friendlies,World: Friendly International,FT,22425,Belgium U18,21481,Wales U18,1.0,0.0
+1172564,2024-03-22,10,Friendlies,Friendlies 3,FT,5166,Sri Lanka,8175,Papua New Guinea,0.0,0.0
+1183792,2024-03-22,10,Friendlies,Friendlies 1,FT,19,Nigeria,1504,Ghana,2.0,1.0
+1171753,2024-03-22,10,Friendlies,Friendlies 2,FT,1094,Armenia,1111,Kosovo,0.0,1.0
+1175757,2024-03-22,10,Friendlies,Friendlies 2,FT,1096,Azerbaijan,5534,Mongolia,1.0,0.0
+1156210,2024-03-22,10,Friendlies,Friendlies 1,FT,1090,Norway,770,Czech Republic,1.0,2.0
+1169387,2024-03-22,10,Friendlies,Friendlies 2,FT,1107,Liechtenstein,1098,Faroe Islands,0.0,4.0
+1189554,2024-03-22,10,Friendlies,World: Friendly International,FT,22430,Germany U16,22255,Italy U16,3.0,0.0
+1189558,2024-03-22,10,Friendlies,World: Friendly International,FT,8227,Turkey U21,8195,Georgia U21,2.0,1.0
+1189556,2024-03-22,10,Friendlies,World: Friendly International,FT,16621,France U23,16620,Côte d'Ivoire U23,3.0,2.0
+1189557,2024-03-22,10,Friendlies,World: Friendly International,FT,19073,Portugal U18,23257,Georgia U18,4.0,0.0
+1189555,2024-03-22,10,Friendlies,World: Friendly International,FT,21465,Czech Republic U18,22435,Netherlands U18,3.0,4.0
+1189559,2024-03-22,10,Friendlies,World: Friendly International,FT,8228,Ukraine U21,10179,Morocco U23,1.0,0.0
+1189560,2024-03-22,10,Friendlies,World: Friendly International,FT,10372,Malta U19,10354,Albania U19,2.0,2.0
+1178428,2024-03-22,10,Friendlies,Friendlies 3,FT,1521,Equatorial Guinea,1543,Cambodia,2.0,0.0
+1175760,2024-03-22,10,Friendlies,Friendlies 3,FT,5158,Bermuda,5538,Brunei,2.0,0.0
+1182073,2024-03-22,10,Friendlies,Friendlies 1,FT,13,Senegal,1503,Gabon,3.0,0.0
+1189562,2024-03-22,10,Friendlies,World: Friendly International,FT,8180,Austria U21,8189,Denmark U21,1.0,1.0
+1172361,2024-03-22,10,Friendlies,Friendlies 1,FT,769,Hungary,777,Türkiye,1.0,0.0
+1155266,2024-03-22,10,Friendlies,Friendlies 1,FT,774,Romania,771,Northern Ireland,1.0,1.0
+1174680,2024-03-22,10,Friendlies,Friendlies 1,FT,778,Albania,2383,Chile,0.0,3.0
+1155267,2024-03-22,10,Friendlies,Friendlies 1,FT,1118,Netherlands,1108,Scotland,4.0,0.0
+1174754,2024-03-22,10,Friendlies,Friendlies 1,FT,32,Egypt,4673,New Zealand,1.0,0.0
+1168769,2024-03-22,10,Friendlies,Friendlies 1,FT,9,Spain,8,Colombia,0.0,1.0
+1170216,2024-03-22,10,Friendlies,Friendlies 1,FT,1532,Algeria,2381,Bolivia,3.0,2.0
+1189563,2024-03-22,10,Friendlies,World: Friendly International,FT,19072,Morocco U18,22428,Denmark U18,0.0,2.0
+1182789,2024-03-22,10,Friendlies,Friendlies 3,FT,1524,Comoros,1519,Uganda,4.0,0.0
+1175042,2024-03-22,10,Friendlies,Friendlies 1,FT,31,Morocco,1529,Angola,1.0,0.0
+1176915,2024-03-22,10,Friendlies,Friendlies 3,FT,1500,Mali,1491,Mauritania,2.0,0.0
+1182553,2024-03-22,10,Friendlies,Friendlies 3,FT,1502,Burkina Faso,1526,Libya,1.0,2.0
+1183407,2024-03-22,10,Friendlies,Friendlies 3,FT,1505,Niger,1534,Togo,1.0,2.0
+1189565,2024-03-22,10,Friendlies,World: Friendly International,FT,1510,Sudan,1513,Guinea-Bissau,1.0,0.0
+1176913,2024-03-23,10,Friendlies,Friendlies 1,FT,26,Argentina,5159,El Salvador,3.0,0.0
+1162613,2024-03-23,10,Friendlies,Friendlies 1,FT,30,Peru,5164,Nicaragua,2.0,0.0
+1189566,2024-03-23,10,Friendlies,World: Friendly International,FT,10178,Mexico U23,10187,Argentina U23,2.0,4.0
+1184785,2024-03-23,10,Friendlies,Friendlies 1,PEN,1507,Zambia,1522,Zimbabwe,2.0,2.0
+1185100,2024-03-23,10,Friendlies,Friendlies 1,FT,1495,Malawi,1511,Kenya,0.0,4.0
+1189567,2024-03-23,10,Friendlies,World: Friendly International,FT,10959,Tajikistan U23,10964,Vietnam U23,0.0,0.0
+1182074,2024-03-23,10,Friendlies,Friendlies 1,FT,1501,Ivory Coast,1516,Benin,2.0,2.0
+1155269,2024-03-23,10,Friendlies,Friendlies 1,FT,773,Slovakia,775,Austria,0.0,2.0
+1155268,2024-03-23,10,Friendlies,Friendlies 1,FT,776,Rep. Of Ireland,1,Belgium,0.0,0.0
+1189568,2024-03-23,10,Friendlies,World: Friendly International,FT,10954,Qatar U23,10963,Uzbekistan U23,1.0,1.0
+1189569,2024-03-23,10,Friendlies,World: Friendly International,FT,10955,Saudi Arabia U23,10932,China PR U23,1.0,0.0
+1189570,2024-03-23,10,Friendlies,World: Friendly International,FT,7,Uruguay,23263,Basque Country,1.0,1.0
+1155270,2024-03-23,10,Friendlies,Friendlies 1,FT,10,England,6,Brazil,0.0,1.0
+1155271,2024-03-23,10,Friendlies,Friendlies 1,FT,21,Denmark,15,Switzerland,0.0,0.0
+1155272,2024-03-23,10,Friendlies,Friendlies 1,FT,2,France,25,Germany,0.0,2.0
+1174679,2024-03-23,10,Friendlies,Friendlies 1,PEN,28,Tunisia,3,Croatia,0.0,0.0
+1189572,2024-03-23,10,Friendlies,World: Friendly International,FT,8118,French Guyana,2386,Haiti,1.0,1.0
+1189573,2024-03-23,10,Friendlies,World: Friendly International,FT,11017,Algeria U20,11049,Tunisia U20,2.0,3.0
+1189574,2024-03-23,10,Friendlies,World: Friendly International,FT,11038,Mauritania U20,11027,Egypt U20,1.0,2.0
+1174093,2024-03-23,10,Friendlies,Friendlies 2,FT,5532,Dominican Republic,8167,Aruba,2.0,0.0
+1189575,2024-03-23,10,Friendlies,World: Friendly International,FT,22925,Paraguay U23,17871,Dominican Republic U23,2.0,0.0
+1189577,2024-03-24,10,Friendlies,World: Friendly International,FT,19071,Italy U18,21460,Austria U18,2.0,0.0
+1189578,2024-03-24,10,Friendlies,World: Friendly International,FT,22340,Croatia U18,21467,Finland U18,2.0,2.0
+1184788,2024-03-24,10,Friendlies,Friendlies 3,FT,1506,Ethiopia,1518,Lesotho,2.0,1.0
+1189579,2024-03-24,10,Friendlies,World: Friendly International,FT,996,Alanyaspor,5530,Curaçao,2.0,2.0
+1189581,2024-03-24,10,Friendlies,World: Friendly International,FT,11037,Malawi U20,11034,Kenya U20,3.0,1.0
+1189580,2024-03-24,10,Friendlies,World: Friendly International,FT,23256,Cyprus U18,21476,Poland U18,0.0,0.0
+1189583,2024-03-24,10,Friendlies,World: Friendly International,FT,21474,Norway U18,21477,Romania U18,2.0,2.0
+1189582,2024-03-24,10,Friendlies,World: Friendly International,FT,23257,Georgia U18,22428,Denmark U18,1.0,1.0
+1175758,2024-03-24,10,Friendlies,Friendlies 2,FT,8171,Suriname,8117,Martinique,1.0,1.0
+1155287,2024-03-24,10,Friendlies,Friendlies 2,FT,1115,San Marino,5536,St. Kitts and Nevis,0.0,0.0
+1171089,2024-03-24,10,Friendlies,Friendlies 1,FT,2382,Ecuador,768,Italy,0.0,2.0
+1189585,2024-03-24,10,Friendlies,World: Friendly International,FT,19073,Portugal U18,19072,Morocco U18,2.0,1.0
+1171090,2024-03-24,10,Friendlies,Friendlies 1,FT,5161,Guatemala,2379,Venezuela,0.0,0.0
+1160563,2024-03-25,10,Friendlies,Friendlies 2,FT,5528,Belize,5539,Puerto Rico,3.0,0.0
+1172565,2024-03-25,10,Friendlies,Friendlies 3,FT,1527,Central African Republic,8175,Papua New Guinea,4.0,0.0
+1189587,2024-03-25,10,Friendlies,World: Friendly International,FT,23258,Germany U18,21465,Czech Republic U18,1.0,4.0
+1182790,2024-03-25,10,Friendlies,Friendlies 3,FT,1528,Burundi,1520,Botswana,0.0,0.0
+1189588,2024-03-25,10,Friendlies,World: Friendly International,FT,22425,Belgium U18,21481,Wales U18,0.0,1.0
+1189589,2024-03-25,10,Friendlies,World: Friendly International,FT,22430,Germany U16,22255,Italy U16,5.0,0.0
+1189590,2024-03-25,10,Friendlies,World: Friendly International,FT,22435,Netherlands U18,21466,England U18,1.0,2.0
+1175043,2024-03-25,10,Friendlies,Friendlies 1,FT,1489,Tanzania,5534,Mongolia,3.0,0.0
+1189591,2024-03-25,10,Friendlies,Friendlies 3,FT,1514,Rwanda,1490,Madagascar,2.0,0.0
+1189592,2024-03-25,10,Friendlies,World: Friendly International,FT,22930,Tunisia U17,21302,Morocco U17,1.0,2.0
+1189593,2024-03-25,10,Friendlies,World: Friendly International,FT,21057,Indonesia U20,17262,China PR U20,1.0,1.0
+1189594,2024-03-25,10,Friendlies,World: Friendly International,FT,10287,France U20,10310,Germany U20,4.0,4.0
+1189595,2024-03-25,10,Friendlies,World: Friendly International,FT,10945,Malaysia U23,10935,India U23,1.0,1.0
+1172566,2024-03-25,10,Friendlies,Friendlies 3,FT,5166,Sri Lanka,1540,Bhutan,2.0,0.0
+1165955,2024-03-25,10,Friendlies,Friendlies 1,FT,1096,Azerbaijan,1103,Bulgaria,1.0,1.0
+1155273,2024-03-25,10,Friendlies,Friendlies 1,FT,1106,Cyprus,14,Serbia,0.0,1.0
+1169681,2024-03-25,10,Friendlies,Friendlies 2,FT,1109,Montenegro,1105,FYR Macedonia,1.0,0.0
+1168770,2024-03-25,10,Friendlies,Friendlies 1,FT,5,Sweden,778,Albania,1.0,0.0
+1189597,2024-03-25,10,Friendlies,World: Friendly International,FT,8208,Malta U21,8223,Slovakia U21,1.0,4.0
+1175761,2024-03-25,10,Friendlies,Friendlies 3,FT,1509,Guinea,5158,Bermuda,5.0,1.0
+1178429,2024-03-25,10,Friendlies,Friendlies 3,FT,1533,Cape Verde Islands,1521,Equatorial Guinea,1.0,0.0
+1184789,2024-03-25,10,Friendlies,Friendlies 3,FT,1503,Gabon,1517,Congo,1.0,1.0
+1189598,2024-03-25,10,Friendlies,World: Friendly International,FT,16621,France U23,17883,United States U23,2.0,2.0
+1182791,2024-03-25,10,Friendlies,Friendlies 3,FT,1524,Comoros,1529,Angola,0.0,0.0
+1170217,2024-03-25,10,Friendlies,Friendlies 1,FT,2381,Bolivia,1110,Andorra,1.0,0.0
+1189599,2024-03-25,10,Friendlies,World: Friendly International,FT,11049,Tunisia U20,11027,Egypt U20,1.0,1.0
+1189600,2024-03-25,10,Friendlies,World: Friendly International,FT,1513,Guinea-Bissau,1510,Sudan,2.0,1.0
+1189991,2024-03-26,10,Friendlies,Friendlies 1,FT,1507,Zambia,1495,Malawi,2.0,1.0
+1189992,2024-03-26,10,Friendlies,Friendlies 1,FT,1511,Kenya,1522,Zimbabwe,3.0,1.0
+1189601,2024-03-26,10,Friendlies,World: Friendly International,FT,10178,Mexico U23,10187,Argentina U23,3.0,0.0
+1189603,2024-03-26,10,Friendlies,World: Friendly International,FT,22340,Croatia U18,22341,Switzerland U18,1.0,2.0
+1189610,2024-03-26,10,Friendlies,World: Friendly International,FT,10299,Portugal U20,22429,Denmark U20,1.0,4.0
+1189607,2024-03-26,10,Friendlies,World: Friendly International,FT,10373,Moldova U19,10361,Estonia U19,2.0,1.0
+1187442,2024-03-26,10,Friendlies,Friendlies 2,FT,8169,Cayman Islands,1114,Moldova,0.0,4.0
+1189609,2024-03-26,10,Friendlies,World: Friendly International,FT,19073,Portugal U18,22428,Denmark U18,0.0,1.0
+1183406,2024-03-26,10,Friendlies,Friendlies 1,FT,1519,Uganda,1504,Ghana,2.0,2.0
+1172561,2024-03-26,10,Friendlies,Friendlies 2,FT,1092,Latvia,1107,Liechtenstein,1.0,1.0
+1187511,2024-03-26,10,Friendlies,Friendlies 1,FT,1099,Finland,1101,Estonia,2.0,1.0
+1171751,2024-03-26,10,Friendlies,Friendlies 1,FT,769,Hungary,1111,Kosovo,2.0,0.0
+1156212,2024-03-26,10,Friendlies,Friendlies 1,FT,1090,Norway,773,Slovakia,1.0,1.0
+1165958,2024-03-26,10,Friendlies,Friendlies 2,FT,1112,Malta,1100,Belarus,0.0,0.0
+1189615,2024-03-26,10,Friendlies,World: Friendly International,FT,10179,Morocco U23,8229,Wales U21,2.0,0.0
+1189611,2024-03-26,10,Friendlies,World: Friendly International,FT,10954,Qatar U23,10963,Uzbekistan U23,1.0,2.0
+1189616,2024-03-26,10,Friendlies,World: Friendly International,FT,10955,Saudi Arabia U23,10932,China PR U23,2.0,0.0
+1156211,2024-03-26,10,Friendlies,Friendlies 1,FT,770,Czech Republic,1094,Armenia,2.0,1.0
+1178426,2024-03-26,10,Friendlies,Friendlies 2,FT,5162,Guyana,1543,Cambodia,4.0,1.0
+1175762,2024-03-26,10,Friendlies,Friendlies 3,FT,5170,Vanuatu,5538,Brunei,2.0,3.0
+1155275,2024-03-26,10,Friendlies,Friendlies 1,FT,21,Denmark,1098,Faroe Islands,2.0,0.0
+1155274,2024-03-26,10,Friendlies,Friendlies 1,FT,8,Colombia,774,Romania,3.0,2.0
+1182075,2024-03-26,10,Friendlies,Friendlies 1,FT,13,Senegal,1516,Benin,1.0,0.0
+1180735,2024-03-26,10,Friendlies,Friendlies 1,FT,1501,Ivory Coast,7,Uruguay,2.0,1.0
+1155276,2024-03-26,10,Friendlies,Friendlies 1,FT,10,England,1,Belgium,2.0,2.0
+1155277,2024-03-26,10,Friendlies,Friendlies 1,FT,25,Germany,1118,Netherlands,2.0,1.0
+1172362,2024-03-26,10,Friendlies,Friendlies 1,FT,775,Austria,777,Türkiye,6.0,1.0
+1155279,2024-03-26,10,Friendlies,Friendlies 1,FT,776,Rep. Of Ireland,15,Switzerland,0.0,1.0
+1162059,2024-03-26,10,Friendlies,Friendlies 1,FT,1091,Slovenia,27,Portugal,2.0,0.0
+1187512,2024-03-26,10,Friendlies,Friendlies 2,FT,1102,Luxembourg,1095,Kazakhstan,2.0,1.0
+1155278,2024-03-26,10,Friendlies,Friendlies 1,FT,1108,Scotland,771,Northern Ireland,0.0,1.0
+1167795,2024-03-26,10,Friendlies,Friendlies 1,FT,2,France,2383,Chile,3.0,2.0
+1188621,2024-03-26,10,Friendlies,Friendlies 1,FT,32,Egypt,3,Croatia,2.0,4.0
+1183793,2024-03-26,10,Friendlies,Friendlies 1,FT,1500,Mali,19,Nigeria,2.0,0.0
+1188620,2024-03-26,10,Friendlies,Friendlies 1,PEN,4673,New Zealand,28,Tunisia,0.0,0.0
+1160561,2024-03-26,10,Friendlies,Friendlies 1,FT,9,Spain,6,Brazil,3.0,3.0
+1170218,2024-03-26,10,Friendlies,Friendlies 1,FT,1532,Algeria,1531,South Africa,3.0,3.0
+1189619,2024-03-26,10,Friendlies,World: Friendly International,FT,11017,Algeria U20,11038,Mauritania U20,3.0,1.0
+1189605,2024-03-26,10,Friendlies,World: Friendly International,FT,19072,Morocco U18,23257,Georgia U18,2.0,2.0
+1175044,2024-03-26,10,Friendlies,Friendlies 1,FT,31,Morocco,1491,Mauritania,0.0,0.0
+1182554,2024-03-26,10,Friendlies,Friendlies 3,FT,1502,Burkina Faso,1505,Niger,1.0,1.0
+1183408,2024-03-26,10,Friendlies,Friendlies 3,FT,1534,Togo,1526,Libya,1.0,1.0
+1189620,2024-03-26,10,Friendlies,World: Friendly International,FT,22925,Paraguay U23,17871,Dominican Republic U23,1.0,2.0
+1178427,2024-03-27,10,Friendlies,Friendlies 2,FT,5164,Nicaragua,2388,Cuba,0.0,1.0
+1162614,2024-03-27,10,Friendlies,Friendlies 1,FT,30,Peru,5532,Dominican Republic,4.0,1.0
+1172559,2024-03-27,10,Friendlies,Friendlies 1,FT,5159,El Salvador,4672,Honduras,1.0,1.0
+1176914,2024-03-27,10,Friendlies,Friendlies 1,FT,26,Argentina,29,Costa Rica,3.0,1.0
+1189622,2024-03-30,10,Friendlies,World: Friendly International,FT,22724,Japan U16,22580,Czech Republic U16,2.0,0.0
+1199296,2024-05-03,10,Friendlies,Friendlies 3,FT,5541,St. Vincent / Grenadines,5531,Dominica,1.0,3.0
+1199297,2024-05-05,10,Friendlies,Friendlies 3,FT,5541,St. Vincent / Grenadines,5531,Dominica,2.0,0.0
+1199884,2024-05-13,10,Friendlies,Friendlies 2,FT,5168,Trinidad and Tobago,5162,Guyana,2.0,1.0
+1200579,2024-05-15,10,Friendlies,Friendlies 1,FT,1510,Sudan,1489,Tanzania,2.0,1.0
+1199885,2024-05-15,10,Friendlies,Friendlies 2,FT,5168,Trinidad and Tobago,5162,Guyana,2.0,0.0
+1200583,2024-05-19,10,Friendlies,Friendlies 1,FT,1510,Sudan,1489,Tanzania,0.0,1.0
+1200253,2024-05-26,10,Friendlies,Friendlies 3,FT,5533,Grenada,5541,St. Vincent / Grenadines,0.0,3.0
+1192210,2024-05-27,10,Friendlies,Friendlies 2,FT,5161,Guatemala,5164,Nicaragua,1.0,1.0
+1202461,2024-06-01,10,Friendlies,Friendlies 3,FT,1518,Lesotho,1493,Namibia,1.0,1.0
+1184583,2024-06-01,10,Friendlies,Friendlies 1,FT,16,Mexico,2381,Bolivia,1.0,0.0
+1199025,2024-06-01,10,Friendlies,Friendlies 1,FT,29,Costa Rica,7,Uruguay,0.0,0.0
+1200691,2024-06-02,10,Friendlies,Friendlies 1,FT,1571,Indonesia,1489,Tanzania,0.0,0.0
+1165956,2024-06-03,10,Friendlies,Friendlies 1,FT,1093,Gibraltar,1108,Scotland,0.0,2.0
+1155280,2024-06-03,10,Friendlies,Friendlies 1,FT,3,Croatia,1105,FYR Macedonia,3.0,0.0
+1172562,2024-06-03,10,Friendlies,Friendlies 2,FT,778,Albania,1107,Liechtenstein,3.0,0.0
+1170219,2024-06-03,10,Friendlies,Friendlies 1,FT,10,England,1113,Bosnia & Herzegovina,3.0,0.0
+1186282,2024-06-03,10,Friendlies,Friendlies 1,FT,25,Germany,772,Ukraine,0.0,0.0
+1170220,2024-06-04,10,Friendlies,Friendlies 1,FT,1091,Slovenia,1094,Armenia,2.0,1.0
+1174682,2024-06-04,10,Friendlies,Friendlies 1,FT,15,Switzerland,1101,Estonia,4.0,0.0
+1157594,2024-06-04,10,Friendlies,Friendlies 1,FT,774,Romania,1103,Bulgaria,0.0,0.0
+1172363,2024-06-04,10,Friendlies,Friendlies 1,FT,27,Portugal,1099,Finland,4.0,2.0
+1173868,2024-06-04,10,Friendlies,Friendlies 1,FT,775,Austria,14,Serbia,2.0,1.0
+1172364,2024-06-04,10,Friendlies,Friendlies 1,FT,776,Rep. Of Ireland,769,Hungary,2.0,1.0
+1172560,2024-06-04,10,Friendlies,Friendlies 1,FT,768,Italy,777,Türkiye,0.0,0.0
+1175755,2024-06-05,10,Friendlies,Friendlies 1,FT,773,Slovakia,1115,San Marino,4.0,0.0
+1171720,2024-06-05,10,Friendlies,Friendlies 1,FT,21,Denmark,5,Sweden,2.0,1.0
+1171752,2024-06-05,10,Friendlies,Friendlies 1,FT,1090,Norway,1111,Kosovo,3.0,0.0
+1169677,2024-06-05,10,Friendlies,Friendlies 1,FT,1,Belgium,1109,Montenegro,2.0,0.0
+1196834,2024-06-05,10,Friendlies,Friendlies 1,FT,2,France,1102,Luxembourg,3.0,0.0
+1182372,2024-06-05,10,Friendlies,Friendlies 1,FT,9,Spain,1110,Andorra,5.0,0.0
+1155281,2024-06-06,10,Friendlies,Friendlies 1,FT,16,Mexico,7,Uruguay,0.0,4.0
+1197684,2024-06-06,10,Friendlies,Friendlies 1,FT,1093,Gibraltar,767,Wales,0.0,0.0
+1182784,2024-06-06,10,Friendlies,Friendlies 1,FT,1118,Netherlands,5529,Canada,4.0,0.0
+1194765,2024-06-07,10,Friendlies,Friendlies 3,FT,1543,Cambodia,5534,Mongolia,2.0,0.0
+1192065,2024-06-07,10,Friendlies,Friendlies 1,FT,770,Czech Republic,1112,Malta,7.0,1.0
+1171754,2024-06-07,10,Friendlies,Friendlies 2,FT,1094,Armenia,1095,Kazakhstan,2.0,1.0
+1182373,2024-06-07,10,Friendlies,Friendlies 2,FT,778,Albania,1096,Azerbaijan,3.0,1.0
+1198576,2024-06-07,10,Friendlies,Friendlies 1,FT,1100,Belarus,4,Russia,0.0,4.0
+1157595,2024-06-07,10,Friendlies,Friendlies 1,FT,774,Romania,1107,Liechtenstein,0.0,0.0
+1171721,2024-06-07,10,Friendlies,Friendlies 1,FT,10,England,18,Iceland,0.0,1.0
+1184786,2024-06-07,10,Friendlies,Friendlies 1,FT,24,Poland,772,Ukraine,3.0,1.0
+1186283,2024-06-07,10,Friendlies,Friendlies 1,FT,25,Germany,1117,Greece,2.0,1.0
+1165957,2024-06-07,10,Friendlies,Friendlies 1,FT,1108,Scotland,1099,Finland,2.0,2.0
+1193960,2024-06-08,10,Friendlies,Friendlies 1,FT,30,Peru,2380,Paraguay,0.0,0.0
+1202462,2024-06-08,10,Friendlies,Friendlies 3,FT,5538,Brunei,5166,Sri Lanka,1.0,0.0
+1170221,2024-06-08,10,Friendlies,Friendlies 1,FT,1091,Slovenia,1103,Bulgaria,1.0,1.0
+1174683,2024-06-08,10,Friendlies,Friendlies 1,FT,5,Sweden,14,Serbia,0.0,3.0
+1173869,2024-06-08,10,Friendlies,Friendlies 1,FT,15,Switzerland,775,Austria,1.0,1.0
+1175128,2024-06-08,10,Friendlies,Friendlies 1,FT,769,Hungary,1116,Israel,3.0,0.0
+1175045,2024-06-08,10,Friendlies,Friendlies 2,FT,1114,Moldova,1106,Cyprus,3.0,2.0
+1168422,2024-06-08,10,Friendlies,Friendlies 1,FT,27,Portugal,3,Croatia,1.0,2.0
+1171722,2024-06-08,10,Friendlies,Friendlies 1,FT,21,Denmark,1090,Norway,3.0,1.0
+1168423,2024-06-08,10,Friendlies,Friendlies 1,FT,1,Belgium,1102,Luxembourg,3.0,0.0
+1194540,2024-06-08,10,Friendlies,Friendlies 1,FT,9,Spain,771,Northern Ireland,5.0,1.0
+1174091,2024-06-08,10,Friendlies,Friendlies 1,FT,2384,USA,8,Colombia,1.0,5.0
+1155282,2024-06-09,10,Friendlies,Friendlies 1,FT,16,Mexico,6,Brazil,2.0,3.0
+1173870,2024-06-09,10,Friendlies,Friendlies 1,FT,768,Italy,1113,Bosnia & Herzegovina,1.0,0.0
+1175756,2024-06-09,10,Friendlies,Friendlies 1,FT,773,Slovakia,767,Wales,4.0,0.0
+1169682,2024-06-09,10,Friendlies,Friendlies 2,FT,1109,Montenegro,1104,Georgia,1.0,3.0
+1196553,2024-06-09,10,Friendlies,Friendlies 1,FT,2,France,5529,Canada,0.0,0.0
+1193462,2024-06-09,10,Friendlies,Friendlies 1,FT,26,Argentina,2382,Ecuador,1.0,0.0
+1169678,2024-06-10,10,Friendlies,Friendlies 1,FT,770,Czech Republic,1105,FYR Macedonia,2.0,1.0
+1184584,2024-06-10,10,Friendlies,Friendlies 1,FT,24,Poland,777,Türkiye,2.0,1.0
+1182785,2024-06-10,10,Friendlies,Friendlies 1,FT,1118,Netherlands,18,Iceland,4.0,0.0
+1196554,2024-06-11,10,Friendlies,Friendlies 3,FT,5534,Mongolia,1543,Cambodia,2.0,1.0
+1202463,2024-06-11,10,Friendlies,Friendlies 3,FT,5538,Brunei,5166,Sri Lanka,1.0,0.0
+1199026,2024-06-11,10,Friendlies,Friendlies 2,FT,1096,Azerbaijan,1095,Kazakhstan,3.0,2.0
+1198578,2024-06-11,10,Friendlies,Friendlies 2,FT,1100,Belarus,1116,Israel,0.0,4.0
+1200436,2024-06-11,10,Friendlies,Friendlies 1,FT,1112,Malta,1117,Greece,0.0,2.0
+1182786,2024-06-11,10,Friendlies,Friendlies 1,FT,1114,Moldova,772,Ukraine,0.0,4.0
+1175046,2024-06-11,10,Friendlies,Friendlies 2,FT,1115,San Marino,1106,Cyprus,1.0,4.0
+1172365,2024-06-11,10,Friendlies,Friendlies 1,FT,27,Portugal,776,Rep. Of Ireland,3.0,0.0
+1198485,2024-06-11,10,Friendlies,Friendlies 1,FT,771,Northern Ireland,1110,Andorra,2.0,0.0
+1193961,2024-06-12,10,Friendlies,Friendlies 1,FT,2383,Chile,2380,Paraguay,3.0,0.0
+1178423,2024-06-12,10,Friendlies,Friendlies 1,FT,2384,USA,6,Brazil,1.0,1.0
+1198577,2024-06-13,10,Friendlies,Friendlies 1,FT,2382,Ecuador,2381,Bolivia,3.0,1.0
+1178424,2024-06-15,10,Friendlies,Friendlies 1,FT,26,Argentina,5161,Guatemala,4.0,1.0
+1197592,2024-06-15,10,Friendlies,Friendlies 1,FT,5159,El Salvador,30,Peru,0.0,1.0
+1198059,2024-06-15,10,Friendlies,Friendlies 1,FT,8,Colombia,2381,Bolivia,3.0,0.0
+1198060,2024-06-16,10,Friendlies,Friendlies 1,FT,2382,Ecuador,4672,Honduras,2.0,1.0
+1193372,2024-06-16,10,Friendlies,Friendlies 1,FT,11,Panama,2380,Paraguay,0.0,1.0
+1198299,2024-07-28,10,Friendlies,Friendlies 2,FT,5161,Guatemala,5159,El Salvador,0.0,1.0
+1286335,2024-08-27,10,Friendlies,Friendlies 3,FT,1548,Jordan,1561,North Korea,0.0,0.0
+1286336,2024-08-29,10,Friendlies,Friendlies 3,FT,1548,Jordan,1561,North Korea,2.0,1.0
+1261912,2024-09-01,10,Friendlies,Friendlies 1,FT,7,Uruguay,5161,Guatemala,1.0,1.0
+1234548,2024-09-02,10,Friendlies,Friendlies 3,FT,5160,Fiji,5165,Solomon Islands,1.0,0.0
+1282776,2024-09-04,10,Friendlies,Friendlies 3,FT,1551,Lebanon,1536,Tajikistan,1.0,0.0
+1282777,2024-09-04,10,Friendlies,Friendlies 3,FT,1538,Malaysia,1555,Philippines,2.0,1.0
+1286333,2024-09-04,10,Friendlies,Friendlies 2,FT,1093,Gibraltar,1110,Andorra,1.0,0.0
+1234549,2024-09-05,10,Friendlies,Friendlies 3,FT,5165,Solomon Islands,4460,Hong Kong,0.0,3.0
+1298895,2024-09-05,10,Friendlies,Friendlies 3,FT,1540,Bhutan,1560,Bangladesh,0.0,1.0
+1293945,2024-09-05,10,Friendlies,Friendlies 1,FT,1542,Vietnam,4,Russia,0.0,3.0
+1282778,2024-09-06,10,Friendlies,Friendlies 3,FT,1497,Mauritius,1565,Syria,0.0,2.0
+1215627,2024-09-07,10,Friendlies,Friendlies 1,FT,2384,USA,5529,Canada,1.0,2.0
+1184585,2024-09-08,10,Friendlies,Friendlies 1,FT,16,Mexico,4673,New Zealand,3.0,0.0
+1234550,2024-09-08,10,Friendlies,Friendlies 3,FT,4460,Hong Kong,5160,Fiji,1.0,1.0
+1301187,2024-09-08,10,Friendlies,Friendlies 3,PEN,1555,Philippines,1536,Tajikistan,0.0,0.0
+1298896,2024-09-08,10,Friendlies,Friendlies 3,FT,1540,Bhutan,1560,Bangladesh,1.0,0.0
+1301188,2024-09-08,10,Friendlies,Friendlies 3,FT,1538,Malaysia,1551,Lebanon,1.0,0.0
+1282775,2024-09-09,10,Friendlies,Friendlies 2,FT,1537,India,1565,Syria,0.0,3.0
+1182787,2024-09-10,10,Friendlies,Friendlies 2,FT,1114,Moldova,1115,San Marino,1.0,0.0
+1293947,2024-09-10,10,Friendlies,Friendlies 1,FT,1542,Vietnam,1564,Thailand,1.0,2.0
+1215628,2024-09-10,10,Friendlies,Friendlies 1,FT,2384,USA,4673,New Zealand,1.0,1.0
+1184586,2024-09-11,10,Friendlies,Friendlies 1,FT,16,Mexico,5529,Canada,0.0,0.0
+1308572,2024-10-10,10,Friendlies,Friendlies 3,FT,1556,Myanmar,5166,Sri Lanka,2.0,0.0
+1200437,2024-10-10,10,Friendlies,Friendlies 2,FT,1107,Liechtenstein,4460,Hong Kong,1.0,0.0
+1268558,2024-10-11,10,Friendlies,Friendlies 3,FT,1543,Cambodia,1557,Chinese Taipei,3.0,2.0
+1310837,2024-10-12,10,Friendlies,Friendlies 2,FT,1542,Vietnam,1537,India,1.0,1.0
+1215629,2024-10-13,10,Friendlies,Friendlies 1,FT,2384,USA,11,Panama,2.0,0.0
+1308573,2024-10-13,10,Friendlies,Friendlies 3,FT,1556,Myanmar,5166,Sri Lanka,0.0,0.0
+1296774,2024-10-13,10,Friendlies,Friendlies 2,FT,1110,Andorra,1115,San Marino,2.0,0.0
+1298894,2024-10-14,10,Friendlies,Friendlies 2,FT,4673,New Zealand,1538,Malaysia,4.0,0.0
+1268559,2024-10-15,10,Friendlies,Friendlies 3,FT,4460,Hong Kong,1543,Cambodia,3.0,0.0
+1294672,2024-10-15,10,Friendlies,Friendlies 1,FT,5529,Canada,11,Panama,2.0,1.0
+1293948,2024-10-16,10,Friendlies,Friendlies 1,FT,16,Mexico,2384,USA,2.0,0.0
+1315180,2024-11-13,10,Friendlies,Friendlies 3,FT,1560,Bangladesh,1549,Maldives,0.0,1.0
+1313047,2024-11-13,10,Friendlies,Friendlies 3,FT,1536,Tajikistan,1545,Nepal,4.0,0.0
+1311131,2024-11-14,10,Friendlies,Friendlies 3,FT,1546,Singapore,1556,Myanmar,3.0,2.0
+1298698,2024-11-14,10,Friendlies,Friendlies 3,FT,4460,Hong Kong,1555,Philippines,3.0,1.0
+1313508,2024-11-14,10,Friendlies,Friendlies 3,FT,1558,Laos,1538,Malaysia,1.0,3.0
+1312231,2024-11-14,10,Friendlies,Friendlies 1,FT,1564,Thailand,1551,Lebanon,0.0,0.0
+1200438,2024-11-14,10,Friendlies,Friendlies 2,FT,1112,Malta,1107,Liechtenstein,2.0,0.0
+1313046,2024-11-15,10,Friendlies,Friendlies 1,FT,4,Russia,5538,Brunei,11.0,0.0
+1315181,2024-11-16,10,Friendlies,Friendlies 3,FT,1560,Bangladesh,1549,Maldives,2.0,1.0
+1313048,2024-11-16,10,Friendlies,Friendlies 3,FT,1545,Nepal,1553,Afghanistan,2.0,0.0
+1312849,2024-11-17,10,Friendlies,Friendlies 1,FT,1564,Thailand,1558,Laos,1.0,1.0
+1311132,2024-11-18,10,Friendlies,Friendlies 3,FT,1546,Singapore,1557,Chinese Taipei,2.0,3.0
+1308804,2024-11-18,10,Friendlies,Friendlies 2,FT,1537,India,1538,Malaysia,1.0,1.0
+1315182,2024-11-19,10,Friendlies,Friendlies 3,FT,1556,Myanmar,1551,Lebanon,2.0,3.0
+1298699,2024-11-19,10,Friendlies,Friendlies 3,FT,4460,Hong Kong,1497,Mauritius,1.0,0.0
+1314212,2024-11-19,10,Friendlies,Friendlies 3,FT,1536,Tajikistan,1553,Afghanistan,3.0,1.0
+1316641,2024-11-19,10,Friendlies,Friendlies 3,FT,5166,Sri Lanka,1550,Yemen,0.0,2.0
+1313507,2024-11-19,10,Friendlies,Friendlies 1,FT,4,Russia,1565,Syria,4.0,0.0
+1286334,2024-11-19,10,Friendlies,Friendlies 2,FT,1093,Gibraltar,1114,Moldova,1.0,1.0
+1321853,2024-12-09,10,Friendlies,Friendlies 3,FT,1570,Kuwait,1550,Yemen,1.0,1.0
+1321854,2024-12-12,10,Friendlies,Friendlies 3,FT,1570,Kuwait,1551,Lebanon,1.0,2.0
+1321855,2024-12-15,10,Friendlies,Friendlies 3,FT,1570,Kuwait,1551,Lebanon,0.0,2.0
+1325295,2024-12-16,10,Friendlies,Friendlies 3,FT,1552,Oman,1550,Yemen,1.0,0.0
+1325294,2024-12-17,10,Friendlies,Friendlies 1,FT,23,Saudi Arabia,5168,Trinidad and Tobago,3.0,1.0
+1327874,2024-12-21,10,Friendlies,Friendlies 3,FT,5165,Solomon Islands,5160,Fiji,1.0,3.0
+1327873,2024-12-21,10,Friendlies,Friendlies 3,FT,5170,Vanuatu,8175,Papua New Guinea,1.0,2.0

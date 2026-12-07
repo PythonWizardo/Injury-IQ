@@ -1,0 +1,240 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+980456,2023-03-23,960,Euro Championship - Qualification,Qualifying Round - 1,FT,1095,Kazakhstan,1091,Slovenia,1,2
+980457,2023-03-23,960,Euro Championship - Qualification,Qualifying Round - 1,FT,768,Italy,10,England,1,2
+980458,2023-03-23,960,Euro Championship - Qualification,Qualifying Round - 1,FT,1105,FYR Macedonia,1112,Malta,2,1
+980459,2023-03-23,960,Euro Championship - Qualification,Qualifying Round - 1,FT,21,Denmark,1099,Finland,3,1
+980460,2023-03-23,960,Euro Championship - Qualification,Qualifying Round - 1,FT,1115,San Marino,771,Northern Ireland,0,2
+980461,2023-03-23,960,Euro Championship - Qualification,Qualifying Round - 1,FT,27,Portugal,1107,Liechtenstein,4,0
+980462,2023-03-23,960,Euro Championship - Qualification,Qualifying Round - 1,FT,773,Slovakia,1102,Luxembourg,0,0
+980463,2023-03-23,960,Euro Championship - Qualification,Qualifying Round - 1,FT,1113,Bosnia & Herzegovina,18,Iceland,3,0
+980464,2023-03-24,960,Euro Championship - Qualification,Qualifying Round - 1,FT,2,France,1118,Netherlands,4,0
+980465,2023-03-24,960,Euro Championship - Qualification,Qualifying Round - 1,FT,1093,Gibraltar,1117,Greece,0,3
+980466,2023-03-24,960,Euro Championship - Qualification,Qualifying Round - 1,FT,770,Czech Republic,24,Poland,3,1
+980467,2023-03-24,960,Euro Championship - Qualification,Qualifying Round - 1,FT,1114,Moldova,1098,Faroe Islands,1,1
+980468,2023-03-24,960,Euro Championship - Qualification,Qualifying Round - 1,FT,5,Sweden,1,Belgium,0,3
+980469,2023-03-24,960,Euro Championship - Qualification,Qualifying Round - 1,FT,775,Austria,1096,Azerbaijan,4,1
+980470,2023-03-24,960,Euro Championship - Qualification,Qualifying Round - 1,FT,1103,Bulgaria,1109,Montenegro,0,1
+980471,2023-03-24,960,Euro Championship - Qualification,Qualifying Round - 1,FT,14,Serbia,1097,Lithuania,2,0
+980472,2023-03-25,960,Euro Championship - Qualification,Qualifying Round - 1,FT,1108,Scotland,1106,Cyprus,3,0
+980473,2023-03-25,960,Euro Championship - Qualification,Qualifying Round - 1,FT,1094,Armenia,777,Türkiye,1,2
+980474,2023-03-25,960,Euro Championship - Qualification,Qualifying Round - 1,FT,1100,Belarus,15,Switzerland,0,5
+980475,2023-03-25,960,Euro Championship - Qualification,Qualifying Round - 1,FT,9,Spain,1090,Norway,3,0
+980476,2023-03-25,960,Euro Championship - Qualification,Qualifying Round - 1,FT,3,Croatia,767,Wales,1,1
+980477,2023-03-25,960,Euro Championship - Qualification,Qualifying Round - 1,FT,1116,Israel,1111,Kosovo,1,1
+980478,2023-03-25,960,Euro Championship - Qualification,Qualifying Round - 1,FT,1110,Andorra,774,Romania,0,2
+980479,2023-03-26,960,Euro Championship - Qualification,Qualifying Round - 2,FT,1095,Kazakhstan,21,Denmark,3,2
+980480,2023-03-26,960,Euro Championship - Qualification,Qualifying Round - 2,FT,10,England,772,Ukraine,2,0
+980481,2023-03-26,960,Euro Championship - Qualification,Qualifying Round - 2,FT,1091,Slovenia,1115,San Marino,2,0
+980482,2023-03-26,960,Euro Championship - Qualification,Qualifying Round - 2,FT,1107,Liechtenstein,18,Iceland,0,7
+980483,2023-03-26,960,Euro Championship - Qualification,Qualifying Round - 2,FT,1112,Malta,768,Italy,0,2
+980484,2023-03-26,960,Euro Championship - Qualification,Qualifying Round - 2,FT,771,Northern Ireland,1099,Finland,0,1
+980485,2023-03-26,960,Euro Championship - Qualification,Qualifying Round - 2,FT,773,Slovakia,1113,Bosnia & Herzegovina,2,0
+980486,2023-03-26,960,Euro Championship - Qualification,Qualifying Round - 2,FT,1102,Luxembourg,27,Portugal,0,6
+980487,2023-03-27,960,Euro Championship - Qualification,Qualifying Round - 2,FT,1118,Netherlands,1093,Gibraltar,3,0
+980488,2023-03-27,960,Euro Championship - Qualification,Qualifying Round - 2,FT,776,Rep. Of Ireland,2,France,0,1
+980489,2023-03-27,960,Euro Championship - Qualification,Qualifying Round - 2,FT,24,Poland,778,Albania,1,0
+980490,2023-03-27,960,Euro Championship - Qualification,Qualifying Round - 2,FT,1114,Moldova,770,Czech Republic,0,0
+980491,2023-03-27,960,Euro Championship - Qualification,Qualifying Round - 2,FT,5,Sweden,1096,Azerbaijan,5,0
+980492,2023-03-27,960,Euro Championship - Qualification,Qualifying Round - 2,FT,775,Austria,1101,Estonia,2,1
+980493,2023-03-27,960,Euro Championship - Qualification,Qualifying Round - 2,FT,769,Hungary,1103,Bulgaria,3,0
+980494,2023-03-27,960,Euro Championship - Qualification,Qualifying Round - 2,FT,1109,Montenegro,14,Serbia,0,2
+980495,2023-03-28,960,Euro Championship - Qualification,Qualifying Round - 2,FT,1104,Georgia,1090,Norway,1,1
+980496,2023-03-28,960,Euro Championship - Qualification,Qualifying Round - 2,FT,1108,Scotland,9,Spain,2,0
+980497,2023-03-28,960,Euro Championship - Qualification,Qualifying Round - 2,FT,777,Türkiye,3,Croatia,0,2
+980498,2023-03-28,960,Euro Championship - Qualification,Qualifying Round - 2,FT,767,Wales,1092,Latvia,1,0
+980499,2023-03-28,960,Euro Championship - Qualification,Qualifying Round - 2,FT,15,Switzerland,1116,Israel,3,0
+980500,2023-03-28,960,Euro Championship - Qualification,Qualifying Round - 2,FT,774,Romania,1100,Belarus,2,1
+980501,2023-03-28,960,Euro Championship - Qualification,Qualifying Round - 2,FT,1111,Kosovo,1110,Andorra,1,1
+980502,2023-06-16,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1112,Malta,10,England,0,4
+980503,2023-06-16,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1105,FYR Macedonia,772,Ukraine,2,3
+980504,2023-06-16,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1117,Greece,776,Rep. Of Ireland,2,1
+980505,2023-06-16,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1093,Gibraltar,2,France,0,3
+980506,2023-06-16,960,Euro Championship - Qualification,Qualifying Round - 3,FT,767,Wales,1094,Armenia,2,4
+980507,2023-06-16,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1092,Latvia,777,Türkiye,2,3
+980508,2023-06-16,960,Euro Championship - Qualification,Qualifying Round - 3,FT,21,Denmark,771,Northern Ireland,1,0
+980509,2023-06-16,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1099,Finland,1091,Slovenia,2,0
+980510,2023-06-16,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1115,San Marino,1095,Kazakhstan,0,3
+980511,2023-06-16,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1110,Andorra,15,Switzerland,1,2
+980512,2023-06-16,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1100,Belarus,1116,Israel,1,2
+980513,2023-06-16,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1111,Kosovo,774,Romania,0,0
+980514,2023-06-17,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1097,Lithuania,1103,Bulgaria,1,1
+980515,2023-06-17,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1102,Luxembourg,1107,Liechtenstein,2,0
+980516,2023-06-17,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1090,Norway,1108,Scotland,1,2
+980517,2023-06-17,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1096,Azerbaijan,1101,Estonia,1,1
+980518,2023-06-17,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1109,Montenegro,769,Hungary,0,0
+980519,2023-06-17,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1106,Cyprus,1104,Georgia,1,2
+980520,2023-06-17,960,Euro Championship - Qualification,Qualifying Round - 3,FT,778,Albania,1114,Moldova,2,0
+980521,2023-06-17,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1098,Faroe Islands,770,Czech Republic,0,3
+980522,2023-06-17,960,Euro Championship - Qualification,Qualifying Round - 3,FT,1,Belgium,775,Austria,1,1
+980523,2023-06-17,960,Euro Championship - Qualification,Qualifying Round - 3,FT,18,Iceland,773,Slovakia,1,2
+980524,2023-06-17,960,Euro Championship - Qualification,Qualifying Round - 3,FT,27,Portugal,1113,Bosnia & Herzegovina,3,0
+980525,2023-06-19,960,Euro Championship - Qualification,Qualifying Round - 4,FT,1094,Armenia,1092,Latvia,2,1
+980526,2023-06-19,960,Euro Championship - Qualification,Qualifying Round - 4,FT,10,England,1105,FYR Macedonia,7,0
+980527,2023-06-19,960,Euro Championship - Qualification,Qualifying Round - 4,FT,772,Ukraine,1112,Malta,1,0
+980528,2023-06-19,960,Euro Championship - Qualification,Qualifying Round - 4,FT,776,Rep. Of Ireland,1093,Gibraltar,3,0
+980529,2023-06-19,960,Euro Championship - Qualification,Qualifying Round - 4,FT,2,France,1117,Greece,1,0
+980530,2023-06-19,960,Euro Championship - Qualification,Qualifying Round - 4,FT,777,Türkiye,767,Wales,2,0
+980531,2023-06-19,960,Euro Championship - Qualification,Qualifying Round - 4,FT,771,Northern Ireland,1095,Kazakhstan,0,1
+980532,2023-06-19,960,Euro Championship - Qualification,Qualifying Round - 4,FT,1099,Finland,1115,San Marino,6,0
+980533,2023-06-19,960,Euro Championship - Qualification,Qualifying Round - 4,FT,1091,Slovenia,21,Denmark,1,1
+980534,2023-06-19,960,Euro Championship - Qualification,Qualifying Round - 4,FT,15,Switzerland,774,Romania,2,2
+980535,2023-06-19,960,Euro Championship - Qualification,Qualifying Round - 4,FT,1116,Israel,1110,Andorra,2,1
+980536,2023-06-19,960,Euro Championship - Qualification,Qualifying Round - 4,FT,1100,Belarus,1111,Kosovo,2,1
+980537,2023-06-20,960,Euro Championship - Qualification,Qualifying Round - 4,FT,1108,Scotland,1104,Georgia,2,0
+980538,2023-06-20,960,Euro Championship - Qualification,Qualifying Round - 4,FT,1090,Norway,1106,Cyprus,3,1
+980539,2023-06-20,960,Euro Championship - Qualification,Qualifying Round - 4,FT,1114,Moldova,24,Poland,3,2
+980540,2023-06-20,960,Euro Championship - Qualification,Qualifying Round - 4,FT,1098,Faroe Islands,778,Albania,1,3
+980541,2023-06-20,960,Euro Championship - Qualification,Qualifying Round - 4,FT,775,Austria,5,Sweden,2,0
+980542,2023-06-20,960,Euro Championship - Qualification,Qualifying Round - 4,FT,1101,Estonia,1,Belgium,0,3
+980543,2023-06-20,960,Euro Championship - Qualification,Qualifying Round - 4,FT,769,Hungary,1097,Lithuania,2,0
+980544,2023-06-20,960,Euro Championship - Qualification,Qualifying Round - 4,FT,1103,Bulgaria,14,Serbia,1,1
+980545,2023-06-20,960,Euro Championship - Qualification,Qualifying Round - 4,FT,18,Iceland,27,Portugal,0,1
+980546,2023-06-20,960,Euro Championship - Qualification,Qualifying Round - 4,FT,1113,Bosnia & Herzegovina,1102,Luxembourg,0,2
+980547,2023-06-20,960,Euro Championship - Qualification,Qualifying Round - 4,FT,1107,Liechtenstein,773,Slovakia,0,1
+980548,2023-09-07,960,Euro Championship - Qualification,Qualifying Round - 5,FT,1095,Kazakhstan,1099,Finland,0,1
+980549,2023-09-07,960,Euro Championship - Qualification,Qualifying Round - 5,FT,2,France,776,Rep. Of Ireland,2,0
+980550,2023-09-07,960,Euro Championship - Qualification,Qualifying Round - 5,FT,1118,Netherlands,1117,Greece,3,0
+980551,2023-09-07,960,Euro Championship - Qualification,Qualifying Round - 5,FT,24,Poland,1098,Faroe Islands,2,0
+980552,2023-09-07,960,Euro Championship - Qualification,Qualifying Round - 5,FT,770,Czech Republic,778,Albania,1,1
+980553,2023-09-07,960,Euro Championship - Qualification,Qualifying Round - 5,FT,14,Serbia,769,Hungary,1,2
+980554,2023-09-07,960,Euro Championship - Qualification,Qualifying Round - 5,FT,1097,Lithuania,1109,Montenegro,2,2
+980555,2023-09-07,960,Euro Championship - Qualification,Qualifying Round - 5,FT,21,Denmark,1115,San Marino,4,0
+980556,2023-09-07,960,Euro Championship - Qualification,Qualifying Round - 5,FT,1091,Slovenia,771,Northern Ireland,4,2
+980557,2023-09-08,960,Euro Championship - Qualification,Qualifying Round - 5,FT,1104,Georgia,9,Spain,1,7
+980558,2023-09-08,960,Euro Championship - Qualification,Qualifying Round - 5,FT,1106,Cyprus,1108,Scotland,0,3
+980559,2023-09-08,960,Euro Championship - Qualification,Qualifying Round - 5,FT,3,Croatia,1092,Latvia,5,0
+980560,2023-09-08,960,Euro Championship - Qualification,Qualifying Round - 5,FT,777,Türkiye,1094,Armenia,1,1
+980561,2023-09-08,960,Euro Championship - Qualification,Qualifying Round - 5,FT,773,Slovakia,27,Portugal,0,1
+980562,2023-09-08,960,Euro Championship - Qualification,Qualifying Round - 5,FT,1113,Bosnia & Herzegovina,1107,Liechtenstein,2,1
+980563,2023-09-08,960,Euro Championship - Qualification,Qualifying Round - 5,FT,1102,Luxembourg,18,Iceland,3,1
+980564,2023-09-09,960,Euro Championship - Qualification,Qualifying Round - 5,FT,1096,Azerbaijan,1,Belgium,0,1
+980565,2023-09-09,960,Euro Championship - Qualification,Qualifying Round - 5,FT,772,Ukraine,10,England,1,1
+980566,2023-09-09,960,Euro Championship - Qualification,Qualifying Round - 5,FT,1110,Andorra,1100,Belarus,0,0
+980567,2023-09-09,960,Euro Championship - Qualification,Qualifying Round - 5,FT,1105,FYR Macedonia,768,Italy,1,1
+980568,2023-09-09,960,Euro Championship - Qualification,Qualifying Round - 5,FT,1101,Estonia,5,Sweden,0,5
+980569,2023-09-09,960,Euro Championship - Qualification,Qualifying Round - 5,FT,774,Romania,1116,Israel,1,1
+980570,2023-09-09,960,Euro Championship - Qualification,Qualifying Round - 5,FT,1111,Kosovo,15,Switzerland,2,2
+980571,2023-09-10,960,Euro Championship - Qualification,Qualifying Round - 6,FT,1095,Kazakhstan,771,Northern Ireland,1,0
+980572,2023-09-10,960,Euro Championship - Qualification,Qualifying Round - 6,FT,1098,Faroe Islands,1114,Moldova,0,1
+980573,2023-09-10,960,Euro Championship - Qualification,Qualifying Round - 6,FT,1109,Montenegro,1103,Bulgaria,2,1
+980574,2023-09-10,960,Euro Championship - Qualification,Qualifying Round - 6,FT,1099,Finland,21,Denmark,0,1
+980575,2023-09-10,960,Euro Championship - Qualification,Qualifying Round - 6,FT,776,Rep. Of Ireland,1118,Netherlands,1,2
+980576,2023-09-10,960,Euro Championship - Qualification,Qualifying Round - 6,FT,1117,Greece,1093,Gibraltar,5,0
+980577,2023-09-10,960,Euro Championship - Qualification,Qualifying Round - 6,FT,778,Albania,24,Poland,2,0
+980578,2023-09-10,960,Euro Championship - Qualification,Qualifying Round - 6,FT,1097,Lithuania,14,Serbia,1,3
+980579,2023-09-10,960,Euro Championship - Qualification,Qualifying Round - 6,FT,1115,San Marino,1091,Slovenia,0,4
+980580,2023-09-11,960,Euro Championship - Qualification,Qualifying Round - 6,FT,1094,Armenia,3,Croatia,0,1
+980581,2023-09-12,960,Euro Championship - Qualification,Qualifying Round - 6,FT,1090,Norway,1104,Georgia,2,1
+980582,2023-09-12,960,Euro Championship - Qualification,Qualifying Round - 6,FT,9,Spain,1106,Cyprus,6,0
+980583,2023-09-11,960,Euro Championship - Qualification,Qualifying Round - 6,FT,1092,Latvia,767,Wales,0,2
+980584,2023-09-11,960,Euro Championship - Qualification,Qualifying Round - 6,FT,18,Iceland,1113,Bosnia & Herzegovina,1,0
+980585,2023-09-11,960,Euro Championship - Qualification,Qualifying Round - 6,FT,27,Portugal,1102,Luxembourg,9,0
+980586,2023-09-11,960,Euro Championship - Qualification,Qualifying Round - 6,FT,773,Slovakia,1107,Liechtenstein,3,0
+980587,2023-09-12,960,Euro Championship - Qualification,Qualifying Round - 6,FT,768,Italy,772,Ukraine,2,1
+980588,2023-09-12,960,Euro Championship - Qualification,Qualifying Round - 6,FT,1112,Malta,1105,FYR Macedonia,0,2
+980589,2023-09-12,960,Euro Championship - Qualification,Qualifying Round - 6,FT,1,Belgium,1101,Estonia,5,0
+980590,2023-09-12,960,Euro Championship - Qualification,Qualifying Round - 6,FT,5,Sweden,775,Austria,1,3
+980591,2023-09-12,960,Euro Championship - Qualification,Qualifying Round - 6,FT,15,Switzerland,1110,Andorra,3,0
+980592,2023-09-12,960,Euro Championship - Qualification,Qualifying Round - 6,FT,1116,Israel,1100,Belarus,1,0
+980593,2023-09-12,960,Euro Championship - Qualification,Qualifying Round - 6,FT,774,Romania,1111,Kosovo,2,0
+980594,2023-10-12,960,Euro Championship - Qualification,Qualifying Round - 7,FT,9,Spain,1108,Scotland,2,0
+980595,2023-10-12,960,Euro Championship - Qualification,Qualifying Round - 7,FT,1106,Cyprus,1090,Norway,0,4
+980596,2023-10-12,960,Euro Championship - Qualification,Qualifying Round - 7,FT,3,Croatia,777,Türkiye,0,1
+980597,2023-10-12,960,Euro Championship - Qualification,Qualifying Round - 7,FT,1092,Latvia,1094,Armenia,2,0
+980598,2023-10-12,960,Euro Championship - Qualification,Qualifying Round - 7,FT,778,Albania,770,Czech Republic,3,0
+980599,2023-10-12,960,Euro Championship - Qualification,Qualifying Round - 7,FT,1098,Faroe Islands,24,Poland,0,2
+980600,2023-11-15,960,Euro Championship - Qualification,Qualifying Round - 7,FT,1116,Israel,15,Switzerland,1,1
+980601,2023-10-12,960,Euro Championship - Qualification,Qualifying Round - 7,FT,1110,Andorra,1111,Kosovo,0,3
+980602,2023-10-12,960,Euro Championship - Qualification,Qualifying Round - 7,FT,1100,Belarus,774,Romania,0,0
+980603,2023-10-13,960,Euro Championship - Qualification,Qualifying Round - 7,FT,1118,Netherlands,2,France,1,2
+980604,2023-10-13,960,Euro Championship - Qualification,Qualifying Round - 7,FT,776,Rep. Of Ireland,1117,Greece,0,2
+980605,2023-10-13,960,Euro Championship - Qualification,Qualifying Round - 7,FT,775,Austria,1,Belgium,2,3
+980606,2023-10-13,960,Euro Championship - Qualification,Qualifying Round - 7,FT,1101,Estonia,1096,Azerbaijan,0,2
+980607,2023-10-13,960,Euro Championship - Qualification,Qualifying Round - 7,FT,18,Iceland,1102,Luxembourg,1,1
+980608,2023-10-13,960,Euro Championship - Qualification,Qualifying Round - 7,FT,27,Portugal,773,Slovakia,3,2
+980609,2023-10-13,960,Euro Championship - Qualification,Qualifying Round - 7,FT,1107,Liechtenstein,1113,Bosnia & Herzegovina,0,2
+980610,2023-10-14,960,Euro Championship - Qualification,Qualifying Round - 7,FT,772,Ukraine,1105,FYR Macedonia,2,0
+980611,2023-10-14,960,Euro Championship - Qualification,Qualifying Round - 7,FT,771,Northern Ireland,1115,San Marino,3,0
+980612,2023-10-14,960,Euro Championship - Qualification,Qualifying Round - 7,FT,1103,Bulgaria,1097,Lithuania,0,2
+980613,2023-10-14,960,Euro Championship - Qualification,Qualifying Round - 7,FT,1091,Slovenia,1099,Finland,3,0
+980614,2023-10-14,960,Euro Championship - Qualification,Qualifying Round - 7,FT,768,Italy,1112,Malta,4,0
+980615,2023-10-14,960,Euro Championship - Qualification,Qualifying Round - 7,FT,769,Hungary,14,Serbia,2,1
+980616,2023-10-14,960,Euro Championship - Qualification,Qualifying Round - 7,FT,21,Denmark,1095,Kazakhstan,3,1
+980617,2023-10-15,960,Euro Championship - Qualification,Qualifying Round - 8,FT,1104,Georgia,1106,Cyprus,4,0
+980618,2023-10-15,960,Euro Championship - Qualification,Qualifying Round - 8,FT,770,Czech Republic,1098,Faroe Islands,1,0
+980619,2023-10-15,960,Euro Championship - Qualification,Qualifying Round - 8,FT,15,Switzerland,1100,Belarus,3,3
+980620,2023-10-15,960,Euro Championship - Qualification,Qualifying Round - 8,FT,1090,Norway,9,Spain,0,1
+980621,2023-10-15,960,Euro Championship - Qualification,Qualifying Round - 8,FT,777,Türkiye,1092,Latvia,4,0
+980622,2023-10-15,960,Euro Championship - Qualification,Qualifying Round - 8,FT,767,Wales,3,Croatia,2,1
+980623,2023-10-15,960,Euro Championship - Qualification,Qualifying Round - 8,FT,24,Poland,1114,Moldova,1,1
+980624,2023-10-15,960,Euro Championship - Qualification,Qualifying Round - 8,FT,774,Romania,1110,Andorra,4,0
+980625,2023-11-12,960,Euro Championship - Qualification,Qualifying Round - 8,FT,1111,Kosovo,1116,Israel,1,0
+980626,2023-10-16,960,Euro Championship - Qualification,Qualifying Round - 8,FT,1096,Azerbaijan,775,Austria,0,1
+980627,2023-10-16,960,Euro Championship - Qualification,Qualifying Round - 8,FT,1093,Gibraltar,776,Rep. Of Ireland,0,4
+980628,2023-10-16,960,Euro Championship - Qualification,Qualifying Round - 8,FT,1117,Greece,1118,Netherlands,0,1
+980629,2023-10-16,960,Euro Championship - Qualification,Qualifying Round - 8,FT,1,Belgium,5,Sweden,1,1
+980630,2023-10-16,960,Euro Championship - Qualification,Qualifying Round - 8,FT,18,Iceland,1107,Liechtenstein,4,0
+980631,2023-10-16,960,Euro Championship - Qualification,Qualifying Round - 8,FT,1113,Bosnia & Herzegovina,27,Portugal,0,5
+980632,2023-10-16,960,Euro Championship - Qualification,Qualifying Round - 8,FT,1102,Luxembourg,773,Slovakia,0,1
+980633,2023-10-17,960,Euro Championship - Qualification,Qualifying Round - 8,FT,10,England,768,Italy,3,1
+980634,2023-10-17,960,Euro Championship - Qualification,Qualifying Round - 8,FT,1112,Malta,772,Ukraine,1,3
+980635,2023-10-17,960,Euro Championship - Qualification,Qualifying Round - 8,FT,14,Serbia,1109,Montenegro,3,1
+980636,2023-10-17,960,Euro Championship - Qualification,Qualifying Round - 8,FT,1097,Lithuania,769,Hungary,2,2
+980637,2023-10-17,960,Euro Championship - Qualification,Qualifying Round - 8,FT,771,Northern Ireland,1091,Slovenia,0,1
+980638,2023-10-17,960,Euro Championship - Qualification,Qualifying Round - 8,FT,1099,Finland,1095,Kazakhstan,1,2
+980639,2023-10-17,960,Euro Championship - Qualification,Qualifying Round - 8,FT,1115,San Marino,21,Denmark,1,2
+980640,2023-11-16,960,Euro Championship - Qualification,Qualifying Round - 9,FT,1104,Georgia,1108,Scotland,2,2
+980641,2023-11-16,960,Euro Championship - Qualification,Qualifying Round - 9,FT,1101,Estonia,775,Austria,0,2
+980642,2023-11-16,960,Euro Championship - Qualification,Qualifying Round - 9,FT,1096,Azerbaijan,5,Sweden,3,0
+980643,2023-11-16,960,Euro Championship - Qualification,Qualifying Round - 9,FT,1106,Cyprus,9,Spain,1,3
+980644,2023-11-16,960,Euro Championship - Qualification,Qualifying Round - 9,FT,1103,Bulgaria,769,Hungary,2,2
+980645,2023-11-16,960,Euro Championship - Qualification,Qualifying Round - 9,FT,1109,Montenegro,1097,Lithuania,2,0
+980646,2023-11-16,960,Euro Championship - Qualification,Qualifying Round - 9,FT,773,Slovakia,18,Iceland,4,2
+980647,2023-11-16,960,Euro Championship - Qualification,Qualifying Round - 9,FT,1102,Luxembourg,1113,Bosnia & Herzegovina,4,1
+980648,2023-11-16,960,Euro Championship - Qualification,Qualifying Round - 9,FT,1107,Liechtenstein,27,Portugal,0,2
+980649,2023-11-17,960,Euro Championship - Qualification,Qualifying Round - 9,FT,1095,Kazakhstan,1115,San Marino,3,1
+980650,2023-11-17,960,Euro Championship - Qualification,Qualifying Round - 9,FT,1099,Finland,771,Northern Ireland,4,0
+980651,2023-11-17,960,Euro Championship - Qualification,Qualifying Round - 9,FT,10,England,1112,Malta,2,0
+980652,2023-11-17,960,Euro Championship - Qualification,Qualifying Round - 9,FT,768,Italy,1105,FYR Macedonia,5,2
+980653,2023-11-17,960,Euro Championship - Qualification,Qualifying Round - 9,FT,24,Poland,770,Czech Republic,1,1
+980654,2023-11-17,960,Euro Championship - Qualification,Qualifying Round - 9,FT,1114,Moldova,778,Albania,1,1
+980655,2023-11-17,960,Euro Championship - Qualification,Qualifying Round - 9,FT,21,Denmark,1091,Slovenia,2,1
+980656,2023-11-18,960,Euro Championship - Qualification,Qualifying Round - 9,FT,1094,Armenia,767,Wales,1,1
+980657,2023-11-18,960,Euro Championship - Qualification,Qualifying Round - 9,FT,1092,Latvia,3,Croatia,0,2
+980658,2023-11-18,960,Euro Championship - Qualification,Qualifying Round - 9,FT,1100,Belarus,1110,Andorra,1,0
+980659,2023-11-18,960,Euro Championship - Qualification,Qualifying Round - 9,FT,1118,Netherlands,776,Rep. Of Ireland,1,0
+980660,2023-11-18,960,Euro Championship - Qualification,Qualifying Round - 9,FT,2,France,1093,Gibraltar,14,0
+980661,2023-11-18,960,Euro Championship - Qualification,Qualifying Round - 9,FT,15,Switzerland,1111,Kosovo,1,1
+980662,2023-11-18,960,Euro Championship - Qualification,Qualifying Round - 9,FT,1116,Israel,774,Romania,1,2
+980663,2023-11-19,960,Euro Championship - Qualification,Qualifying Round - 10,FT,769,Hungary,1109,Montenegro,3,1
+980664,2023-11-19,960,Euro Championship - Qualification,Qualifying Round - 10,FT,14,Serbia,1103,Bulgaria,2,2
+980665,2023-11-19,960,Euro Championship - Qualification,Qualifying Round - 10,FT,1,Belgium,1096,Azerbaijan,5,0
+980666,2023-11-19,960,Euro Championship - Qualification,Qualifying Round - 10,FT,5,Sweden,1101,Estonia,2,0
+980667,2023-11-19,960,Euro Championship - Qualification,Qualifying Round - 10,FT,9,Spain,1104,Georgia,3,1
+980668,2023-11-19,960,Euro Championship - Qualification,Qualifying Round - 10,FT,1108,Scotland,1090,Norway,3,3
+980669,2023-11-19,960,Euro Championship - Qualification,Qualifying Round - 10,FT,27,Portugal,18,Iceland,2,0
+980670,2023-11-19,960,Euro Championship - Qualification,Qualifying Round - 10,FT,1113,Bosnia & Herzegovina,773,Slovakia,1,2
+980671,2023-11-19,960,Euro Championship - Qualification,Qualifying Round - 10,FT,1107,Liechtenstein,1102,Luxembourg,0,1
+980672,2023-11-20,960,Euro Championship - Qualification,Qualifying Round - 10,FT,1105,FYR Macedonia,10,England,1,1
+980673,2023-11-20,960,Euro Championship - Qualification,Qualifying Round - 10,FT,772,Ukraine,768,Italy,0,0
+980674,2023-11-20,960,Euro Championship - Qualification,Qualifying Round - 10,FT,770,Czech Republic,1114,Moldova,3,0
+980675,2023-11-20,960,Euro Championship - Qualification,Qualifying Round - 10,FT,778,Albania,1098,Faroe Islands,0,0
+980676,2023-11-20,960,Euro Championship - Qualification,Qualifying Round - 10,FT,771,Northern Ireland,21,Denmark,2,0
+980677,2023-11-20,960,Euro Championship - Qualification,Qualifying Round - 10,FT,1091,Slovenia,1095,Kazakhstan,2,1
+980678,2023-11-20,960,Euro Championship - Qualification,Qualifying Round - 10,FT,1115,San Marino,1099,Finland,1,2
+980679,2023-11-21,960,Euro Championship - Qualification,Qualifying Round - 10,FT,1117,Greece,2,France,2,2
+980680,2023-11-21,960,Euro Championship - Qualification,Qualifying Round - 10,FT,1093,Gibraltar,1118,Netherlands,0,6
+980681,2023-11-21,960,Euro Championship - Qualification,Qualifying Round - 10,FT,3,Croatia,1094,Armenia,1,0
+980682,2023-11-21,960,Euro Championship - Qualification,Qualifying Round - 10,FT,767,Wales,777,Türkiye,1,1
+980683,2023-11-21,960,Euro Championship - Qualification,Qualifying Round - 10,FT,774,Romania,15,Switzerland,1,0
+980684,2023-11-21,960,Euro Championship - Qualification,Qualifying Round - 10,FT,1110,Andorra,1116,Israel,0,2
+980685,2023-11-21,960,Euro Championship - Qualification,Qualifying Round - 10,FT,1111,Kosovo,1100,Belarus,0,1
+1143771,2024-03-21,960,Euro Championship - Qualification,Qualifying Play-offs Path C - Semi-Finals,FT,1104,Georgia,1102,Luxembourg,2,0
+1143772,2024-03-21,960,Euro Championship - Qualification,Qualifying Play-offs Path C - Semi-Finals,FT,1117,Greece,1095,Kazakhstan,5,0
+1143773,2024-03-21,960,Euro Championship - Qualification,Qualifying Play-offs Path A - Semi-Finals,FT,24,Poland,1101,Estonia,5,1
+1144236,2024-03-21,960,Euro Championship - Qualification,Qualifying Play-offs Path B - Semi-Finals,FT,1116,Israel,18,Iceland,1,4
+1144237,2024-03-21,960,Euro Championship - Qualification,Qualifying Play-offs Path B - Semi-Finals,FT,1113,Bosnia & Herzegovina,772,Ukraine,1,2
+1144238,2024-03-21,960,Euro Championship - Qualification,Qualifying Play-offs Path A - Semi-Finals,FT,767,Wales,1099,Finland,4,1
+1187430,2024-03-26,960,Euro Championship - Qualification,Qualifying Play-offs Path C - Final,PEN,1104,Georgia,1117,Greece,0,0
+1187431,2024-03-26,960,Euro Championship - Qualification,Qualifying Play-offs Path B - Final,FT,772,Ukraine,18,Iceland,2,1
+1187432,2024-03-26,960,Euro Championship - Qualification,Qualifying Play-offs Path A - Final,PEN,767,Wales,24,Poland,0,0

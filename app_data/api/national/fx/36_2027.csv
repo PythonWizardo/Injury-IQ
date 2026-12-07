@@ -1,0 +1,157 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1537364,2026-03-31,36,Africa Cup of Nations - Qualification,Preliminary Round,PEN,1497,Mauritius,8050,Somalia,0.0,0.0
+1537365,2026-03-31,36,Africa Cup of Nations - Qualification,Preliminary Round,FT,2995,Eswatini,1498,Eritrea,1.0,2.0
+1537366,2026-03-31,36,Africa Cup of Nations - Qualification,Preliminary Round,FT,1506,Ethiopia,1494,Sao Tome and Principe,1.0,0.0
+1537367,2026-03-31,36,Africa Cup of Nations - Qualification,Preliminary Round,FT,1528,Burundi,1523,Chad,4.0,0.0
+1537368,2026-03-29,36,Africa Cup of Nations - Qualification,Preliminary Round,FT,1518,Lesotho,1515,Seychelles,2.0,1.0
+1537369,2026-03-29,36,Africa Cup of Nations - Qualification,Preliminary Round,FT,1496,South Sudan,1535,Djibouti,0.0,1.0
+1537370,2026-03-27,36,Africa Cup of Nations - Qualification,Preliminary Round,FT,1494,Sao Tome and Principe,1506,Ethiopia,0.0,3.0
+1537371,2026-03-27,36,Africa Cup of Nations - Qualification,Preliminary Round,FT,8050,Somalia,1497,Mauritius,0.0,0.0
+1537372,2026-03-27,36,Africa Cup of Nations - Qualification,Preliminary Round,FT,1523,Chad,1528,Burundi,0.0,4.0
+1537373,2026-03-26,36,Africa Cup of Nations - Qualification,Preliminary Round,FT,1515,Seychelles,1518,Lesotho,0.0,0.0
+1537374,2026-03-26,36,Africa Cup of Nations - Qualification,Preliminary Round,FT,1535,Djibouti,1496,South Sudan,0.0,4.0
+1537375,2026-03-25,36,Africa Cup of Nations - Qualification,Preliminary Round,FT,1498,Eritrea,2995,Eswatini,2.0,0.0
+1545814,2026-09-25,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1532,Algeria,1507,Zambia,3.0,1.0
+1545815,2026-09-25,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1502,Burkina Faso,1516,Benin,1.0,1.0
+1545816,2026-09-24,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1530,Cameroon,1524,Comoros,3.0,1.0
+1545817,2026-09-24,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1508,Congo DR,1521,Equatorial Guinea,2.0,0.0
+1545818,2026-09-25,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,32,Egypt,1529,Angola,0.0,0.0
+1545819,2026-09-25,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1492,Gambia,8050,Somalia,2.0,1.0
+1545820,2026-09-24,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1501,Ivory Coast,1504,Ghana,2.0,0.0
+1545821,2026-09-26,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1511,Kenya,1498,Eritrea,1.0,1.0
+1545822,2026-09-24,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1526,Libya,1520,Botswana,2.0,2.0
+1545823,2026-09-25,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1495,Malawi,1496,South Sudan,2.0,1.0
+1545824,2026-09-25,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1500,Mali,1533,Cape Verde Islands,3.0,1.0
+1545825,2026-09-24,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1491,Mauritania,1527,Central African Republic,3.0,1.0
+1545826,2026-09-25,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,31,Morocco,1503,Gabon,2.0,0.0
+1545827,2026-09-24,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1493,Namibia,1517,Congo,1.0,0.0
+1545828,2026-09-25,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1505,Niger,1518,Lesotho,2.0,1.0
+1545829,2026-09-25,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,19,Nigeria,1490,Madagascar,2.0,1.0
+1545830,2026-09-25,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1514,Rwanda,1525,Liberia,3.0,1.0
+1545831,2026-09-25,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1512,Mozambique,13,Senegal,1.0,1.0
+1545832,2026-09-24,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1499,Sierra Leone,1522,Zimbabwe,2.0,3.0
+1545833,2026-09-26,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1531,South Africa,1509,Guinea,2.0,1.0
+1545834,2026-09-25,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1510,Sudan,1506,Ethiopia,1.0,0.0
+1545835,2026-09-25,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1489,Tanzania,1513,Guinea-Bissau,0.0,2.0
+1545836,2026-09-25,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,1534,Togo,1528,Burundi,1.0,0.0
+1545837,2026-09-24,36,Africa Cup of Nations - Qualification,Group Stage - 1,FT,28,Tunisia,1519,Uganda,1.0,1.0
+1545838,2026-10-06,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1529,Angola,1495,Malawi,3.0,1.0
+1545839,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1516,Benin,1491,Mauritania,2.0,1.0
+1545840,2026-09-28,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,28,Tunisia,1520,Botswana,2.0,2.0
+1545841,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1528,Burundi,1532,Algeria,2.0,2.0
+1545842,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1533,Cape Verde Islands,1514,Rwanda,1.0,2.0
+1545843,2026-09-28,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1527,Central African Republic,1502,Burkina Faso,0.0,1.0
+1545844,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1524,Comoros,1493,Namibia,1.0,0.0
+1545845,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1517,Congo,1530,Cameroon,1.0,1.0
+1545846,2026-09-28,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1521,Equatorial Guinea,1499,Sierra Leone,1.0,0.0
+1545847,2026-09-30,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1498,Eritrea,1531,South Africa,0.0,5.0
+1545848,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1506,Ethiopia,13,Senegal,0.0,1.0
+1545849,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1503,Gabon,1505,Niger,2.0,0.0
+1545850,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1504,Ghana,1492,Gambia,2.0,4.0
+1545851,2026-10-01,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1509,Guinea,1511,Kenya,1.0,0.0
+1545852,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1513,Guinea-Bissau,19,Nigeria,3.0,0.0
+1545853,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1518,Lesotho,31,Morocco,0.0,2.0
+1545854,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1525,Liberia,1500,Mali,0.0,1.0
+1545855,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1490,Madagascar,1489,Tanzania,1.0,1.0
+1545856,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1512,Mozambique,1510,Sudan,4.0,1.0
+1545857,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,8050,Somalia,1501,Ivory Coast,0.0,2.0
+1545858,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1496,South Sudan,32,Egypt,0.0,5.0
+1545859,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1519,Uganda,1526,Libya,1.0,0.0
+1545860,2026-09-29,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1507,Zambia,1534,Togo,2.0,0.0
+1545861,2026-09-28,36,Africa Cup of Nations - Qualification,Group Stage - 2,FT,1522,Zimbabwe,1508,Congo DR,1.0,2.0
+1545862,2026-11-14,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1532,Algeria,1534,Togo,1.0,0.0
+1545863,2026-11-14,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1529,Angola,1496,South Sudan,2.0,0.0
+1545864,2026-11-12,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1516,Benin,1527,Central African Republic,4.0,1.0
+1545865,2026-11-13,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1502,Burkina Faso,1491,Mauritania,1.0,0.0
+1545866,2026-11-12,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1530,Cameroon,1493,Namibia,2.0,0.0
+1545867,2026-11-13,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1533,Cape Verde Islands,1525,Liberia,4.0,2.0
+1545868,2026-11-13,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1524,Comoros,1517,Congo,0.0,0.0
+1545869,2026-11-12,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1508,Congo DR,1499,Sierra Leone,3.0,1.0
+1545870,2026-11-13,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,32,Egypt,1495,Malawi,5.0,0.0
+1545871,2026-11-12,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1521,Equatorial Guinea,1522,Zimbabwe,0.0,0.0
+1545872,2026-11-13,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1503,Gabon,1518,Lesotho,2.0,0.0
+1545873,2026-11-12,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1504,Ghana,8050,Somalia,2.0,0.0
+1545874,2026-11-12,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1509,Guinea,1498,Eritrea,2.0,1.0
+1545875,2026-11-12,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1501,Ivory Coast,1492,Gambia,2.0,1.0
+1545876,2026-11-12,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1490,Madagascar,1513,Guinea-Bissau,1.0,1.0
+1545877,2026-11-13,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1500,Mali,1514,Rwanda,3.0,2.0
+1545878,2026-11-13,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,31,Morocco,1505,Niger,5.0,1.0
+1545879,2026-11-13,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1512,Mozambique,1506,Ethiopia,0.0,1.0
+1545880,2026-11-13,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,19,Nigeria,1489,Tanzania,3.0,1.0
+1545881,2026-11-12,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,13,Senegal,1510,Sudan,4.0,1.0
+1545882,2026-11-13,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1531,South Africa,1511,Kenya,2.0,2.0
+1545883,2026-11-13,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,28,Tunisia,1526,Libya,0.0,2.0
+1545884,2026-11-14,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1519,Uganda,1520,Botswana,1.0,1.0
+1545885,2026-11-13,36,Africa Cup of Nations - Qualification,Group Stage - 3,FT,1507,Zambia,1528,Burundi,1.0,1.0
+1545886,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1520,Botswana,1519,Uganda,1.0,1.0
+1545887,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1528,Burundi,1507,Zambia,1.0,1.0
+1545888,2026-11-16,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1527,Central African Republic,1516,Benin,0.0,1.0
+1545889,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1517,Congo,1524,Comoros,0.0,1.0
+1545890,2026-11-16,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1498,Eritrea,1509,Guinea,1.0,3.0
+1545891,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1506,Ethiopia,1512,Mozambique,0.0,1.0
+1545892,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1492,Gambia,1501,Ivory Coast,2.0,2.0
+1545893,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1513,Guinea-Bissau,1490,Madagascar,2.0,0.0
+1545894,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1511,Kenya,1531,South Africa,1.0,2.0
+1545895,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1518,Lesotho,1503,Gabon,2.0,1.0
+1545896,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1525,Liberia,1533,Cape Verde Islands,2.0,0.0
+1545897,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1526,Libya,28,Tunisia,1.0,1.0
+1545898,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1495,Malawi,32,Egypt,0.0,0.0
+1545899,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1491,Mauritania,1502,Burkina Faso,1.0,3.0
+1545900,2026-11-16,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1493,Namibia,1530,Cameroon,0.0,3.0
+1545901,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1505,Niger,31,Morocco,0.0,1.0
+1545902,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1514,Rwanda,1500,Mali,0.0,2.0
+1545903,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1499,Sierra Leone,1508,Congo DR,1.0,1.0
+1545904,2026-11-16,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,8050,Somalia,1504,Ghana,0.0,1.0
+1545905,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1496,South Sudan,1529,Angola,0.0,1.0
+1545906,2026-11-16,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1510,Sudan,13,Senegal,2.0,4.0
+1545907,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1489,Tanzania,19,Nigeria,0.0,0.0
+1545908,2026-11-17,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1534,Togo,1532,Algeria,3.0,0.0
+1545909,2026-11-16,36,Africa Cup of Nations - Qualification,Group Stage - 4,FT,1522,Zimbabwe,1521,Equatorial Guinea,3.0,0.0
+1545910,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1529,Angola,32,Egypt,,
+1545911,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1516,Benin,1502,Burkina Faso,,
+1545912,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1520,Botswana,1526,Libya,,
+1545913,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1528,Burundi,1534,Togo,,
+1545914,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1533,Cape Verde Islands,1500,Mali,,
+1545915,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1527,Central African Republic,1491,Mauritania,,
+1545916,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1524,Comoros,1530,Cameroon,,
+1545917,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1517,Congo,1493,Namibia,,
+1545918,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1521,Equatorial Guinea,1508,Congo DR,,
+1545919,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1498,Eritrea,1511,Kenya,,
+1545920,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1506,Ethiopia,1510,Sudan,,
+1545921,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1503,Gabon,31,Morocco,,
+1545922,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1504,Ghana,1501,Ivory Coast,,
+1545923,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1509,Guinea,1531,South Africa,,
+1545924,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1513,Guinea-Bissau,1489,Tanzania,,
+1545925,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1518,Lesotho,1505,Niger,,
+1545926,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1525,Liberia,1514,Rwanda,,
+1545927,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1490,Madagascar,19,Nigeria,,
+1545928,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1512,Mozambique,13,Senegal,,
+1545929,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,8050,Somalia,1492,Gambia,,
+1545930,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1496,South Sudan,1495,Malawi,,
+1545931,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1519,Uganda,28,Tunisia,,
+1545932,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1507,Zambia,1532,Algeria,,
+1545933,2027-03-24,36,Africa Cup of Nations - Qualification,Group Stage - 5,NS,1522,Zimbabwe,1499,Sierra Leone,,
+1545934,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1532,Algeria,1528,Burundi,,
+1545935,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1502,Burkina Faso,1527,Central African Republic,,
+1545936,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1530,Cameroon,1517,Congo,,
+1545937,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1508,Congo DR,1522,Zimbabwe,,
+1545938,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,32,Egypt,1496,South Sudan,,
+1545939,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1492,Gambia,1504,Ghana,,
+1545940,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1501,Ivory Coast,8050,Somalia,,
+1545941,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1511,Kenya,1509,Guinea,,
+1545942,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1526,Libya,1519,Uganda,,
+1545943,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1495,Malawi,1529,Angola,,
+1545944,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1500,Mali,1525,Liberia,,
+1545945,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1491,Mauritania,1516,Benin,,
+1545946,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,31,Morocco,1518,Lesotho,,
+1545947,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1493,Namibia,1524,Comoros,,
+1545948,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1505,Niger,1503,Gabon,,
+1545949,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,19,Nigeria,1513,Guinea-Bissau,,
+1545950,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1514,Rwanda,1533,Cape Verde Islands,,
+1545951,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,13,Senegal,1506,Ethiopia,,
+1545952,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1499,Sierra Leone,1521,Equatorial Guinea,,
+1545953,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1531,South Africa,1498,Eritrea,,
+1545954,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1510,Sudan,1512,Mozambique,,
+1545955,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1489,Tanzania,1490,Madagascar,,
+1545956,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,1534,Togo,1507,Zambia,,
+1545957,2027-03-28,36,Africa Cup of Nations - Qualification,Group Stage - 6,NS,28,Tunisia,1520,Botswana,,

@@ -1,0 +1,227 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1100381,2023-10-12,30,World Cup - Qualification Asia,1st Round,FT,1556,Myanmar,1544,Macau,5,1
+1100375,2023-10-12,30,World Cup - Qualification Asia,1st Round,FT,1549,Maldives,1560,Bangladesh,1,1
+1100385,2023-10-12,30,World Cup - Qualification Asia,1st Round,FT,1557,Chinese Taipei,5537,Timor-Leste,4,0
+1100377,2023-10-12,30,World Cup - Qualification Asia,1st Round,FT,1546,Singapore,8119,Guam,2,1
+1100389,2023-10-12,30,World Cup - Qualification Asia,1st Round,FT,1545,Nepal,1558,Laos,1,1
+1100383,2023-10-12,30,World Cup - Qualification Asia,1st Round,FT,1543,Cambodia,5535,Pakistan,0,0
+1100387,2023-10-12,30,World Cup - Qualification Asia,1st Round,FT,1571,Indonesia,5538,Brunei,6,0
+1100391,2023-10-12,30,World Cup - Qualification Asia,1st Round,FT,4460,Hong Kong,1540,Bhutan,4,0
+1100373,2023-10-12,30,World Cup - Qualification Asia,1st Round,FT,1553,Afghanistan,5534,Mongolia,1,0
+1100379,2023-10-12,30,World Cup - Qualification Asia,1st Round,FT,1550,Yemen,5166,Sri Lanka,3,0
+1100378,2023-10-17,30,World Cup - Qualification Asia,1st Round,FT,8119,Guam,1546,Singapore,0,1
+1100374,2023-10-17,30,World Cup - Qualification Asia,1st Round,FT,5534,Mongolia,1553,Afghanistan,0,1
+1100384,2023-10-17,30,World Cup - Qualification Asia,1st Round,FT,5535,Pakistan,1543,Cambodia,1,0
+1100380,2023-10-17,30,World Cup - Qualification Asia,1st Round,FT,5166,Sri Lanka,1550,Yemen,1,1
+1100386,2023-10-17,30,World Cup - Qualification Asia,1st Round,FT,5537,Timor-Leste,1557,Chinese Taipei,0,3
+1100382,2023-10-17,30,World Cup - Qualification Asia,1st Round,FT,1544,Macau,1556,Myanmar,0,0
+1100376,2023-10-17,30,World Cup - Qualification Asia,1st Round,FT,1560,Bangladesh,1549,Maldives,2,1
+1100392,2023-10-17,30,World Cup - Qualification Asia,1st Round,FT,1540,Bhutan,4460,Hong Kong,2,0
+1100390,2023-10-17,30,World Cup - Qualification Asia,1st Round,FT,1558,Laos,1545,Nepal,0,1
+1100388,2023-10-17,30,World Cup - Qualification Asia,1st Round,FT,5538,Brunei,1571,Indonesia,0,6
+1139091,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group I - 1,FT,20,Australia,1560,Bangladesh,7,0
+1139083,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group B - 1,FT,12,Japan,1556,Myanmar,5,0
+1139084,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group C - 1,FT,17,South Korea,1546,Singapore,5,0
+1100328,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group F - 1,FT,1555,Philippines,1542,Vietnam,0,2
+1100325,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group C - 1,FT,1564,Thailand,1566,China,1,2
+1100329,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group G - 1,FT,1536,Tajikistan,1548,Jordan,1,1
+1100326,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group D - 1,FT,1538,Malaysia,1554,Kyrgyzstan,4,3
+1100327,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group E - 1,FT,1539,Turkmenistan,1568,Uzbekistan,1,3
+1100330,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group I - 1,FT,1551,Lebanon,1562,Palestine,0,0
+1139086,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group E - 1,FT,22,Iran,4460,Hong Kong,4,0
+1139087,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group F - 1,FT,1567,Iraq,1571,Indonesia,5,1
+1139085,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group D - 1,FT,1552,Oman,1557,Chinese Taipei,3,0
+1139089,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group H - 1,FT,1563,United Arab Emirates,1545,Nepal,4,0
+1139082,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group A - 1,FT,1569,Qatar,1553,Afghanistan,8,1
+1139088,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group G - 1,FT,23,Saudi Arabia,5535,Pakistan,4,0
+1100323,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group A - 1,FT,1570,Kuwait,1537,India,0,1
+1100357,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group B - 1,FT,1565,Syria,1561,North Korea,1,0
+1139090,2023-11-16,30,World Cup - Qualification Asia,2nd Round - Group H - 1,FT,1550,Yemen,1547,Bahrain,0,2
+1139098,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group G - 2,FT,5535,Pakistan,1536,Tajikistan,1,6
+1139093,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group B - 2,FT,1556,Myanmar,1561,North Korea,1,6
+1139136,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group F - 2,FT,1555,Philippines,1571,Indonesia,1,1
+1139095,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group D - 2,FT,1557,Chinese Taipei,1538,Malaysia,0,1
+1139100,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group I - 2,FT,1560,Bangladesh,1551,Lebanon,1,1
+1100336,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group F - 2,FT,1542,Vietnam,1567,Iraq,0,1
+1139094,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group C - 2,FT,1546,Singapore,1564,Thailand,1,3
+1100333,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group C - 2,FT,1566,China,17,South Korea,0,3
+1139096,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group E - 2,FT,4460,Hong Kong,1539,Turkmenistan,2,2
+1100335,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group E - 2,FT,1568,Uzbekistan,22,Iran,2,2
+1139099,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group H - 2,FT,1545,Nepal,1550,Yemen,0,2
+1100331,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group A - 2,FT,1537,India,1569,Qatar,0,3
+1100334,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group D - 2,FT,1554,Kyrgyzstan,1552,Oman,1,0
+1100339,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group I - 2,FT,1562,Palestine,20,Australia,0,1
+1100332,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group B - 2,FT,1565,Syria,12,Japan,0,5
+1100338,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group H - 2,FT,1547,Bahrain,1563,United Arab Emirates,0,2
+1100337,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group G - 2,FT,1548,Jordan,23,Saudi Arabia,0,2
+1139092,2023-11-21,30,World Cup - Qualification Asia,2nd Round - Group A - 2,FT,1553,Afghanistan,1570,Kuwait,0,4
+1139104,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group D - 3,FT,1557,Chinese Taipei,1554,Kyrgyzstan,0,2
+1139107,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group G - 3,FT,5535,Pakistan,1548,Jordan,0,3
+1100347,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group I - 3,FT,20,Australia,1551,Lebanon,2,0
+1100341,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group B - 3,FT,12,Japan,1561,North Korea,1,0
+1100342,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group C - 3,FT,17,South Korea,1564,Thailand,1,1
+1139102,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group B - 3,FT,1556,Myanmar,1565,Syria,1,1
+1139105,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group E - 3,FT,4460,Hong Kong,1568,Uzbekistan,0,2
+1139103,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group C - 3,FT,1546,Singapore,1566,China,2,2
+1139106,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group F - 3,FT,1571,Indonesia,1542,Vietnam,1,0
+1100344,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group E - 3,FT,22,Iran,1539,Turkmenistan,5,0
+1100343,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group D - 3,FT,1552,Oman,1538,Malaysia,2,0
+1139109,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group H - 3,FT,1563,United Arab Emirates,1550,Yemen,2,1
+1139120,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group I - 3,FT,1562,Palestine,1560,Bangladesh,5,0
+1100340,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group A - 3,FT,1569,Qatar,1570,Kuwait,3,0
+1100346,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group G - 3,FT,23,Saudi Arabia,1536,Tajikistan,1,0
+1139108,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group H - 3,FT,1545,Nepal,1547,Bahrain,0,5
+1139101,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group A - 3,FT,1553,Afghanistan,1537,India,0,0
+1100345,2024-03-21,30,World Cup - Qualification Asia,2nd Round - Group F - 3,FT,1567,Iraq,1555,Philippines,1,0
+1100355,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group I - 4,FT,1551,Lebanon,20,Australia,0,5
+1139110,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group I - 4,FT,1560,Bangladesh,1562,Palestine,0,1
+1100353,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group F - 4,FT,1555,Philippines,1567,Iraq,0,5
+1139116,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group F - 4,FT,1542,Vietnam,1571,Indonesia,0,3
+1139113,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group C - 4,FT,1566,China,1546,Singapore,4,1
+1100350,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group C - 4,FT,1564,Thailand,17,South Korea,0,3
+1139111,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group A - 4,FT,1537,India,1553,Afghanistan,1,2
+1100351,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group D - 4,FT,1538,Malaysia,1552,Oman,0,2
+1139114,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group D - 4,FT,1554,Kyrgyzstan,1557,Chinese Taipei,5,1
+1139115,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group E - 4,FT,1568,Uzbekistan,4460,Hong Kong,3,0
+1100354,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group G - 4,FT,1536,Tajikistan,23,Saudi Arabia,1,1
+1100352,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group E - 4,FT,1539,Turkmenistan,22,Iran,0,1
+1139118,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group H - 4,FT,1547,Bahrain,1545,Nepal,3,0
+1139117,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group G - 4,FT,1548,Jordan,5535,Pakistan,7,0
+1139119,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group H - 4,FT,1550,Yemen,1563,United Arab Emirates,0,3
+1139112,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group B - 4,FT,1565,Syria,1556,Myanmar,7,0
+1100348,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group A - 4,FT,1570,Kuwait,1569,Qatar,1,2
+1139126,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group F - 5,FT,1571,Indonesia,1567,Iraq,0,2
+1139130,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group I - 5,FT,1560,Bangladesh,20,Australia,0,2
+1139124,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group D - 5,FT,1557,Chinese Taipei,1552,Oman,0,3
+1100361,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group F - 5,FT,1542,Vietnam,1555,Philippines,3,2
+1139123,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group C - 5,FT,1546,Singapore,17,South Korea,0,7
+1100358,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group C - 5,FT,1566,China,1564,Thailand,1,1
+1139125,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group E - 5,FT,4460,Hong Kong,22,Iran,2,4
+1139122,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group B - 5,FT,1556,Myanmar,12,Japan,0,5
+1100324,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group B - 5,FT,1561,North Korea,1565,Syria,1,0
+1100356,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group A - 5,FT,1537,India,1570,Kuwait,0,0
+1100360,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group E - 5,FT,1568,Uzbekistan,1539,Turkmenistan,3,1
+1100359,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group D - 5,FT,1554,Kyrgyzstan,1538,Malaysia,1,1
+1139127,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group G - 5,FT,5535,Pakistan,23,Saudi Arabia,0,3
+1139128,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group H - 5,FT,1545,Nepal,1563,United Arab Emirates,0,4
+1139121,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group A - 5,FT,1553,Afghanistan,1569,Qatar,0,0
+1100363,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group I - 5,FT,1562,Palestine,1551,Lebanon,0,0
+1139129,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group H - 5,FT,1547,Bahrain,1550,Yemen,0,0
+1100362,2024-06-06,30,World Cup - Qualification Asia,2nd Round - Group G - 5,FT,1548,Jordan,1536,Tajikistan,3,0
+1100365,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group B - 6,FT,12,Japan,1565,Syria,5,0
+1100366,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group C - 6,FT,17,South Korea,1566,China,1,0
+1100372,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group I - 6,FT,20,Australia,1562,Palestine,5,0
+1139133,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group C - 6,FT,1564,Thailand,1546,Singapore,3,1
+1139097,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group F - 6,FT,1571,Indonesia,1555,Philippines,2,0
+1139134,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group D - 6,FT,1538,Malaysia,1557,Chinese Taipei,3,1
+1139132,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group B - 6,FT,1561,North Korea,1556,Myanmar,4,1
+1139137,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group G - 6,FT,1536,Tajikistan,5535,Pakistan,3,0
+1139135,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group E - 6,FT,1539,Turkmenistan,4460,Hong Kong,0,0
+1100364,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group A - 6,FT,1569,Qatar,1537,India,2,1
+1139131,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group A - 6,FT,1570,Kuwait,1553,Afghanistan,1,0
+1139139,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group I - 6,FT,1551,Lebanon,1560,Bangladesh,4,0
+1100367,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group D - 6,FT,1552,Oman,1554,Kyrgyzstan,1,1
+1100368,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group E - 6,FT,22,Iran,1568,Uzbekistan,0,0
+1100371,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group H - 6,FT,1563,United Arab Emirates,1547,Bahrain,1,1
+1100370,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group G - 6,FT,23,Saudi Arabia,1548,Jordan,1,2
+1139138,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group H - 6,FT,1550,Yemen,1545,Nepal,2,2
+1100369,2024-06-11,30,World Cup - Qualification Asia,2nd Round - Group F - 6,FT,1567,Iraq,1542,Vietnam,3,1
+1218487,2024-09-05,30,World Cup - Qualification Asia,3rd Round - 1,FT,20,Australia,1547,Bahrain,0,1
+1218486,2024-09-05,30,World Cup - Qualification Asia,3rd Round - 1,FT,12,Japan,1566,China,7,0
+1218483,2024-09-05,30,World Cup - Qualification Asia,3rd Round - 1,FT,17,South Korea,1562,Palestine,0,0
+1218482,2024-09-05,30,World Cup - Qualification Asia,3rd Round - 1,FT,1568,Uzbekistan,1561,North Korea,1,0
+1218480,2024-09-05,30,World Cup - Qualification Asia,3rd Round - 1,FT,22,Iran,1554,Kyrgyzstan,1,0
+1218484,2024-09-05,30,World Cup - Qualification Asia,3rd Round - 1,FT,1567,Iraq,1552,Oman,1,0
+1218481,2024-09-05,30,World Cup - Qualification Asia,3rd Round - 1,FT,1569,Qatar,1563,United Arab Emirates,1,3
+1218488,2024-09-05,30,World Cup - Qualification Asia,3rd Round - 1,FT,23,Saudi Arabia,1571,Indonesia,1,1
+1218485,2024-09-05,30,World Cup - Qualification Asia,3rd Round - 1,FT,1548,Jordan,1570,Kuwait,1,1
+1218490,2024-09-10,30,World Cup - Qualification Asia,3rd Round - 2,FT,1561,North Korea,1569,Qatar,2,2
+1218495,2024-09-10,30,World Cup - Qualification Asia,3rd Round - 2,FT,1566,China,23,Saudi Arabia,1,2
+1218496,2024-09-10,30,World Cup - Qualification Asia,3rd Round - 2,FT,1571,Indonesia,20,Australia,0,0
+1218494,2024-09-10,30,World Cup - Qualification Asia,3rd Round - 2,FT,1552,Oman,17,South Korea,1,3
+1218489,2024-09-10,30,World Cup - Qualification Asia,3rd Round - 2,FT,1554,Kyrgyzstan,1568,Uzbekistan,2,3
+1218492,2024-09-10,30,World Cup - Qualification Asia,3rd Round - 2,FT,1562,Palestine,1548,Jordan,1,3
+1218497,2024-09-10,30,World Cup - Qualification Asia,3rd Round - 2,FT,1547,Bahrain,12,Japan,0,5
+1218491,2024-09-10,30,World Cup - Qualification Asia,3rd Round - 2,FT,1563,United Arab Emirates,22,Iran,0,1
+1218493,2024-09-10,30,World Cup - Qualification Asia,3rd Round - 2,FT,1570,Kuwait,1567,Iraq,0,0
+1218506,2024-10-10,30,World Cup - Qualification Asia,3rd Round - 3,FT,20,Australia,1566,China,3,1
+1218501,2024-10-10,30,World Cup - Qualification Asia,3rd Round - 3,FT,1548,Jordan,17,South Korea,0,2
+1218498,2024-10-10,30,World Cup - Qualification Asia,3rd Round - 3,FT,1568,Uzbekistan,22,Iran,0,0
+1218505,2024-10-10,30,World Cup - Qualification Asia,3rd Round - 3,FT,1547,Bahrain,1571,Indonesia,2,2
+1218502,2024-10-10,30,World Cup - Qualification Asia,3rd Round - 3,FT,1552,Oman,1570,Kuwait,4,0
+1218499,2024-10-10,30,World Cup - Qualification Asia,3rd Round - 3,FT,1563,United Arab Emirates,1561,North Korea,1,1
+1218500,2024-10-10,30,World Cup - Qualification Asia,3rd Round - 3,FT,1569,Qatar,1554,Kyrgyzstan,3,1
+1218504,2024-10-10,30,World Cup - Qualification Asia,3rd Round - 3,FT,23,Saudi Arabia,12,Japan,0,2
+1218503,2024-10-10,30,World Cup - Qualification Asia,3rd Round - 3,FT,1567,Iraq,1562,Palestine,1,0
+1218515,2024-10-15,30,World Cup - Qualification Asia,3rd Round - 4,FT,12,Japan,20,Australia,1,1
+1218512,2024-10-15,30,World Cup - Qualification Asia,3rd Round - 4,FT,17,South Korea,1567,Iraq,3,2
+1218513,2024-10-15,30,World Cup - Qualification Asia,3rd Round - 4,FT,1566,China,1571,Indonesia,2,1
+1218507,2024-10-15,30,World Cup - Qualification Asia,3rd Round - 4,FT,1554,Kyrgyzstan,1561,North Korea,1,0
+1218508,2024-10-15,30,World Cup - Qualification Asia,3rd Round - 4,FT,1568,Uzbekistan,1563,United Arab Emirates,1,0
+1218509,2024-10-15,30,World Cup - Qualification Asia,3rd Round - 4,FT,22,Iran,1569,Qatar,4,1
+1218511,2024-10-15,30,World Cup - Qualification Asia,3rd Round - 4,FT,1548,Jordan,1552,Oman,4,0
+1218510,2024-10-15,30,World Cup - Qualification Asia,3rd Round - 4,FT,1562,Palestine,1570,Kuwait,2,2
+1218514,2024-10-15,30,World Cup - Qualification Asia,3rd Round - 4,FT,23,Saudi Arabia,1547,Bahrain,0,0
+1218524,2024-11-14,30,World Cup - Qualification Asia,3rd Round - 5,FT,20,Australia,23,Saudi Arabia,0,0
+1218517,2024-11-14,30,World Cup - Qualification Asia,3rd Round - 5,FT,1561,North Korea,22,Iran,2,3
+1218522,2024-11-14,30,World Cup - Qualification Asia,3rd Round - 5,FT,1547,Bahrain,1566,China,0,1
+1218520,2024-11-14,30,World Cup - Qualification Asia,3rd Round - 5,FT,1570,Kuwait,17,South Korea,1,3
+1218519,2024-11-14,30,World Cup - Qualification Asia,3rd Round - 5,FT,1552,Oman,1562,Palestine,1,0
+1218516,2024-11-14,30,World Cup - Qualification Asia,3rd Round - 5,FT,1563,United Arab Emirates,1554,Kyrgyzstan,3,0
+1218521,2024-11-14,30,World Cup - Qualification Asia,3rd Round - 5,FT,1567,Iraq,1548,Jordan,0,0
+1218518,2024-11-14,30,World Cup - Qualification Asia,3rd Round - 5,FT,1569,Qatar,1568,Uzbekistan,3,2
+1218523,2024-11-15,30,World Cup - Qualification Asia,3rd Round - 5,FT,1571,Indonesia,12,Japan,0,4
+1218527,2024-11-19,30,World Cup - Qualification Asia,3rd Round - 6,FT,1561,North Korea,1568,Uzbekistan,0,1
+1218531,2024-11-19,30,World Cup - Qualification Asia,3rd Round - 6,FT,1566,China,12,Japan,1,3
+1218533,2024-11-19,30,World Cup - Qualification Asia,3rd Round - 6,FT,1571,Indonesia,23,Saudi Arabia,2,0
+1218525,2024-11-19,30,World Cup - Qualification Asia,3rd Round - 6,FT,1554,Kyrgyzstan,22,Iran,2,3
+1218528,2024-11-19,30,World Cup - Qualification Asia,3rd Round - 6,FT,1562,Palestine,17,South Korea,1,1
+1218529,2024-11-19,30,World Cup - Qualification Asia,3rd Round - 6,FT,1552,Oman,1567,Iraq,0,1
+1218526,2024-11-19,30,World Cup - Qualification Asia,3rd Round - 6,FT,1563,United Arab Emirates,1569,Qatar,5,0
+1218532,2024-11-19,30,World Cup - Qualification Asia,3rd Round - 6,FT,1547,Bahrain,20,Australia,2,2
+1218530,2024-11-19,30,World Cup - Qualification Asia,3rd Round - 6,FT,1570,Kuwait,1548,Jordan,1,1
+1218541,2025-03-20,30,World Cup - Qualification Asia,3rd Round - 7,FT,20,Australia,1571,Indonesia,5,1
+1218542,2025-03-20,30,World Cup - Qualification Asia,3rd Round - 7,FT,12,Japan,1547,Bahrain,2,0
+1218539,2025-03-20,30,World Cup - Qualification Asia,3rd Round - 7,FT,17,South Korea,1552,Oman,1,1
+1218536,2025-03-20,30,World Cup - Qualification Asia,3rd Round - 7,FT,22,Iran,1563,United Arab Emirates,2,0
+1218534,2025-03-20,30,World Cup - Qualification Asia,3rd Round - 7,FT,1568,Uzbekistan,1554,Kyrgyzstan,1,0
+1218540,2025-03-20,30,World Cup - Qualification Asia,3rd Round - 7,FT,23,Saudi Arabia,1566,China,1,0
+1218537,2025-03-20,30,World Cup - Qualification Asia,3rd Round - 7,FT,1548,Jordan,1562,Palestine,3,1
+1218538,2025-03-20,30,World Cup - Qualification Asia,3rd Round - 7,FT,1567,Iraq,1570,Kuwait,2,2
+1218535,2025-03-20,30,World Cup - Qualification Asia,3rd Round - 7,FT,1569,Qatar,1561,North Korea,5,1
+1218549,2025-03-25,30,World Cup - Qualification Asia,3rd Round - 8,FT,12,Japan,23,Saudi Arabia,0,0
+1218546,2025-03-25,30,World Cup - Qualification Asia,3rd Round - 8,FT,17,South Korea,1548,Jordan,1,1
+1218551,2025-03-25,30,World Cup - Qualification Asia,3rd Round - 8,FT,1566,China,20,Australia,0,2
+1218545,2025-03-25,30,World Cup - Qualification Asia,3rd Round - 8,FT,1554,Kyrgyzstan,1569,Qatar,3,1
+1218550,2025-03-25,30,World Cup - Qualification Asia,3rd Round - 8,FT,1571,Indonesia,1547,Bahrain,1,0
+1218543,2025-03-25,30,World Cup - Qualification Asia,3rd Round - 8,FT,22,Iran,1568,Uzbekistan,2,2
+1218544,2025-03-25,30,World Cup - Qualification Asia,3rd Round - 8,FT,1561,North Korea,1563,United Arab Emirates,1,2
+1218548,2025-03-25,30,World Cup - Qualification Asia,3rd Round - 8,FT,1562,Palestine,1567,Iraq,2,1
+1218547,2025-03-25,30,World Cup - Qualification Asia,3rd Round - 8,FT,1570,Kuwait,1552,Oman,0,1
+1218560,2025-06-05,30,World Cup - Qualification Asia,3rd Round - 9,FT,20,Australia,12,Japan,1,0
+1218558,2025-06-05,30,World Cup - Qualification Asia,3rd Round - 9,FT,1571,Indonesia,1566,China,1,0
+1218559,2025-06-05,30,World Cup - Qualification Asia,3rd Round - 9,FT,1547,Bahrain,23,Saudi Arabia,0,2
+1218556,2025-06-05,30,World Cup - Qualification Asia,3rd Round - 9,FT,1552,Oman,1548,Jordan,0,3
+1218553,2025-06-05,30,World Cup - Qualification Asia,3rd Round - 9,FT,1563,United Arab Emirates,1568,Uzbekistan,0,0
+1218552,2025-06-05,30,World Cup - Qualification Asia,3rd Round - 9,FT,1561,North Korea,1554,Kyrgyzstan,2,2
+1218557,2025-06-05,30,World Cup - Qualification Asia,3rd Round - 9,FT,1567,Iraq,17,South Korea,0,2
+1218554,2025-06-05,30,World Cup - Qualification Asia,3rd Round - 9,FT,1569,Qatar,22,Iran,1,0
+1218555,2025-06-05,30,World Cup - Qualification Asia,3rd Round - 9,FT,1570,Kuwait,1562,Palestine,0,2
+1218568,2025-06-10,30,World Cup - Qualification Asia,3rd Round - 10,FT,12,Japan,1571,Indonesia,6,0
+1218565,2025-06-10,30,World Cup - Qualification Asia,3rd Round - 10,FT,17,South Korea,1570,Kuwait,4,0
+1218567,2025-06-10,30,World Cup - Qualification Asia,3rd Round - 10,FT,1566,China,1547,Bahrain,1,0
+1218561,2025-06-10,30,World Cup - Qualification Asia,3rd Round - 10,FT,1554,Kyrgyzstan,1563,United Arab Emirates,1,1
+1218563,2025-06-10,30,World Cup - Qualification Asia,3rd Round - 10,FT,1568,Uzbekistan,1569,Qatar,3,0
+1218562,2025-06-10,30,World Cup - Qualification Asia,3rd Round - 10,FT,22,Iran,1561,North Korea,3,0
+1218569,2025-06-10,30,World Cup - Qualification Asia,3rd Round - 10,FT,23,Saudi Arabia,20,Australia,1,2
+1218566,2025-06-10,30,World Cup - Qualification Asia,3rd Round - 10,FT,1548,Jordan,1567,Iraq,0,1
+1218564,2025-06-10,30,World Cup - Qualification Asia,3rd Round - 10,FT,1562,Palestine,1552,Oman,1,1
+1479250,2025-10-08,30,World Cup - Qualification Asia,Round 4 - 1,FT,1552,Oman,1569,Qatar,0,0
+1479251,2025-10-08,30,World Cup - Qualification Asia,Round 4 - 1,FT,1571,Indonesia,23,Saudi Arabia,2,3
+1479252,2025-10-11,30,World Cup - Qualification Asia,Round 4 - 2,FT,1563,United Arab Emirates,1552,Oman,2,1
+1479253,2025-10-11,30,World Cup - Qualification Asia,Round 4 - 2,FT,1567,Iraq,1571,Indonesia,1,0
+1479254,2025-10-14,30,World Cup - Qualification Asia,Round 4 - 3,FT,1569,Qatar,1563,United Arab Emirates,2,1
+1479255,2025-10-14,30,World Cup - Qualification Asia,Round 4 - 3,FT,23,Saudi Arabia,1567,Iraq,0,0
+1481801,2025-11-13,30,World Cup - Qualification Asia,Final,FT,1563,United Arab Emirates,1567,Iraq,1,1
+1481800,2025-11-18,30,World Cup - Qualification Asia,Final,FT,1567,Iraq,1563,United Arab Emirates,2,1
+1100349,2024-03-26,30,World Cup - Qualification Asia,2nd Round - Group B - 4,AWD,1561,North Korea,12,Japan,0,3
