@@ -91,12 +91,22 @@ print(lt.round(4))
 # names and club (most frequent club per player-season, from Bundesliga appearances)
 app = pd.read_csv(src("transfermarkt_dcaribou/appearances"), usecols=["player_id", "player_club_id", "date", "competition_id"],
                   parse_dates=["date"])
-app = app[app.competition_id == "L1"]
-app["season"] = np.where(app.date.dt.month >= 7, app.date.dt.year, app.date.dt.year - 1)
-club = app.groupby(["player_id", "season"]).player_club_id.agg(lambda s: s.mode().iloc[0]).reset_index()
-clubs = pd.read_csv(src("transfermarkt_dcaribou/clubs"), usecols=["club_id", "name"]).rename(
-    columns={"club_id": "player_club_id", "name": "club"})
+clubs = pd.read_csv(src("transfermarkt_dcaribou/clubs"), usecols=["club_id", "name"])
 names = pd.read_csv(src("transfermarkt_dcaribou/players"), usecols=["player_id", "name"])
+EXT = pd.read_pickle("daten/api_extension.pkl") if os.path.exists("daten/api_extension.pkl") else None
+if EXT is not None:  # running season from API-Football: appearances, new players and clubs
+    app = pd.concat([app, EXT["app_new"][["player_id", "player_club_id", "date", "competition_id"]]], ignore_index=True)
+    clubs = pd.concat([clubs, EXT["clubs_new"]], ignore_index=True)
+    names = pd.concat([names, EXT["names_new"]], ignore_index=True)
+clubs = clubs.drop_duplicates("club_id").rename(columns={"club_id": "player_club_id", "name": "club"})
+names = names.drop_duplicates("player_id")
+app = app[app.competition_id == "L1"].sort_values("date")
+app["season"] = np.where(app.date.dt.month >= 7, app.date.dt.year, app.date.dt.year - 1)
+# club of a player-season: the most frequent one; in the running season the current (latest) one
+club = app.groupby(["player_id", "season"]).player_club_id.agg(lambda s: s.mode().iloc[0]).reset_index()
+latest = app[app.season == app.season.max()].groupby("player_id").player_club_id.last()
+cur = club.season == app.season.max()
+club.loc[cur, "player_club_id"] = club.loc[cur, "player_id"].map(latest)
 scored = scored.merge(club, on=["player_id", "season"], how="left").merge(clubs, on="player_club_id", how="left").merge(
     names, on="player_id", how="left")
 scored["club"] = scored.club.fillna("?").str.replace(r" (e\.V\.|e\. V\.)$", "", regex=True)
@@ -106,8 +116,11 @@ keep = ["player_id", "season", "week", "name", "club", "player_club_id", "risk",
         "days_missed_next"] + FINAL
 scored[keep].to_pickle("app_data/weeks_scored.pkl.gz")
 inj = pd.read_csv(sorted(glob.glob("daten/verletzungen/player_injuries*.csv"), key=os.path.getmtime)[-1], parse_dates=["from_date", "end_date"])
-inj[inj.player_id.isin(scored.player_id.unique())][["player_id", "from_date", "injury_reason", "days_missed", "games_missed"]] \
-    .to_pickle("app_data/injuries.pkl.gz")
+if EXT is not None:
+    inj = pd.concat([inj, EXT["inj_new"]], ignore_index=True)
+inj[inj.player_id.isin(scored.player_id.unique())].reindex(
+    columns=["player_id", "from_date", "end_date", "injury_reason", "days_missed", "games_missed"]).to_pickle(
+    "app_data/injuries.pkl.gz")
 # national-team status (snapshot of today, shown in the live tab only, not a model feature)
 pl = pd.read_csv(src("transfermarkt_dcaribou/players"), usecols=["player_id", "country_of_citizenship", "international_caps"])
 pl[pl.player_id.isin(scored.player_id.unique())].to_csv("app_data/players_nt.csv", index=False)

@@ -2,7 +2,7 @@
 
 Source: API-Football (api-sports.io), endpoint /injuries: the players each club is expected to miss
 in its next Bundesliga match (injured, ill or suspended), "Missing Fixture" = out, "Questionable" = doubtful.
-Free plan: 100 requests per day; this script uses 10.
+Then runs api_football.py for all other API-Football data.
 
 Needs an API key in the environment variable API_FOOTBALL_KEY (in GitHub: repository secret
 API_FOOTBALL_KEY). Without a key, or if the API answers with an error, the last list is kept.
@@ -102,7 +102,6 @@ def main(fetch=get):
         fixtures = fetch("fixtures", key, league=LEAGUE, season=season, next=9)
         rows = []
         for f in fixtures:
-            time.sleep(7 if fetch is get else 0)  # free plan: max 10 requests per minute
             for it in fetch("injuries", key, fixture=f["fixture"]["id"]):
                 rows.append(dict(team=it["team"]["name"], player=it["player"]["name"],
                                  type=it["player"].get("type") or "", reason=it["player"].get("reason") or "",
@@ -128,4 +127,10 @@ def main(fetch=get):
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    main()
+    try:  # all further API-Football data (minutes, squads, injury periods, match statistics), see api_football.py
+        import api_football
+        api_football.run()
+    except Exception as e:  # never stop the daily update
+        print("API-Football data update incomplete:", type(e).__name__, e)
+    sys.exit(0)

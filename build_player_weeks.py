@@ -73,14 +73,37 @@ inj = pd.read_csv(INJ_FILE, parse_dates=["from_date", "end_date"])
 ev = pd.read_csv(src("transfermarkt_dcaribou/game_events"), usecols=["date", "minute", "type", "player_id", "description"],
                  parse_dates=["date"])
 subs = ev[ev.type == "Substitutions"].copy()
+
+# API-Football: running season (minutes, fixtures, coaches, injuries after Sep 2026) and match statistics
+import api_bridge  # noqa: E402
+
+STATS = None
+if api_bridge.available():
+    names_tm = pd.read_csv(src("transfermarkt_dcaribou/players"), usecols=["player_id", "name", "date_of_birth"],
+                           parse_dates=["date_of_birth"])
+    try:
+        EXT = api_bridge.extend(games, app, club_games, players, inj, app.date.max(), inj.from_date.max(), names_tm)
+        games, app, club_games, players, inj = (EXT[k] for k in ("games", "app", "club_games", "players", "inj"))
+        STATS = EXT["stats"]
+        pd.to_pickle({k: EXT[k] for k in ("names_new", "clubs_new", "app_new", "inj_new")}, D + "api_extension.pkl")
+    except Exception as e:  # never break the daily update: continue with the Transfermarkt data only
+        print("API-Football data could not be joined:", type(e).__name__, e)
+        if os.path.exists(D + "api_extension.pkl"):
+            os.remove(D + "api_extension.pkl")
+elif os.path.exists(D + "api_extension.pkl"):
+    os.remove(D + "api_extension.pkl")
 subs["reason"] = subs.description.fillna("").str.strip(", ")
 
 # Running season: the newest season in the data. Weeks are built up to the newest match date, and a week's label
 # is only "known" once the injury data reach 14 days past that Monday.
 DATA_END = app.date.max()
+if STATS is not None:  # API data are refreshed every day: the running season reaches today
+    DATA_END = max(DATA_END, pd.Timestamp.today().normalize())
 CURRENT = DATA_END.year if DATA_END.month >= 7 else DATA_END.year - 1
 SEASONS = range(FIRST_SEASON, CURRENT + 1)
 INJ_END = inj.from_date.max()
+if STATS is not None:  # injury periods refreshed daily (allow 3 days for late reports)
+    INJ_END = max(INJ_END, pd.Timestamp.today().normalize() - pd.Timedelta(days=3))
 LAST_L1 = games[(games.season == CURRENT) & (games.competition_id == "L1")].date.max()
 RUNNING = DATA_END <= LAST_L1 + pd.Timedelta(days=7)  # False once the season's last matchday is over
 print(f"Data up to {DATA_END.date()} (season {CURRENT}/{(CURRENT + 1) % 100:02d}, {'running' if RUNNING else 'finished'}); "
@@ -149,6 +172,9 @@ app_by_p = {p: g for p, g in app.groupby("player_id")}
 inj_by_p = {p: g for p, g in inj.groupby("player_id")}
 val_by_p = {p: (g.date.values, g.market_value_in_eur.values) for p, g in vals.groupby("player_id")}
 sub_by_p = {p: (g.date.values.astype("datetime64[D]"), g.minute.values, g.reason.values) for p, g in subs.groupby("player_id")}
+ST_COLS = ["minutes", "duels", "dribbles", "fouls_drawn", "tackles", "rating"]
+st_by_p = {} if STATS is None else {p: (g.date.values.astype("datetime64[D]"), g[ST_COLS].to_numpy(float))
+                                     for p, g in STATS.sort_values("date").groupby("player_id")}
 
 for pid, g in pw.groupby("player_id"):
     a = app_by_p[pid]
@@ -177,6 +203,7 @@ for pid, g in pw.groupby("player_id"):
         i_mus = i.is_muscle.values
         i_days = i.days_missed.values.astype(float)
         i_grp = i.group.values
+    std, stv = st_by_p.get(pid, (np.array([], dtype="datetime64[D]"), np.zeros((0, len(ST_COLS)))))
     vd, vv = val_by_p.get(pid, (np.array([], dtype="datetime64[ns]"), np.array([])))
     vd = vd.astype("datetime64[D]")
 
@@ -239,6 +266,19 @@ for pid, g in pw.groupby("player_id"):
             ch = ((t - coach_dates[club].astype("datetime64[D]")) / DAY).astype(int)
             ch = ch[ch > 0]
             row["days_since_coach_change"] = min(int(ch.min()), 730) if len(ch) else 730
+        # NEW (API-Football match statistics): physical actions in the last 7 / 28 days
+        dd = ((t - std) / DAY).astype(int)
+        s28, s7, s120 = (dd > 0) & (dd <= 28), (dd > 0) & (dd <= 7), (dd > 0) & (dd <= 120)
+        if s120.any() or (s28.any()):
+            v28 = stv[s28]
+            mins = np.nansum(v28[:, 0])
+            row["duels_28d"] = np.nansum(v28[:, 1])
+            row["duels_7d"] = np.nansum(stv[s7][:, 1])
+            row["dribbles_28d"] = np.nansum(v28[:, 2])
+            row["fouls_drawn_28d"] = np.nansum(v28[:, 3])
+            row["tackles_28d"] = np.nansum(v28[:, 4])
+            row["duels_p90_28d"] = row["duels_28d"] / mins * 90 if mins >= 90 else np.nan
+            row["rating_28d"] = np.nanmean(v28[:, 5]) if s28.any() and not np.isnan(v28[:, 5]).all() else np.nan
         # NEW: market value (latest valuation BEFORE the Monday, log10 EUR)
         k = np.searchsorted(vd, t) - 1
         row["log_market_value"] = np.log10(vv[k]) if k >= 0 and vv[k] > 0 else np.nan

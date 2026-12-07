@@ -232,13 +232,15 @@ if NAT is not None and len(NAT):
 tab_squad, tab_about = st.tabs(["This matchday", "How it works & limits"])
 
 # ------------------------------------------------------------------ squad of the club, as of today
+CUR = W[W.week == monday]  # this Monday, computed by the daily update from API-Football (minutes, injuries, fixtures)
+LIVE_DATA = len(CUR) > 0
 last_rows = W[W.season == W.season.max()].sort_values("week").groupby("player_id").tail(1)
 cur_club = last_rows.set_index("player_id").club.to_dict()
 if TRANS is not None:  # summer transfers: move players to their new club, drop those who left the league
     for r in TRANS[TRANS.transfer_date <= today].sort_values("transfer_date").itertuples():
         if r.player_id in cur_club and r.transfer_date > last_rows.set_index("player_id").week.get(r.player_id):
             cur_club[r.player_id] = CLUB_NAME.get(r.to_club_id)
-squad = last_rows[last_rows.player_id.map(cur_club) == club]
+squad = CUR[CUR.club == club] if LIVE_DATA else last_rows[last_rows.player_id.map(cur_club) == club]
 season_avg = W[W.season == W.season.max()].groupby("player_id")[["min_7d", "min_28d", "games_7d", "games_lt72h_21d"]].mean()
 
 club_unav = UNAV[UNAV.club == club] if UNAV is not None else pd.DataFrame(columns=["player", "status"])
@@ -258,11 +260,16 @@ with tab_squad:
         st.caption(f"No injured or suspended players reported for this club (API-Football, as of {UNAV.as_of.max()}).")
     else:
         st.warning("Injury list not loaded yet: it is fetched by the daily update (GitHub Action with API key).")
-    if len(squad) < 15:
+    if len(squad) < 15 and not LIVE_DATA:
         st.warning(f"Only {len(squad)} players of {club} have Bundesliga history in our data (newly promoted or many "
                    "new signings). Add the others as rows in “This week’s numbers”.")
     rows = []
-    for b in squad.itertuples():
+    for b in (squad.itertuples() if LIVE_DATA else []):  # real numbers of this week
+        rows.append({"Player": b.name, "Available": b.name not in out_names,
+                     "Min. last 7 d": int(b.min_7d), "Min. last 28 d": int(b.min_28d), "Games last 7 d": int(b.games_7d),
+                     "Days since muscle-injury return": b.days_since_muscle_return,
+                     "Muscle injuries last 365 d": int(b.muscle_365d)})
+    for b in ([] if LIVE_DATA else squad.itertuples()):
         stt = injury_state(b.player_id, monday)
         avg = season_avg.loc[b.player_id] if b.player_id in season_avg.index else None
         rows.append({"Player": b.name, "Available": not stt["injured_now"] and b.name not in out_names,
@@ -273,11 +280,14 @@ with tab_squad:
                      "Muscle injuries last 365 d": stt["muscle_365d"]})
     grid = pd.DataFrame(rows, columns=["Player", "Available", "Min. last 7 d", "Min. last 28 d", "Games last 7 d",
                                        "Days since muscle-injury return", "Muscle injuries last 365 d"])
-    with st.expander("This week’s numbers: minutes and availability (click to edit)", expanded=False):
-        st.caption("Player minutes of the running season are not in any open dataset, so these start as each player’s "
-                   "average from last season; the staff overwrite them with this week’s numbers from their match "
-                   "sheets (or paste from Excel). Injury history comes from the injury data (up to Sep 2026). "
-                   "Fixtures above are filled in automatically and cannot be changed.")
+    with st.expander("This week’s numbers: minutes and availability (click to test a what-if)", expanded=False):
+        if LIVE_DATA:
+            st.caption("Filled in automatically every morning from API-Football: minutes and games in all competitions, "
+                       "injury history up to today, fixtures. Players who are out are unticked. Change a number only "
+                       "to test a what-if; the table above is the real state.")
+        else:
+            st.caption("No data for this week yet (the daily update has not run): the numbers start as each player’s "
+                       "average from last season and can be overwritten.")
         ed = st.data_editor(grid, hide_index=True, num_rows="dynamic", width="stretch", key=f"ed_{club}")
 
     # score every available player
@@ -292,6 +302,19 @@ with tab_squad:
         m28 = max(0.0 if pd.isna(e[3]) else float(e[3]), m7)
         g7 = 0 if pd.isna(e[4]) else int(e[4])
         b = base_by_name.get(e.Player)
+        if LIVE_DATA and b is not None:  # real features of this week; only what the user changed is recomputed
+            r = {f: getattr(b, f) for f in FEATS}
+            if (m7, m28, g7) != (float(b.min_7d), max(float(b.min_28d), float(b.min_7d)), int(b.games_7d)):
+                r.update(min_7d=m7, min_28d=m28, games_7d=g7, acr=m7 / (m28 / 4) if m28 else np.nan,
+                         ewma_acwr=m7 / (m28 / 4) if m28 else np.nan, bench_jump=int(m7 >= 60 and m28 - m7 <= 15))
+            if not pd.isna(e[5]):
+                r["days_since_muscle_return"] = float(e[5])
+            if not pd.isna(e[6]):
+                r["muscle_365d"] = int(e[6])
+            r["injured_teammates"] = max(int(b.injured_teammates), n_out)
+            feats.append(r)
+            names.append(e.Player)
+            continue
         r = {f: med.get(f, np.nan) for f in FEATS} if b is None else {f: getattr(b, f) for f in FEATS}
         if b is None:
             r.update(position="Midfield", foot="right", age=25)
