@@ -81,7 +81,7 @@ STATS = None
 LABEL_END = inj.from_date.max()  # end of the Transfermarkt injury data: labels after it would come from API-Football,
 # which lists far fewer injuries (README, "Comparing the two injury sources"), so they are not used for training
 SOURCE = os.environ.get("INJURYIQ_SOURCE", "transfermarkt")  # "api": API-Football as the main source (see README)
-OUT = "player_weeks.csv"
+OUT = "player_weeks.csv" if os.environ.get("INJURYIQ_LEAGUES", "L1") == "L1" else "player_weeks_top5.csv"
 if SOURCE == "api":
     names_tm = pd.read_csv(src("transfermarkt_dcaribou/players"), usecols=["player_id", "name", "date_of_birth"],
                            parse_dates=["date_of_birth"])
@@ -126,7 +126,8 @@ print(f"Data up to {DATA_END.date()} (season {CURRENT}/{(CURRENT + 1) % 100:02d}
 
 # Bundesliga players (L1 appearances in the study period); load counts ALL competitions
 app = app.merge(games[["game_id", "season", "competition_type"]], on="game_id", how="left")
-l1 = app[(app.competition_id == "L1") & app.season.isin(SEASONS)]
+LEAGUES = os.environ.get("INJURYIQ_LEAGUES", "L1").split(",")  # e.g. L1,GB1,ES1,IT1,FR1 for more training data
+l1 = app[app.competition_id.isin(LEAGUES) & app.season.isin(SEASONS)]
 l1_players = l1.player_id.unique()
 app = app[app.player_id.isin(l1_players)].sort_values(["player_id", "date"])
 inj = inj[inj.player_id.isin(l1_players)].copy()
@@ -175,10 +176,12 @@ def intl_break_before(t):
 # per player and season: Mondays between first and last L1 appearance
 rows = []
 for (pid, season), g in l1.groupby(["player_id", "season"]):
+    league = g.competition_id.mode().iloc[0]
     end = max(g.date.max(), DATA_END) if (season == CURRENT and RUNNING) else g.date.max()  # running season: up to now
     for wk in pd.date_range(g.date.min().to_period("W").start_time, end, freq="W-MON"):
-        rows.append((pid, season, wk))
-pw = pd.DataFrame(rows, columns=["player_id", "season", "week"])
+        rows.append((pid, season, wk, league))
+pw = pd.DataFrame(rows, columns=["player_id", "season", "week", "league"])
+pw = pw.sort_values("league").drop_duplicates(["player_id", "week"], keep="first")  # winter transfer: one row per week
 print("Player-weeks before filter:", len(pw))
 
 # --- Features --------------------------------------------------------------

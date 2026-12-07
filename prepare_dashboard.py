@@ -1,10 +1,12 @@
 """Step 3 – trains the final model and exports everything the dashboard needs to app_data/.
 
-Every season from 2018/19 to 2025/26 is scored by a model that has only seen EARLIER seasons (expanding window),
-so every score shown in the app is out-of-sample. From these scores we also compute the reliability table
-("of all player-weeks with a similar score, how many were actually followed by a muscle injury?").
+Full run (INJURYIQ_RETRAIN=1 python3 prepare_dashboard.py, about 40 minutes): every Bundesliga season from 2018/19 on
+is scored by a model trained only on EARLIER seasons of the five top leagues (expanding window), so every score in
+the app is out-of-sample; from these scores come the traffic-light thresholds and the reliability table. The live
+model is then trained on all weeks with a known outcome and saved as frozen.
 
-Usage:  python3 prepare_dashboard.py
+Daily run (python3 prepare_dashboard.py, used by the GitHub Action): the frozen model scores the running season
+again with the newest data; history, thresholds and reliability table stay as they are.
 """
 import glob
 import os
@@ -18,7 +20,9 @@ import pandas as pd
 from sklearn.calibration import CalibratedClassifierCV
 from sklearn.model_selection import GroupKFold
 
-from features import CATEGORICAL, FINAL, PARAMS, TEST_SEASON
+import xgboost as xgb
+
+from features import CATEGORICAL, FINAL, TEST_SEASON, TOP5_FILE, XGB_PARAMS
 
 os.makedirs("app_data", exist_ok=True)
 
@@ -34,35 +38,12 @@ def src(rel):
             return p
     raise FileNotFoundError("daten/" + rel + ".csv(.gz)")
 df = pd.read_csv("daten/player_weeks.csv", parse_dates=["week"])
-CATS = {c: sorted(df[c].dropna().unique()) for c in CATEGORICAL}
-for c, cats in CATS.items():
-    df[c] = pd.Categorical(df[c], categories=cats)
+import gzip  # noqa: E402
 
-FIRST_SCORED = 2018
-
-
-def fit(tr):
-    tr = tr[tr.label_known == 1]  # train only on weeks whose outcome is known
-    y = tr.label
-    g = lgb.LGBMClassifier(**PARAMS).fit(tr[FINAL], y)  # for SHAP explanations
-    c = CalibratedClassifierCV(lgb.LGBMClassifier(**PARAMS), method="isotonic",
-                               cv=list(GroupKFold(4).split(tr, y, tr.player_id))).fit(tr[FINAL], y)
-    return g, c
-
-
-parts = []
+OLD = pickle.load(gzip.open("app_data/model.pkl.gz", "rb")) if os.path.exists("app_data/model.pkl.gz") else {}
+DAILY = os.environ.get("INJURYIQ_RETRAIN") != "1" and OLD.get("frozen", False)
 LAST = int(df.season.max())  # in a running season this is the current one
-for s in range(FIRST_SCORED, LAST + 1):
-    _, c = fit(df[df.season < s])
-    part = df[df.season == s].copy()
-    part["risk"] = c.predict_proba(part[FINAL])[:, 1]
-    parts.append(part)
-    print("season", s, "scored")
-scored = pd.concat(parts)
-gbm, cal = fit(df[df.season < TEST_SEASON])  # model for what-if, SHAP and live scoring (trained up to 2024/25)
-
-# traffic-light thresholds: top 30 % / top 10 % of all out-of-sample scores
-thr = dict(yellow=float(np.quantile(scored.risk, 0.70)), red=float(np.quantile(scored.risk, 0.90)))
+FIRST_SCORED = 2018
 
 
 def wilson(k, n, z=1.96):
@@ -74,19 +55,55 @@ def wilson(k, n, z=1.96):
     return c - h, c + h
 
 
-# reliability: observed injury rate per score band (20 bands) and per traffic light, out-of-sample
-edges = np.unique(np.quantile(scored.risk, np.linspace(0, 1, 21)))
-scored["band"] = np.clip(np.searchsorted(edges, scored.risk, side="right") - 1, 0, len(edges) - 2)
-known = scored[scored.label_known == 1]
-rel = known.groupby("band").label.agg(["size", "sum"]).reset_index()
-rel["lo_edge"], rel["hi_edge"] = edges[rel.band], edges[rel.band + 1]
-rel["rate"] = rel["sum"] / rel["size"]
-rel[["ci_lo", "ci_hi"]] = [wilson(k, n) for k, n in zip(rel["sum"], rel["size"])]
-light = np.where(known.risk >= thr["red"], "red", np.where(known.risk >= thr["yellow"], "yellow", "green"))
-lt = pd.DataFrame(dict(light=light, y=known.label)).groupby("light").y.agg(["size", "sum"])
-lt["rate"] = lt["sum"] / lt["size"]
-lt[["ci_lo", "ci_hi"]] = [wilson(k, n) for k, n in zip(lt["sum"], lt["size"])]
-print(lt.round(4))
+if DAILY:  # score the running season with the frozen model
+    CATS, cal, gbm, thr, rel, lt = (OLD[k] for k in ("cats", "cal", "gbm", "thr", "reliability", "light_stats"))
+    for c, cats in CATS.items():
+        df[c] = pd.Categorical(df[c], categories=cats)
+    scored = df[df.season == LAST].copy()
+    scored["risk"] = cal.predict_proba(scored[FINAL])[:, 1]
+    scored["band"] = 0
+    print(f"daily run: season {LAST} scored with the frozen model ({len(scored)} player-weeks)")
+else:
+    top5 = pd.read_csv(TOP5_FILE, parse_dates=["week"])  # training data: five top leagues
+    CATS = {c: sorted(set(df[c].dropna().unique()) | set(top5[c].dropna().unique())) for c in CATEGORICAL}
+    for c, cats in CATS.items():
+        df[c] = pd.Categorical(df[c], categories=cats)
+        top5[c] = pd.Categorical(top5[c], categories=cats)
+
+    def fit(tr, explain=False):
+        tr = tr[tr.label_known == 1]  # train only on weeks whose outcome is known
+        y = tr.label
+        g = xgb.XGBClassifier(**XGB_PARAMS).fit(tr[FINAL], y) if explain else None  # for SHAP explanations
+        c = CalibratedClassifierCV(xgb.XGBClassifier(**XGB_PARAMS), method="isotonic",
+                                   cv=list(GroupKFold(4).split(tr, y, tr.player_id))).fit(tr[FINAL], y)
+        return g, c
+
+    parts = []
+    for s in range(FIRST_SCORED, LAST + 1):  # Bundesliga weeks, each scored by a model of earlier seasons only
+        _, c = fit(top5[top5.season < s])
+        part = df[df.season == s].copy()
+        part["risk"] = c.predict_proba(part[FINAL])[:, 1]
+        parts.append(part)
+        print("season", s, "scored", flush=True)
+    scored = pd.concat(parts)
+    # live model (scores this week, SHAP, what-if): all five leagues and all weeks with a known outcome
+    gbm, cal = fit(pd.concat([top5[top5.season < LAST], df[df.season == LAST]]), explain=True)
+
+    # traffic-light thresholds: top 30 % / top 10 % of all out-of-sample scores
+    thr = dict(yellow=float(np.quantile(scored.risk, 0.70)), red=float(np.quantile(scored.risk, 0.90)))
+    # reliability: observed injury rate per score band (20 bands) and per traffic light, out-of-sample
+    edges = np.unique(np.quantile(scored.risk, np.linspace(0, 1, 21)))
+    scored["band"] = np.clip(np.searchsorted(edges, scored.risk, side="right") - 1, 0, len(edges) - 2)
+    known = scored[scored.label_known == 1]
+    rel = known.groupby("band").label.agg(["size", "sum"]).reset_index()
+    rel["lo_edge"], rel["hi_edge"] = edges[rel.band], edges[rel.band + 1]
+    rel["rate"] = rel["sum"] / rel["size"]
+    rel[["ci_lo", "ci_hi"]] = [wilson(k, n) for k, n in zip(rel["sum"], rel["size"])]
+    light = np.where(known.risk >= thr["red"], "red", np.where(known.risk >= thr["yellow"], "yellow", "green"))
+    lt = pd.DataFrame(dict(light=light, y=known.label)).groupby("light").y.agg(["size", "sum"])
+    lt["rate"] = lt["sum"] / lt["size"]
+    lt[["ci_lo", "ci_hi"]] = [wilson(k, n) for k, n in zip(lt["sum"], lt["size"])]
+    print(lt.round(4))
 
 # names and club (most frequent club per player-season, from Bundesliga appearances)
 app = pd.read_csv(src("transfermarkt_dcaribou/appearances"), usecols=["player_id", "player_club_id", "date", "competition_id"],
@@ -114,6 +131,9 @@ scored = scored.drop(columns=["band"])
 
 keep = ["player_id", "season", "week", "name", "club", "player_club_id", "risk", "label", "label_known", "next_group",
         "days_missed_next"] + FINAL
+if DAILY:  # keep the history, replace the running season
+    old = pd.read_pickle("app_data/weeks_scored.pkl.gz")
+    scored = pd.concat([old[old.season < LAST], scored[keep]], ignore_index=True)
 scored[keep].to_pickle("app_data/weeks_scored.pkl.gz")
 inj = pd.read_csv(sorted(glob.glob("daten/verletzungen/player_injuries*.csv"), key=os.path.getmtime)[-1], parse_dates=["from_date", "end_date"])
 if EXT is not None:
@@ -130,7 +150,7 @@ tr = pd.read_csv(src("transfermarkt_dcaribou/transfers"), usecols=["player_id", 
 tr[tr.player_id.isin(scored.player_id.unique()) & (tr.transfer_date >= f"{TEST_SEASON}-07-01")].to_csv(
     "app_data/transfers_recent.csv", index=False)
 metrics = pd.read_csv("ergebnisse/metrics_test.csv", index_col=0) if os.path.exists("ergebnisse/metrics_test.csv") else None
-with open("app_data/model.pkl", "wb") as f:
+with gzip.open("app_data/model.pkl.gz", "wb") as f:  # compressed: GitHub's file-size limits
     pickle.dump(dict(cal=cal, gbm=gbm, features=FINAL, cats=CATS, thr=thr, reliability=rel, light_stats=lt,
-                     test_metrics=metrics), f)
+                     test_metrics=metrics, frozen=True, model="XGBoost, five top leagues"), f)
 print("player-weeks scored:", len(scored), "| clubs:", scored.club.nunique(), "| thresholds:", thr)

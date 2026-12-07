@@ -18,11 +18,13 @@ Unseen test season 2025/26: 13,045 player-weeks, 350 muscle injuries (base rate 
 | Logistic regression, 32 features | 0.704 (0.679–0.730) | 0.066 | 6.8% (2.5×) |
 | Neural network (MLP), 32 features | 0.703 (0.676–0.729) | 0.054 | 6.7% (2.5×) |
 | LightGBM mid-term, 14 features | 0.694 (0.672–0.717) | 0.058 | 6.1% (2.3×) |
-| **LightGBM final, 32 features** | **0.730 (0.708–0.754)** | **0.071** | 6.4% (2.4×) |
+| LightGBM, 32 features, trained on the Bundesliga (final until 7 Dec) | 0.730 (0.708–0.754) | 0.071 | 6.4% (2.4×) |
+| **XGBoost final, 32 features, trained on the five top leagues** | **0.738 (0.717–0.761)** | **0.072** | **8.3% (3.1×)** |
 
-Paired bootstrap on the test season: final vs baseline +0.069 AUC (95% CI +0.047 to +0.093), final vs mid-term
-+0.036 (+0.019 to +0.053). Traffic light on the test season (thresholds fixed on training data): red = 6.9% injured,
-yellow 5.0%, green 1.5%.
+All models are tested on Bundesliga weeks only. Paired bootstrap on the test season: final vs baseline +0.077 AUC
+(95% CI +0.057 to +0.100), vs mid-term +0.045 (+0.027 to +0.062), vs LightGBM on the Bundesliga alone +0.008
+(−0.002 to +0.018; better in 94% of resamples). Traffic light on the test season (thresholds fixed on training data):
+red = 7.2% injured, yellow 3.8%, green 1.2%; the red group (14% of player-weeks) holds 36% of the injuries.
 
 ## How to run
 
@@ -45,9 +47,12 @@ python3 -m streamlit run app.py                          # opens http://localhos
 python3 update_live.py           # 0a) fixtures of the running season -> app_data/live_fixtures.csv
 python3 update_data.py           # 0b) newest public data     -> daten/ (optional refresh)
 API_FOOTBALL_KEY=... python3 update_injuries.py   # 0c) current injuries of all clubs (optional, free key)
-python3 build_player_weeks.py    # 1) player-week table      -> daten/player_weeks.csv      (~1 min)
-python3 train_evaluate.py        # 2) train/validation/test  -> ergebnisse/ (metrics, figures) (~3 min)
-python3 prepare_dashboard.py     # 3) final model + scores   -> app_data/                   (~3 min)
+python3 build_player_weeks.py    # 1) player-week table, Bundesliga  -> daten/player_weeks.csv  (~2 min)
+INJURYIQ_LEAGUES=L1,GB1,ES1,IT1,FR1 python3 build_player_weeks.py   # 1b) five top leagues -> daten/player_weeks_top5.csv (~8 min)
+python3 compare_models.py        # 2a) model and training-data comparison on the validation seasons (~30 min)
+python3 train_evaluate.py        # 2b) train/validation/test  -> ergebnisse/ (metrics, figures) (~12 min)
+INJURYIQ_RETRAIN=1 python3 prepare_dashboard.py   # 3) final model + scores -> app_data/ (~40 min; the daily
+                                 #    update runs it without INJURYIQ_RETRAIN: frozen model, this season only)
 python3 -m streamlit run app.py  # 4) dashboard
 ```
 
@@ -84,8 +89,9 @@ We do not scrape anything ourselves; both sources are published datasets.
 |---|---|
 | `features.py` | Feature lists, model settings, validation and test seasons: one place for every choice |
 | `build_player_weeks.py` | One row per player and Monday (2014/15 up to this Monday; the running season from API-Football via `api_bridge.py`). Label: a muscle injury starts in the next 14 days. All features use only information from before that Monday. Players who are currently injured are removed. |
-| `train_evaluate.py` | Compares 5 models on validation seasons and on the test season, bootstrap intervals, calibration, traffic light, SHAP, figures |
-| `prepare_dashboard.py` | Scores every season 2018/19–2025/26 with a model trained on earlier seasons only; builds the reliability table |
+| `compare_models.py` | LightGBM, CatBoost, XGBoost, logistic regression and averages, trained on the Bundesliga or on five top leagues; validation seasons only |
+| `train_evaluate.py` | Compares 6 models on validation seasons and on the test season, bootstrap intervals, calibration, traffic light, SHAP, figures |
+| `prepare_dashboard.py` | Scores every Bundesliga season from 2018/19 with a model trained on earlier seasons of the five top leagues only; builds the reliability table; saves the frozen live model (the daily update only re-scores the running season) |
 | `update_live.py` | Fixtures and results of the running season (OpenLigaDB) |
 | `update_injuries.py`, `api_football.py` | API-Football: who is out for the next match, minutes per player and match, squads, coaches, injury periods, match statistics 2017–2025 (`app_data/api/`) |
 | `api_bridge.py` | Matches API-Football clubs and players to the Transfermarkt data and appends the running season (minutes, fixtures, coach changes, injuries after Sep 2026) |
@@ -100,21 +106,39 @@ the last year and career, days since return, severity of the last muscle injury,
 
 ## Train, validation, test
 
-- **Training:** all seasons before the season being scored.
+- **Training:** all seasons before the season being scored; for the final model the same seasons of all five top
+  leagues (Bundesliga, Premier League, La Liga, Serie A, Ligue 1: 890,000 player-weeks instead of 155,000, about
+  19,000 muscle injuries instead of 3,700). Validation and test always on Bundesliga weeks only.
 - **Validation:** 2020/21 to 2024/25, rolling: each season is scored by a model trained only on earlier seasons.
-  All choices were made here: which features to add (by feature group), and the LightGBM settings
-  (24 combinations; chosen: 7 leaves, at least 400 player-weeks per leaf, 600 trees, learning rate 0.015).
+  All choices were made here: which features to add (by feature group), the LightGBM settings
+  (24 combinations; chosen: 7 leaves, at least 400 player-weeks per leaf, 600 trees, learning rate 0.015), and in the
+  second round the model and training data (XGBoost: depth 3, 700 trees, learning rate 0.02, see `features.py`).
 - **Test:** 2025/26. Used once, after all choices were frozen.
 
 Why a time split? A club always predicts the future from the past. A random split would let the model learn from
 weeks that lie after the week it predicts. A player-grouped check (no player in training and test at the same time)
 was part of the mid-term analysis (LightGBM AUC 0.66 for completely new players).
 
-**How we chose the model.** On the validation seasons, LightGBM final and logistic regression with the same 31
-features are close (AUC 0.683 vs 0.686; PR-AUC 0.059 vs 0.056). We kept LightGBM because it
-has the higher PR-AUC (precision on the rare injury weeks), captures non-linear effects such as
-the risk window right after a return, and gives fast exact SHAP explanations. The small neural network was weaker
-(validation AUC 0.657). Main lesson: **the gain came from better information, not from a fancier algorithm.**
+**How we chose the model.** First round: on the validation seasons, LightGBM and logistic regression with the same
+features were close (AUC 0.683 vs 0.686; PR-AUC 0.059 vs 0.056); we kept LightGBM for the higher PR-AUC, non-linear
+effects such as the risk window right after a return, and exact SHAP explanations. The small neural network was
+weaker (validation AUC 0.657). Second round (`compare_models.py`, pooled over the validation seasons, Bundesliga
+weeks only):
+
+| Training data | Model | AUC | PR-AUC | Seasons better than LightGBM-Bundesliga |
+|---|---|---|---|---|
+| Bundesliga | LightGBM (previous final) | 0.682 | 0.054 | – |
+| Bundesliga | CatBoost / XGBoost / logistic regression | 0.680 / 0.683 / 0.686 | 0.053 / 0.053 / 0.053 | 1 / 3 / 2 of 5 |
+| Bundesliga | average of LightGBM + logistic regression | 0.688 | 0.055 | 5 of 5 |
+| Five top leagues | LightGBM / CatBoost | 0.687 / 0.686 | 0.058 / 0.058 | 3 / 3 of 5 |
+| **Five top leagues** | **XGBoost** | **0.688** | **0.058** | **4 of 5** |
+| Five top leagues | average of LightGBM + CatBoost + logistic regression | 0.689 | 0.057 | 4 of 5 |
+
+XGBoost on the five leagues passes the same rule as every data source (both AUC and PR-AUC up, AUC up in at least
+4 of 5 seasons) with the highest PR-AUC among the models that pass, and it is one tree model, so SHAP explanations
+and the what-if stay exact; the averages are about as good but harder to explain. The bigger step is the data:
+five times more injuries to learn from. Main lesson, still: **the gain came from more and better information, not
+from a fancier algorithm** (all tree models are within 0.002 AUC of each other on the same data).
 
 **Which extra data we tested (validation seasons, mean AUC / PR-AUC; the first three rows with the untuned mid-term settings, the rest with the final settings):**
 
@@ -148,8 +172,9 @@ competitions, and the club's fixtures in the last and next 14 days include Champ
 Conference League and DFB-Pokal.
 
 **Transparency note.** The test season was evaluated after each round of new data: 30 features AUC 0.712,
-31 features 0.732, 32 features 0.730. Every decision was taken on the validation seasons; the test numbers were not
-used to choose. Differences of ±0.01 are within the uncertainty.
+31 features 0.732, 32 features 0.730, and after the second model round XGBoost on five leagues 0.738. Every decision
+was taken on the validation seasons; the test numbers were not used to choose. Differences of ±0.01 are within the
+uncertainty.
 
 ## Comparing the two injury sources (why Transfermarkt stays the source of the labels)
 

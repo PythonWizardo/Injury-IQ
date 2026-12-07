@@ -1,7 +1,7 @@
 """InjuryIQ – muscle-injury risk for the coming matchday.
 
 Start locally:  python3 -m streamlit run app.py
-One path, end to end:  club and this week's numbers (input)  ->  LightGBM trained on 12 past seasons (model)
+One path, end to end:  club and this week's numbers (input)  ->  XGBoost trained on 12 seasons of five top leagues (model)
                        ->  14-day risk + track record (prediction + confidence)  ->  recommended action.
 The past seasons are only used to train and test the model; the app shows the coming matchday.
 """
@@ -32,7 +32,9 @@ EUROPE = ("Champions League", "Europa League", "Conference League")
 # ------------------------------------------------------------------ data
 @st.cache_resource
 def load():
-    m = pickle.load(open("app_data/model.pkl", "rb"))
+    import gzip
+    m = pickle.load(gzip.open("app_data/model.pkl.gz", "rb")) if os.path.exists("app_data/model.pkl.gz") \
+        else pickle.load(open("app_data/model.pkl", "rb"))
     w = pd.read_pickle("app_data/weeks_scored.pkl.gz")
     inj = pd.read_pickle("app_data/injuries.pkl.gz")
     inj["end"] = inj.from_date + pd.to_timedelta(inj.days_missed.fillna(7), unit="D")
@@ -447,15 +449,17 @@ with tab_squad:
 with tab_about:
     st.subheader("How InjuryIQ works")
     st.markdown(f"""
-1. **Learned from the past:** 12 Bundesliga seasons (2014/15–2025/26, 155,186 player-weeks, 1,980 players):
-   minutes in all competitions, injury histories, fixtures, coaches, market values (public Transfermarkt datasets).
+1. **Learned from the past:** 12 seasons (2014/15–2025/26) of the five top leagues, Bundesliga, Premier League,
+   La Liga, Serie A and Ligue 1 (about 890,000 player-weeks, 9,500 players): minutes in all competitions, injury
+   histories, fixtures, coaches, market values (public Transfermarkt datasets). Tested on the Bundesliga only.
 2. **Question:** will this player suffer a **muscle injury in the next 14 days**?
-3. **Model:** LightGBM with 32 features (load, injury history, coming fixtures, injured teammates, club context),
-   calibrated so that 5% means about 5 in 100.
+3. **Model:** XGBoost (gradient-boosted trees) with 32 features (load, injury history, coming fixtures, injured
+   teammates, club context), calibrated so that 5% means about 5 in 100. Chosen over LightGBM, CatBoost, logistic
+   regression, a neural network and averages of them on the validation seasons.
 4. **Honest testing:** choices made on the seasons 2020/21–2024/25, each predicted by a model trained only on
    earlier seasons; then **one** test on the unseen season 2025/26.
-5. **This matchday:** fixtures, results and international windows of {ssn}/{(ssn + 1) % 100:02d} come from OpenLigaDB
-   and update daily; the staff enter this week's minutes.
+5. **This matchday:** fixtures, results and international windows of {ssn}/{(ssn + 1) % 100:02d} come from OpenLigaDB;
+   minutes, squads and who is out from API-Football; all updated every morning.
 """)
     tm = M.get("test_metrics")
     if tm is not None:
@@ -472,8 +476,9 @@ with tab_about:
     st.markdown("""
 - **Moderate signal.** The model ranks risk clearly better than chance and than a simple baseline, but most red
   weeks are *not* followed by an injury. It supports decisions, it does not make them, and it is not a diagnosis.
-- **Live player data.** Minutes of the running season are not in open data; the staff enter them. Injury data reach
-  Sep 2026; newer injuries must be marked as “not available”.
+- **Live player data.** The running season comes from API-Football, joined to the past data by name and date (a
+  few players may be matched wrongly or not at all). API-Football records far fewer injuries than Transfermarkt, so
+  injuries after Sep 2026 are probably incomplete; the injury list of the next match is shown separately.
 - **No training data.** GPS load, sleep and medical tests stay inside clubs.
 - **Noisy labels.** Transfermarkt under-reports minor injuries; ~30,000 entries are only “unknown injury”.
 - **Associations, not causes.** The what-if shows how the score moves, not what will happen.

@@ -697,6 +697,7 @@ player_id,country_of_citizenship,international_caps
 292246,"Korea, South",82.0
 292417,Jamaica,29.0
 292534,Sweden,2.0
+292812,Türkiye,0.0
 293169,Croatia,35.0
 293194,Croatia,27.0
 293281,Denmark,8.0
@@ -746,6 +747,7 @@ player_id,country_of_citizenship,international_caps
 321070,Austria,0.0
 321096,Germany,1.0
 321247,Argentina,2.0
+322073,Sweden,3.0
 322075,Sweden,7.0
 322517,Switzerland,2.0
 323831,Colombia,44.0
@@ -873,6 +875,7 @@ player_id,country_of_citizenship,international_caps
 363424,Germany,
 364258,Brazil,
 364938,Norway,22.0
+365172,Zambia,46.0
 367284,Norway,42.0
 368860,Germany,
 368887,Belgium,33.0
@@ -948,6 +951,7 @@ player_id,country_of_citizenship,international_caps
 395523,Cote d'Ivoire,2.0
 395928,Croatia,18.0
 397099,England,
+397171,Ghana,44.0
 397696,Germany,
 398073,Morocco,102.0
 400131,Belgium,1.0
@@ -976,6 +980,7 @@ player_id,country_of_citizenship,international_caps
 406640,Germany,12.0
 406973,Germany,1.0
 407098,Poland,31.0
+408574,Netherlands,16.0
 409517,Belgium,12.0
 410185,France,1.0
 410561,Germany,
@@ -994,6 +999,7 @@ player_id,country_of_citizenship,international_caps
 420210,Netherlands,21.0
 421637,Nigeria,45.0
 421726,Japan,2.0
+422051,Bosnia-Herzegovina,19.0
 422355,Norway,16.0
 422380,Ghana,
 423436,Argentina,3.0
@@ -1005,8 +1011,10 @@ player_id,country_of_citizenship,international_caps
 429086,Ghana,
 429874,Germany,30.0
 429987,Portugal,18.0
+430034,Thailand,32.0
 431561,Germany,4.0
 432281,Hungary,20.0
+432403,Japan,18.0
 432671,Germany,4.0
 432982,Denmark,40.0
 433388,Croatia,
@@ -1050,10 +1058,12 @@ player_id,country_of_citizenship,international_caps
 455922,Germany,1.0
 456492,Germany,10.0
 460245,Germany,
+460655,France,
 464195,Switzerland,25.0
 464333,Croatia,8.0
 464906,Serbia,2.0
 465830,France,14.0
+467250,Ukraine,27.0
 467426,Germany,
 467434,Germany,0.0
 467437,United States,35.0
@@ -1062,6 +1072,7 @@ player_id,country_of_citizenship,international_caps
 468539,Israel,12.0
 469709,Slovenia,5.0
 469949,Germany,12.0
+469957,Switzerland,1.0
 470038,Ghana,7.0
 470594,England,
 470815,Germany,7.0
@@ -1088,6 +1099,7 @@ player_id,country_of_citizenship,international_caps
 484547,Netherlands,15.0
 485585,Netherlands,1.0
 485747,Germany,4.0
+485960,France,5.0
 485965,France,7.0
 486031,Argentina,55.0
 486046,Belgium,0.0
@@ -1149,6 +1161,8 @@ player_id,country_of_citizenship,international_caps
 536482,Cameroon,3.0
 536508,France,2.0
 537598,Portugal,25.0
+538874,Nigeria,23.0
+538964,Netherlands,1.0
 538971,France,3.0
 538977,France,7.0
 538996,France,3.0
@@ -1172,6 +1186,7 @@ player_id,country_of_citizenship,international_caps
 557459,Netherlands,24.0
 557614,DR Congo,21.0
 559263,Portugal,4.0
+559324,Netherlands,15.0
 562948,"Korea, South",16.0
 564545,Burkina Faso,62.0
 565424,Belgium,18.0
@@ -1184,6 +1199,7 @@ player_id,country_of_citizenship,international_caps
 569349,Denmark,7.0
 569366,France,4.0
 569383,France,2.0
+569385,Algeria,1.0
 569387,France,3.0
 569457,Germany,3.0
 570160,Germany,
@@ -1216,6 +1232,7 @@ player_id,country_of_citizenship,international_caps
 591193,France,6.0
 592387,Norway,1.0
 592534,Germany,
+594731,Peru,5.0
 596153,Germany,
 596813,Nigeria,
 596821,Scotland,7.0
@@ -1289,6 +1306,7 @@ player_id,country_of_citizenship,international_caps
 656681,Nigeria,13.0
 659459,Austria,6.0
 659513,France,4.0
+659520,Morocco,0.0
 659542,Cote d'Ivoire,5.0
 659813,Ecuador,56.0
 661171,Ecuador,38.0
@@ -1296,6 +1314,7 @@ player_id,country_of_citizenship,international_caps
 663581,Brazil,
 664708,Argentina,0.0
 664973,Germany,1.0
+665618,Japan,1.0
 666168,Germany,
 666234,France,7.0
 666977,Guinea,15.0
@@ -1310,6 +1329,7 @@ player_id,country_of_citizenship,international_caps
 671548,Czech Republic,9.0
 673071,Sweden,
 674921,,
+675535,Germany,
 675565,Germany,2.0
 677935,England,
 678088,Germany,
@@ -1344,8 +1364,10 @@ player_id,country_of_citizenship,international_caps
 706617,Germany,
 707242,Algeria,5.0
 709726,France,8.0
+710886,Slovakia,11.0
 711517,United States,3.0
 711969,France,
+711980,Cote d'Ivoire,24.0
 711996,Comoros,12.0
 713644,Spain,3.0
 717345,Germany,
@@ -1361,6 +1383,7 @@ player_id,country_of_citizenship,international_caps
 730581,France,1.0
 733371,Japan,0.0
 734676,Ghana,13.0
+738774,Belgium,6.0
 741292,Spain,6.0
 743395,Belgium,1.0
 743500,France,7.0
@@ -1391,6 +1414,7 @@ player_id,country_of_citizenship,international_caps
 797563,United States,
 798043,Germany,7.0
 799993,Morocco,4.0
+800946,Germany,4.0
 801734,France,20.0
 804219,Brazil,
 804831,Germany,6.0
@@ -1404,18 +1428,22 @@ player_id,country_of_citizenship,international_caps
 810649,Germany,0.0
 810895,Morocco,20.0
 814950,Germany,
+814976,France,8.0
 815078,France,
 816585,Türkiye,8.0
 819215,Belgium,5.0
 819636,Germany,7.0
 820241,United States,2.0
 820261,Germany,
+820474,Morocco,4.0
 820723,Germany,
 820957,Germany,2.0
+821350,Poland,1.0
 822958,Germany,7.0
 822959,Germany,6.0
 825073,Germany,3.0
 826064,Germany,
+829316,Germany,10.0
 829838,Germany,
 830108,Argentina,0.0
 838236,Croatia,19.0
@@ -1443,6 +1471,7 @@ player_id,country_of_citizenship,international_caps
 897480,Germany,0.0
 897505,Serbia,5.0
 900909,Austria,7.0
+901019,Morocco,22.0
 904723,Luxembourg,13.0
 905011,Algeria,21.0
 907489,Germany,6.0
@@ -1473,18 +1502,22 @@ player_id,country_of_citizenship,international_caps
 952282,Portugal,3.0
 952779,Serbia,9.0
 955448,France,5.0
+957526,Japan,2.0
 957874,Brazil,
+960462,Austria,10.0
 971663,Ecuador,4.0
 974561,Germany,5.0
 974581,Germany,6.0
 974894,France,3.0
 977464,Brazil,1.0
+990148,Greece,10.0
 994536,Argentina,0.0
 997861,Brazil,2.0
 1000675,Argentina,7.0
 1006916,Norway,13.0
 1009440,Germany,1.0
 1009441,Peru,1.0
+1011147,England,14.0
 1018259,Nigeria,
 1031774,Germany,11.0
 1035765,Germany,6.0
@@ -1508,8 +1541,8 @@ player_id,country_of_citizenship,international_caps
 1081907,Türkiye,1.0
 1084539,Germany,8.0
 1084638,Germany,1.0
-1094885,Brazil,
 1105541,Belgium,1.0
+1108022,Germany,2.0
 1114155,Croatia,16.0
 1118293,Germany,
 1118495,Portugal,6.0
@@ -1528,6 +1561,7 @@ player_id,country_of_citizenship,international_caps
 1193849,United States,0.0
 1213681,Norway,12.0
 1259870,Germany,6.0
+1259986,Denmark,8.0
 1275068,Brazil,2.0
 1280281,The Gambia,8.0
 1294853,Germany,9.0

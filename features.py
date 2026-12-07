@@ -31,6 +31,14 @@ PARAMS = dict(n_estimators=600, learning_rate=0.015, num_leaves=7, min_child_sam
 MIDTERM_PARAMS = dict(n_estimators=300, learning_rate=0.03, num_leaves=15, min_child_samples=100, subsample=0.8,
                       subsample_freq=1, colsample_bytree=0.8, reg_lambda=5, random_state=0, verbose=-1)
 
+# Final model since 7 Dec 2026: XGBoost trained on the five top leagues (Bundesliga, Premier League, La Liga, Serie A,
+# Ligue 1; same features), evaluated on Bundesliga weeks only. Chosen on the validation seasons
+# (compare_models.py, ergebnisse/model_comparison_validation.csv); LightGBM on the Bundesliga alone was the earlier final.
+XGB_PARAMS = dict(n_estimators=700, learning_rate=0.02, max_depth=3, min_child_weight=50, subsample=0.8, colsample_bytree=0.5,
+                  reg_lambda=5, tree_method="hist", enable_categorical=True, random_state=0, n_jobs=4)
+TRAIN_LEAGUES = ["L1", "GB1", "ES1", "IT1", "FR1"]
+TOP5_FILE = "daten/player_weeks_top5.csv"  # built with INJURYIQ_LEAGUES=L1,GB1,ES1,IT1,FR1 python3 build_player_weeks.py
+
 VALIDATION_SEASONS = [2020, 2021, 2022, 2023, 2024]  # each scored by a model trained on earlier seasons only
 TEST_SEASON = 2025  # 2025/26: touched once, at the very end
 

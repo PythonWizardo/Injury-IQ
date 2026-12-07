@@ -1,0 +1,14 @@
+training,model,auc,pr_auc,seasons_better_than_current,auc_2020,auc_2021,auc_2022,auc_2023,auc_2024
+Top-5,Average LightGBM + CatBoost + LogReg,0.6886,0.0569,4/5,0.673,0.713,0.709,0.696,0.661
+Top-5,Average LightGBM + LogReg,0.6884,0.0559,4/5,0.674,0.714,0.709,0.696,0.659
+Bundesliga,Average LightGBM + LogReg,0.6883,0.0546,5/5,0.673,0.707,0.719,0.698,0.655
+Top-5,XGBoost,0.6879,0.0577,4/5,0.674,0.709,0.706,0.698,0.664
+Bundesliga,Average LightGBM + CatBoost + LogReg,0.6875,0.0547,5/5,0.669,0.706,0.72,0.699,0.655
+Top-5,LightGBM (min_child 2000),0.6872,0.0575,3/5,0.674,0.709,0.709,0.694,0.663
+Top-5,LightGBM,0.687,0.0576,3/5,0.674,0.708,0.709,0.694,0.663
+Bundesliga,LogReg,0.6861,0.0532,2/5,0.679,0.704,0.714,0.694,0.65
+Top-5,CatBoost,0.686,0.0579,3/5,0.67,0.708,0.707,0.694,0.664
+Top-5,LogReg,0.6829,0.0529,2/5,0.669,0.716,0.704,0.694,0.65
+Bundesliga,XGBoost,0.6825,0.053,3/5,0.661,0.7,0.713,0.699,0.655
+Bundesliga,LightGBM,0.6818,0.0538,0/5,0.657,0.703,0.717,0.695,0.654
+Bundesliga,CatBoost,0.6803,0.0527,1/5,0.657,0.698,0.716,0.696,0.65
