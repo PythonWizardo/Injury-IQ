@@ -1,0 +1,367 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1554410,2026-07-07,848,UEFA Europa Conference League,1st Qualifying Round,FT,2036,UNA Strassen,2249,La Fiorita,1.0,0.0
+1554389,2026-07-07,848,UEFA Europa Conference League,1st Qualifying Round,FT,20406,AF Elbasani,388,Bate Borisov,1.0,1.0
+1554414,2026-07-08,848,UEFA Europa Conference League,1st Qualifying Round,FT,648,Zira,685,Torpedo Kutaisi,3.0,0.0
+1554393,2026-07-08,848,UEFA Europa Conference League,1st Qualifying Round,FT,357,GAP Connah S Quay FC,12733,Ballkani,0.0,0.0
+1554395,2026-07-08,848,UEFA Europa Conference League,1st Qualifying Round,FT,684,FC Differdange 03,1163,Ilves,0.0,0.0
+1554406,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,3345,Atlètic Club d'Escaldes,3740,Mornar,2.0,1.0
+1554390,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,582,Alashkert,21011,Yelimay Semey,1.0,1.0
+1554394,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,661,FK Liepaja,3745,Dečić,1.0,0.0
+1554403,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,662,Kalju Nomme,583,Linfield,1.0,0.0
+1554396,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,3499,Dila,5308,Virtus,3.0,1.0
+1554402,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,3861,Hegelmann Litauen,3528,Paide,1.0,1.0
+1554398,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,394,Dinamo Minsk,4331,Sileks,0.0,1.0
+1554411,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,3381,Velež,691,Milsami Orhei,1.0,1.0
+1554391,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,3840,Bohemians,698,St Joseph S Fc,2.0,0.0
+1554404,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,14507,Marsaxlokk,709,Pyunik Yerevan,0.0,3.0
+1554405,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,2037,US Mondorf-les-bains,2262,Dinamo Tbilisi,1.0,2.0
+1554392,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,356,Caernarfon Town,2273,FC Levadia Tallinn,0.0,5.0
+1554399,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,10125,Europa,609,Shkendija,0.0,5.0
+1554413,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,3339,Vllaznia Shkodër,15576,Malisheva,2.0,1.0
+1554401,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,5352,Glentoran,4160,Rīgas FS,1.0,2.0
+1554407,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,682,NSI Runavik,4626,Hamrun Spartans,1.0,1.0
+1554408,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,2191,Penybont,591,FC Santa Coloma,0.0,1.0
+1554409,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,3741,Petrovac,586,FK Zalgiris Vilnius,1.0,3.0
+1554412,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,275,Stjarnan,580,Vikingur Gota,3.0,1.0
+1554400,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,679,FK Sarajevo,1164,Inter Turku,1.0,1.0
+1554397,2026-07-09,848,UEFA Europa Conference League,1st Qualifying Round,FT,3326,Dinamo Tirana,562,FC Astana,0.0,1.0
+1554425,2026-07-14,848,UEFA Europa Conference League,1st Qualifying Round,FT,2249,La Fiorita,2036,UNA Strassen,0.0,2.0
+1554428,2026-07-15,848,UEFA Europa Conference League,1st Qualifying Round,FT,15576,Malisheva,3339,Vllaznia Shkodër,5.0,0.0
+1554421,2026-07-15,848,UEFA Europa Conference League,1st Qualifying Round,FT,3745,Dečić,661,FK Liepaja,1.0,2.0
+1554418,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,AET,562,FC Astana,3326,Dinamo Tirana,1.0,4.0
+1554424,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,1164,Inter Turku,679,FK Sarajevo,2.0,1.0
+1554439,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,PEN,21011,Yelimay Semey,582,Alashkert,2.0,2.0
+1554437,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,685,Torpedo Kutaisi,648,Zira,0.0,3.0
+1554436,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,698,St Joseph S Fc,3840,Bohemians,0.0,0.0
+1554431,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,709,Pyunik Yerevan,14507,Marsaxlokk,1.0,0.0
+1554423,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,1163,Ilves,684,FC Differdange 03,3.0,1.0
+1554430,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,3528,Paide,3861,Hegelmann Litauen,3.0,0.0
+1554426,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,2273,FC Levadia Tallinn,356,Caernarfon Town,5.0,0.0
+1554432,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,4160,Rīgas FS,5352,Glentoran,2.0,0.0
+1554416,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,PEN,388,Bate Borisov,20406,AF Elbasani,0.0,0.0
+1554435,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,580,Vikingur Gota,275,Stjarnan,2.0,2.0
+1554440,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,586,FK Zalgiris Vilnius,3741,Petrovac,2.0,1.0
+1554420,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,591,FC Santa Coloma,2191,Penybont,3.0,0.0
+1554429,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,691,Milsami Orhei,3381,Velež,0.0,1.0
+1554417,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,AET,2262,Dinamo Tbilisi,2037,US Mondorf-les-bains,1.0,1.0
+1554422,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,4626,Hamrun Spartans,682,NSI Runavik,1.0,2.0
+1554433,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,609,Shkendija,10125,Europa,1.0,0.0
+1554434,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,PEN,4331,Sileks,394,Dinamo Minsk,0.0,1.0
+1554419,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,12733,Ballkani,357,GAP Connah S Quay FC,3.0,2.0
+1554427,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,583,Linfield,662,Kalju Nomme,2.0,2.0
+1554415,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,3740,Mornar,3345,Atlètic Club d'Escaldes,1.0,2.0
+1554438,2026-07-16,848,UEFA Europa Conference League,1st Qualifying Round,FT,5308,Virtus,3499,Dila,1.0,0.0
+1593486,2026-07-21,848,UEFA Europa Conference League,2nd Qualifying Round,FT,366,IFK Goteborg,2273,FC Levadia Tallinn,1.0,2.0
+1589428,2026-07-21,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4625,Floriana,14281,Drita,1.0,1.0
+1591941,2026-07-21,848,UEFA Europa Conference League,2nd Qualifying Round,FT,15847,Atert Bissen,2402,Gyori ETO FC,2.0,6.0
+1595191,2026-07-22,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2270,Neftchi Baku,394,Dinamo Minsk,2.0,4.0
+1593479,2026-07-22,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3840,Bohemians,12733,Ballkani,2.0,1.0
+1593477,2026-07-22,848,UEFA Europa Conference League,2nd Qualifying Round,FT,564,Başakşehir,1164,Inter Turku,1.0,1.0
+1589430,2026-07-22,848,UEFA Europa Conference League,2nd Qualifying Round,FT,574,Vardar Skopje,10124,Riga,2.0,3.0
+1556521,2026-07-22,848,UEFA Europa Conference League,2nd Qualifying Round,FT,1120,Spartak Trnava,1426,CSKA 1948,0.0,0.0
+1556524,2026-07-22,848,UEFA Europa Conference League,2nd Qualifying Round,FT,12360,Železničar Pančevo,217,SC Braga,0.0,1.0
+1591944,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,15576,Malisheva,249,Hibernian,2.0,0.0
+1593475,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,582,Alashkert,2246,CFR 1907 Cluj,1.0,1.0
+1591943,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,661,FK Liepaja,601,Austria Vienna,0.0,2.0
+1556511,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3874,Panevėžys,2259,FK Tobol Kostanay,1.0,1.0
+1556514,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,649,HJK Helsinki,669,Coleraine FC,5.0,0.0
+1589427,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,687,Flora Tallinn,354,The New Saints,1.0,0.0
+1593481,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2392,Debreceni VSC,709,Pyunik Yerevan,1.0,0.0
+1593482,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3499,Dila,602,Apollon Limassol,0.0,4.0
+1593488,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3528,Paide,648,Zira,1.0,0.0
+1556509,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,614,AEK Larnaca,657,Beitar Jerusalem,0.0,1.0
+1593484,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2257,Dunajska Streda,3381,Velež,1.0,0.0
+1556520,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3491,Raków Częstochowa,659,Valletta FC,3.0,1.0
+1593489,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4160,Rīgas FS,4165,Vestri,4.0,1.0
+1593478,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,388,Bate Borisov,630,FC Sion,1.0,1.0
+1593485,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,591,FC Santa Coloma,781,Rapid Vienna,1.0,3.0
+1556512,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2170,Gais,398,FC Nordsjaelland,1.0,0.0
+1593483,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2262,Dinamo Tbilisi,586,FK Zalgiris Vilnius,3.0,0.0
+1593493,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2599,Universitatea Cluj,319,Brann,2.0,2.0
+1556525,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4633,Zimbru,3684,FC Noah,1.0,1.0
+1591945,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,7808,ML Vitebsk,673,Sutjeska,3.0,0.0
+1593494,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,660,FC Vaduz,3345,Atlètic Club d'Escaldes,4.0,0.0
+1556510,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,559,FCSB,4135,Auda,2.0,3.0
+1593495,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,702,Vojvodina,194,Ajax,1.0,4.0
+1556523,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,1483,NK Varazdin,1122,FK Jablonec,3.0,2.0
+1556518,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2390,Paks,617,Panathinaikos,1.0,2.0
+1593476,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4358,Aluminij,3326,Dinamo Tirana,1.0,1.0
+1556519,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,6496,Polessya,400,FC Copenhagen,3.0,3.0
+1556516,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,606,FC Lugano,14393,Dukagjini,1.0,0.0
+1591942,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3364,Borac Banja Luka,2271,Petrocub,3.0,0.0
+1593496,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3554,Žilina,3484,GKS Katowice,2.0,1.0
+1556513,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4501,Hapoel Tel Aviv,566,Ludogorets,2.0,0.0
+1556515,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,17161,LNZ Cherkasy,631,Gent,0.0,0.0
+1556517,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,256,Motherwell,4133,HB Torshavn,2.0,0.0
+1593490,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,561,HNK Rijeka,670,Derry City,1.0,0.0
+1593487,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,682,NSI Runavik,4374,Koper,0.0,2.0
+1593491,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3854,Shelbourne,662,Kalju Nomme,5.0,2.0
+1593480,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4359,Bravo,609,Shkendija,2.0,1.0
+1593492,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,275,Stjarnan,1163,Ilves,1.0,0.0
+1589429,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,573,FK Partizan,2036,UNA Strassen,4.0,0.0
+1556522,2026-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,274,Valur Reykjavik,588,Zrinjski,1.0,0.0
+1593498,2026-07-28,848,UEFA Europa Conference League,2nd Qualifying Round,FT,602,Apollon Limassol,3499,Dila,3.0,0.0
+1589432,2026-07-28,848,UEFA Europa Conference League,2nd Qualifying Round,AET,10124,Riga,574,Vardar Skopje,5.0,2.0
+1556530,2026-07-28,848,UEFA Europa Conference League,2nd Qualifying Round,PEN,1426,CSKA 1948,1120,Spartak Trnava,0.0,0.0
+1589431,2026-07-28,848,UEFA Europa Conference League,2nd Qualifying Round,AET,14281,Drita,4625,Floriana,2.0,1.0
+1556531,2026-07-29,848,UEFA Europa Conference League,2nd Qualifying Round,FT,14393,Dukagjini,606,FC Lugano,1.0,5.0
+1556532,2026-07-29,848,UEFA Europa Conference League,2nd Qualifying Round,FT,400,FC Copenhagen,6496,Polessya,2.0,1.0
+1593514,2026-07-29,848,UEFA Europa Conference League,2nd Qualifying Round,FT,781,Rapid Vienna,591,FC Santa Coloma,6.0,2.0
+1556540,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,PEN,2259,FK Tobol Kostanay,3874,Panevėžys,1.0,1.0
+1593499,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3345,Atlètic Club d'Escaldes,660,FC Vaduz,0.0,2.0
+1593518,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,648,Zira,3528,Paide,1.0,1.0
+1593508,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,662,Kalju Nomme,3854,Shelbourne,2.0,1.0
+1593511,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,709,Pyunik Yerevan,2392,Debreceni VSC,0.0,0.0
+1556535,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,1122,FK Jablonec,1483,NK Varazdin,2.0,0.0
+1593506,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,PEN,1163,Ilves,275,Stjarnan,2.0,1.0
+1593507,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,1164,Inter Turku,564,Başakşehir,2.0,0.0
+1556537,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3684,FC Noah,4633,Zimbru,2.0,1.0
+1556526,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4135,Auda,559,FCSB,4.0,1.0
+1593510,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,AET,2273,FC Levadia Tallinn,366,IFK Goteborg,1.0,3.0
+1593500,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,319,Brann,2599,Universitatea Cluj,3.0,1.0
+1595192,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,394,Dinamo Minsk,2270,Neftchi Baku,0.0,1.0
+1556538,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,398,FC Nordsjaelland,2170,Gais,6.0,0.0
+1593517,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,586,FK Zalgiris Vilnius,2262,Dinamo Tbilisi,7.0,2.0
+1591949,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2271,Petrocub,3364,Borac Banja Luka,3.0,3.0
+1591947,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2402,Gyori ETO FC,15847,Atert Bissen,1.0,1.0
+1593515,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3381,Velež,2257,Dunajska Streda,0.0,3.0
+1556534,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4133,HB Torshavn,256,Motherwell,0.0,3.0
+1589433,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,PEN,354,The New Saints,687,Flora Tallinn,1.0,0.0
+1556527,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,PEN,657,Beitar Jerusalem,614,AEK Larnaca,2.0,3.0
+1556541,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,659,Valletta FC,3491,Raków Częstochowa,0.0,4.0
+1593502,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,670,Derry City,561,HNK Rijeka,0.0,1.0
+1593497,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,194,Ajax,702,Vojvodina,4.0,1.0
+1556536,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,566,Ludogorets,4501,Hapoel Tel Aviv,2.0,2.0
+1593512,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,609,Shkendija,4359,Bravo,3.0,1.0
+1593516,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4165,Vestri,4160,Rīgas FS,1.0,1.0
+1593504,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,PEN,12733,Ballkani,3840,Bohemians,3.0,2.0
+1593513,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,630,FC Sion,388,Bate Borisov,4.0,0.0
+1589434,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2036,UNA Strassen,573,FK Partizan,0.0,1.0
+1556542,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,588,Zrinjski,274,Valur Reykjavik,2.0,2.0
+1591946,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,601,Austria Vienna,661,FK Liepaja,3.0,1.0
+1556539,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,617,Panathinaikos,2390,Paks,2.0,2.0
+1556533,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,PEN,631,Gent,17161,LNZ Cherkasy,0.0,0.0
+1593501,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2246,CFR 1907 Cluj,582,Alashkert,3.0,0.0
+1593505,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3484,GKS Katowice,3554,Žilina,3.0,1.0
+1556529,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,669,Coleraine FC,649,HJK Helsinki,0.0,3.0
+1593509,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,PEN,4374,Koper,682,NSI Runavik,1.0,3.0
+1556528,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,217,SC Braga,12360,Železničar Pančevo,4.0,0.0
+1591948,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,249,Hibernian,15576,Malisheva,4.0,1.0
+1591950,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,673,Sutjeska,7808,ML Vitebsk,1.0,2.0
+1593503,2026-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3326,Dinamo Tirana,4358,Aluminij,3.0,0.0
+1607573,2026-08-04,848,UEFA Europa Conference League,3rd Qualifying Round,FT,4135,Auda,3326,Dinamo Tirana,1.0,0.0
+1607578,2026-08-05,848,UEFA Europa Conference League,3rd Qualifying Round,FT,319,Brann,602,Apollon Limassol,0.0,1.0
+1607592,2026-08-05,848,UEFA Europa Conference League,3rd Qualifying Round,FT,617,Panathinaikos,1426,CSKA 1948,1.0,1.0
+1607587,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,1164,Inter Turku,660,FC Vaduz,2.0,1.0
+1607586,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,649,HJK Helsinki,256,Motherwell,1.0,1.0
+1607588,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,1122,FK Jablonec,4160,Rīgas FS,2.0,0.0
+1607591,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3528,Paide,781,Rapid Vienna,1.0,4.0
+1607590,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3684,FC Noah,630,FC Sion,2.0,2.0
+1607579,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2246,CFR 1907 Cluj,325,Tromso,0.0,5.0
+1607583,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,366,IFK Goteborg,631,Gent,0.0,1.0
+1607597,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,568,Sheriff Tiraspol,1011,FC ST. Gallen,1.0,3.0
+1607581,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,572,Dynamo Kyiv,556,Qarabag,1.0,0.0
+1607600,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,586,FK Zalgiris Vilnius,608,HNK Hajduk Split,2.0,5.0
+1607580,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2392,Debreceni VSC,400,FC Copenhagen,0.0,3.0
+1607582,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3342,Inter Club d'Escaldes,687,Flora Tallinn,2.0,0.0
+1607594,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3491,Raków Częstochowa,363,Hammarby FF,0.0,0.0
+1607595,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,10124,Riga,2402,Gyori ETO FC,1.0,0.0
+1607574,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,657,Beitar Jerusalem,601,Austria Vienna,1.0,2.0
+1607572,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,194,Ajax,3854,Shelbourne,3.0,1.0
+1607598,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,415,Twente,2257,Dunajska Streda,6.0,0.0
+1607584,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,4501,Hapoel Tel Aviv,3484,GKS Katowice,2.0,0.0
+1607577,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,217,SC Braga,394,Dinamo Minsk,1.0,0.0
+1607599,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,274,Valur Reykjavik,398,FC Nordsjaelland,0.0,2.0
+1607589,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,606,FC Lugano,682,NSI Runavik,2.0,0.0
+1607576,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3364,Borac Banja Luka,7808,ML Vitebsk,1.0,0.0
+1607596,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,561,HNK Rijeka,1163,Ilves,1.0,0.0
+1607575,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3840,Bohemians,397,FC Midtjylland,0.0,2.0
+1607585,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,249,Hibernian,609,Shkendija,2.0,1.0
+1607593,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,573,FK Partizan,2259,FK Tobol Kostanay,3.0,0.0
+1605372,2026-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2260,Tre Fiori,14281,Drita,1.0,4.0
+1607601,2026-08-11,848,UEFA Europa Conference League,3rd Qualifying Round,AET,602,Apollon Limassol,319,Brann,2.0,4.0
+1607603,2026-08-11,848,UEFA Europa Conference League,3rd Qualifying Round,AET,1426,CSKA 1948,617,Panathinaikos,1.0,2.0
+1607607,2026-08-12,848,UEFA Europa Conference League,3rd Qualifying Round,FT,400,FC Copenhagen,2392,Debreceni VSC,5.0,1.0
+1607625,2026-08-12,848,UEFA Europa Conference League,3rd Qualifying Round,FT,781,Rapid Vienna,3528,Paide,2.0,0.0
+1607609,2026-08-12,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3484,GKS Katowice,4501,Hapoel Tel Aviv,2.0,1.0
+1607627,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2259,FK Tobol Kostanay,573,FK Partizan,1.0,2.0
+1607620,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,556,Qarabag,572,Dynamo Kyiv,2.0,0.0
+1607614,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,687,Flora Tallinn,3342,Inter Club d'Escaldes,0.0,4.0
+1607613,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,1163,Ilves,561,HNK Rijeka,1.0,1.0
+1607621,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,4160,Rīgas FS,1122,FK Jablonec,1.0,2.0
+1607628,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,325,Tromso,2246,CFR 1907 Cluj,2.0,1.0
+1607612,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,363,Hammarby FF,3491,Raków Częstochowa,0.0,1.0
+1607605,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,394,Dinamo Minsk,217,SC Braga,0.0,0.0
+1607615,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,397,FC Midtjylland,3840,Bohemians,3.0,2.0
+1607618,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,398,FC Nordsjaelland,274,Valur Reykjavik,5.0,0.0
+1607606,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2257,Dunajska Streda,415,Twente,3.0,3.0
+1607616,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,PEN,7808,ML Vitebsk,3364,Borac Banja Luka,2.0,1.0
+1607629,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,660,FC Vaduz,1164,Inter Turku,2.0,2.0
+1607619,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,682,NSI Runavik,606,FC Lugano,2.0,2.0
+1607623,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,609,Shkendija,249,Hibernian,0.0,0.0
+1607626,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,1011,FC ST. Gallen,568,Sheriff Tiraspol,5.0,1.0
+1605373,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,14281,Drita,2260,Tre Fiori,5.0,0.0
+1607624,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,630,FC Sion,3684,FC Noah,2.0,1.0
+1607617,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,256,Motherwell,649,HJK Helsinki,2.0,0.0
+1607602,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,PEN,601,Austria Vienna,657,Beitar Jerusalem,1.0,2.0
+1607608,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,631,Gent,366,IFK Goteborg,1.0,1.0
+1607610,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2402,Gyori ETO FC,10124,Riga,1.0,1.0
+1607622,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3854,Shelbourne,194,Ajax,2.0,2.0
+1607611,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,608,HNK Hajduk Split,586,FK Zalgiris Vilnius,4.0,0.0
+1607604,2026-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3326,Dinamo Tirana,4135,Auda,4.0,0.0
+1623396,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,667,Lincoln Red Imps FC,5354,Larne,0.0,2.0
+1623395,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,1164,Inter Turku,400,FC Copenhagen,0.0,0.0
+1623406,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,325,Tromso,51,Brighton,0.0,0.0
+1623398,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,397,FC Midtjylland,561,HNK Rijeka,2.0,0.0
+1623400,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,398,FC Nordsjaelland,1011,FC ST. Gallen,1.0,0.0
+1627538,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,701,KI Klaksvik,10124,Riga,0.0,0.0
+1623402,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,619,PAOK,319,Brann,1.0,1.0
+1623408,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,278,Vikingur Reykjavik,3364,Borac Banja Luka,1.0,3.0
+1623392,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,340,Gornik Zabrze,91,Monaco,2.0,3.0
+1623407,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,415,Twente,556,Qarabag,0.0,1.0
+1623389,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,14281,Drita,3342,Inter Club d'Escaldes,2.0,2.0
+1623405,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,630,FC Sion,194,Ajax,2.0,4.0
+1623399,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,256,Motherwell,160,SC Freiburg,1.0,3.0
+1623111,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,499,Atalanta,4501,Hapoel Tel Aviv,0.0,0.0
+1623397,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,606,FC Lugano,604,Maccabi Tel Aviv,2.0,1.0
+1623401,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,617,Panathinaikos,3723,Hradec Králové,2.0,2.0
+1623390,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,631,Gent,249,Hibernian,0.0,0.0
+1623394,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,254,Heart Of Midlothian,781,Rapid Vienna,2.0,2.0
+1623403,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,257,Rangers,1122,FK Jablonec,1.0,0.0
+1623387,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,217,SC Braga,601,Austria Vienna,2.0,0.0
+1623391,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,546,Getafe,573,FK Partizan,3.0,1.0
+1623393,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,608,HNK Hajduk Split,3491,Raków Częstochowa,2.0,2.0
+1623404,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,652,Shamrock Rovers,1165,KuPS,1.0,1.0
+1623388,2026-08-20,848,UEFA Europa Conference League,Playoff round,FT,3326,Dinamo Tirana,3403,Pafos,1.0,1.0
+1623429,2026-08-26,848,UEFA Europa Conference League,Playoff round,PEN,781,Rapid Vienna,254,Heart Of Midlothian,2.0,2.0
+1623420,2026-08-27,848,UEFA Europa Conference League,Playoff round,FT,1165,KuPS,652,Shamrock Rovers,1.0,0.0
+1623426,2026-08-27,848,UEFA Europa Conference League,Playoff round,AET,556,Qarabag,415,Twente,1.0,4.0
+1623422,2026-08-27,848,UEFA Europa Conference League,Playoff round,FT,604,Maccabi Tel Aviv,606,FC Lugano,1.0,1.0
+1623419,2026-08-27,848,UEFA Europa Conference League,Playoff round,PEN,1122,FK Jablonec,257,Rangers,1.0,0.0
+1623423,2026-08-27,848,UEFA Europa Conference League,Playoff round,FT,91,Monaco,340,Gornik Zabrze,4.0,1.0
+1623415,2026-08-27,848,UEFA Europa Conference League,Playoff round,FT,160,SC Freiburg,256,Motherwell,4.0,1.0
+1623412,2026-08-27,848,UEFA Europa Conference League,Playoff round,FT,319,Brann,619,PAOK,3.0,2.0
+1623414,2026-08-27,848,UEFA Europa Conference League,Playoff round,FT,400,FC Copenhagen,1164,Inter Turku,4.0,1.0
+1623418,2026-08-27,848,UEFA Europa Conference League,Playoff round,PEN,3342,Inter Club d'Escaldes,14281,Drita,0.0,0.0
+1623424,2026-08-27,848,UEFA Europa Conference League,Playoff round,AET,3403,Pafos,3326,Dinamo Tirana,4.0,2.0
+1623427,2026-08-27,848,UEFA Europa Conference League,Playoff round,AET,3491,Raków Częstochowa,608,HNK Hajduk Split,2.0,3.0
+1623417,2026-08-27,848,UEFA Europa Conference League,Playoff round,AET,3723,Hradec Králové,617,Panathinaikos,1.0,2.0
+1627539,2026-08-27,848,UEFA Europa Conference League,Playoff round,FT,10124,Riga,701,KI Klaksvik,2.0,1.0
+1623409,2026-08-27,848,UEFA Europa Conference League,Playoff round,FT,194,Ajax,630,FC Sion,5.0,3.0
+1623430,2026-08-27,848,UEFA Europa Conference League,Playoff round,FT,1011,FC ST. Gallen,398,FC Nordsjaelland,2.0,3.0
+1623112,2026-08-27,848,UEFA Europa Conference League,Playoff round,FT,4501,Hapoel Tel Aviv,499,Atalanta,0.0,1.0
+1623413,2026-08-27,848,UEFA Europa Conference League,Playoff round,FT,51,Brighton,325,Tromso,4.0,0.0
+1623410,2026-08-27,848,UEFA Europa Conference League,Playoff round,FT,601,Austria Vienna,217,SC Braga,0.0,0.0
+1623411,2026-08-27,848,UEFA Europa Conference League,Playoff round,FT,3364,Borac Banja Luka,278,Vikingur Reykjavik,3.0,1.0
+1623428,2026-08-27,848,UEFA Europa Conference League,Playoff round,FT,561,HNK Rijeka,397,FC Midtjylland,1.0,4.0
+1623416,2026-08-27,848,UEFA Europa Conference League,Playoff round,FT,249,Hibernian,631,Gent,2.0,3.0
+1623425,2026-08-27,848,UEFA Europa Conference League,Playoff round,FT,573,FK Partizan,546,Getafe,2.0,1.0
+1623421,2026-08-27,848,UEFA Europa Conference League,Playoff round,AET,5354,Larne,667,Lincoln Red Imps FC,0.0,3.0
+1636445,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,606,FC Lugano,598,FK Crvena Zvezda,3.0,2.0
+1636419,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,608,HNK Hajduk Split,194,Ajax,2.0,1.0
+1636464,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,617,Panathinaikos,3364,Borac Banja Luka,2.0,1.0
+1636414,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,631,Gent,406,Aarhus,1.0,0.0
+1636482,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,632,Universitatea Craiova,546,Getafe,1.0,1.0
+1636401,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,853,CSKA Sofia,91,Monaco,1.0,2.0
+1636440,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,1165,KuPS,998,Trabzonspor,2.0,4.0
+1636453,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,2240,Mjallby AIF,3342,Inter Club d'Escaldes,2.0,0.0
+1636404,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,3327,Egnatia Rrogozhinë,397,FC Midtjylland,1.0,1.0
+1636468,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,10124,Riga,664,Kairat Almaty,1.0,1.0
+1636396,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,51,Brighton,3872,Kauno Žalgiris,4.0,0.0
+1636411,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,160,SC Freiburg,1122,FK Jablonec,3.0,2.0
+1636423,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,254,Heart Of Midlothian,398,FC Nordsjaelland,1.0,1.0
+1636392,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,319,Brann,667,Lincoln Red Imps FC,2.0,1.0
+1636406,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,400,FC Copenhagen,217,SC Braga,3.0,0.0
+1636480,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,415,Twente,1012,FC Thun,1.0,0.0
+1636382,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,499,Atalanta,3403,Pafos,3.0,1.0
+1636471,2026-10-15,848,UEFA Europa Conference League,League Stage - 1,FT,735,St. Truiden,3502,FC Iberia 1999,2.0,0.0
+1636434,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,664,Kairat Almaty,617,Panathinaikos,1.0,5.0
+1636459,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,398,FC Nordsjaelland,853,CSKA Sofia,2.0,2.0
+1636415,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,546,Getafe,606,FC Lugano,2.0,5.0
+1636397,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,598,FK Crvena Zvezda,400,FC Copenhagen,2.0,2.0
+1636475,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,998,Trabzonspor,254,Heart Of Midlothian,2.0,0.0
+1636430,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,1122,FK Jablonec,51,Brighton,0.0,0.0
+1636429,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,3342,Inter Club d'Escaldes,632,Universitatea Craiova,1.0,3.0
+1636462,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,3403,Pafos,10124,Riga,1.0,1.0
+1636424,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,3502,FC Iberia 1999,2240,Mjallby AIF,1.0,1.0
+1636437,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,3872,Kauno Žalgiris,319,Brann,1.0,4.0
+1636454,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,91,Monaco,160,SC Freiburg,3.0,0.0
+1636379,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,194,Ajax,499,Atalanta,2.0,0.0
+1636388,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,217,SC Braga,631,Gent,2.0,0.0
+1636449,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,397,FC Midtjylland,735,St. Truiden,0.0,1.0
+1636378,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,406,Aarhus,3327,Egnatia Rrogozhinë,1.0,1.0
+1636442,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,667,Lincoln Red Imps FC,415,Twente,1.0,4.0
+1636474,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,1012,FC Thun,608,HNK Hajduk Split,0.0,1.0
+1636385,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,3364,Borac Banja Luka,1165,KuPS,2.0,0.0
+1636448,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,397,FC Midtjylland,194,Ajax,1.0,6.0
+1636376,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,406,Aarhus,217,SC Braga,0.0,0.0
+1636383,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,499,Atalanta,664,Kairat Almaty,1.0,1.0
+1636399,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,598,FK Crvena Zvezda,3342,Inter Club d'Escaldes,2.0,1.0
+1636444,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,667,Lincoln Red Imps FC,608,HNK Hajduk Split,1.0,0.0
+1636476,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,998,Trabzonspor,160,SC Freiburg,0.0,1.0
+1636473,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,1012,FC Thun,254,Heart Of Midlothian,3.0,1.0
+1636439,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,1165,KuPS,631,Gent,0.0,0.0
+1636452,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,2240,Mjallby AIF,3364,Borac Banja Luka,2.0,0.0
+1636456,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,91,Monaco,398,FC Nordsjaelland,2.0,0.0
+1636408,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,400,FC Copenhagen,3502,FC Iberia 1999,2.0,1.0
+1636478,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,415,Twente,3403,Pafos,3.0,1.0
+1636416,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,546,Getafe,51,Brighton,0.0,1.0
+1636447,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,606,FC Lugano,3872,Kauno Žalgiris,3.0,0.0
+1636465,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,617,Panathinaikos,853,CSKA Sofia,2.0,1.0
+1636483,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,632,Universitatea Craiova,3327,Egnatia Rrogozhinë,2.0,0.0
+1636469,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,735,St. Truiden,319,Brann,1.0,1.0
+1636466,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,10124,Riga,1122,FK Jablonec,1.0,1.0
+1636435,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,664,Kairat Almaty,2240,Mjallby AIF,1.0,0.0
+1636395,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,51,Brighton,632,Universitatea Craiova,4.0,0.0
+1636381,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,194,Ajax,1012,FC Thun,4.0,0.0
+1636421,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,254,Heart Of Midlothian,91,Monaco,2.0,3.0
+1636393,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,319,Brann,406,Aarhus,1.0,4.0
+1636431,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,1122,FK Jablonec,606,FC Lugano,2.0,0.0
+1636405,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,3327,Egnatia Rrogozhinë,667,Lincoln Red Imps FC,2.0,1.0
+1636460,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,3403,Pafos,397,FC Midtjylland,0.0,2.0
+1636426,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,3502,FC Iberia 1999,546,Getafe,1.0,0.0
+1636438,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,3872,Kauno Žalgiris,10124,Riga,2.0,0.0
+1636410,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,160,SC Freiburg,415,Twente,2.0,1.0
+1636389,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,217,SC Braga,1165,KuPS,4.0,0.0
+1636457,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,398,FC Nordsjaelland,617,Panathinaikos,3.0,2.0
+1636420,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,608,HNK Hajduk Split,735,St. Truiden,0.0,2.0
+1636412,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,631,Gent,598,FK Crvena Zvezda,1.0,1.0
+1636402,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,853,CSKA Sofia,998,Trabzonspor,1.0,2.0
+1636428,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,3342,Inter Club d'Escaldes,400,FC Copenhagen,2.0,0.0
+1636386,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,3364,Borac Banja Luka,499,Atalanta,2.0,3.0
+1636433,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,664,Kairat Almaty,632,Universitatea Craiova,,
+1636409,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,160,SC Freiburg,617,Panathinaikos,,
+1636391,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,319,Brann,217,SC Braga,,
+1636407,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,400,FC Copenhagen,606,FC Lugano,,
+1636417,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,546,Getafe,3342,Inter Club d'Escaldes,,
+1636443,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,667,Lincoln Red Imps FC,397,FC Midtjylland,,
+1636477,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,998,Trabzonspor,1122,FK Jablonec,,
+1636441,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,1165,KuPS,853,CSKA Sofia,,
+1636425,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,3502,FC Iberia 1999,598,FK Crvena Zvezda,,
+1636467,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,10124,Riga,499,Atalanta,,
+1636394,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,51,Brighton,91,Monaco,,
+1636422,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,254,Heart Of Midlothian,3364,Borac Banja Luka,,
+1636377,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,406,Aarhus,415,Twente,,
+1636418,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,608,HNK Hajduk Split,398,FC Nordsjaelland,,
+1636470,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,735,St. Truiden,194,Ajax,,
+1636472,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,1012,FC Thun,631,Gent,,
+1636451,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,2240,Mjallby AIF,3403,Pafos,,
+1636403,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,3327,Egnatia Rrogozhinë,3872,Kauno Žalgiris,,
+1636455,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,91,Monaco,667,Lincoln Red Imps FC,,
+1636380,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,194,Ajax,546,Getafe,,
+1636390,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,217,SC Braga,3327,Egnatia Rrogozhinë,,
+1636450,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,397,FC Midtjylland,608,HNK Hajduk Split,,
+1636458,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,398,FC Nordsjaelland,1165,KuPS,,
+1636479,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,415,Twente,664,Kairat Almaty,,
+1636384,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,499,Atalanta,2240,Mjallby AIF,,
+1636398,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,598,FK Crvena Zvezda,998,Trabzonspor,,
+1636446,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,606,FC Lugano,735,St. Truiden,,
+1636463,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,617,Panathinaikos,51,Brighton,,
+1636413,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,631,Gent,319,Brann,,
+1636481,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,632,Universitatea Craiova,400,FC Copenhagen,,
+1636400,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,853,CSKA Sofia,1012,FC Thun,,
+1636432,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,1122,FK Jablonec,3502,FC Iberia 1999,,
+1636427,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,3342,Inter Club d'Escaldes,406,Aarhus,,
+1636387,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,3364,Borac Banja Luka,10124,Riga,,
+1636461,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,3403,Pafos,254,Heart Of Midlothian,,
+1636436,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,3872,Kauno Žalgiris,160,SC Freiburg,,

@@ -1,0 +1,111 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1201328,2024-09-04,536,CONCACAF Nations League,League C - 1,FT,8150,Anguilla,5169,Turks and Caicos Islands,2,0
+1201327,2024-09-04,536,CONCACAF Nations League,League C - 1,FT,8172,US Virgin Islands,5157,Bahamas,3,3
+1201329,2024-09-04,536,CONCACAF Nations League,League C - 1,FT,8168,British Virgin Islands,8169,Cayman Islands,0,1
+1201256,2024-09-05,536,CONCACAF Nations League,League A - 1,FT,5162,Guyana,8171,Suriname,1,3
+1201279,2024-09-05,536,CONCACAF Nations League,League B - 1,FT,8170,Montserrat,5159,El Salvador,1,4
+1201255,2024-09-06,536,CONCACAF Nations League,League A - 1,FT,29,Costa Rica,10983,Guadeloupe,3,0
+1201280,2024-09-06,536,CONCACAF Nations League,League B - 1,FT,10982,Bonaire,5541,St. Vincent / Grenadines,1,1
+1201257,2024-09-06,536,CONCACAF Nations League,League A - 1,FT,5161,Guatemala,8117,Martinique,3,1
+1201259,2024-09-06,536,CONCACAF Nations League,League A - 1,FT,8118,French Guyana,5164,Nicaragua,0,1
+1201281,2024-09-06,536,CONCACAF Nations League,League B - 1,FT,5540,St. Lucia,5530,Curaçao,2,1
+1201284,2024-09-06,536,CONCACAF Nations League,League B - 1,FT,10985,Sint Maarten,8167,Aruba,2,0
+1201258,2024-09-07,536,CONCACAF Nations League,League A - 1,FT,2385,Jamaica,2388,Cuba,0,0
+1201283,2024-09-07,536,CONCACAF Nations League,League B - 1,FT,5539,Puerto Rico,2386,Haiti,1,4
+1201282,2024-09-07,536,CONCACAF Nations League,League B - 1,FT,10984,Saint Martin,5533,Grenada,0,2
+1201260,2024-09-07,536,CONCACAF Nations League,League A - 1,FT,4672,Honduras,5168,Trinidad and Tobago,4,0
+1201285,2024-09-07,536,CONCACAF Nations League,League B - 1,FT,5158,Bermuda,5532,Dominican Republic,2,3
+1201331,2024-09-07,536,CONCACAF Nations League,League C - 2,FT,5169,Turks and Caicos Islands,5528,Belize,0,4
+1201330,2024-09-07,536,CONCACAF Nations League,League C - 2,FT,5157,Bahamas,5527,Barbados,2,3
+1201286,2024-09-07,536,CONCACAF Nations League,League B - 1,FT,5531,Dominica,5526,Antigua and Barbuda,2,1
+1201332,2024-09-07,536,CONCACAF Nations League,League C - 2,FT,8169,Cayman Islands,5536,St. Kitts and Nevis,1,4
+1201288,2024-09-08,536,CONCACAF Nations League,League B - 2,FT,5541,St. Vincent / Grenadines,8170,Montserrat,2,0
+1201287,2024-09-09,536,CONCACAF Nations League,League B - 2,FT,5159,El Salvador,10982,Bonaire,2,1
+1201263,2024-09-09,536,CONCACAF Nations League,League A - 2,FT,8117,Martinique,5162,Guyana,2,2
+1201262,2024-09-09,536,CONCACAF Nations League,League A - 2,FT,10983,Guadeloupe,8171,Suriname,1,0
+1201291,2024-09-09,536,CONCACAF Nations League,League B - 2,FT,2386,Haiti,10985,Sint Maarten,6,0
+1201289,2024-09-09,536,CONCACAF Nations League,League B - 2,FT,5530,Curaçao,10984,Saint Martin,4,0
+1201290,2024-09-10,536,CONCACAF Nations League,League B - 2,FT,5533,Grenada,5540,St. Lucia,1,2
+1201292,2024-09-10,536,CONCACAF Nations League,League B - 2,FT,8167,Aruba,5539,Puerto Rico,0,1
+1201261,2024-09-10,536,CONCACAF Nations League,League A - 2,FT,5161,Guatemala,29,Costa Rica,0,0
+1201293,2024-09-10,536,CONCACAF Nations League,League B - 2,FT,5532,Dominican Republic,5531,Dominica,2,0
+1201334,2024-09-10,536,CONCACAF Nations League,League C - 3,FT,5528,Belize,8150,Anguilla,1,0
+1201265,2024-09-10,536,CONCACAF Nations League,League A - 2,FT,2388,Cuba,5164,Nicaragua,1,1
+1201294,2024-09-10,536,CONCACAF Nations League,League B - 2,FT,5526,Antigua and Barbuda,5158,Bermuda,0,1
+1201333,2024-09-10,536,CONCACAF Nations League,League C - 3,FT,5527,Barbados,8172,US Virgin Islands,3,0
+1201335,2024-09-10,536,CONCACAF Nations League,League C - 3,FT,5536,St. Kitts and Nevis,8168,British Virgin Islands,2,0
+1201266,2024-09-10,536,CONCACAF Nations League,League A - 2,FT,5168,Trinidad and Tobago,8118,French Guyana,0,0
+1201264,2024-09-11,536,CONCACAF Nations League,League A - 2,FT,4672,Honduras,2385,Jamaica,1,2
+1201341,2024-10-09,536,CONCACAF Nations League,League C - 5,FT,8168,British Virgin Islands,5536,St. Kitts and Nevis,1,3
+1201339,2024-10-10,536,CONCACAF Nations League,League C - 5,FT,8172,US Virgin Islands,5527,Barbados,0,5
+1201340,2024-10-10,536,CONCACAF Nations League,League C - 5,FT,8150,Anguilla,5528,Belize,0,1
+1201269,2024-10-10,536,CONCACAF Nations League,League A - 3,FT,8118,French Guyana,4672,Honduras,2,3
+1201268,2024-10-10,536,CONCACAF Nations League,League A - 3,FT,2388,Cuba,5168,Trinidad and Tobago,2,2
+1201296,2024-10-10,536,CONCACAF Nations League,League B - 3,FT,10982,Bonaire,8170,Montserrat,0,1
+1201295,2024-10-11,536,CONCACAF Nations League,League B - 3,FT,5541,St. Vincent / Grenadines,5159,El Salvador,2,3
+1201267,2024-10-11,536,CONCACAF Nations League,League A - 3,FT,5164,Nicaragua,2385,Jamaica,0,2
+1201271,2024-10-11,536,CONCACAF Nations League,League A - 3,FT,10983,Guadeloupe,8117,Martinique,0,1
+1201300,2024-10-11,536,CONCACAF Nations League,League B - 3,FT,10985,Sint Maarten,5539,Puerto Rico,3,2
+1201297,2024-10-11,536,CONCACAF Nations League,League B - 3,FT,5533,Grenada,5530,Curaçao,0,0
+1201270,2024-10-11,536,CONCACAF Nations League,League A - 3,FT,8171,Suriname,29,Costa Rica,1,1
+1201299,2024-10-12,536,CONCACAF Nations League,League B - 3,FT,8167,Aruba,2386,Haiti,1,3
+1201298,2024-10-12,536,CONCACAF Nations League,League B - 3,FT,10984,Saint Martin,5540,St. Lucia,1,2
+1201272,2024-10-12,536,CONCACAF Nations League,League A - 3,FT,5162,Guyana,5161,Guatemala,1,3
+1201301,2024-10-12,536,CONCACAF Nations League,League B - 3,FT,5526,Antigua and Barbuda,5532,Dominican Republic,0,5
+1201338,2024-10-12,536,CONCACAF Nations League,League C - 4,FT,8169,Cayman Islands,8168,British Virgin Islands,1,0
+1201302,2024-10-12,536,CONCACAF Nations League,League B - 3,FT,5531,Dominica,5158,Bermuda,1,6
+1201336,2024-10-13,536,CONCACAF Nations League,League C - 4,FT,5157,Bahamas,8172,US Virgin Islands,3,1
+1201337,2024-10-13,536,CONCACAF Nations League,League C - 4,FT,5169,Turks and Caicos Islands,8150,Anguilla,2,1
+1201304,2024-10-13,536,CONCACAF Nations League,League B - 4,FT,8170,Montserrat,10982,Bonaire,0,1
+1201303,2024-10-14,536,CONCACAF Nations League,League B - 4,FT,5159,El Salvador,5541,St. Vincent / Grenadines,1,2
+1201305,2024-10-14,536,CONCACAF Nations League,League B - 4,FT,5530,Curaçao,5533,Grenada,1,0
+1201308,2024-10-14,536,CONCACAF Nations League,League B - 4,FT,5539,Puerto Rico,10985,Sint Maarten,2,1
+1201306,2024-10-14,536,CONCACAF Nations League,League B - 4,FT,5540,St. Lucia,10984,Saint Martin,0,4
+1201307,2024-10-15,536,CONCACAF Nations League,League B - 4,FT,2386,Haiti,8167,Aruba,5,3
+1201273,2024-10-15,536,CONCACAF Nations League,League A - 4,FT,2385,Jamaica,4672,Honduras,0,0
+1201275,2024-10-15,536,CONCACAF Nations League,League A - 4,FT,5164,Nicaragua,8118,French Guyana,3,2
+1201274,2024-10-15,536,CONCACAF Nations League,League A - 4,FT,5168,Trinidad and Tobago,2388,Cuba,3,1
+1201309,2024-10-15,536,CONCACAF Nations League,League B - 4,FT,5532,Dominican Republic,5526,Antigua and Barbuda,5,0
+1201344,2024-10-15,536,CONCACAF Nations League,League C - 6,FT,5536,St. Kitts and Nevis,8169,Cayman Islands,1,1
+1201276,2024-10-16,536,CONCACAF Nations League,League A - 4,FT,29,Costa Rica,5161,Guatemala,3,0
+1201342,2024-10-16,536,CONCACAF Nations League,League C - 6,FT,5527,Barbados,5157,Bahamas,6,2
+1201277,2024-10-16,536,CONCACAF Nations League,League A - 4,FT,8117,Martinique,10983,Guadeloupe,0,0
+1201278,2024-10-16,536,CONCACAF Nations League,League A - 4,FT,8171,Suriname,5162,Guyana,5,1
+1201343,2024-10-16,536,CONCACAF Nations League,League C - 6,FT,5528,Belize,5169,Turks and Caicos Islands,3,0
+1201310,2024-10-16,536,CONCACAF Nations League,League B - 4,FT,5158,Bermuda,5531,Dominica,3,2
+1201311,2024-11-14,536,CONCACAF Nations League,League B - 5,FT,8170,Montserrat,5541,St. Vincent / Grenadines,1,2
+1312108,2024-11-14,536,CONCACAF Nations League,Play-In Round,FT,5536,St. Kitts and Nevis,2388,Cuba,2,1
+1312104,2024-11-15,536,CONCACAF Nations League,Quarter-finals,FT,2385,Jamaica,2384,USA,0,1
+1312110,2024-11-15,536,CONCACAF Nations League,Play-In Round,FT,5528,Belize,8118,French Guyana,2,1
+1201312,2024-11-15,536,CONCACAF Nations League,League B - 5,FT,10982,Bonaire,5159,El Salvador,0,1
+1312102,2024-11-15,536,CONCACAF Nations League,Quarter-finals,FT,29,Costa Rica,11,Panama,0,1
+1201313,2024-11-15,536,CONCACAF Nations League,League B - 5,FT,5540,St. Lucia,5533,Grenada,0,4
+1312106,2024-11-15,536,CONCACAF Nations League,Play-In Round,FT,8169,Cayman Islands,10983,Guadeloupe,0,6
+1201316,2024-11-15,536,CONCACAF Nations League,League B - 5,FT,10985,Sint Maarten,2386,Haiti,0,8
+1312112,2024-11-15,536,CONCACAF Nations League,Play-In Round,FT,5527,Barbados,5162,Guyana,1,4
+1201314,2024-11-15,536,CONCACAF Nations League,League B - 5,FT,10984,Saint Martin,5530,Curaçao,0,5
+1312098,2024-11-15,536,CONCACAF Nations League,Quarter-finals,FT,8171,Suriname,5529,Canada,0,1
+1201315,2024-11-16,536,CONCACAF Nations League,League B - 5,FT,5539,Puerto Rico,8167,Aruba,5,1
+1312100,2024-11-16,536,CONCACAF Nations League,Quarter-finals,FT,4672,Honduras,16,Mexico,2,0
+1201317,2024-11-16,536,CONCACAF Nations League,League B - 5,FT,5158,Bermuda,5526,Antigua and Barbuda,2,1
+1201318,2024-11-16,536,CONCACAF Nations League,League B - 5,FT,5531,Dominica,5532,Dominican Republic,1,6
+1201320,2024-11-17,536,CONCACAF Nations League,League B - 6,FT,5541,St. Vincent / Grenadines,10982,Bonaire,3,1
+1201319,2024-11-18,536,CONCACAF Nations League,League B - 6,FT,5159,El Salvador,8170,Montserrat,1,0
+1312109,2024-11-18,536,CONCACAF Nations League,Play-In Round,FT,2388,Cuba,5536,St. Kitts and Nevis,4,0
+1201322,2024-11-18,536,CONCACAF Nations League,League B - 6,FT,5533,Grenada,10984,Saint Martin,0,3
+1201324,2024-11-18,536,CONCACAF Nations League,League B - 6,FT,8167,Aruba,10985,Sint Maarten,0,1
+1201321,2024-11-18,536,CONCACAF Nations League,League B - 6,FT,5530,Curaçao,5540,St. Lucia,4,1
+1201323,2024-11-19,536,CONCACAF Nations League,League B - 6,FT,2386,Haiti,5539,Puerto Rico,3,0
+1312105,2024-11-19,536,CONCACAF Nations League,Quarter-finals,FT,2384,USA,2385,Jamaica,4,2
+1312103,2024-11-19,536,CONCACAF Nations League,Quarter-finals,FT,11,Panama,29,Costa Rica,2,2
+1201326,2024-11-19,536,CONCACAF Nations League,League B - 6,FT,5526,Antigua and Barbuda,5531,Dominica,0,0
+1312107,2024-11-19,536,CONCACAF Nations League,Play-In Round,FT,10983,Guadeloupe,8169,Cayman Islands,1,0
+1312113,2024-11-19,536,CONCACAF Nations League,Play-In Round,FT,5162,Guyana,5527,Barbados,5,3
+1201325,2024-11-19,536,CONCACAF Nations League,League B - 6,FT,5532,Dominican Republic,5158,Bermuda,6,1
+1312111,2024-11-19,536,CONCACAF Nations League,Play-In Round,FT,8118,French Guyana,5528,Belize,2,2
+1312099,2024-11-20,536,CONCACAF Nations League,Quarter-finals,FT,5529,Canada,8171,Suriname,3,0
+1312101,2024-11-20,536,CONCACAF Nations League,Quarter-finals,FT,16,Mexico,4672,Honduras,4,0
+1316375,2025-03-20,536,CONCACAF Nations League,Semi-finals,FT,2384,USA,11,Panama,0,1
+1316376,2025-03-21,536,CONCACAF Nations League,Semi-finals,FT,5529,Canada,16,Mexico,0,2
+1364768,2025-03-22,536,CONCACAF Nations League,3rd Place Final,FT,5529,Canada,2384,USA,2,1
+1364767,2025-03-24,536,CONCACAF Nations League,Final,FT,16,Mexico,11,Panama,2,1

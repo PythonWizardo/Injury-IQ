@@ -1,0 +1,5 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+257379,2017-11-10,37,World Cup - Qualification Intercontinental Play-offs,Finals,FT,4672,Honduras,20,Australia,0,0
+257381,2017-11-11,37,World Cup - Qualification Intercontinental Play-offs,Finals,FT,4673,New Zealand,30,Peru,0,0
+257380,2017-11-15,37,World Cup - Qualification Intercontinental Play-offs,Finals,FT,20,Australia,4672,Honduras,3,1
+257382,2017-11-16,37,World Cup - Qualification Intercontinental Play-offs,Finals,FT,30,Peru,4673,New Zealand,2,0

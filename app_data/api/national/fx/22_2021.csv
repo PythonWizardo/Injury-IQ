@@ -1,0 +1,32 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+723372,2021-07-11,22,CONCACAF Gold Cup,Group Stage - 1,FT,16,Mexico,5168,Trinidad and Tobago,0,0
+704138,2021-07-11,22,CONCACAF Gold Cup,Group Stage - 1,FT,5529,Canada,8117,Martinique,4,1
+723373,2021-07-12,22,CONCACAF Gold Cup,Group Stage - 1,FT,2384,USA,2386,Haiti,1,0
+704137,2021-07-12,22,CONCACAF Gold Cup,Group Stage - 1,FT,5159,El Salvador,5161,Guatemala,2,0
+704139,2021-07-12,22,CONCACAF Gold Cup,Group Stage - 1,FT,2385,Jamaica,8171,Suriname,2,0
+723374,2021-07-13,22,CONCACAF Gold Cup,Group Stage - 1,FT,29,Costa Rica,10983,Guadeloupe,3,1
+704140,2021-07-13,22,CONCACAF Gold Cup,Group Stage - 1,FT,1569,Qatar,11,Panama,3,3
+704141,2021-07-14,22,CONCACAF Gold Cup,Group Stage - 1,FT,4672,Honduras,5533,Grenada,4,0
+723375,2021-07-14,22,CONCACAF Gold Cup,Group Stage - 2,FT,5168,Trinidad and Tobago,5159,El Salvador,0,2
+704142,2021-07-15,22,CONCACAF Gold Cup,Group Stage - 2,FT,5161,Guatemala,16,Mexico,0,3
+723376,2021-07-15,22,CONCACAF Gold Cup,Group Stage - 2,FT,2386,Haiti,5529,Canada,1,4
+704143,2021-07-16,22,CONCACAF Gold Cup,Group Stage - 2,FT,8117,Martinique,2384,USA,1,6
+723377,2021-07-16,22,CONCACAF Gold Cup,Group Stage - 2,FT,10983,Guadeloupe,2385,Jamaica,1,2
+704144,2021-07-17,22,CONCACAF Gold Cup,Group Stage - 2,FT,8171,Suriname,29,Costa Rica,1,2
+704145,2021-07-17,22,CONCACAF Gold Cup,Group Stage - 2,FT,5533,Grenada,1569,Qatar,0,4
+704146,2021-07-18,22,CONCACAF Gold Cup,Group Stage - 2,FT,11,Panama,4672,Honduras,2,3
+704147,2021-07-18,22,CONCACAF Gold Cup,Group Stage - 3,FT,2384,USA,5529,Canada,1,0
+723378,2021-07-18,22,CONCACAF Gold Cup,Group Stage - 3,FT,8117,Martinique,2386,Haiti,1,2
+704148,2021-07-19,22,CONCACAF Gold Cup,Group Stage - 3,FT,16,Mexico,5159,El Salvador,1,0
+723379,2021-07-19,22,CONCACAF Gold Cup,Group Stage - 3,FT,5161,Guatemala,5168,Trinidad and Tobago,1,1
+704149,2021-07-20,22,CONCACAF Gold Cup,Group Stage - 3,FT,29,Costa Rica,2385,Jamaica,1,0
+723380,2021-07-20,22,CONCACAF Gold Cup,Group Stage - 3,FT,8171,Suriname,10983,Guadeloupe,2,1
+704151,2021-07-21,22,CONCACAF Gold Cup,Group Stage - 3,FT,11,Panama,5533,Grenada,3,1
+704150,2021-07-21,22,CONCACAF Gold Cup,Group Stage - 3,FT,4672,Honduras,1569,Qatar,0,2
+740332,2021-07-24,22,CONCACAF Gold Cup,Quarter-finals,FT,1569,Qatar,5159,El Salvador,3,2
+740333,2021-07-25,22,CONCACAF Gold Cup,Quarter-finals,FT,16,Mexico,4672,Honduras,3,0
+740334,2021-07-25,22,CONCACAF Gold Cup,Quarter-finals,FT,29,Costa Rica,5529,Canada,0,2
+740335,2021-07-26,22,CONCACAF Gold Cup,Quarter-finals,FT,2384,USA,2385,Jamaica,1,0
+746998,2021-07-29,22,CONCACAF Gold Cup,Semi-finals,FT,1569,Qatar,2384,USA,0,1
+746999,2021-07-30,22,CONCACAF Gold Cup,Semi-finals,FT,16,Mexico,5529,Canada,2,1
+748654,2021-08-02,22,CONCACAF Gold Cup,Final,AET,2384,USA,16,Mexico,1,0

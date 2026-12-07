@@ -1,0 +1,107 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+856854,2022-06-14,536,CONCACAF Nations League,League B - 4,CANC,5158,Bermuda,8170,Montserrat,,
+856872,2022-06-02,536,CONCACAF Nations League,League C - 1,FT,8150,Anguilla,5531,Dominica,0.0,0.0
+856826,2022-06-02,536,CONCACAF Nations League,League B - 1,FT,5528,Belize,5532,Dominican Republic,0.0,2.0
+856800,2022-06-02,536,CONCACAF Nations League,League A - 1,FT,11,Panama,29,Costa Rica,2.0,0.0
+856824,2022-06-02,536,CONCACAF Nations League,League B - 1,FT,5527,Barbados,5526,Antigua and Barbuda,0.0,1.0
+856825,2022-06-03,536,CONCACAF Nations League,League B - 1,FT,10983,Guadeloupe,2388,Cuba,2.0,1.0
+856876,2022-06-03,536,CONCACAF Nations League,League C - 1,FT,8168,British Virgin Islands,8169,Cayman Islands,1.0,1.0
+856875,2022-06-03,536,CONCACAF Nations League,League C - 1,FT,10984,Saint Martin,8167,Aruba,0.0,0.0
+856874,2022-06-03,536,CONCACAF Nations League,League C - 1,FT,5169,Turks and Caicos Islands,10982,Bonaire,1.0,4.0
+856873,2022-06-03,536,CONCACAF Nations League,League C - 1,FT,10985,Sint Maarten,8172,US Virgin Islands,1.0,1.0
+856828,2022-06-03,536,CONCACAF Nations League,League B - 1,FT,5157,Bahamas,5541,St. Vincent / Grenadines,1.0,0.0
+856827,2022-06-03,536,CONCACAF Nations League,League B - 1,FT,8118,French Guyana,5161,Guatemala,2.0,0.0
+856801,2022-06-04,536,CONCACAF Nations League,League A - 1,FT,5530,Curaçao,4672,Honduras,0.0,1.0
+856829,2022-06-04,536,CONCACAF Nations League,League B - 1,FT,5164,Nicaragua,5168,Trinidad and Tobago,2.0,1.0
+856831,2022-06-04,536,CONCACAF Nations League,League B - 1,FT,5158,Bermuda,2386,Haiti,0.0,0.0
+856802,2022-06-04,536,CONCACAF Nations League,League A - 1,FT,8171,Suriname,2385,Jamaica,1.0,1.0
+856830,2022-06-04,536,CONCACAF Nations League,League B - 1,FT,8170,Montserrat,5162,Guyana,1.0,2.0
+856807,2022-06-05,536,CONCACAF Nations League,League A - 1,FT,5159,El Salvador,5533,Grenada,3.0,1.0
+856804,2022-06-05,536,CONCACAF Nations League,League A - 2,FT,29,Costa Rica,8117,Martinique,2.0,0.0
+856834,2022-06-05,536,CONCACAF Nations League,League B - 2,FT,5161,Guatemala,5528,Belize,2.0,0.0
+856877,2022-06-05,536,CONCACAF Nations League,League C - 2,FT,5531,Dominica,8150,Anguilla,1.0,1.0
+856832,2022-06-05,536,CONCACAF Nations League,League B - 2,FT,2388,Cuba,5527,Barbados,3.0,0.0
+856833,2022-06-05,536,CONCACAF Nations League,League B - 2,FT,5526,Antigua and Barbuda,10983,Guadeloupe,1.0,0.0
+856835,2022-06-05,536,CONCACAF Nations League,League B - 2,FT,5532,Dominican Republic,8118,French Guyana,2.0,3.0
+856837,2022-06-06,536,CONCACAF Nations League,League B - 2,FT,5541,St. Vincent / Grenadines,5164,Nicaragua,2.0,2.0
+856879,2022-06-06,536,CONCACAF Nations League,League C - 2,FT,8172,US Virgin Islands,5169,Turks and Caicos Islands,3.0,2.0
+856878,2022-06-06,536,CONCACAF Nations League,League C - 2,FT,10982,Bonaire,10985,Sint Maarten,2.0,2.0
+856881,2022-06-06,536,CONCACAF Nations League,League C - 2,FT,8169,Cayman Islands,8168,British Virgin Islands,1.0,1.0
+856880,2022-06-06,536,CONCACAF Nations League,League C - 2,FT,8167,Aruba,10984,Saint Martin,3.0,0.0
+856836,2022-06-07,536,CONCACAF Nations League,League B - 2,FT,5168,Trinidad and Tobago,5157,Bahamas,1.0,0.0
+856805,2022-06-07,536,CONCACAF Nations League,League A - 2,FT,4672,Honduras,5530,Curaçao,1.0,2.0
+856839,2022-06-07,536,CONCACAF Nations League,League B - 2,FT,5162,Guyana,5158,Bermuda,2.0,1.0
+856838,2022-06-07,536,CONCACAF Nations League,League B - 2,FT,2386,Haiti,8170,Montserrat,3.0,2.0
+856803,2022-06-07,536,CONCACAF Nations League,League A - 2,FT,5533,Grenada,5159,El Salvador,2.0,2.0
+856806,2022-06-08,536,CONCACAF Nations League,League A - 2,FT,2385,Jamaica,8171,Suriname,3.0,1.0
+856883,2022-06-09,536,CONCACAF Nations League,League C - 3,FT,5531,Dominica,5540,St. Lucia,0.0,1.0
+856841,2022-06-09,536,CONCACAF Nations League,League B - 3,FT,5527,Barbados,10983,Guadeloupe,0.0,1.0
+856844,2022-06-09,536,CONCACAF Nations League,League B - 3,FT,5528,Belize,8118,French Guyana,1.0,1.0
+856882,2022-06-09,536,CONCACAF Nations League,League C - 3,FT,8167,Aruba,5536,St. Kitts and Nevis,2.0,3.0
+856884,2022-06-09,536,CONCACAF Nations League,League C - 3,FT,8169,Cayman Islands,5539,Puerto Rico,0.0,3.0
+856840,2022-06-09,536,CONCACAF Nations League,League B - 3,FT,5526,Antigua and Barbuda,2388,Cuba,0.0,2.0
+856812,2022-06-10,536,CONCACAF Nations League,League A - 3,FT,11,Panama,8117,Martinique,5.0,0.0
+856809,2022-06-10,536,CONCACAF Nations League,League A - 3,FT,5529,Canada,5530,Curaçao,4.0,0.0
+856842,2022-06-10,536,CONCACAF Nations League,League B - 3,FT,5541,St. Vincent / Grenadines,5168,Trinidad and Tobago,0.0,2.0
+856843,2022-06-10,536,CONCACAF Nations League,League B - 3,FT,5157,Bahamas,5164,Nicaragua,0.0,2.0
+856845,2022-06-10,536,CONCACAF Nations League,League B - 3,FT,5532,Dominican Republic,5161,Guatemala,1.0,1.0
+856810,2022-06-11,536,CONCACAF Nations League,League A - 3,FT,2384,USA,5533,Grenada,5.0,0.0
+856846,2022-06-11,536,CONCACAF Nations League,League B - 3,FT,5162,Guyana,2386,Haiti,2.0,6.0
+856885,2022-06-11,536,CONCACAF Nations League,League C - 3,FT,8172,US Virgin Islands,10982,Bonaire,0.0,2.0
+856886,2022-06-11,536,CONCACAF Nations League,League C - 3,FT,10985,Sint Maarten,5169,Turks and Caicos Islands,8.0,2.0
+856847,2022-06-11,536,CONCACAF Nations League,League B - 3,FT,8170,Montserrat,5158,Bermuda,3.0,2.0
+856811,2022-06-12,536,CONCACAF Nations League,League A - 3,FT,16,Mexico,8171,Suriname,3.0,0.0
+856849,2022-06-12,536,CONCACAF Nations League,League B - 4,FT,2388,Cuba,5526,Antigua and Barbuda,3.0,1.0
+856889,2022-06-12,536,CONCACAF Nations League,League C - 4,FT,5539,Puerto Rico,8168,British Virgin Islands,6.0,0.0
+856888,2022-06-12,536,CONCACAF Nations League,League C - 4,FT,5540,St. Lucia,8150,Anguilla,2.0,0.0
+856808,2022-06-12,536,CONCACAF Nations League,League A - 4,FT,8117,Martinique,11,Panama,0.0,0.0
+856848,2022-06-12,536,CONCACAF Nations League,League B - 4,FT,10983,Guadeloupe,5527,Barbados,2.0,1.0
+856887,2022-06-12,536,CONCACAF Nations League,League C - 4,FT,5536,St. Kitts and Nevis,10984,Saint Martin,1.0,1.0
+856851,2022-06-13,536,CONCACAF Nations League,League B - 4,FT,5168,Trinidad and Tobago,5541,St. Vincent / Grenadines,4.0,1.0
+856853,2022-06-14,536,CONCACAF Nations League,League B - 4,FT,5161,Guatemala,5532,Dominican Republic,2.0,0.0
+856850,2022-06-14,536,CONCACAF Nations League,League B - 4,FT,5164,Nicaragua,5157,Bahamas,4.0,0.0
+856814,2022-06-14,536,CONCACAF Nations League,League A - 4,FT,4672,Honduras,5529,Canada,2.0,1.0
+856891,2022-06-14,536,CONCACAF Nations League,League C - 4,FT,10982,Bonaire,8172,US Virgin Islands,2.0,0.0
+856890,2022-06-14,536,CONCACAF Nations League,League C - 4,FT,5169,Turks and Caicos Islands,10985,Sint Maarten,2.0,0.0
+856855,2022-06-14,536,CONCACAF Nations League,League B - 4,FT,2386,Haiti,5162,Guyana,6.0,0.0
+856813,2022-06-15,536,CONCACAF Nations League,League A - 4,FT,2385,Jamaica,16,Mexico,1.0,1.0
+856815,2022-06-15,536,CONCACAF Nations League,League A - 4,FT,5159,El Salvador,2384,USA,1.0,1.0
+856852,2022-06-15,536,CONCACAF Nations League,League B - 4,FT,8118,French Guyana,5528,Belize,1.0,0.0
+856893,2023-03-23,536,CONCACAF Nations League,League C - 5,FT,8168,British Virgin Islands,5539,Puerto Rico,1.0,3.0
+856892,2023-03-23,536,CONCACAF Nations League,League C - 5,FT,10984,Saint Martin,5536,St. Kitts and Nevis,1.0,3.0
+856861,2023-03-23,536,CONCACAF Nations League,League B - 5,FT,8118,French Guyana,5532,Dominican Republic,1.0,1.0
+856856,2023-03-23,536,CONCACAF Nations League,League B - 5,FT,5527,Barbados,2388,Cuba,0.0,1.0
+856857,2023-03-23,536,CONCACAF Nations League,League B - 5,FT,10983,Guadeloupe,5526,Antigua and Barbuda,0.0,1.0
+856816,2023-03-24,536,CONCACAF Nations League,League A - 5,FT,8171,Suriname,16,Mexico,0.0,2.0
+856894,2023-03-24,536,CONCACAF Nations League,League C - 5,FT,8150,Anguilla,5540,St. Lucia,1.0,2.0
+856858,2023-03-24,536,CONCACAF Nations League,League B - 5,FT,5157,Bahamas,5168,Trinidad and Tobago,0.0,3.0
+856859,2023-03-25,536,CONCACAF Nations League,League B - 5,FT,5164,Nicaragua,5541,St. Vincent / Grenadines,4.0,1.0
+856817,2023-03-25,536,CONCACAF Nations League,League A - 5,FT,5533,Grenada,2384,USA,1.0,7.0
+856860,2023-03-25,536,CONCACAF Nations League,League B - 5,FT,5528,Belize,5161,Guatemala,1.0,2.0
+856863,2023-03-25,536,CONCACAF Nations League,League B - 5,FT,5158,Bermuda,5162,Guyana,0.0,2.0
+856896,2023-03-25,536,CONCACAF Nations League,League C - 5,FT,5169,Turks and Caicos Islands,8172,US Virgin Islands,1.0,0.0
+856895,2023-03-25,536,CONCACAF Nations League,League C - 5,FT,10985,Sint Maarten,10982,Bonaire,6.0,1.0
+856862,2023-03-25,536,CONCACAF Nations League,League B - 5,FT,8170,Montserrat,2386,Haiti,0.0,4.0
+856818,2023-03-25,536,CONCACAF Nations League,League A - 5,FT,8117,Martinique,29,Costa Rica,1.0,2.0
+856819,2023-03-26,536,CONCACAF Nations League,League A - 5,FT,5530,Curaçao,5529,Canada,0.0,2.0
+856865,2023-03-26,536,CONCACAF Nations League,League B - 6,FT,2388,Cuba,10983,Guadeloupe,1.0,0.0
+856864,2023-03-26,536,CONCACAF Nations League,League B - 6,FT,5526,Antigua and Barbuda,5527,Barbados,1.0,2.0
+856898,2023-03-26,536,CONCACAF Nations League,League C - 6,FT,5539,Puerto Rico,8169,Cayman Islands,5.0,1.0
+856820,2023-03-27,536,CONCACAF Nations League,League A - 6,FT,16,Mexico,2385,Jamaica,2.0,2.0
+856866,2023-03-27,536,CONCACAF Nations League,League B - 6,FT,5541,St. Vincent / Grenadines,5157,Bahamas,1.0,1.0
+856868,2023-03-27,536,CONCACAF Nations League,League B - 6,FT,5532,Dominican Republic,5528,Belize,2.0,0.0
+856897,2023-03-27,536,CONCACAF Nations League,League C - 6,FT,5536,St. Kitts and Nevis,8167,Aruba,2.0,0.0
+856899,2023-03-27,536,CONCACAF Nations League,League C - 6,FT,5540,St. Lucia,5531,Dominica,3.0,1.0
+856821,2023-03-27,536,CONCACAF Nations League,League A - 6,FT,2384,USA,5159,El Salvador,1.0,0.0
+856867,2023-03-28,536,CONCACAF Nations League,League B - 6,FT,5168,Trinidad and Tobago,5164,Nicaragua,1.0,1.0
+856869,2023-03-28,536,CONCACAF Nations League,League B - 6,FT,5161,Guatemala,8118,French Guyana,4.0,0.0
+856871,2023-03-28,536,CONCACAF Nations League,League B - 6,FT,2386,Haiti,5158,Bermuda,3.0,1.0
+856870,2023-03-28,536,CONCACAF Nations League,League B - 6,FT,5162,Guyana,8170,Montserrat,0.0,0.0
+856900,2023-03-28,536,CONCACAF Nations League,League C - 6,FT,8172,US Virgin Islands,10985,Sint Maarten,1.0,2.0
+856901,2023-03-28,536,CONCACAF Nations League,League C - 6,FT,10982,Bonaire,5169,Turks and Caicos Islands,1.0,2.0
+856823,2023-03-29,536,CONCACAF Nations League,League A - 6,FT,5529,Canada,4672,Honduras,4.0,1.0
+856822,2023-03-29,536,CONCACAF Nations League,League A - 6,FT,29,Costa Rica,11,Panama,0.0,1.0
+1019252,2023-06-15,536,CONCACAF Nations League,Semi-finals,FT,11,Panama,5529,Canada,0.0,2.0
+1019251,2023-06-16,536,CONCACAF Nations League,Semi-finals,FT,2384,USA,16,Mexico,3.0,0.0
+1035659,2023-06-18,536,CONCACAF Nations League,3rd Place Final,FT,11,Panama,16,Mexico,0.0,1.0
+1035658,2023-06-19,536,CONCACAF Nations League,Final,FT,5529,Canada,2384,USA,0.0,2.0

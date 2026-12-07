@@ -1,0 +1,57 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1550694,2026-08-21,81,DFB Pokal,Round of 64,FT,1313,Preußen Münster,785,Karlsruher SC,1,2
+1550691,2026-08-21,81,DFB Pokal,Round of 64,AET,4268,Waldhof Mannheim,745,1. FC Kaiserslautern,0,1
+1550698,2026-08-21,81,DFB Pokal,Round of 64,FT,19466,SC St. Tönis,169,Eintracht Frankfurt,0,11
+1550685,2026-08-21,81,DFB Pokal,Round of 64,FT,1321,Hansa Rostock,172,VfB Stuttgart,0,4
+1550701,2026-08-22,81,DFB Pokal,Round of 64,FT,1319,SV Wehen,168,Bayer Leverkusen,0,4
+1550678,2026-08-22,81,DFB Pokal,Round of 64,FT,1320,Energie Cottbus,170,FC Augsburg,0,2
+1550679,2026-08-22,81,DFB Pokal,Round of 64,FT,187,MSV Duisburg,1660,SV Elversberg,1,3
+1550675,2026-08-22,81,DFB Pokal,Round of 64,FT,190,Erzgebirge Aue,167,1899 Hoffenheim,0,4
+1550700,2026-08-22,81,DFB Pokal,Round of 64,PEN,1620,FC Viktoria Köln,171,1. FC Nürnberg,1,1
+1550696,2026-08-22,81,DFB Pokal,Round of 64,PEN,1639,FC Saarbrücken,159,Hertha BSC,1,1
+1550690,2026-08-22,81,DFB Pokal,Round of 64,FT,1645,Lüneburger SK Hansa,162,Werder Bremen,0,3
+1550686,2026-08-22,81,DFB Pokal,Round of 64,FT,12783,Hemelingen,166,Hannover 96,1,9
+1550692,2026-08-22,81,DFB Pokal,Round of 64,FT,786,TSV 1860 München,191,Holstein Kiel,0,2
+1550683,2026-08-22,81,DFB Pokal,Round of 64,PEN,1317,SG Sonnenhof Grossaspach,188,Arminia Bielefeld,2,2
+1550681,2026-08-22,81,DFB Pokal,Round of 64,FT,1627,Eintracht Trier,173,RB Leipzig,0,6
+1550682,2026-08-23,81,DFB Pokal,Round of 64,FT,178,SpVgg Greuther Fürth,176,VfL Bochum,1,2
+1550687,2026-08-23,81,DFB Pokal,Round of 64,FT,1655,SSV Jeddeloh,180,1. FC Heidenheim,5,2
+1550677,2026-08-23,81,DFB Pokal,Round of 64,FT,744,Eintracht Braunschweig,182,Union Berlin,2,4
+1550688,2026-08-23,81,DFB Pokal,Round of 64,FT,1325,FC Carl Zeiss Jena,181,SV Darmstadt 98,1,2
+1550676,2026-08-23,81,DFB Pokal,Round of 64,FT,9359,Bahlinger SC,179,1. FC Magdeburg,0,4
+1550697,2026-08-23,81,DFB Pokal,Round of 64,FT,14524,Schott Mainz,163,Borussia Mönchengladbach,0,5
+1550689,2026-08-23,81,DFB Pokal,Round of 64,FT,14713,Krieschow,164,FSV Mainz 05,0,9
+1550702,2026-08-23,81,DFB Pokal,Round of 64,FT,14826,Westfalia Rhynern,183,Dynamo Dresden,0,6
+1550680,2026-08-23,81,DFB Pokal,Round of 64,FT,158,Fortuna Düsseldorf,160,SC Freiburg,1,5
+1550695,2026-08-23,81,DFB Pokal,Round of 64,FT,1621,Rot-Weiß Essen,186,FC St. Pauli,2,0
+1550693,2026-08-23,81,DFB Pokal,Round of 64,FT,12831,Phönix Lübeck,185,SC Paderborn 07,2,4
+1550703,2026-08-24,81,DFB Pokal,Round of 64,FT,784,Würzburger Kickers,192,1. FC Köln,1,2
+1550699,2026-08-24,81,DFB Pokal,Round of 64,FT,4265,Verl,175,Hamburger SV,0,3
+1550674,2026-08-24,81,DFB Pokal,Round of 64,PEN,9349,Altglienicke,161,VfL Wolfsburg,3,3
+1550684,2026-08-24,81,DFB Pokal,Round of 64,AET,1316,Hallescher FC,174,FC Schalke 04,2,5
+1550704,2026-09-01,81,DFB Pokal,Round of 64,FT,16078,HEBC,165,Borussia Dortmund,0,5
+1550705,2026-09-02,81,DFB Pokal,Round of 64,FT,1324,VfL Osnabrück,157,Bayern München,1,4
+1638566,2026-10-27,81,DFB Pokal,Round of 32,FT,175,Hamburger SV,169,Eintracht Frankfurt,1,3
+1638560,2026-10-27,81,DFB Pokal,Round of 32,FT,176,VfL Bochum,164,FSV Mainz 05,2,0
+1638565,2026-10-27,81,DFB Pokal,Round of 32,FT,1317,SG Sonnenhof Grossaspach,170,FC Augsburg,2,4
+1638571,2026-10-27,81,DFB Pokal,Round of 32,FT,1621,Rot-Weiß Essen,173,RB Leipzig,1,2
+1638559,2026-10-27,81,DFB Pokal,Round of 32,FT,163,Borussia Mönchengladbach,785,Karlsruher SC,2,0
+1638561,2026-10-27,81,DFB Pokal,Round of 32,FT,165,Borussia Dortmund,162,Werder Bremen,3,2
+1638563,2026-10-27,81,DFB Pokal,Round of 32,FT,192,1. FC Köln,182,Union Berlin,5,0
+1638562,2026-10-27,81,DFB Pokal,Round of 32,FT,1660,SV Elversberg,181,SV Darmstadt 98,0,2
+1638564,2026-10-28,81,DFB Pokal,Round of 32,FT,160,SC Freiburg,161,VfL Wolfsburg,3,2
+1638572,2026-10-28,81,DFB Pokal,Round of 32,FT,183,Dynamo Dresden,174,FC Schalke 04,2,0
+1638570,2026-10-28,81,DFB Pokal,Round of 32,FT,185,SC Paderborn 07,172,VfB Stuttgart,0,1
+1638569,2026-10-28,81,DFB Pokal,Round of 32,FT,1655,SSV Jeddeloh,159,Hertha BSC,0,2
+1638558,2026-10-28,81,DFB Pokal,Round of 32,FT,157,Bayern München,179,1. FC Magdeburg,6,1
+1638567,2026-10-28,81,DFB Pokal,Round of 32,FT,166,Hannover 96,745,1. FC Kaiserslautern,0,2
+1638557,2026-10-28,81,DFB Pokal,Round of 32,FT,168,Bayer Leverkusen,171,1. FC Nürnberg,5,2
+1638568,2026-10-28,81,DFB Pokal,Round of 32,PEN,191,Holstein Kiel,167,1899 Hoffenheim,1,1
+1648358,2026-12-01,81,DFB Pokal,Round of 16,FT,172,VfB Stuttgart,183,Dynamo Dresden,2,1
+1648356,2026-12-01,81,DFB Pokal,Round of 16,FT,191,Holstein Kiel,192,1. FC Köln,5,2
+1648352,2026-12-01,81,DFB Pokal,Round of 16,FT,157,Bayern München,159,Hertha BSC,6,1
+1648353,2026-12-01,81,DFB Pokal,Round of 16,FT,163,Borussia Mönchengladbach,181,SV Darmstadt 98,1,2
+1648351,2026-12-02,81,DFB Pokal,Round of 16,AET,168,Bayer Leverkusen,173,RB Leipzig,4,5
+1648357,2026-12-02,81,DFB Pokal,Round of 16,FT,745,1. FC Kaiserslautern,160,SC Freiburg,1,2
+1648355,2026-12-02,81,DFB Pokal,Round of 16,FT,169,Eintracht Frankfurt,165,Borussia Dortmund,5,2
+1648354,2026-12-02,81,DFB Pokal,Round of 16,FT,176,VfL Bochum,170,FC Augsburg,1,2

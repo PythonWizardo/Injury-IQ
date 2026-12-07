@@ -1,0 +1,101 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1161697,2024-03-22,31,World Cup - Qualification CONCACAF,1st Round,FT,8150,Anguilla,5169,Turks and Caicos Islands,0,0
+1161699,2024-03-22,31,World Cup - Qualification CONCACAF,1st Round,FT,8172,US Virgin Islands,8168,British Virgin Islands,1,1
+1161700,2024-03-26,31,World Cup - Qualification CONCACAF,1st Round,PEN,8168,British Virgin Islands,8172,US Virgin Islands,0,0
+1161698,2024-03-26,31,World Cup - Qualification CONCACAF,1st Round,PEN,5169,Turks and Caicos Islands,8150,Anguilla,1,1
+1169509,2024-06-05,31,World Cup - Qualification CONCACAF,2nd Round - 1,FT,5526,Antigua and Barbuda,5158,Bermuda,1,1
+1169514,2024-06-05,31,World Cup - Qualification CONCACAF,2nd Round - 1,FT,8171,Suriname,5541,St. Vincent / Grenadines,4,1
+1169510,2024-06-05,31,World Cup - Qualification CONCACAF,2nd Round - 1,FT,5168,Trinidad and Tobago,5533,Grenada,2,2
+1169511,2024-06-05,31,World Cup - Qualification CONCACAF,2nd Round - 1,FT,5530,Curaçao,5527,Barbados,4,1
+1169513,2024-06-06,31,World Cup - Qualification CONCACAF,2nd Round - 1,FT,5161,Guatemala,5531,Dominica,6,0
+1169512,2024-06-06,31,World Cup - Qualification CONCACAF,2nd Round - 1,FT,5164,Nicaragua,8170,Montserrat,4,1
+1169519,2024-06-06,31,World Cup - Qualification CONCACAF,2nd Round - 1,FT,2385,Jamaica,5532,Dominican Republic,1,0
+1169517,2024-06-06,31,World Cup - Qualification CONCACAF,2nd Round - 1,FT,2386,Haiti,5540,St. Lucia,2,1
+1169518,2024-06-07,31,World Cup - Qualification CONCACAF,2nd Round - 1,FT,11,Panama,5162,Guyana,2,0
+1169515,2024-06-07,31,World Cup - Qualification CONCACAF,2nd Round - 1,FT,4672,Honduras,2388,Cuba,3,1
+1169516,2024-06-07,31,World Cup - Qualification CONCACAF,2nd Round - 1,FT,29,Costa Rica,5536,St. Kitts and Nevis,4,0
+1169520,2024-06-07,31,World Cup - Qualification CONCACAF,2nd Round - 1,FT,5159,El Salvador,5539,Puerto Rico,0,0
+1190047,2024-06-08,31,World Cup - Qualification CONCACAF,2nd Round - 2,FT,8168,British Virgin Islands,5161,Guatemala,0,3
+1190048,2024-06-08,31,World Cup - Qualification CONCACAF,2nd Round - 2,FT,8150,Anguilla,8171,Suriname,0,4
+1169521,2024-06-08,31,World Cup - Qualification CONCACAF,2nd Round - 2,FT,8169,Cayman Islands,5526,Antigua and Barbuda,1,0
+1169522,2024-06-08,31,World Cup - Qualification CONCACAF,2nd Round - 2,FT,5157,Bahamas,5168,Trinidad and Tobago,1,7
+1169524,2024-06-09,31,World Cup - Qualification CONCACAF,2nd Round - 2,FT,5528,Belize,5164,Nicaragua,0,4
+1169523,2024-06-09,31,World Cup - Qualification CONCACAF,2nd Round - 2,FT,8167,Aruba,5530,Curaçao,0,2
+1169529,2024-06-09,31,World Cup - Qualification CONCACAF,2nd Round - 2,FT,5531,Dominica,2385,Jamaica,2,3
+1169530,2024-06-09,31,World Cup - Qualification CONCACAF,2nd Round - 2,FT,5541,St. Vincent / Grenadines,5159,El Salvador,1,3
+1169527,2024-06-09,31,World Cup - Qualification CONCACAF,2nd Round - 2,FT,5527,Barbados,2386,Haiti,1,3
+1169526,2024-06-09,31,World Cup - Qualification CONCACAF,2nd Round - 2,FT,5533,Grenada,29,Costa Rica,0,3
+1169525,2024-06-09,31,World Cup - Qualification CONCACAF,2nd Round - 2,FT,5158,Bermuda,4672,Honduras,1,6
+1169528,2024-06-10,31,World Cup - Qualification CONCACAF,2nd Round - 2,FT,8170,Montserrat,11,Panama,1,3
+1169533,2024-06-11,31,World Cup - Qualification CONCACAF,2nd Round - 3,FT,5540,St. Lucia,8167,Aruba,2,2
+1169531,2024-06-11,31,World Cup - Qualification CONCACAF,2nd Round - 3,FT,2388,Cuba,8169,Cayman Islands,3,0
+1169532,2024-06-11,31,World Cup - Qualification CONCACAF,2nd Round - 3,FT,5536,St. Kitts and Nevis,5157,Bahamas,1,0
+1169534,2024-06-11,31,World Cup - Qualification CONCACAF,2nd Round - 3,FT,5162,Guyana,5528,Belize,3,1
+1190049,2024-06-12,31,World Cup - Qualification CONCACAF,2nd Round - 3,FT,5532,Dominican Republic,8168,British Virgin Islands,4,0
+1190050,2024-06-12,31,World Cup - Qualification CONCACAF,2nd Round - 3,FT,5539,Puerto Rico,8150,Anguilla,8,0
+1190051,2025-06-04,31,World Cup - Qualification CONCACAF,2nd Round - 3,FT,5531,Dominica,8168,British Virgin Islands,3,0
+1169537,2025-06-04,31,World Cup - Qualification CONCACAF,2nd Round - 3,FT,5527,Barbados,8167,Aruba,1,1
+1169538,2025-06-04,31,World Cup - Qualification CONCACAF,2nd Round - 3,FT,8170,Montserrat,5528,Belize,1,0
+1169535,2025-06-04,31,World Cup - Qualification CONCACAF,2nd Round - 3,FT,5158,Bermuda,8169,Cayman Islands,5,0
+1169536,2025-06-04,31,World Cup - Qualification CONCACAF,2nd Round - 3,FT,5533,Grenada,5157,Bahamas,6,0
+1190052,2025-06-04,31,World Cup - Qualification CONCACAF,2nd Round - 3,FT,5541,St. Vincent / Grenadines,8150,Anguilla,6,0
+1169539,2025-06-06,31,World Cup - Qualification CONCACAF,2nd Round - 4,FT,5526,Antigua and Barbuda,2388,Cuba,0,1
+1169544,2025-06-06,31,World Cup - Qualification CONCACAF,2nd Round - 4,FT,8171,Suriname,5539,Puerto Rico,1,0
+1169540,2025-06-06,31,World Cup - Qualification CONCACAF,2nd Round - 4,FT,5168,Trinidad and Tobago,5536,St. Kitts and Nevis,6,2
+1169541,2025-06-06,31,World Cup - Qualification CONCACAF,2nd Round - 4,FT,5530,Curaçao,5540,St. Lucia,4,0
+1169543,2025-06-07,31,World Cup - Qualification CONCACAF,2nd Round - 4,FT,5161,Guatemala,5532,Dominican Republic,4,2
+1169542,2025-06-07,31,World Cup - Qualification CONCACAF,2nd Round - 4,FT,5164,Nicaragua,5162,Guyana,1,0
+1190054,2025-06-07,31,World Cup - Qualification CONCACAF,2nd Round - 4,FT,8150,Anguilla,5159,El Salvador,0,3
+1190053,2025-06-07,31,World Cup - Qualification CONCACAF,2nd Round - 4,FT,8168,British Virgin Islands,2385,Jamaica,0,1
+1169545,2025-06-07,31,World Cup - Qualification CONCACAF,2nd Round - 4,FT,8169,Cayman Islands,4672,Honduras,0,1
+1169547,2025-06-07,31,World Cup - Qualification CONCACAF,2nd Round - 4,FT,8167,Aruba,2386,Haiti,0,5
+1169546,2025-06-07,31,World Cup - Qualification CONCACAF,2nd Round - 4,FT,5157,Bahamas,29,Costa Rica,0,8
+1169548,2025-06-08,31,World Cup - Qualification CONCACAF,2nd Round - 4,FT,5528,Belize,11,Panama,0,2
+1169551,2025-06-10,31,World Cup - Qualification CONCACAF,2nd Round - 5,FT,5536,St. Kitts and Nevis,5533,Grenada,2,3
+1169549,2025-06-10,31,World Cup - Qualification CONCACAF,2nd Round - 5,FT,2388,Cuba,5158,Bermuda,1,2
+1169554,2025-06-10,31,World Cup - Qualification CONCACAF,2nd Round - 5,FT,2386,Haiti,5530,Curaçao,1,5
+1169553,2025-06-10,31,World Cup - Qualification CONCACAF,2nd Round - 5,FT,5540,St. Lucia,5527,Barbados,2,1
+1169558,2025-06-10,31,World Cup - Qualification CONCACAF,2nd Round - 5,FT,2385,Jamaica,5161,Guatemala,3,0
+1169557,2025-06-10,31,World Cup - Qualification CONCACAF,2nd Round - 5,FT,5532,Dominican Republic,5531,Dominica,5,0
+1169556,2025-06-11,31,World Cup - Qualification CONCACAF,2nd Round - 5,FT,11,Panama,5164,Nicaragua,3,0
+1169555,2025-06-11,31,World Cup - Qualification CONCACAF,2nd Round - 5,FT,5162,Guyana,8170,Montserrat,3,0
+1169552,2025-06-11,31,World Cup - Qualification CONCACAF,2nd Round - 5,FT,29,Costa Rica,5168,Trinidad and Tobago,2,1
+1169560,2025-06-11,31,World Cup - Qualification CONCACAF,2nd Round - 5,FT,5159,El Salvador,8171,Suriname,1,1
+1169559,2025-06-11,31,World Cup - Qualification CONCACAF,2nd Round - 5,FT,5539,Puerto Rico,5541,St. Vincent / Grenadines,2,1
+1169550,2025-06-11,31,World Cup - Qualification CONCACAF,2nd Round - 5,FT,4672,Honduras,5526,Antigua and Barbuda,2,0
+1397437,2025-09-04,31,World Cup - Qualification CONCACAF,Final Round - 1,FT,8171,Suriname,11,Panama,0,0
+1397438,2025-09-05,31,World Cup - Qualification CONCACAF,Final Round - 1,FT,5161,Guatemala,5159,El Salvador,0,1
+1397439,2025-09-05,31,World Cup - Qualification CONCACAF,Final Round - 1,FT,5158,Bermuda,2385,Jamaica,0,4
+1397442,2025-09-06,31,World Cup - Qualification CONCACAF,Final Round - 1,FT,2386,Haiti,4672,Honduras,0,0
+1397440,2025-09-06,31,World Cup - Qualification CONCACAF,Final Round - 1,FT,5168,Trinidad and Tobago,5530,Curaçao,0,0
+1397441,2025-09-06,31,World Cup - Qualification CONCACAF,Final Round - 1,FT,5164,Nicaragua,29,Costa Rica,1,1
+1397444,2025-09-09,31,World Cup - Qualification CONCACAF,Final Round - 2,FT,5159,El Salvador,8171,Suriname,1,2
+1397443,2025-09-09,31,World Cup - Qualification CONCACAF,Final Round - 2,FT,11,Panama,5161,Guatemala,1,1
+1397445,2025-09-10,31,World Cup - Qualification CONCACAF,Final Round - 2,FT,2385,Jamaica,5168,Trinidad and Tobago,2,0
+1466347,2025-09-10,31,World Cup - Qualification CONCACAF,Final Round - 2,FT,5530,Curaçao,5158,Bermuda,3,2
+1397447,2025-09-10,31,World Cup - Qualification CONCACAF,Final Round - 2,FT,29,Costa Rica,2386,Haiti,3,3
+1397448,2025-09-10,31,World Cup - Qualification CONCACAF,Final Round - 2,FT,4672,Honduras,5164,Nicaragua,2,0
+1397454,2025-10-10,31,World Cup - Qualification CONCACAF,Final Round - 3,FT,5164,Nicaragua,2386,Haiti,0,3
+1397453,2025-10-10,31,World Cup - Qualification CONCACAF,Final Round - 3,FT,4672,Honduras,29,Costa Rica,0,0
+1397450,2025-10-10,31,World Cup - Qualification CONCACAF,Final Round - 3,FT,8171,Suriname,5161,Guatemala,1,1
+1397452,2025-10-10,31,World Cup - Qualification CONCACAF,Final Round - 3,FT,5158,Bermuda,5168,Trinidad and Tobago,0,3
+1397451,2025-10-10,31,World Cup - Qualification CONCACAF,Final Round - 3,FT,5530,Curaçao,2385,Jamaica,2,0
+1397449,2025-10-11,31,World Cup - Qualification CONCACAF,Final Round - 3,FT,5159,El Salvador,11,Panama,0,1
+1397460,2025-10-14,31,World Cup - Qualification CONCACAF,Final Round - 4,FT,4672,Honduras,2386,Haiti,3,0
+1397459,2025-10-14,31,World Cup - Qualification CONCACAF,Final Round - 4,FT,29,Costa Rica,5164,Nicaragua,4,1
+1446015,2025-10-14,31,World Cup - Qualification CONCACAF,Final Round - 4,FT,5530,Curaçao,5168,Trinidad and Tobago,1,1
+1446016,2025-10-15,31,World Cup - Qualification CONCACAF,Final Round - 4,FT,2385,Jamaica,5158,Bermuda,4,0
+1446014,2025-10-15,31,World Cup - Qualification CONCACAF,Final Round - 4,FT,11,Panama,8171,Suriname,1,1
+1446013,2025-10-15,31,World Cup - Qualification CONCACAF,Final Round - 4,FT,5159,El Salvador,5161,Guatemala,0,1
+1446017,2025-11-13,31,World Cup - Qualification CONCACAF,Final Round - 5,FT,8171,Suriname,5159,El Salvador,4,0
+1446020,2025-11-14,31,World Cup - Qualification CONCACAF,Final Round - 5,FT,5158,Bermuda,5530,Curaçao,0,7
+1446019,2025-11-14,31,World Cup - Qualification CONCACAF,Final Round - 5,FT,5168,Trinidad and Tobago,2385,Jamaica,1,1
+1446022,2025-11-14,31,World Cup - Qualification CONCACAF,Final Round - 5,FT,2386,Haiti,29,Costa Rica,1,0
+1446018,2025-11-14,31,World Cup - Qualification CONCACAF,Final Round - 5,FT,5161,Guatemala,11,Panama,2,3
+1446021,2025-11-14,31,World Cup - Qualification CONCACAF,Final Round - 5,FT,5164,Nicaragua,4672,Honduras,2,0
+1397467,2025-11-19,31,World Cup - Qualification CONCACAF,Final Round - 6,FT,11,Panama,5159,El Salvador,3,0
+1397471,2025-11-19,31,World Cup - Qualification CONCACAF,Final Round - 6,FT,29,Costa Rica,4672,Honduras,0,0
+1453336,2025-11-19,31,World Cup - Qualification CONCACAF,Final Round - 6,FT,2385,Jamaica,5530,Curaçao,0,0
+1397472,2025-11-19,31,World Cup - Qualification CONCACAF,Final Round - 6,FT,2386,Haiti,5164,Nicaragua,2,0
+1397468,2025-11-19,31,World Cup - Qualification CONCACAF,Final Round - 6,FT,5161,Guatemala,8171,Suriname,3,1
+1397470,2025-11-19,31,World Cup - Qualification CONCACAF,Final Round - 6,FT,5168,Trinidad and Tobago,5158,Bermuda,2,2

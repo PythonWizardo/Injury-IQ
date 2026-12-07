@@ -1,0 +1,189 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1172987,2024-09-05,5,UEFA Nations League,League C - 1,FT,1096,Azerbaijan,5,Sweden,1,3
+1172942,2024-09-05,5,UEFA Nations League,League A - 1,FT,14,Serbia,9,Spain,0,0
+1172941,2024-09-05,5,UEFA Nations League,League A - 1,FT,21,Denmark,15,Switzerland,2,0
+1172939,2024-09-05,5,UEFA Nations League,League A - 1,FT,27,Portugal,3,Croatia,2,1
+1172990,2024-09-05,5,UEFA Nations League,League C - 1,FT,771,Northern Ireland,1102,Luxembourg,2,0
+1172989,2024-09-05,5,UEFA Nations League,League C - 1,FT,1100,Belarus,1103,Bulgaria,0,0
+1172988,2024-09-05,5,UEFA Nations League,League C - 1,FT,1101,Estonia,773,Slovakia,0,1
+1172940,2024-09-05,5,UEFA Nations League,League A - 1,FT,1108,Scotland,24,Poland,2,3
+1173029,2024-09-05,5,UEFA Nations League,League D - 1,FT,1115,San Marino,1107,Liechtenstein,1,0
+1172891,2024-09-06,5,UEFA Nations League,League B - 1,FT,1095,Kazakhstan,1090,Norway,0,0
+1189855,2024-09-06,5,UEFA Nations League,League C - 1,FT,1097,Lithuania,1106,Cyprus,0,1
+1172943,2024-09-06,5,UEFA Nations League,League A - 1,FT,1,Belgium,1116,Israel,3,1
+1172944,2024-09-06,5,UEFA Nations League,League A - 1,FT,2,France,768,Italy,1,3
+1172893,2024-09-06,5,UEFA Nations League,League B - 1,FT,18,Iceland,1109,Montenegro,2,0
+1172894,2024-09-06,5,UEFA Nations League,League B - 1,FT,767,Wales,777,Türkiye,0,0
+1172892,2024-09-06,5,UEFA Nations League,League B - 1,FT,1091,Slovenia,775,Austria,1,1
+1172991,2024-09-06,5,UEFA Nations League,League C - 1,FT,1111,Kosovo,774,Romania,0,3
+1172992,2024-09-07,5,UEFA Nations League,League C - 1,FT,1098,Faroe Islands,1105,FYR Macedonia,1,1
+1172896,2024-09-07,5,UEFA Nations League,League B - 1,FT,776,Rep. Of Ireland,10,England,0,2
+1172993,2024-09-07,5,UEFA Nations League,League C - 1,FT,1094,Armenia,1092,Latvia,4,1
+1172895,2024-09-07,5,UEFA Nations League,League B - 1,FT,1104,Georgia,770,Czech Republic,4,1
+1173030,2024-09-07,5,UEFA Nations League,League D - 1,FT,1114,Moldova,1112,Malta,2,0
+1172945,2024-09-07,5,UEFA Nations League,League A - 1,FT,25,Germany,769,Hungary,5,0
+1172897,2024-09-07,5,UEFA Nations League,League B - 1,FT,772,Ukraine,778,Albania,1,2
+1172898,2024-09-07,5,UEFA Nations League,League B - 1,FT,1117,Greece,1099,Finland,3,0
+1172946,2024-09-07,5,UEFA Nations League,League A - 1,FT,1118,Netherlands,1113,Bosnia & Herzegovina,5,2
+1172994,2024-09-08,5,UEFA Nations League,League C - 2,FT,1102,Luxembourg,1100,Belarus,0,1
+1172947,2024-09-08,5,UEFA Nations League,League A - 2,FT,21,Denmark,14,Serbia,2,0
+1172995,2024-09-08,5,UEFA Nations League,League C - 2,FT,773,Slovakia,1096,Azerbaijan,2,0
+1189861,2024-09-08,5,UEFA Nations League,League D - 2,FT,1093,Gibraltar,1107,Liechtenstein,2,2
+1172996,2024-09-08,5,UEFA Nations League,League C - 2,FT,1103,Bulgaria,771,Northern Ireland,1,0
+1172948,2024-09-08,5,UEFA Nations League,League A - 2,FT,3,Croatia,24,Poland,1,0
+1172997,2024-09-08,5,UEFA Nations League,League C - 2,FT,5,Sweden,1101,Estonia,3,0
+1172950,2024-09-08,5,UEFA Nations League,League A - 2,FT,15,Switzerland,9,Spain,1,4
+1172949,2024-09-08,5,UEFA Nations League,League A - 2,FT,27,Portugal,1108,Scotland,2,1
+1172998,2024-09-09,5,UEFA Nations League,League C - 2,FT,1106,Cyprus,1111,Kosovo,0,4
+1172951,2024-09-09,5,UEFA Nations League,League A - 2,FT,2,France,1,Belgium,2,0
+1189856,2024-09-09,5,UEFA Nations League,League C - 2,FT,774,Romania,1097,Lithuania,3,1
+1172902,2024-09-09,5,UEFA Nations League,League B - 2,FT,777,Türkiye,18,Iceland,3,1
+1172899,2024-09-09,5,UEFA Nations League,League B - 2,FT,1090,Norway,775,Austria,2,1
+1172900,2024-09-09,5,UEFA Nations League,League B - 2,FT,1091,Slovenia,1095,Kazakhstan,3,0
+1172901,2024-09-09,5,UEFA Nations League,League B - 2,FT,1109,Montenegro,767,Wales,1,2
+1172952,2024-09-09,5,UEFA Nations League,League A - 2,FT,1116,Israel,768,Italy,1,2
+1172999,2024-09-10,5,UEFA Nations League,League C - 2,FT,1092,Latvia,1098,Faroe Islands,1,0
+1172905,2024-09-10,5,UEFA Nations League,League B - 2,FT,10,England,1099,Finland,2,0
+1172953,2024-09-10,5,UEFA Nations League,League A - 2,FT,769,Hungary,1113,Bosnia & Herzegovina,0,0
+1172904,2024-09-10,5,UEFA Nations League,League B - 2,FT,770,Czech Republic,772,Ukraine,3,2
+1172906,2024-09-10,5,UEFA Nations League,League B - 2,FT,776,Rep. Of Ireland,1117,Greece,0,2
+1172903,2024-09-10,5,UEFA Nations League,League B - 2,FT,778,Albania,1104,Georgia,0,1
+1173000,2024-09-10,5,UEFA Nations League,League C - 2,FT,1105,FYR Macedonia,1094,Armenia,2,0
+1173031,2024-09-10,5,UEFA Nations League,League D - 2,FT,1110,Andorra,1112,Malta,0,1
+1172954,2024-09-10,5,UEFA Nations League,League A - 2,FT,1118,Netherlands,25,Germany,2,2
+1173002,2024-10-10,5,UEFA Nations League,League C - 3,FT,1092,Latvia,1105,FYR Macedonia,0,3
+1173032,2024-10-10,5,UEFA Nations League,League D - 3,FT,1114,Moldova,1110,Andorra,2,0
+1172907,2024-10-10,5,UEFA Nations League,League B - 3,FT,10,England,1117,Greece,1,2
+1172956,2024-10-10,5,UEFA Nations League,League A - 3,FT,768,Italy,1,Belgium,2,2
+1172909,2024-10-10,5,UEFA Nations League,League B - 3,FT,775,Austria,1095,Kazakhstan,4,0
+1172910,2024-10-10,5,UEFA Nations League,League B - 3,FT,1090,Norway,1091,Slovenia,3,0
+1189862,2024-10-10,5,UEFA Nations League,League D - 3,FT,1093,Gibraltar,1115,San Marino,1,0
+1173001,2024-10-10,5,UEFA Nations League,League C - 3,FT,1098,Faroe Islands,1094,Armenia,2,2
+1172908,2024-10-10,5,UEFA Nations League,League B - 3,FT,1099,Finland,776,Rep. Of Ireland,1,2
+1172955,2024-10-10,5,UEFA Nations League,League A - 3,FT,1116,Israel,2,France,1,4
+1173003,2024-10-11,5,UEFA Nations League,League C - 3,FT,1101,Estonia,1096,Azerbaijan,3,1
+1172913,2024-10-11,5,UEFA Nations League,League B - 3,FT,18,Iceland,767,Wales,2,2
+1172958,2024-10-11,5,UEFA Nations League,League A - 3,FT,769,Hungary,1118,Netherlands,1,1
+1172911,2024-10-11,5,UEFA Nations League,League B - 3,FT,770,Czech Republic,778,Albania,2,0
+1172912,2024-10-11,5,UEFA Nations League,League B - 3,FT,772,Ukraine,1104,Georgia,1,0
+1173004,2024-10-11,5,UEFA Nations League,League C - 3,FT,773,Slovakia,5,Sweden,2,2
+1172914,2024-10-11,5,UEFA Nations League,League B - 3,FT,777,Türkiye,1109,Montenegro,1,0
+1172957,2024-10-11,5,UEFA Nations League,League A - 3,FT,1113,Bosnia & Herzegovina,25,Germany,1,2
+1189857,2024-10-12,5,UEFA Nations League,League C - 3,FT,1097,Lithuania,1111,Kosovo,1,2
+1172959,2024-10-12,5,UEFA Nations League,League A - 3,FT,3,Croatia,1108,Scotland,2,1
+1173005,2024-10-12,5,UEFA Nations League,League C - 3,FT,1103,Bulgaria,1102,Luxembourg,0,0
+1172962,2024-10-12,5,UEFA Nations League,League A - 3,FT,9,Spain,21,Denmark,1,0
+1172961,2024-10-12,5,UEFA Nations League,League A - 3,FT,14,Serbia,15,Switzerland,2,0
+1172960,2024-10-12,5,UEFA Nations League,League A - 3,FT,24,Poland,27,Portugal,1,3
+1173007,2024-10-12,5,UEFA Nations League,League C - 3,FT,1100,Belarus,771,Northern Ireland,0,0
+1173006,2024-10-12,5,UEFA Nations League,League C - 3,FT,1106,Cyprus,774,Romania,0,3
+1172915,2024-10-13,5,UEFA Nations League,League B - 4,FT,1095,Kazakhstan,1091,Slovenia,0,1
+1173008,2024-10-13,5,UEFA Nations League,League C - 4,FT,1094,Armenia,1105,FYR Macedonia,0,2
+1172916,2024-10-13,5,UEFA Nations League,League B - 4,FT,1099,Finland,10,England,1,3
+1189863,2024-10-13,5,UEFA Nations League,League D - 4,FT,1107,Liechtenstein,1093,Gibraltar,0,0
+1173033,2024-10-13,5,UEFA Nations League,League D - 4,FT,1112,Malta,1114,Moldova,1,0
+1172918,2024-10-13,5,UEFA Nations League,League B - 4,FT,775,Austria,1090,Norway,5,1
+1173009,2024-10-13,5,UEFA Nations League,League C - 4,FT,1098,Faroe Islands,1092,Latvia,1,1
+1172917,2024-10-13,5,UEFA Nations League,League B - 4,FT,1117,Greece,776,Rep. Of Ireland,2,0
+1173010,2024-10-14,5,UEFA Nations League,League C - 4,FT,1096,Azerbaijan,773,Slovakia,1,3
+1172919,2024-10-14,5,UEFA Nations League,League B - 4,FT,1104,Georgia,778,Albania,0,1
+1172963,2024-10-14,5,UEFA Nations League,League A - 4,FT,1,Belgium,2,France,1,2
+1172921,2024-10-14,5,UEFA Nations League,League B - 4,FT,18,Iceland,777,Türkiye,2,4
+1172966,2024-10-14,5,UEFA Nations League,League A - 4,FT,25,Germany,1118,Netherlands,1,0
+1172922,2024-10-14,5,UEFA Nations League,League B - 4,FT,767,Wales,1109,Montenegro,1,0
+1172964,2024-10-14,5,UEFA Nations League,League A - 4,FT,768,Italy,1116,Israel,4,1
+1172920,2024-10-14,5,UEFA Nations League,League B - 4,FT,772,Ukraine,770,Czech Republic,1,1
+1173011,2024-10-14,5,UEFA Nations League,League C - 4,FT,1101,Estonia,5,Sweden,0,3
+1172965,2024-10-14,5,UEFA Nations League,League A - 4,FT,1113,Bosnia & Herzegovina,769,Hungary,0,2
+1172969,2024-10-15,5,UEFA Nations League,League A - 4,FT,9,Spain,14,Serbia,3,0
+1172970,2024-10-15,5,UEFA Nations League,League A - 4,FT,15,Switzerland,21,Denmark,2,2
+1172967,2024-10-15,5,UEFA Nations League,League A - 4,FT,24,Poland,3,Croatia,3,3
+1173014,2024-10-15,5,UEFA Nations League,League C - 4,FT,771,Northern Ireland,1103,Bulgaria,5,0
+1189858,2024-10-15,5,UEFA Nations League,League C - 4,FT,1097,Lithuania,774,Romania,1,2
+1173013,2024-10-15,5,UEFA Nations League,League C - 4,FT,1100,Belarus,1102,Luxembourg,1,1
+1172968,2024-10-15,5,UEFA Nations League,League A - 4,FT,1108,Scotland,27,Portugal,0,0
+1173012,2024-10-15,5,UEFA Nations League,League C - 4,FT,1111,Kosovo,1106,Cyprus,3,0
+1172923,2024-11-14,5,UEFA Nations League,League B - 5,FT,1095,Kazakhstan,775,Austria,0,2
+1173015,2024-11-14,5,UEFA Nations League,League C - 5,FT,1094,Armenia,1098,Faroe Islands,0,1
+1172971,2024-11-14,5,UEFA Nations League,League A - 5,FT,1,Belgium,768,Italy,0,1
+1172972,2024-11-14,5,UEFA Nations League,League A - 5,FT,2,France,1116,Israel,0,0
+1172925,2024-11-14,5,UEFA Nations League,League B - 5,FT,776,Rep. Of Ireland,1099,Finland,1,0
+1172926,2024-11-14,5,UEFA Nations League,League B - 5,FT,1091,Slovenia,1090,Norway,1,4
+1173016,2024-11-14,5,UEFA Nations League,League C - 5,FT,1105,FYR Macedonia,1092,Latvia,1,0
+1172924,2024-11-14,5,UEFA Nations League,League B - 5,FT,1117,Greece,10,England,0,3
+1189859,2024-11-15,5,UEFA Nations League,League C - 5,FT,1106,Cyprus,1097,Lithuania,2,1
+1172976,2024-11-15,5,UEFA Nations League,League A - 5,FT,15,Switzerland,14,Serbia,1,1
+1172975,2024-11-15,5,UEFA Nations League,League A - 5,FT,21,Denmark,9,Spain,1,2
+1172973,2024-11-15,5,UEFA Nations League,League A - 5,FT,27,Portugal,24,Poland,5,1
+1173019,2024-11-15,5,UEFA Nations League,League C - 5,FT,771,Northern Ireland,1100,Belarus,2,0
+1173017,2024-11-15,5,UEFA Nations League,League C - 5,FT,774,Romania,1111,Kosovo,3,0
+1173018,2024-11-15,5,UEFA Nations League,League C - 5,FT,1102,Luxembourg,1103,Bulgaria,0,1
+1172974,2024-11-15,5,UEFA Nations League,League A - 5,FT,1108,Scotland,3,Croatia,1,0
+1189864,2024-11-15,5,UEFA Nations League,League D - 5,FT,1115,San Marino,1093,Gibraltar,1,1
+1173020,2024-11-16,5,UEFA Nations League,League C - 5,FT,1096,Azerbaijan,1101,Estonia,0,0
+1172929,2024-11-16,5,UEFA Nations League,League B - 5,FT,777,Türkiye,767,Wales,0,0
+1172927,2024-11-16,5,UEFA Nations League,League B - 5,FT,1104,Georgia,772,Ukraine,1,1
+1172928,2024-11-16,5,UEFA Nations League,League B - 5,FT,1109,Montenegro,18,Iceland,0,2
+1173034,2024-11-16,5,UEFA Nations League,League D - 5,FT,1110,Andorra,1114,Moldova,0,1
+1173021,2024-11-16,5,UEFA Nations League,League C - 5,FT,5,Sweden,773,Slovakia,2,1
+1172977,2024-11-16,5,UEFA Nations League,League A - 5,FT,25,Germany,1113,Bosnia & Herzegovina,7,0
+1172930,2024-11-16,5,UEFA Nations League,League B - 5,FT,778,Albania,770,Czech Republic,0,0
+1172978,2024-11-16,5,UEFA Nations League,League A - 5,FT,1118,Netherlands,769,Hungary,4,0
+1173022,2024-11-17,5,UEFA Nations League,League C - 6,FT,1092,Latvia,1094,Armenia,1,2
+1173023,2024-11-17,5,UEFA Nations League,League C - 6,FT,1105,FYR Macedonia,1098,Faroe Islands,1,0
+1172931,2024-11-17,5,UEFA Nations League,League B - 6,FT,10,England,776,Rep. Of Ireland,5,0
+1172933,2024-11-17,5,UEFA Nations League,League B - 6,FT,775,Austria,1091,Slovenia,1,1
+1172934,2024-11-17,5,UEFA Nations League,League B - 6,FT,1090,Norway,1095,Kazakhstan,5,0
+1172932,2024-11-17,5,UEFA Nations League,League B - 6,FT,1099,Finland,1117,Greece,0,2
+1172980,2024-11-17,5,UEFA Nations League,League A - 6,FT,768,Italy,2,France,1,3
+1172979,2024-11-17,5,UEFA Nations League,League A - 6,FT,1116,Israel,1,Belgium,1,0
+1172981,2024-11-18,5,UEFA Nations League,League A - 6,FT,3,Croatia,27,Portugal,1,1
+1172984,2024-11-18,5,UEFA Nations League,League A - 6,FT,9,Spain,15,Switzerland,3,2
+1172983,2024-11-18,5,UEFA Nations League,League A - 6,FT,14,Serbia,21,Denmark,0,0
+1172982,2024-11-18,5,UEFA Nations League,League A - 6,FT,24,Poland,1108,Scotland,1,2
+1173024,2024-11-18,5,UEFA Nations League,League C - 6,FT,774,Romania,1106,Cyprus,4,1
+1173026,2024-11-18,5,UEFA Nations League,League C - 6,FT,1102,Luxembourg,771,Northern Ireland,2,2
+1173025,2024-11-18,5,UEFA Nations League,League C - 6,FT,1103,Bulgaria,1100,Belarus,1,1
+1173035,2024-11-18,5,UEFA Nations League,League D - 6,FT,1107,Liechtenstein,1115,San Marino,1,3
+1189860,2024-11-18,5,UEFA Nations League,League C - 6,FT,1111,Kosovo,1097,Lithuania,1,0
+1173028,2024-11-19,5,UEFA Nations League,League C - 6,FT,5,Sweden,1096,Azerbaijan,6,0
+1172938,2024-11-19,5,UEFA Nations League,League B - 6,FT,767,Wales,18,Iceland,4,1
+1172986,2024-11-19,5,UEFA Nations League,League A - 6,FT,769,Hungary,25,Germany,1,1
+1172936,2024-11-19,5,UEFA Nations League,League B - 6,FT,770,Czech Republic,1104,Georgia,2,1
+1173027,2024-11-19,5,UEFA Nations League,League C - 6,FT,773,Slovakia,1101,Estonia,1,0
+1172935,2024-11-19,5,UEFA Nations League,League B - 6,FT,778,Albania,772,Ukraine,1,2
+1172937,2024-11-19,5,UEFA Nations League,League B - 6,FT,1109,Montenegro,777,Türkiye,3,1
+1173036,2024-11-19,5,UEFA Nations League,League D - 6,FT,1112,Malta,1110,Andorra,0,0
+1172985,2024-11-19,5,UEFA Nations League,League A - 6,FT,1113,Bosnia & Herzegovina,1118,Netherlands,1,1
+1316553,2025-03-20,5,UEFA Nations League,Play-offs A/B,FT,777,Türkiye,769,Hungary,3,1
+1316565,2025-03-20,5,UEFA Nations League,Play-offs B/C,FT,1094,Armenia,1104,Georgia,0,3
+1316547,2025-03-20,5,UEFA Nations League,Quarter-finals,FT,3,Croatia,2,France,2,0
+1316549,2025-03-20,5,UEFA Nations League,Quarter-finals,FT,21,Denmark,27,Portugal,1,0
+1316551,2025-03-20,5,UEFA Nations League,Quarter-finals,FT,768,Italy,25,Germany,1,2
+1316555,2025-03-20,5,UEFA Nations League,Play-offs A/B,FT,772,Ukraine,1,Belgium,3,1
+1316567,2025-03-20,5,UEFA Nations League,Play-offs B/C,FT,773,Slovakia,1091,Slovenia,0,0
+1316557,2025-03-20,5,UEFA Nations League,Play-offs A/B,FT,775,Austria,14,Serbia,1,1
+1316563,2025-03-20,5,UEFA Nations League,Play-offs B/C,FT,1103,Bulgaria,776,Rep. Of Ireland,1,2
+1316561,2025-03-20,5,UEFA Nations League,Play-offs B/C,FT,1111,Kosovo,18,Iceland,2,1
+1316559,2025-03-20,5,UEFA Nations League,Play-offs A/B,FT,1117,Greece,1108,Scotland,0,1
+1316545,2025-03-20,5,UEFA Nations League,Quarter-finals,FT,1118,Netherlands,9,Spain,2,2
+1316566,2025-03-23,5,UEFA Nations League,Play-offs B/C,FT,1104,Georgia,1094,Armenia,6,1
+1316558,2025-03-23,5,UEFA Nations League,Play-offs A/B,FT,14,Serbia,775,Austria,2,0
+1316562,2025-03-23,5,UEFA Nations League,Play-offs B/C,FT,18,Iceland,1111,Kosovo,1,3
+1316554,2025-03-23,5,UEFA Nations League,Play-offs A/B,FT,769,Hungary,777,Türkiye,0,3
+1316568,2025-03-23,5,UEFA Nations League,Play-offs B/C,AET,1091,Slovenia,773,Slovakia,1,0
+1316560,2025-03-23,5,UEFA Nations League,Play-offs A/B,FT,1108,Scotland,1117,Greece,0,3
+1316556,2025-03-23,5,UEFA Nations League,Play-offs A/B,FT,1,Belgium,772,Ukraine,3,0
+1316548,2025-03-23,5,UEFA Nations League,Quarter-finals,PEN,2,France,3,Croatia,2,0
+1316546,2025-03-23,5,UEFA Nations League,Quarter-finals,PEN,9,Spain,1118,Netherlands,3,3
+1316552,2025-03-23,5,UEFA Nations League,Quarter-finals,FT,25,Germany,768,Italy,3,3
+1316550,2025-03-23,5,UEFA Nations League,Quarter-finals,AET,27,Portugal,21,Denmark,5,2
+1316564,2025-03-23,5,UEFA Nations League,Play-offs B/C,FT,776,Rep. Of Ireland,1103,Bulgaria,2,1
+1366136,2025-06-04,5,UEFA Nations League,Semi-finals,FT,25,Germany,27,Portugal,1,2
+1366137,2025-06-05,5,UEFA Nations League,Semi-finals,FT,9,Spain,2,France,5,4
+1377653,2025-06-08,5,UEFA Nations League,3rd Place Final,FT,25,Germany,2,France,0,2
+1377654,2025-06-08,5,UEFA Nations League,Final,PEN,27,Portugal,9,Spain,2,2
+1316569,2026-03-26,5,UEFA Nations League,Play-offs C/D,FT,1093,Gibraltar,1092,Latvia,0,1
+1316571,2026-03-26,5,UEFA Nations League,Play-offs C/D,FT,1112,Malta,1102,Luxembourg,0,2
+1316570,2026-03-31,5,UEFA Nations League,Play-offs C/D,FT,1092,Latvia,1093,Gibraltar,1,0
+1316572,2026-03-31,5,UEFA Nations League,Play-offs C/D,FT,1102,Luxembourg,1112,Malta,3,0

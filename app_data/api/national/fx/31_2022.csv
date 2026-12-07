@@ -1,0 +1,123 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+592670,2021-03-25,31,World Cup - Qualification CONCACAF,1st Round - 1,CANC,5164,Nicaragua,5540,St. Lucia,,
+592688,2021-03-28,31,World Cup - Qualification CONCACAF,1st Round - 2,CANC,5540,St. Lucia,2386,Haiti,,
+592700,2021-06-02,31,World Cup - Qualification CONCACAF,1st Round - 3,CANC,5540,St. Lucia,5169,Turks and Caicos Islands,,
+592724,2021-06-08,31,World Cup - Qualification CONCACAF,1st Round - 5,CANC,5528,Belize,5540,St. Lucia,,
+592666,2021-03-23,31,World Cup - Qualification CONCACAF,1st Round - 1,FT,5526,Antigua and Barbuda,8170,Montserrat,2.0,2.0
+592667,2021-03-23,31,World Cup - Qualification CONCACAF,1st Round - 1,FT,8171,Suriname,8169,Cayman Islands,3.0,0.0
+592671,2021-03-24,31,World Cup - Qualification CONCACAF,1st Round - 1,FT,5536,St. Kitts and Nevis,5539,Puerto Rico,1.0,0.0
+592674,2021-03-24,31,World Cup - Qualification CONCACAF,1st Round - 1,FT,5530,Curaçao,5541,St. Vincent / Grenadines,5.0,0.0
+592669,2021-03-24,31,World Cup - Qualification CONCACAF,1st Round - 1,FT,5532,Dominican Republic,5531,Dominica,1.0,0.0
+592668,2021-03-25,31,World Cup - Qualification CONCACAF,1st Round - 1,FT,5161,Guatemala,2388,Cuba,1.0,0.0
+592676,2021-03-25,31,World Cup - Qualification CONCACAF,1st Round - 1,FT,2386,Haiti,5528,Belize,2.0,0.0
+592677,2021-03-25,31,World Cup - Qualification CONCACAF,1st Round - 1,FT,5168,Trinidad and Tobago,5162,Guyana,3.0,0.0
+592675,2021-03-26,31,World Cup - Qualification CONCACAF,1st Round - 1,FT,11,Panama,5527,Barbados,1.0,0.0
+592673,2021-03-26,31,World Cup - Qualification CONCACAF,1st Round - 1,FT,5529,Canada,5158,Bermuda,5.0,1.0
+592672,2021-03-26,31,World Cup - Qualification CONCACAF,1st Round - 1,FT,5159,El Salvador,5533,Grenada,2.0,0.0
+592681,2021-03-26,31,World Cup - Qualification CONCACAF,1st Round - 2,FT,8150,Anguilla,5532,Dominican Republic,0.0,6.0
+592680,2021-03-26,31,World Cup - Qualification CONCACAF,1st Round - 2,FT,8168,British Virgin Islands,5161,Guatemala,0.0,3.0
+592682,2021-03-27,31,World Cup - Qualification CONCACAF,1st Round - 2,FT,5169,Turks and Caicos Islands,5164,Nicaragua,0.0,7.0
+592683,2021-03-27,31,World Cup - Qualification CONCACAF,1st Round - 2,FT,5157,Bahamas,5536,St. Kitts and Nevis,0.0,4.0
+592679,2021-03-27,31,World Cup - Qualification CONCACAF,1st Round - 2,FT,8167,Aruba,8171,Suriname,0.0,6.0
+592678,2021-03-27,31,World Cup - Qualification CONCACAF,1st Round - 2,FT,8172,US Virgin Islands,5526,Antigua and Barbuda,0.0,3.0
+592687,2021-03-28,31,World Cup - Qualification CONCACAF,1st Round - 2,FT,5531,Dominica,11,Panama,1.0,2.0
+592686,2021-03-28,31,World Cup - Qualification CONCACAF,1st Round - 2,FT,2388,Cuba,5530,Curaçao,1.0,2.0
+592689,2021-03-28,31,World Cup - Qualification CONCACAF,1st Round - 2,FT,5539,Puerto Rico,5168,Trinidad and Tobago,1.0,1.0
+592684,2021-03-28,31,World Cup - Qualification CONCACAF,1st Round - 2,FT,8170,Montserrat,5159,El Salvador,1.0,1.0
+592695,2021-03-30,31,World Cup - Qualification CONCACAF,1st Round - 3,FT,5162,Guyana,5157,Bahamas,4.0,0.0
+592685,2021-03-30,31,World Cup - Qualification CONCACAF,1st Round - 2,FT,8169,Cayman Islands,5529,Canada,0.0,11.0
+592694,2021-03-30,31,World Cup - Qualification CONCACAF,1st Round - 3,FT,5528,Belize,5169,Turks and Caicos Islands,5.0,0.0
+592692,2021-03-30,31,World Cup - Qualification CONCACAF,1st Round - 3,FT,5541,St. Vincent / Grenadines,8168,British Virgin Islands,3.0,0.0
+592690,2021-03-30,31,World Cup - Qualification CONCACAF,1st Round - 3,FT,5533,Grenada,8172,US Virgin Islands,1.0,0.0
+592693,2021-03-30,31,World Cup - Qualification CONCACAF,1st Round - 3,FT,5527,Barbados,8150,Anguilla,1.0,0.0
+592691,2021-03-31,31,World Cup - Qualification CONCACAF,1st Round - 3,FT,5158,Bermuda,8167,Aruba,5.0,0.0
+592699,2021-06-02,31,World Cup - Qualification CONCACAF,1st Round - 3,FT,5531,Dominica,8150,Anguilla,3.0,0.0
+592696,2021-06-02,31,World Cup - Qualification CONCACAF,1st Round - 3,FT,8170,Montserrat,8172,US Virgin Islands,4.0,0.0
+592698,2021-06-02,31,World Cup - Qualification CONCACAF,1st Round - 3,FT,2388,Cuba,8168,British Virgin Islands,5.0,0.0
+592697,2021-06-02,31,World Cup - Qualification CONCACAF,1st Round - 3,FT,8169,Cayman Islands,8167,Aruba,1.0,3.0
+592701,2021-06-02,31,World Cup - Qualification CONCACAF,1st Round - 3,FT,5539,Puerto Rico,5157,Bahamas,7.0,0.0
+592702,2021-06-04,31,World Cup - Qualification CONCACAF,1st Round - 4,FT,5526,Antigua and Barbuda,5533,Grenada,1.0,0.0
+592707,2021-06-04,31,World Cup - Qualification CONCACAF,1st Round - 4,FT,5536,St. Kitts and Nevis,5162,Guyana,3.0,0.0
+592704,2021-06-04,31,World Cup - Qualification CONCACAF,1st Round - 4,FT,5161,Guatemala,5541,St. Vincent / Grenadines,10.0,0.0
+592703,2021-06-04,31,World Cup - Qualification CONCACAF,1st Round - 4,FT,8171,Suriname,5158,Bermuda,6.0,0.0
+592705,2021-06-04,31,World Cup - Qualification CONCACAF,1st Round - 4,FT,5532,Dominican Republic,5527,Barbados,1.0,1.0
+592706,2021-06-05,31,World Cup - Qualification CONCACAF,1st Round - 4,FT,5164,Nicaragua,5528,Belize,3.0,0.0
+592712,2021-06-05,31,World Cup - Qualification CONCACAF,1st Round - 4,FT,5169,Turks and Caicos Islands,2386,Haiti,0.0,10.0
+592713,2021-06-05,31,World Cup - Qualification CONCACAF,1st Round - 4,FT,5157,Bahamas,5168,Trinidad and Tobago,0.0,0.0
+592710,2021-06-05,31,World Cup - Qualification CONCACAF,1st Round - 4,FT,8168,British Virgin Islands,5530,Curaçao,0.0,8.0
+592708,2021-06-05,31,World Cup - Qualification CONCACAF,1st Round - 4,FT,8172,US Virgin Islands,5159,El Salvador,0.0,7.0
+592711,2021-06-06,31,World Cup - Qualification CONCACAF,1st Round - 4,FT,8150,Anguilla,11,Panama,0.0,13.0
+592709,2021-06-06,31,World Cup - Qualification CONCACAF,1st Round - 4,FT,8167,Aruba,5529,Canada,0.0,7.0
+592725,2021-06-08,31,World Cup - Qualification CONCACAF,1st Round - 5,FT,5162,Guyana,5539,Puerto Rico,0.0,2.0
+592716,2021-06-08,31,World Cup - Qualification CONCACAF,1st Round - 5,FT,5541,St. Vincent / Grenadines,2388,Cuba,0.0,1.0
+592718,2021-06-08,31,World Cup - Qualification CONCACAF,1st Round - 5,FT,2386,Haiti,5164,Nicaragua,1.0,0.0
+592719,2021-06-08,31,World Cup - Qualification CONCACAF,1st Round - 5,FT,5168,Trinidad and Tobago,5536,St. Kitts and Nevis,2.0,0.0
+592714,2021-06-08,31,World Cup - Qualification CONCACAF,1st Round - 5,FT,5533,Grenada,8170,Montserrat,1.0,2.0
+592721,2021-06-09,31,World Cup - Qualification CONCACAF,1st Round - 5,FT,5158,Bermuda,8169,Cayman Islands,1.0,1.0
+592722,2021-06-09,31,World Cup - Qualification CONCACAF,1st Round - 5,FT,5530,Curaçao,5161,Guatemala,0.0,0.0
+592717,2021-06-09,31,World Cup - Qualification CONCACAF,1st Round - 5,FT,11,Panama,5532,Dominican Republic,3.0,0.0
+592723,2021-06-09,31,World Cup - Qualification CONCACAF,1st Round - 5,FT,5527,Barbados,5531,Dominica,1.0,1.0
+592720,2021-06-09,31,World Cup - Qualification CONCACAF,1st Round - 5,FT,5159,El Salvador,5526,Antigua and Barbuda,3.0,0.0
+592715,2021-06-09,31,World Cup - Qualification CONCACAF,1st Round - 5,FT,5529,Canada,8171,Suriname,4.0,0.0
+706971,2021-06-12,31,World Cup - Qualification CONCACAF,2nd Round,FT,5536,St. Kitts and Nevis,5159,El Salvador,0.0,4.0
+706969,2021-06-12,31,World Cup - Qualification CONCACAF,2nd Round,FT,2386,Haiti,5529,Canada,0.0,1.0
+706967,2021-06-12,31,World Cup - Qualification CONCACAF,2nd Round,FT,11,Panama,5530,Curaçao,2.0,1.0
+706968,2021-06-16,31,World Cup - Qualification CONCACAF,2nd Round,FT,5530,Curaçao,11,Panama,0.0,0.0
+706970,2021-06-16,31,World Cup - Qualification CONCACAF,2nd Round,FT,5529,Canada,2386,Haiti,3.0,0.0
+706972,2021-06-16,31,World Cup - Qualification CONCACAF,2nd Round,FT,5159,El Salvador,5536,St. Kitts and Nevis,2.0,0.0
+708809,2021-09-03,31,World Cup - Qualification CONCACAF,Final Round - 1,FT,5529,Canada,4672,Honduras,1.0,1.0
+708811,2021-09-03,31,World Cup - Qualification CONCACAF,Final Round - 1,FT,11,Panama,29,Costa Rica,0.0,0.0
+708812,2021-09-03,31,World Cup - Qualification CONCACAF,Final Round - 1,FT,16,Mexico,2385,Jamaica,2.0,1.0
+708810,2021-09-03,31,World Cup - Qualification CONCACAF,Final Round - 1,FT,5159,El Salvador,2384,USA,0.0,0.0
+708816,2021-09-05,31,World Cup - Qualification CONCACAF,Final Round - 2,FT,2385,Jamaica,11,Panama,0.0,3.0
+708815,2021-09-05,31,World Cup - Qualification CONCACAF,Final Round - 2,FT,29,Costa Rica,16,Mexico,0.0,1.0
+708814,2021-09-05,31,World Cup - Qualification CONCACAF,Final Round - 2,FT,5159,El Salvador,4672,Honduras,0.0,0.0
+708813,2021-09-06,31,World Cup - Qualification CONCACAF,Final Round - 2,FT,2384,USA,5529,Canada,1.0,1.0
+708817,2021-09-08,31,World Cup - Qualification CONCACAF,Final Round - 3,FT,5529,Canada,5159,El Salvador,3.0,0.0
+708819,2021-09-09,31,World Cup - Qualification CONCACAF,Final Round - 3,FT,11,Panama,16,Mexico,1.0,1.0
+708820,2021-09-09,31,World Cup - Qualification CONCACAF,Final Round - 3,FT,29,Costa Rica,2385,Jamaica,1.0,1.0
+708818,2021-09-09,31,World Cup - Qualification CONCACAF,Final Round - 3,FT,4672,Honduras,2384,USA,1.0,4.0
+708824,2021-10-07,31,World Cup - Qualification CONCACAF,Final Round - 4,FT,2384,USA,2385,Jamaica,2.0,0.0
+708822,2021-10-08,31,World Cup - Qualification CONCACAF,Final Round - 4,FT,4672,Honduras,29,Costa Rica,0.0,0.0
+708821,2021-10-08,31,World Cup - Qualification CONCACAF,Final Round - 4,FT,16,Mexico,5529,Canada,1.0,1.0
+708823,2021-10-08,31,World Cup - Qualification CONCACAF,Final Round - 4,FT,5159,El Salvador,11,Panama,1.0,0.0
+708828,2021-10-10,31,World Cup - Qualification CONCACAF,Final Round - 5,FT,11,Panama,2384,USA,1.0,0.0
+708825,2021-10-10,31,World Cup - Qualification CONCACAF,Final Round - 5,FT,2385,Jamaica,5529,Canada,0.0,0.0
+708827,2021-10-10,31,World Cup - Qualification CONCACAF,Final Round - 5,FT,29,Costa Rica,5159,El Salvador,2.0,1.0
+708826,2021-10-10,31,World Cup - Qualification CONCACAF,Final Round - 5,FT,16,Mexico,4672,Honduras,3.0,0.0
+708832,2021-10-13,31,World Cup - Qualification CONCACAF,Final Round - 6,FT,2384,USA,29,Costa Rica,2.0,1.0
+708829,2021-10-13,31,World Cup - Qualification CONCACAF,Final Round - 6,FT,5529,Canada,11,Panama,4.0,1.0
+708830,2021-10-14,31,World Cup - Qualification CONCACAF,Final Round - 6,FT,4672,Honduras,2385,Jamaica,0.0,2.0
+708831,2021-10-14,31,World Cup - Qualification CONCACAF,Final Round - 6,FT,5159,El Salvador,16,Mexico,0.0,2.0
+708834,2021-11-13,31,World Cup - Qualification CONCACAF,Final Round - 7,FT,4672,Honduras,11,Panama,2.0,3.0
+708835,2021-11-13,31,World Cup - Qualification CONCACAF,Final Round - 7,FT,5159,El Salvador,2385,Jamaica,1.0,1.0
+708833,2021-11-13,31,World Cup - Qualification CONCACAF,Final Round - 7,FT,5529,Canada,29,Costa Rica,1.0,0.0
+708836,2021-11-13,31,World Cup - Qualification CONCACAF,Final Round - 7,FT,2384,USA,16,Mexico,2.0,0.0
+708840,2021-11-16,31,World Cup - Qualification CONCACAF,Final Round - 8,FT,2385,Jamaica,2384,USA,1.0,1.0
+708839,2021-11-17,31,World Cup - Qualification CONCACAF,Final Round - 8,FT,11,Panama,5159,El Salvador,2.0,1.0
+708838,2021-11-17,31,World Cup - Qualification CONCACAF,Final Round - 8,FT,29,Costa Rica,4672,Honduras,2.0,1.0
+708837,2021-11-17,31,World Cup - Qualification CONCACAF,Final Round - 8,FT,5529,Canada,16,Mexico,2.0,1.0
+708842,2022-01-28,31,World Cup - Qualification CONCACAF,Final Round - 9,FT,2384,USA,5159,El Salvador,1.0,0.0
+708844,2022-01-28,31,World Cup - Qualification CONCACAF,Final Round - 9,FT,2385,Jamaica,16,Mexico,1.0,2.0
+708841,2022-01-28,31,World Cup - Qualification CONCACAF,Final Round - 9,FT,4672,Honduras,5529,Canada,0.0,2.0
+708843,2022-01-28,31,World Cup - Qualification CONCACAF,Final Round - 9,FT,29,Costa Rica,11,Panama,1.0,0.0
+708848,2022-01-29,31,World Cup - Qualification CONCACAF,Final Round - 10,FT,11,Panama,2385,Jamaica,3.0,2.0
+708845,2022-01-30,31,World Cup - Qualification CONCACAF,Final Round - 10,FT,5529,Canada,2384,USA,2.0,0.0
+708847,2022-01-30,31,World Cup - Qualification CONCACAF,Final Round - 10,FT,16,Mexico,29,Costa Rica,0.0,0.0
+708846,2022-01-31,31,World Cup - Qualification CONCACAF,Final Round - 10,FT,4672,Honduras,5159,El Salvador,0.0,2.0
+708852,2022-02-03,31,World Cup - Qualification CONCACAF,Final Round - 11,FT,2385,Jamaica,29,Costa Rica,0.0,1.0
+708850,2022-02-03,31,World Cup - Qualification CONCACAF,Final Round - 11,FT,2384,USA,4672,Honduras,3.0,0.0
+708849,2022-02-03,31,World Cup - Qualification CONCACAF,Final Round - 11,FT,5159,El Salvador,5529,Canada,0.0,2.0
+708851,2022-02-03,31,World Cup - Qualification CONCACAF,Final Round - 11,FT,16,Mexico,11,Panama,1.0,0.0
+708855,2022-03-24,31,World Cup - Qualification CONCACAF,Final Round - 12,FT,2385,Jamaica,5159,El Salvador,1.0,1.0
+708854,2022-03-25,31,World Cup - Qualification CONCACAF,Final Round - 12,FT,11,Panama,4672,Honduras,1.0,1.0
+708856,2022-03-25,31,World Cup - Qualification CONCACAF,Final Round - 12,FT,16,Mexico,2384,USA,0.0,0.0
+708853,2022-03-25,31,World Cup - Qualification CONCACAF,Final Round - 12,FT,29,Costa Rica,5529,Canada,1.0,0.0
+708857,2022-03-27,31,World Cup - Qualification CONCACAF,Final Round - 13,FT,5529,Canada,2385,Jamaica,4.0,0.0
+708859,2022-03-27,31,World Cup - Qualification CONCACAF,Final Round - 13,FT,5159,El Salvador,29,Costa Rica,1.0,2.0
+708860,2022-03-27,31,World Cup - Qualification CONCACAF,Final Round - 13,FT,2384,USA,11,Panama,5.0,1.0
+708858,2022-03-27,31,World Cup - Qualification CONCACAF,Final Round - 13,FT,4672,Honduras,16,Mexico,0.0,1.0
+708861,2022-03-31,31,World Cup - Qualification CONCACAF,Final Round - 14,FT,11,Panama,5529,Canada,1.0,0.0
+708863,2022-03-31,31,World Cup - Qualification CONCACAF,Final Round - 14,FT,16,Mexico,5159,El Salvador,2.0,0.0
+708864,2022-03-31,31,World Cup - Qualification CONCACAF,Final Round - 14,FT,29,Costa Rica,2384,USA,2.0,0.0
+708862,2022-03-31,31,World Cup - Qualification CONCACAF,Final Round - 14,FT,2385,Jamaica,4672,Honduras,2.0,1.0

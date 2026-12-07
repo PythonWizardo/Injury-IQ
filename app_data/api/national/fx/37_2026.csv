@@ -1,0 +1,5 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1530486,2026-03-26,37,World Cup - Qualification Intercontinental Play-offs,Semi-finals,FT,2381,Bolivia,8171,Suriname,2,1
+1530487,2026-03-27,37,World Cup - Qualification Intercontinental Play-offs,Semi-finals,FT,5163,New Caledonia,2385,Jamaica,0,1
+1537582,2026-03-31,37,World Cup - Qualification Intercontinental Play-offs,Final,AET,1508,Congo DR,2385,Jamaica,1,0
+1537583,2026-04-01,37,World Cup - Qualification Intercontinental Play-offs,Final,FT,1567,Iraq,2381,Bolivia,2,1

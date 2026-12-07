@@ -1,0 +1,234 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+256214,2021-06-03,30,World Cup - Qualification Asia,Group H - 7,CANC,1561,North Korea,5166,Sri Lanka,,
+256245,2021-06-07,30,World Cup - Qualification Asia,Ranking of second-placed teams - 9,CANC,17,South Korea,1561,North Korea,,
+256261,2021-06-15,30,World Cup - Qualification Asia,Group H - 10,CANC,1561,North Korea,1539,Turkmenistan,,
+256263,2019-06-06,30,World Cup - Qualification Asia,1st Round,FT,5534,Mongolia,5538,Brunei,2.0,0.0
+256269,2019-06-06,30,World Cup - Qualification Asia,1st Round,FT,1543,Cambodia,5535,Pakistan,2.0,0.0
+256265,2019-06-06,30,World Cup - Qualification Asia,1st Round,FT,1544,Macau,5166,Sri Lanka,1.0,0.0
+256267,2019-06-06,30,World Cup - Qualification Asia,1st Round,FT,1558,Laos,1560,Bangladesh,0.0,1.0
+256271,2019-06-06,30,World Cup - Qualification Asia,1st Round,FT,1540,Bhutan,8119,Guam,1.0,0.0
+256273,2019-06-07,30,World Cup - Qualification Asia,1st Round,FT,1538,Malaysia,5537,Timor-Leste,7.0,1.0
+256272,2019-06-11,30,World Cup - Qualification Asia,1st Round,FT,8119,Guam,1540,Bhutan,5.0,0.0
+256266,2019-06-11,30,World Cup - Qualification Asia,1st Round,FT,5166,Sri Lanka,1544,Macau,3.0,0.0
+256264,2019-06-11,30,World Cup - Qualification Asia,1st Round,FT,5538,Brunei,5534,Mongolia,2.0,1.0
+256274,2019-06-11,30,World Cup - Qualification Asia,1st Round,FT,5537,Timor-Leste,1538,Malaysia,1.0,5.0
+256268,2019-06-11,30,World Cup - Qualification Asia,1st Round,FT,1560,Bangladesh,1558,Laos,0.0,0.0
+256270,2019-06-11,30,World Cup - Qualification Asia,1st Round,FT,5535,Pakistan,1543,Cambodia,1.0,2.0
+256103,2019-09-05,30,World Cup - Qualification Asia,Group A - 1,FT,8119,Guam,1549,Maldives,0.0,1.0
+256104,2019-09-05,30,World Cup - Qualification Asia,Group H - 1,FT,1561,North Korea,1551,Lebanon,2.0,0.0
+256105,2019-09-05,30,World Cup - Qualification Asia,Group F - 1,FT,5534,Mongolia,1556,Myanmar,1.0,0.0
+256106,2019-09-05,30,World Cup - Qualification Asia,Group B - 1,FT,1557,Chinese Taipei,1548,Jordan,1.0,2.0
+256108,2019-09-05,30,World Cup - Qualification Asia,Group C - 1,FT,1543,Cambodia,4460,Hong Kong,1.0,1.0
+256107,2019-09-05,30,World Cup - Qualification Asia,Group A - 1,FT,1555,Philippines,1565,Syria,2.0,5.0
+256109,2019-09-05,30,World Cup - Qualification Asia,Group D - 1,FT,1546,Singapore,1550,Yemen,2.0,2.0
+256110,2019-09-05,30,World Cup - Qualification Asia,Group G - 1,FT,1564,Thailand,1542,Vietnam,0.0,0.0
+256111,2019-09-05,30,World Cup - Qualification Asia,Group G - 1,FT,1571,Indonesia,1538,Malaysia,2.0,3.0
+256114,2019-09-05,30,World Cup - Qualification Asia,Group F - 1,FT,1536,Tajikistan,1554,Kyrgyzstan,1.0,0.0
+256113,2019-09-05,30,World Cup - Qualification Asia,Group E - 1,FT,1537,India,1552,Oman,1.0,2.0
+256112,2019-09-05,30,World Cup - Qualification Asia,Group D - 1,FT,1562,Palestine,1568,Uzbekistan,2.0,0.0
+256115,2019-09-05,30,World Cup - Qualification Asia,Group H - 1,FT,5166,Sri Lanka,1539,Turkmenistan,0.0,2.0
+256116,2019-09-05,30,World Cup - Qualification Asia,Group C - 1,FT,1547,Bahrain,1567,Iraq,1.0,1.0
+256117,2019-09-05,30,World Cup - Qualification Asia,Group E - 1,FT,1569,Qatar,1553,Afghanistan,6.0,0.0
+256118,2019-09-05,30,World Cup - Qualification Asia,Group B - 1,FT,1570,Kuwait,1545,Nepal,7.0,0.0
+256119,2019-09-10,30,World Cup - Qualification Asia,Group A - 2,FT,8119,Guam,1555,Philippines,1.0,4.0
+256120,2019-09-10,30,World Cup - Qualification Asia,Group F - 2,FT,5534,Mongolia,1536,Tajikistan,0.0,1.0
+256121,2019-09-10,30,World Cup - Qualification Asia,Group B - 2,FT,1557,Chinese Taipei,1545,Nepal,0.0,2.0
+256122,2019-09-10,30,World Cup - Qualification Asia,Group C - 2,FT,1543,Cambodia,1547,Bahrain,0.0,1.0
+256123,2019-09-10,30,World Cup - Qualification Asia,Group D - 2,FT,1546,Singapore,1562,Palestine,2.0,1.0
+256124,2019-09-10,30,World Cup - Qualification Asia,Group C - 2,FT,4460,Hong Kong,22,Iran,0.0,2.0
+256125,2019-09-10,30,World Cup - Qualification Asia,Group F - 2,FT,1556,Myanmar,12,Japan,0.0,2.0
+256126,2019-09-10,30,World Cup - Qualification Asia,Group G - 2,FT,1571,Indonesia,1564,Thailand,0.0,3.0
+256127,2019-09-10,30,World Cup - Qualification Asia,Group G - 2,FT,1538,Malaysia,1563,United Arab Emirates,1.0,2.0
+256129,2019-09-10,30,World Cup - Qualification Asia,Group H - 2,FT,1539,Turkmenistan,17,South Korea,0.0,2.0
+256128,2019-09-10,30,World Cup - Qualification Asia,Group E - 2,FT,1553,Afghanistan,1560,Bangladesh,1.0,0.0
+256130,2019-09-10,30,World Cup - Qualification Asia,Group H - 2,FT,5166,Sri Lanka,1561,North Korea,0.0,1.0
+256131,2019-09-10,30,World Cup - Qualification Asia,Group A - 2,FT,1549,Maldives,1566,China,0.0,5.0
+256132,2019-09-10,30,World Cup - Qualification Asia,Group B - 2,FT,1570,Kuwait,20,Australia,0.0,3.0
+256133,2019-09-10,30,World Cup - Qualification Asia,Group D - 2,FT,1550,Yemen,23,Saudi Arabia,2.0,2.0
+256134,2019-09-10,30,World Cup - Qualification Asia,Group E - 2,FT,1569,Qatar,1537,India,0.0,0.0
+256135,2019-10-10,30,World Cup - Qualification Asia,Group B - 3,FT,20,Australia,1545,Nepal,5.0,0.0
+256136,2019-10-10,30,World Cup - Qualification Asia,Group F - 3,FT,12,Japan,5534,Mongolia,6.0,0.0
+256137,2019-10-10,30,World Cup - Qualification Asia,Group H - 3,FT,17,South Korea,5166,Sri Lanka,8.0,0.0
+256138,2019-10-10,30,World Cup - Qualification Asia,Group A - 3,FT,1566,China,8119,Guam,7.0,0.0
+256139,2019-10-10,30,World Cup - Qualification Asia,Group D - 3,FT,1568,Uzbekistan,1550,Yemen,5.0,0.0
+256141,2019-10-10,30,World Cup - Qualification Asia,Group G - 3,FT,1542,Vietnam,1538,Malaysia,1.0,0.0
+256140,2019-10-10,30,World Cup - Qualification Asia,Group E - 3,FT,1560,Bangladesh,1569,Qatar,0.0,2.0
+256142,2019-10-10,30,World Cup - Qualification Asia,Group C - 3,FT,22,Iran,1543,Cambodia,14.0,0.0
+256143,2019-10-10,30,World Cup - Qualification Asia,Group A - 3,FT,1565,Syria,1549,Maldives,2.0,1.0
+256144,2019-10-10,30,World Cup - Qualification Asia,Group F - 3,FT,1554,Kyrgyzstan,1556,Myanmar,7.0,0.0
+256145,2019-10-10,30,World Cup - Qualification Asia,Group E - 3,FT,1552,Oman,1553,Afghanistan,3.0,0.0
+256146,2019-10-10,30,World Cup - Qualification Asia,Group B - 3,FT,1548,Jordan,1570,Kuwait,0.0,0.0
+256149,2019-10-10,30,World Cup - Qualification Asia,Group H - 3,FT,1551,Lebanon,1539,Turkmenistan,2.0,1.0
+256148,2019-10-10,30,World Cup - Qualification Asia,Group G - 3,FT,1563,United Arab Emirates,1571,Indonesia,5.0,0.0
+256147,2019-10-10,30,World Cup - Qualification Asia,Group C - 3,FT,1567,Iraq,4460,Hong Kong,2.0,0.0
+256150,2019-10-10,30,World Cup - Qualification Asia,Group D - 3,FT,23,Saudi Arabia,1546,Singapore,3.0,0.0
+256151,2019-10-15,30,World Cup - Qualification Asia,Group F - 4,FT,5534,Mongolia,1554,Kyrgyzstan,1.0,2.0
+256152,2019-10-15,30,World Cup - Qualification Asia,Group H - 4,FT,1561,North Korea,17,South Korea,0.0,0.0
+256153,2019-10-15,30,World Cup - Qualification Asia,Group C - 4,FT,1543,Cambodia,1567,Iraq,0.0,4.0
+256154,2019-10-15,30,World Cup - Qualification Asia,Group G - 4,FT,1571,Indonesia,1542,Vietnam,1.0,3.0
+256155,2019-10-15,30,World Cup - Qualification Asia,Group B - 4,FT,1557,Chinese Taipei,20,Australia,1.0,7.0
+256156,2019-10-15,30,World Cup - Qualification Asia,Group D - 4,FT,1546,Singapore,1568,Uzbekistan,1.0,3.0
+256157,2019-10-15,30,World Cup - Qualification Asia,Group A - 4,FT,1555,Philippines,1566,China,0.0,0.0
+256158,2019-10-15,30,World Cup - Qualification Asia,Group G - 4,FT,1564,Thailand,1563,United Arab Emirates,2.0,1.0
+256159,2019-10-15,30,World Cup - Qualification Asia,Group F - 4,FT,1536,Tajikistan,12,Japan,0.0,3.0
+256160,2019-10-15,30,World Cup - Qualification Asia,Group D - 4,FT,1562,Palestine,23,Saudi Arabia,0.0,0.0
+256162,2019-10-15,30,World Cup - Qualification Asia,Group E - 4,FT,1537,India,1560,Bangladesh,1.0,1.0
+256161,2019-10-15,30,World Cup - Qualification Asia,Group A - 4,FT,1565,Syria,8119,Guam,4.0,0.0
+256163,2019-10-15,30,World Cup - Qualification Asia,Group H - 4,FT,5166,Sri Lanka,1551,Lebanon,0.0,3.0
+256164,2019-10-15,30,World Cup - Qualification Asia,Group B - 4,FT,1548,Jordan,1545,Nepal,3.0,0.0
+256165,2019-10-15,30,World Cup - Qualification Asia,Group C - 4,FT,1547,Bahrain,22,Iran,1.0,0.0
+256166,2019-10-15,30,World Cup - Qualification Asia,Group E - 4,FT,1569,Qatar,1552,Oman,2.0,1.0
+256167,2019-11-14,30,World Cup - Qualification Asia,Group F - 5,FT,1556,Myanmar,1536,Tajikistan,4.0,3.0
+256169,2019-11-14,30,World Cup - Qualification Asia,Group H - 5,FT,1539,Turkmenistan,1561,North Korea,3.0,1.0
+256168,2019-11-14,30,World Cup - Qualification Asia,Group A - 5,FT,1549,Maldives,1555,Philippines,1.0,2.0
+256170,2019-11-14,30,World Cup - Qualification Asia,Group F - 5,FT,1554,Kyrgyzstan,12,Japan,0.0,2.0
+256172,2019-11-14,30,World Cup - Qualification Asia,Group D - 5,FT,1568,Uzbekistan,23,Saudi Arabia,2.0,3.0
+256171,2019-11-14,30,World Cup - Qualification Asia,Group C - 5,FT,4460,Hong Kong,1547,Bahrain,0.0,0.0
+256173,2019-11-14,30,World Cup - Qualification Asia,Group G - 5,FT,1538,Malaysia,1564,Thailand,2.0,1.0
+256174,2019-11-14,30,World Cup - Qualification Asia,Group G - 5,FT,1542,Vietnam,1563,United Arab Emirates,1.0,0.0
+256175,2019-11-14,30,World Cup - Qualification Asia,Group H - 5,FT,1551,Lebanon,17,South Korea,0.0,0.0
+256177,2019-11-14,30,World Cup - Qualification Asia,Group E - 5,FT,1553,Afghanistan,1537,India,1.0,1.0
+256176,2019-11-14,30,World Cup - Qualification Asia,Group A - 5,FT,1565,Syria,1566,China,2.0,1.0
+256178,2019-11-14,30,World Cup - Qualification Asia,Group C - 5,FT,1567,Iraq,22,Iran,2.0,1.0
+256179,2019-11-14,30,World Cup - Qualification Asia,Group D - 5,FT,1550,Yemen,1562,Palestine,1.0,0.0
+256180,2019-11-14,30,World Cup - Qualification Asia,Group E - 5,FT,1552,Oman,1560,Bangladesh,4.0,1.0
+256181,2019-11-14,30,World Cup - Qualification Asia,Group B - 5,FT,1548,Jordan,20,Australia,0.0,1.0
+256182,2019-11-14,30,World Cup - Qualification Asia,Group B - 5,FT,1570,Kuwait,1557,Chinese Taipei,9.0,0.0
+256186,2019-11-19,30,World Cup - Qualification Asia,Group B - 6,FT,1545,Nepal,1570,Kuwait,0.0,1.0
+256183,2019-11-19,30,World Cup - Qualification Asia,Group F - 6,FT,1556,Myanmar,5534,Mongolia,1.0,0.0
+256185,2019-11-19,30,World Cup - Qualification Asia,Group H - 6,FT,1539,Turkmenistan,5166,Sri Lanka,2.0,0.0
+256184,2019-11-19,30,World Cup - Qualification Asia,Group A - 6,FT,1549,Maldives,8119,Guam,3.0,1.0
+256188,2019-11-19,30,World Cup - Qualification Asia,Group D - 6,FT,1568,Uzbekistan,1562,Palestine,2.0,0.0
+256187,2019-11-19,30,World Cup - Qualification Asia,Group C - 6,FT,4460,Hong Kong,1543,Cambodia,2.0,0.0
+256189,2019-11-19,30,World Cup - Qualification Asia,Group G - 6,FT,1538,Malaysia,1571,Indonesia,2.0,0.0
+256190,2019-11-19,30,World Cup - Qualification Asia,Group G - 6,FT,1542,Vietnam,1564,Thailand,0.0,0.0
+256192,2019-11-19,30,World Cup - Qualification Asia,Group E - 6,FT,1553,Afghanistan,1569,Qatar,0.0,1.0
+256193,2019-11-19,30,World Cup - Qualification Asia,Group F - 6,FT,1554,Kyrgyzstan,1536,Tajikistan,1.0,1.0
+256191,2019-11-19,30,World Cup - Qualification Asia,Group A - 6,FT,1565,Syria,1555,Philippines,1.0,0.0
+256194,2019-11-19,30,World Cup - Qualification Asia,Group C - 6,FT,1567,Iraq,1547,Bahrain,0.0,0.0
+256195,2019-11-19,30,World Cup - Qualification Asia,Group D - 6,FT,1550,Yemen,1546,Singapore,1.0,2.0
+256196,2019-11-19,30,World Cup - Qualification Asia,Group E - 6,FT,1552,Oman,1537,India,1.0,0.0
+256197,2019-11-19,30,World Cup - Qualification Asia,Group B - 6,FT,1548,Jordan,1557,Chinese Taipei,5.0,0.0
+256198,2019-11-19,30,World Cup - Qualification Asia,Group H - 6,FT,1551,Lebanon,1561,North Korea,0.0,0.0
+256224,2020-12-04,30,World Cup - Qualification Asia,Group E - 8,FT,1569,Qatar,1560,Bangladesh,5.0,0.0
+256210,2021-03-25,30,World Cup - Qualification Asia,Ranking of second-placed teams - 7,FT,1536,Tajikistan,5534,Mongolia,3.0,0.0
+256226,2021-03-30,30,World Cup - Qualification Asia,Group F - 8,FT,5534,Mongolia,12,Japan,0.0,14.0
+256237,2021-03-30,30,World Cup - Qualification Asia,Group D - 9,FT,23,Saudi Arabia,1562,Palestine,5.0,0.0
+256209,2021-05-28,30,World Cup - Qualification Asia,Group F - 7,FT,12,Japan,1556,Myanmar,10.0,0.0
+256216,2021-05-30,30,World Cup - Qualification Asia,Group A - 8,FT,8119,Guam,1566,China,0.0,7.0
+256207,2021-06-03,30,World Cup - Qualification Asia,Group E - 7,FT,1560,Bangladesh,1553,Afghanistan,1.0,1.0
+256203,2021-06-03,30,World Cup - Qualification Asia,Ranking of second-placed teams - 7,FT,22,Iran,4460,Hong Kong,3.0,1.0
+256202,2021-06-03,30,World Cup - Qualification Asia,Group B - 7,FT,1545,Nepal,1557,Chinese Taipei,2.0,0.0
+256204,2021-06-03,30,World Cup - Qualification Asia,Group C - 7,FT,1547,Bahrain,1543,Cambodia,8.0,0.0
+256211,2021-06-03,30,World Cup - Qualification Asia,Ranking of second-placed teams - 7,FT,1563,United Arab Emirates,1538,Malaysia,4.0,0.0
+256212,2021-06-03,30,World Cup - Qualification Asia,Group G - 7,FT,1564,Thailand,1571,Indonesia,2.0,2.0
+256208,2021-06-03,30,World Cup - Qualification Asia,Group E - 7,FT,1537,India,1569,Qatar,0.0,1.0
+256206,2021-06-03,30,World Cup - Qualification Asia,Group D - 7,FT,1562,Palestine,1546,Singapore,4.0,0.0
+256201,2021-06-03,30,World Cup - Qualification Asia,Group B - 7,FT,20,Australia,1570,Kuwait,3.0,0.0
+256215,2021-06-04,30,World Cup - Qualification Asia,Group A - 8,FT,1549,Maldives,1565,Syria,0.0,4.0
+256246,2021-06-05,30,World Cup - Qualification Asia,Ranking of second-placed teams - 9,FT,1551,Lebanon,5166,Sri Lanka,3.0,2.0
+256213,2021-06-05,30,World Cup - Qualification Asia,Group H - 7,FT,17,South Korea,1539,Turkmenistan,5.0,0.0
+256205,2021-06-05,30,World Cup - Qualification Asia,Group D - 7,FT,23,Saudi Arabia,1550,Yemen,3.0,0.0
+256242,2021-06-07,30,World Cup - Qualification Asia,Ranking of second-placed teams - 9,FT,1554,Kyrgyzstan,5534,Mongolia,0.0,1.0
+256241,2021-06-07,30,World Cup - Qualification Asia,Group F - 9,FT,12,Japan,1536,Tajikistan,4.0,1.0
+256239,2021-06-07,30,World Cup - Qualification Asia,Group E - 9,FT,1560,Bangladesh,1537,India,0.0,2.0
+256231,2021-06-07,30,World Cup - Qualification Asia,Group A - 9,FT,8119,Guam,1565,Syria,0.0,3.0
+256236,2021-06-07,30,World Cup - Qualification Asia,Group C - 9,FT,1567,Iraq,1543,Cambodia,4.0,1.0
+256234,2021-06-07,30,World Cup - Qualification Asia,Group B - 9,FT,1545,Nepal,1548,Jordan,0.0,3.0
+256235,2021-06-07,30,World Cup - Qualification Asia,Ranking of second-placed teams - 9,FT,22,Iran,1547,Bahrain,3.0,0.0
+256244,2021-06-07,30,World Cup - Qualification Asia,Group G - 9,FT,1542,Vietnam,1571,Indonesia,4.0,0.0
+256243,2021-06-07,30,World Cup - Qualification Asia,Ranking of second-placed teams - 9,FT,1563,United Arab Emirates,1564,Thailand,3.0,1.0
+256240,2021-06-07,30,World Cup - Qualification Asia,Ranking of second-placed teams - 9,FT,1552,Oman,1569,Qatar,0.0,1.0
+256232,2021-06-07,30,World Cup - Qualification Asia,Ranking of second-placed teams - 9,FT,1566,China,1555,Philippines,2.0,0.0
+256238,2021-06-07,30,World Cup - Qualification Asia,Ranking of second-placed teams - 9,FT,1568,Uzbekistan,1546,Singapore,5.0,0.0
+256233,2021-06-07,30,World Cup - Qualification Asia,Group B - 9,FT,20,Australia,1557,Chinese Taipei,5.0,1.0
+256229,2021-06-09,30,World Cup - Qualification Asia,Group H - 8,FT,1539,Turkmenistan,1551,Lebanon,3.0,2.0
+256230,2021-06-09,30,World Cup - Qualification Asia,Group H - 8,FT,5166,Sri Lanka,17,South Korea,0.0,5.0
+256225,2021-06-11,30,World Cup - Qualification Asia,Group F - 8,FT,1556,Myanmar,1554,Kyrgyzstan,1.0,8.0
+256200,2021-06-11,30,World Cup - Qualification Asia,Group A - 7,FT,1555,Philippines,8119,Guam,3.0,0.0
+256220,2021-06-11,30,World Cup - Qualification Asia,Group C - 8,FT,1543,Cambodia,22,Iran,0.0,10.0
+256218,2021-06-11,30,World Cup - Qualification Asia,Group B - 8,FT,1545,Nepal,20,Australia,0.0,3.0
+256219,2021-06-11,30,World Cup - Qualification Asia,Group C - 8,FT,4460,Hong Kong,1567,Iraq,0.0,1.0
+256227,2021-06-11,30,World Cup - Qualification Asia,Group G - 8,FT,1538,Malaysia,1542,Vietnam,1.0,2.0
+256228,2021-06-11,30,World Cup - Qualification Asia,Group G - 8,FT,1571,Indonesia,1563,United Arab Emirates,0.0,5.0
+256199,2021-06-11,30,World Cup - Qualification Asia,Ranking of second-placed teams - 7,FT,1566,China,1549,Maldives,5.0,0.0
+256223,2021-06-11,30,World Cup - Qualification Asia,Group E - 8,FT,1553,Afghanistan,1552,Oman,1.0,2.0
+256222,2021-06-11,30,World Cup - Qualification Asia,Group D - 8,FT,1546,Singapore,23,Saudi Arabia,0.0,3.0
+256221,2021-06-11,30,World Cup - Qualification Asia,Group D - 8,FT,1550,Yemen,1568,Uzbekistan,0.0,1.0
+256217,2021-06-11,30,World Cup - Qualification Asia,Ranking of second-placed teams - 8,FT,1570,Kuwait,1548,Jordan,0.0,0.0
+256260,2021-06-13,30,World Cup - Qualification Asia,Group H - 10,FT,17,South Korea,1551,Lebanon,2.0,1.0
+256256,2021-06-15,30,World Cup - Qualification Asia,Group F - 10,FT,12,Japan,1554,Kyrgyzstan,5.0,1.0
+256257,2021-06-15,30,World Cup - Qualification Asia,Ranking of second-placed teams - 10,FT,1536,Tajikistan,1556,Myanmar,4.0,0.0
+256255,2021-06-15,30,World Cup - Qualification Asia,Group E - 10,FT,1537,India,1553,Afghanistan,1.0,1.0
+256248,2021-06-15,30,World Cup - Qualification Asia,Group A - 10,FT,1555,Philippines,1549,Maldives,1.0,1.0
+256249,2021-06-15,30,World Cup - Qualification Asia,Group B - 10,FT,20,Australia,1548,Jordan,1.0,0.0
+256250,2021-06-15,30,World Cup - Qualification Asia,Group C - 10,FT,22,Iran,1567,Iraq,1.0,0.0
+256251,2021-06-15,30,World Cup - Qualification Asia,Group C - 10,FT,1547,Bahrain,4460,Hong Kong,4.0,0.0
+256258,2021-06-15,30,World Cup - Qualification Asia,Group G - 10,FT,1563,United Arab Emirates,1542,Vietnam,3.0,2.0
+256259,2021-06-15,30,World Cup - Qualification Asia,Group G - 10,FT,1564,Thailand,1538,Malaysia,0.0,1.0
+256254,2021-06-15,30,World Cup - Qualification Asia,Group E - 10,FT,1560,Bangladesh,1552,Oman,0.0,3.0
+256252,2021-06-15,30,World Cup - Qualification Asia,Group D - 10,FT,23,Saudi Arabia,1568,Uzbekistan,3.0,0.0
+256253,2021-06-15,30,World Cup - Qualification Asia,Group D - 10,FT,1562,Palestine,1550,Yemen,3.0,0.0
+256247,2021-06-15,30,World Cup - Qualification Asia,Ranking of second-placed teams - 10,FT,1566,China,1565,Syria,3.0,1.0
+256262,2021-06-15,30,World Cup - Qualification Asia,Group B - 10,FT,1557,Chinese Taipei,1570,Kuwait,1.0,2.0
+721203,2021-09-02,30,World Cup - Qualification Asia,3rd Round - 1,FT,12,Japan,1552,Oman,0.0,1.0
+721201,2021-09-02,30,World Cup - Qualification Asia,3rd Round - 1,FT,17,South Korea,1567,Iraq,0.0,0.0
+721200,2021-09-02,30,World Cup - Qualification Asia,3rd Round - 1,FT,22,Iran,1565,Syria,1.0,0.0
+721202,2021-09-02,30,World Cup - Qualification Asia,3rd Round - 1,FT,1563,United Arab Emirates,1551,Lebanon,0.0,0.0
+721204,2021-09-02,30,World Cup - Qualification Asia,3rd Round - 1,FT,20,Australia,1566,China,3.0,0.0
+721205,2021-09-02,30,World Cup - Qualification Asia,3rd Round - 1,FT,23,Saudi Arabia,1542,Vietnam,3.0,1.0
+721237,2021-09-07,30,World Cup - Qualification Asia,3rd Round - 2,FT,17,South Korea,1551,Lebanon,1.0,0.0
+721211,2021-09-07,30,World Cup - Qualification Asia,3rd Round - 2,FT,1542,Vietnam,20,Australia,0.0,1.0
+721209,2021-09-07,30,World Cup - Qualification Asia,3rd Round - 2,FT,1566,China,12,Japan,0.0,1.0
+721210,2021-09-07,30,World Cup - Qualification Asia,3rd Round - 2,FT,1552,Oman,23,Saudi Arabia,0.0,1.0
+721207,2021-09-07,30,World Cup - Qualification Asia,3rd Round - 2,FT,1565,Syria,1563,United Arab Emirates,1.0,1.0
+721206,2021-09-07,30,World Cup - Qualification Asia,3rd Round - 2,FT,1567,Iraq,22,Iran,0.0,3.0
+721212,2021-10-07,30,World Cup - Qualification Asia,3rd Round - 3,FT,17,South Korea,1565,Syria,2.0,1.0
+721214,2021-10-07,30,World Cup - Qualification Asia,3rd Round - 3,FT,1567,Iraq,1551,Lebanon,0.0,0.0
+721213,2021-10-07,30,World Cup - Qualification Asia,3rd Round - 3,FT,1563,United Arab Emirates,22,Iran,0.0,1.0
+721216,2021-10-07,30,World Cup - Qualification Asia,3rd Round - 3,FT,23,Saudi Arabia,12,Japan,1.0,0.0
+721217,2021-10-07,30,World Cup - Qualification Asia,3rd Round - 3,FT,1566,China,1542,Vietnam,3.0,2.0
+721215,2021-10-07,30,World Cup - Qualification Asia,3rd Round - 3,FT,20,Australia,1552,Oman,3.0,1.0
+721221,2021-10-12,30,World Cup - Qualification Asia,3rd Round - 4,FT,12,Japan,20,Australia,2.0,1.0
+721218,2021-10-12,30,World Cup - Qualification Asia,3rd Round - 4,FT,22,Iran,17,South Korea,1.0,1.0
+721223,2021-10-12,30,World Cup - Qualification Asia,3rd Round - 4,FT,1552,Oman,1542,Vietnam,3.0,1.0
+721220,2021-10-12,30,World Cup - Qualification Asia,3rd Round - 4,FT,1565,Syria,1551,Lebanon,2.0,3.0
+721219,2021-10-12,30,World Cup - Qualification Asia,3rd Round - 4,FT,1563,United Arab Emirates,1567,Iraq,2.0,2.0
+721222,2021-10-12,30,World Cup - Qualification Asia,3rd Round - 4,FT,23,Saudi Arabia,1566,China,3.0,2.0
+721227,2021-11-11,30,World Cup - Qualification Asia,3rd Round - 5,FT,20,Australia,23,Saudi Arabia,0.0,0.0
+721224,2021-11-11,30,World Cup - Qualification Asia,3rd Round - 5,FT,17,South Korea,1563,United Arab Emirates,1.0,0.0
+721229,2021-11-11,30,World Cup - Qualification Asia,3rd Round - 5,FT,1542,Vietnam,12,Japan,0.0,1.0
+721226,2021-11-11,30,World Cup - Qualification Asia,3rd Round - 5,FT,1551,Lebanon,22,Iran,1.0,2.0
+721228,2021-11-11,30,World Cup - Qualification Asia,3rd Round - 5,FT,1566,China,1552,Oman,1.0,1.0
+721225,2021-11-11,30,World Cup - Qualification Asia,3rd Round - 5,FT,1567,Iraq,1565,Syria,1.0,1.0
+721235,2021-11-16,30,World Cup - Qualification Asia,3rd Round - 6,FT,1542,Vietnam,23,Saudi Arabia,0.0,1.0
+721232,2021-11-16,30,World Cup - Qualification Asia,3rd Round - 6,FT,1551,Lebanon,1563,United Arab Emirates,0.0,1.0
+721233,2021-11-16,30,World Cup - Qualification Asia,3rd Round - 6,FT,1566,China,20,Australia,1.0,1.0
+721230,2021-11-16,30,World Cup - Qualification Asia,3rd Round - 6,FT,1567,Iraq,17,South Korea,0.0,3.0
+721234,2021-11-16,30,World Cup - Qualification Asia,3rd Round - 6,FT,1552,Oman,12,Japan,0.0,1.0
+721231,2021-11-16,30,World Cup - Qualification Asia,3rd Round - 6,FT,1565,Syria,22,Iran,0.0,3.0
+721240,2022-01-27,30,World Cup - Qualification Asia,3rd Round - 7,FT,20,Australia,1542,Vietnam,4.0,0.0
+721239,2022-01-27,30,World Cup - Qualification Asia,3rd Round - 7,FT,12,Japan,1566,China,2.0,0.0
+721208,2022-01-27,30,World Cup - Qualification Asia,3rd Round - 7,FT,1551,Lebanon,17,South Korea,0.0,1.0
+721236,2022-01-27,30,World Cup - Qualification Asia,3rd Round - 7,FT,22,Iran,1567,Iraq,1.0,0.0
+721238,2022-01-27,30,World Cup - Qualification Asia,3rd Round - 7,FT,1563,United Arab Emirates,1565,Syria,2.0,0.0
+721241,2022-01-27,30,World Cup - Qualification Asia,3rd Round - 7,FT,23,Saudi Arabia,1552,Oman,1.0,0.0
+721245,2022-02-01,30,World Cup - Qualification Asia,3rd Round - 8,FT,12,Japan,23,Saudi Arabia,2.0,0.0
+721247,2022-02-01,30,World Cup - Qualification Asia,3rd Round - 8,FT,1542,Vietnam,1566,China,3.0,1.0
+721244,2022-02-01,30,World Cup - Qualification Asia,3rd Round - 8,FT,1551,Lebanon,1567,Iraq,1.0,1.0
+721243,2022-02-01,30,World Cup - Qualification Asia,3rd Round - 8,FT,1565,Syria,17,South Korea,0.0,2.0
+721242,2022-02-01,30,World Cup - Qualification Asia,3rd Round - 8,FT,22,Iran,1563,United Arab Emirates,1.0,0.0
+721246,2022-02-01,30,World Cup - Qualification Asia,3rd Round - 8,FT,1552,Oman,20,Australia,2.0,2.0
+721251,2022-03-24,30,World Cup - Qualification Asia,3rd Round - 9,FT,20,Australia,12,Japan,0.0,2.0
+721248,2022-03-24,30,World Cup - Qualification Asia,3rd Round - 9,FT,17,South Korea,22,Iran,2.0,0.0
+721253,2022-03-24,30,World Cup - Qualification Asia,3rd Round - 9,FT,1542,Vietnam,1552,Oman,0.0,1.0
+721250,2022-03-24,30,World Cup - Qualification Asia,3rd Round - 9,FT,1551,Lebanon,1565,Syria,0.0,3.0
+721252,2022-03-24,30,World Cup - Qualification Asia,3rd Round - 9,FT,1566,China,23,Saudi Arabia,1.0,1.0
+721249,2022-03-24,30,World Cup - Qualification Asia,3rd Round - 9,FT,1567,Iraq,1563,United Arab Emirates,1.0,0.0
+721257,2022-03-29,30,World Cup - Qualification Asia,3rd Round - 10,FT,12,Japan,1542,Vietnam,1.0,1.0
+721254,2022-03-29,30,World Cup - Qualification Asia,3rd Round - 10,FT,22,Iran,1551,Lebanon,2.0,0.0
+721255,2022-03-29,30,World Cup - Qualification Asia,3rd Round - 10,FT,1563,United Arab Emirates,17,South Korea,1.0,0.0
+721256,2022-03-29,30,World Cup - Qualification Asia,3rd Round - 10,FT,1565,Syria,1567,Iraq,1.0,1.0
+721259,2022-03-29,30,World Cup - Qualification Asia,3rd Round - 10,FT,1552,Oman,1566,China,2.0,0.0
+721258,2022-03-29,30,World Cup - Qualification Asia,3rd Round - 10,FT,23,Saudi Arabia,20,Australia,1.0,0.0
+854571,2022-06-07,30,World Cup - Qualification Asia,4th Round,FT,1563,United Arab Emirates,20,Australia,1.0,2.0

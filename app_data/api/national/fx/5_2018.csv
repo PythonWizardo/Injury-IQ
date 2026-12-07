@@ -1,0 +1,143 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+132598,2018-09-06,5,UEFA Nations League,League D - 1,FT,1095,Kazakhstan,1104,Georgia,0,2
+132599,2018-09-06,5,UEFA Nations League,League D - 1,FT,1094,Armenia,1107,Liechtenstein,2,1
+132508,2018-09-06,5,UEFA Nations League,League A - 1,FT,25,Germany,2,France,0,0
+132533,2018-09-06,5,UEFA Nations League,League B - 1,FT,767,Wales,776,Rep. Of Ireland,4,1
+132532,2018-09-06,5,UEFA Nations League,League B - 1,FT,770,Czech Republic,772,Ukraine,1,2
+132557,2018-09-06,5,UEFA Nations League,League C - 1,FT,1090,Norway,1106,Cyprus,2,0
+132556,2018-09-06,5,UEFA Nations League,League C - 1,FT,1091,Slovenia,1103,Bulgaria,1,2
+132600,2018-09-06,5,UEFA Nations League,League D - 1,FT,1092,Latvia,1110,andorra,0,0
+132601,2018-09-06,5,UEFA Nations League,League D - 1,FT,1093,Gibraltar,1105,FYR Macedonia,0,2
+132602,2018-09-07,5,UEFA Nations League,League D - 1,FT,1096,Azerbaijan,1111,Kosovo,0,0
+132509,2018-09-07,5,UEFA Nations League,League A - 1,FT,768,Italy,24,Poland,1,1
+132560,2018-09-07,5,UEFA Nations League,League C - 1,FT,774,Romania,1109,Montenegro,0,0
+132534,2018-09-07,5,UEFA Nations League,League B - 1,FT,777,Türkiye,4,Russia,1,2
+132558,2018-09-07,5,UEFA Nations League,League C - 1,FT,778,Albania,1116,Israel,1,0
+132559,2018-09-07,5,UEFA Nations League,League C - 1,FT,1097,Lithuania,14,Serbia,0,1
+132603,2018-09-07,5,UEFA Nations League,League D - 1,FT,1098,Faroe Islands,1112,Malta,3,1
+132535,2018-09-08,5,UEFA Nations League,League B - 1,FT,771,Northern Ireland,1113,Bosnia & Herzegovina,1,2
+132510,2018-09-08,5,UEFA Nations League,League A - 1,FT,15,Switzerland,18,Iceland,6,0
+132561,2018-09-08,5,UEFA Nations League,League C - 1,FT,1099,Finland,769,Hungary,1,0
+132604,2018-09-08,5,UEFA Nations League,League D - 1,FT,1100,Belarus,1115,San Marino,5,0
+132511,2018-09-08,5,UEFA Nations League,League A - 1,FT,10,England,9,Spain,1,2
+132562,2018-09-08,5,UEFA Nations League,League C - 1,FT,1101,Estonia,1117,Greece,0,1
+132605,2018-09-08,5,UEFA Nations League,League D - 1,FT,1102,Luxembourg,1114,Moldova,4,0
+132536,2018-09-09,5,UEFA Nations League,League B - 2,FT,772,Ukraine,773,Slovakia,1,0
+132537,2018-09-09,5,UEFA Nations League,League B - 2,FT,21,Denmark,767,Wales,2,0
+132563,2018-09-09,5,UEFA Nations League,League C - 2,FT,1103,Bulgaria,1090,Norway,1,0
+132606,2018-09-09,5,UEFA Nations League,League D - 2,FT,1104,Georgia,1092,Latvia,1,0
+132607,2018-09-09,5,UEFA Nations League,League D - 2,FT,1105,FYR Macedonia,1094,Armenia,2,0
+132512,2018-09-09,5,UEFA Nations League,League A - 2,FT,2,France,1118,Netherlands,2,1
+132564,2018-09-09,5,UEFA Nations League,League C - 2,FT,1106,Cyprus,1091,Slovenia,2,1
+132608,2018-09-09,5,UEFA Nations League,League D - 2,FT,1107,Liechtenstein,1093,Gibraltar,2,0
+132538,2018-09-10,5,UEFA Nations League,League B - 2,FT,5,Sweden,777,Türkiye,2,3
+132566,2018-09-10,5,UEFA Nations League,League C - 2,FT,14,Serbia,774,Romania,2,2
+132513,2018-09-10,5,UEFA Nations League,League A - 2,FT,27,Portugal,768,Italy,1,0
+132565,2018-09-10,5,UEFA Nations League,League C - 2,FT,1108,Scotland,778,Albania,2,0
+132567,2018-09-10,5,UEFA Nations League,League C - 2,FT,1109,Montenegro,1097,Lithuania,2,0
+132609,2018-09-10,5,UEFA Nations League,League D - 2,FT,1110,andorra,1095,Kazakhstan,1,1
+132610,2018-09-10,5,UEFA Nations League,League D - 2,FT,1111,Kosovo,1098,Faroe Islands,2,0
+132611,2018-09-10,5,UEFA Nations League,League D - 2,FT,1112,Malta,1096,Azerbaijan,1,1
+132515,2018-09-11,5,UEFA Nations League,League A - 2,FT,9,Spain,3,Croatia,6,0
+132514,2018-09-11,5,UEFA Nations League,League A - 2,FT,18,Iceland,1,Belgium,0,3
+132568,2018-09-11,5,UEFA Nations League,League C - 2,FT,769,Hungary,1117,Greece,2,1
+132569,2018-09-11,5,UEFA Nations League,League C - 2,FT,1099,Finland,1101,Estonia,1,0
+132539,2018-09-11,5,UEFA Nations League,League B - 2,FT,1113,Bosnia & Herzegovina,775,Austria,1,0
+132613,2018-09-11,5,UEFA Nations League,League D - 2,FT,1114,Moldova,1100,Belarus,0,0
+132612,2018-09-11,5,UEFA Nations League,League D - 2,FT,1115,San Marino,1102,Luxembourg,0,3
+132516,2018-10-11,5,UEFA Nations League,League A - 3,FT,24,Poland,27,Portugal,2,3
+132571,2018-10-11,5,UEFA Nations League,League C - 3,FT,1097,Lithuania,774,Romania,1,2
+132614,2018-10-11,5,UEFA Nations League,League D - 3,FT,1098,Faroe Islands,1096,Azerbaijan,0,3
+132572,2018-10-11,5,UEFA Nations League,League C - 3,FT,1109,Montenegro,14,Serbia,0,2
+132615,2018-10-11,5,UEFA Nations League,League D - 3,FT,1111,Kosovo,1112,Malta,3,1
+132570,2018-10-11,5,UEFA Nations League,League C - 3,FT,1116,Israel,1108,Scotland,2,1
+132540,2018-10-11,5,UEFA Nations League,League B - 3,FT,4,Russia,5,Sweden,0,0
+132517,2018-10-12,5,UEFA Nations League,League A - 3,FT,1,Belgium,15,Switzerland,2,1
+132518,2018-10-12,5,UEFA Nations League,League A - 3,FT,3,Croatia,10,England,0,0
+132541,2018-10-12,5,UEFA Nations League,League B - 3,FT,775,Austria,771,Northern Ireland,1,0
+132616,2018-10-12,5,UEFA Nations League,League D - 3,FT,1100,Belarus,1102,Luxembourg,1,0
+132574,2018-10-12,5,UEFA Nations League,League C - 3,FT,1101,Estonia,1099,Finland,0,1
+132617,2018-10-12,5,UEFA Nations League,League D - 3,FT,1114,Moldova,1115,San Marino,2,0
+132573,2018-10-12,5,UEFA Nations League,League C - 3,FT,1117,Greece,769,Hungary,1,0
+132542,2018-10-13,5,UEFA Nations League,League B - 3,FT,773,Slovakia,770,Czech Republic,1,2
+132575,2018-10-13,5,UEFA Nations League,League C - 3,FT,1090,Norway,1091,Slovenia,1,0
+132619,2018-10-13,5,UEFA Nations League,League D - 3,FT,1092,Latvia,1095,Kazakhstan,1,1
+132620,2018-10-13,5,UEFA Nations League,League D - 3,FT,1094,Armenia,1093,Gibraltar,0,1
+132618,2018-10-13,5,UEFA Nations League,League D - 3,FT,1104,Georgia,1110,andorra,3,0
+132543,2018-10-13,5,UEFA Nations League,League B - 3,FT,776,Rep. Of Ireland,21,Denmark,0,0
+132576,2018-10-13,5,UEFA Nations League,League C - 3,FT,1103,Bulgaria,1106,Cyprus,2,1
+132621,2018-10-13,5,UEFA Nations League,League D - 3,FT,1105,FYR Macedonia,1107,Liechtenstein,4,1
+132519,2018-10-13,5,UEFA Nations League,League A - 3,FT,1118,Netherlands,25,Germany,3,0
+132577,2018-10-14,5,UEFA Nations League,League C - 4,FT,774,Romania,14,Serbia,0,0
+132544,2018-10-14,5,UEFA Nations League,League B - 4,FT,4,Russia,777,Türkiye,2,0
+132622,2018-10-14,5,UEFA Nations League,League D - 4,FT,1096,Azerbaijan,1112,Malta,1,1
+132623,2018-10-14,5,UEFA Nations League,League D - 4,FT,1098,Faroe Islands,1111,Kosovo,1,1
+132520,2018-10-14,5,UEFA Nations League,League A - 4,FT,24,Poland,768,Italy,0,1
+132579,2018-10-14,5,UEFA Nations League,League C - 4,FT,1097,Lithuania,1109,Montenegro,1,4
+132578,2018-10-14,5,UEFA Nations League,League C - 4,FT,1116,Israel,778,Albania,2,0
+132522,2018-10-15,5,UEFA Nations League,League A - 4,FT,9,Spain,10,England,2,3
+132521,2018-10-15,5,UEFA Nations League,League A - 4,FT,18,Iceland,15,Switzerland,1,2
+132581,2018-10-15,5,UEFA Nations League,League C - 4,FT,1099,Finland,1117,Greece,2,0
+132624,2018-10-15,5,UEFA Nations League,League D - 4,FT,1100,Belarus,1114,Moldova,0,0
+132580,2018-10-15,5,UEFA Nations League,League C - 4,FT,1101,Estonia,769,Hungary,3,3
+132625,2018-10-15,5,UEFA Nations League,League D - 4,FT,1102,Luxembourg,1115,San Marino,3,0
+132545,2018-10-15,5,UEFA Nations League,League B - 4,FT,1113,Bosnia & Herzegovina,771,Northern Ireland,2,0
+132626,2018-10-16,5,UEFA Nations League,League D - 4,FT,1095,Kazakhstan,1110,andorra,4,0
+132627,2018-10-16,5,UEFA Nations League,League D - 4,FT,1094,Armenia,1105,FYR Macedonia,4,0
+132523,2018-10-16,5,UEFA Nations League,League A - 4,FT,2,France,25,Germany,2,1
+132546,2018-10-16,5,UEFA Nations League,League B - 4,FT,772,Ukraine,770,Czech Republic,1,0
+132547,2018-10-16,5,UEFA Nations League,League B - 4,FT,776,Rep. Of Ireland,767,Wales,0,1
+132582,2018-10-16,5,UEFA Nations League,League C - 4,FT,1090,Norway,1103,Bulgaria,1,0
+132583,2018-10-16,5,UEFA Nations League,League C - 4,FT,1091,Slovenia,1106,Cyprus,1,1
+132628,2018-10-16,5,UEFA Nations League,League D - 4,FT,1092,Latvia,1104,Georgia,0,3
+132629,2018-10-16,5,UEFA Nations League,League D - 4,FT,1093,Gibraltar,1107,Liechtenstein,2,1
+132630,2018-11-15,5,UEFA Nations League,League D - 5,FT,1095,Kazakhstan,1092,Latvia,1,1
+132524,2018-11-15,5,UEFA Nations League,League A - 5,FT,1,Belgium,18,Iceland,2,0
+132525,2018-11-15,5,UEFA Nations League,League A - 5,FT,3,Croatia,9,Spain,3,2
+132584,2018-11-15,5,UEFA Nations League,League C - 5,FT,769,Hungary,1101,Estonia,2,0
+132548,2018-11-15,5,UEFA Nations League,League B - 5,FT,775,Austria,1113,Bosnia & Herzegovina,0,0
+132633,2018-11-15,5,UEFA Nations League,League D - 5,FT,1102,Luxembourg,1100,Belarus,0,2
+132631,2018-11-15,5,UEFA Nations League,League D - 5,FT,1110,andorra,1104,Georgia,1,1
+132632,2018-11-15,5,UEFA Nations League,League D - 5,FT,1115,San Marino,1114,Moldova,0,1
+132585,2018-11-15,5,UEFA Nations League,League C - 5,FT,1117,Greece,1099,Finland,1,0
+132550,2018-11-16,5,UEFA Nations League,League B - 5,FT,767,Wales,21,Denmark,1,2
+132549,2018-11-16,5,UEFA Nations League,League B - 5,FT,773,Slovakia,772,Ukraine,4,1
+132587,2018-11-16,5,UEFA Nations League,League C - 5,FT,1091,Slovenia,1090,Norway,1,1
+132634,2018-11-16,5,UEFA Nations League,League D - 5,FT,1093,Gibraltar,1094,Armenia,2,6
+132586,2018-11-16,5,UEFA Nations League,League C - 5,FT,1106,Cyprus,1103,Bulgaria,1,1
+132635,2018-11-16,5,UEFA Nations League,League D - 5,FT,1107,Liechtenstein,1105,FYR Macedonia,0,2
+132526,2018-11-16,5,UEFA Nations League,League A - 5,FT,1118,Netherlands,2,France,2,0
+132588,2018-11-17,5,UEFA Nations League,League C - 5,FT,14,Serbia,1109,Montenegro,2,1
+132551,2018-11-17,5,UEFA Nations League,League B - 5,FT,777,Türkiye,5,Sweden,0,1
+132636,2018-11-17,5,UEFA Nations League,League D - 5,FT,1096,Azerbaijan,1098,Faroe Islands,2,0
+132637,2018-11-17,5,UEFA Nations League,League D - 5,FT,1112,Malta,1111,Kosovo,0,5
+132527,2018-11-17,5,UEFA Nations League,League A - 5,FT,768,Italy,27,Portugal,0,0
+132590,2018-11-17,5,UEFA Nations League,League C - 5,FT,774,Romania,1097,Lithuania,3,0
+132589,2018-11-17,5,UEFA Nations League,League C - 5,FT,778,Albania,1108,Scotland,0,4
+132528,2018-11-18,5,UEFA Nations League,League A - 6,FT,10,England,3,Croatia,2,1
+132552,2018-11-18,5,UEFA Nations League,League B - 6,FT,771,Northern Ireland,775,Austria,1,2
+132638,2018-11-18,5,UEFA Nations League,League D - 6,FT,1114,Moldova,1102,Luxembourg,1,1
+132639,2018-11-18,5,UEFA Nations League,League D - 6,FT,1115,San Marino,1100,Belarus,0,2
+132529,2018-11-18,5,UEFA Nations League,League A - 6,FT,15,Switzerland,1,Belgium,5,2
+132591,2018-11-18,5,UEFA Nations League,League C - 6,FT,769,Hungary,1099,Finland,2,0
+132592,2018-11-18,5,UEFA Nations League,League C - 6,FT,1117,Greece,1101,Estonia,0,1
+132641,2018-11-19,5,UEFA Nations League,League D - 6,FT,1104,Georgia,1095,Kazakhstan,2,1
+132640,2018-11-19,5,UEFA Nations League,League D - 6,FT,1110,andorra,1092,Latvia,0,0
+132554,2018-11-19,5,UEFA Nations League,League B - 6,FT,21,Denmark,776,Rep. Of Ireland,0,0
+132530,2018-11-19,5,UEFA Nations League,League A - 6,FT,25,Germany,1118,Netherlands,2,2
+132553,2018-11-19,5,UEFA Nations League,League B - 6,FT,770,Czech Republic,773,Slovakia,1,0
+132593,2018-11-19,5,UEFA Nations League,League C - 6,FT,1103,Bulgaria,1091,Slovenia,1,1
+132642,2018-11-19,5,UEFA Nations League,League D - 6,FT,1105,FYR Macedonia,1093,Gibraltar,4,0
+132594,2018-11-19,5,UEFA Nations League,League C - 6,FT,1106,Cyprus,1090,Norway,0,2
+132643,2018-11-19,5,UEFA Nations League,League D - 6,FT,1107,Liechtenstein,1094,Armenia,2,2
+132555,2018-11-20,5,UEFA Nations League,League B - 6,FT,5,Sweden,4,Russia,2,0
+132596,2018-11-20,5,UEFA Nations League,League C - 6,FT,14,Serbia,1097,Lithuania,4,1
+132531,2018-11-20,5,UEFA Nations League,League A - 6,FT,27,Portugal,24,Poland,1,1
+132595,2018-11-20,5,UEFA Nations League,League C - 6,FT,1108,Scotland,1116,Israel,3,2
+132597,2018-11-20,5,UEFA Nations League,League C - 6,FT,1109,Montenegro,774,Romania,0,1
+132644,2018-11-20,5,UEFA Nations League,League D - 6,FT,1111,Kosovo,1096,Azerbaijan,4,0
+132645,2018-11-20,5,UEFA Nations League,League D - 6,FT,1112,Malta,1098,Faroe Islands,1,1
+132506,2019-06-05,5,UEFA Nations League,Semi-finals,FT,27,Portugal,15,Switzerland,3,1
+132507,2019-06-06,5,UEFA Nations League,Semi-finals,AET,1118,Netherlands,10,England,3,1
+157412,2019-06-09,5,UEFA Nations League,3rd Place Final,PEN,15,Switzerland,10,England,0,0
+157411,2019-06-09,5,UEFA Nations League,Final,FT,27,Portugal,1118,Netherlands,1,0

@@ -1,0 +1,32 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1371356,2025-06-15,22,CONCACAF Gold Cup,Group Stage - 1,FT,16,Mexico,5532,Dominican Republic,3,2
+1371357,2025-06-15,22,CONCACAF Gold Cup,Group Stage - 1,FT,2384,USA,5168,Trinidad and Tobago,5,0
+1371358,2025-06-16,22,CONCACAF Gold Cup,Group Stage - 1,FT,2386,Haiti,23,Saudi Arabia,0,1
+1371359,2025-06-16,22,CONCACAF Gold Cup,Group Stage - 1,FT,29,Costa Rica,8171,Suriname,4,3
+1371360,2025-06-16,22,CONCACAF Gold Cup,Group Stage - 1,FT,11,Panama,10983,Guadeloupe,5,2
+1371361,2025-06-17,22,CONCACAF Gold Cup,Group Stage - 1,FT,2385,Jamaica,5161,Guatemala,0,1
+1371362,2025-06-18,22,CONCACAF Gold Cup,Group Stage - 1,FT,5530,Curaçao,5159,El Salvador,0,0
+1371363,2025-06-18,22,CONCACAF Gold Cup,Group Stage - 1,FT,5529,Canada,4672,Honduras,6,0
+1371364,2025-06-18,22,CONCACAF Gold Cup,Group Stage - 2,FT,29,Costa Rica,5532,Dominican Republic,2,1
+1371365,2025-06-19,22,CONCACAF Gold Cup,Group Stage - 2,FT,8171,Suriname,16,Mexico,0,2
+1371366,2025-06-19,22,CONCACAF Gold Cup,Group Stage - 2,FT,5168,Trinidad and Tobago,2386,Haiti,1,1
+1371367,2025-06-20,22,CONCACAF Gold Cup,Group Stage - 2,FT,23,Saudi Arabia,2384,USA,0,1
+1371368,2025-06-20,22,CONCACAF Gold Cup,Group Stage - 2,FT,2385,Jamaica,10983,Guadeloupe,2,1
+1371369,2025-06-21,22,CONCACAF Gold Cup,Group Stage - 2,FT,5161,Guatemala,11,Panama,0,1
+1371370,2025-06-21,22,CONCACAF Gold Cup,Group Stage - 2,FT,5530,Curaçao,5529,Canada,1,1
+1371371,2025-06-22,22,CONCACAF Gold Cup,Group Stage - 2,FT,4672,Honduras,5159,El Salvador,2,0
+1371372,2025-06-22,22,CONCACAF Gold Cup,Group Stage - 3,FT,23,Saudi Arabia,5168,Trinidad and Tobago,1,1
+1371373,2025-06-22,22,CONCACAF Gold Cup,Group Stage - 3,FT,2384,USA,2386,Haiti,2,1
+1371374,2025-06-23,22,CONCACAF Gold Cup,Group Stage - 3,FT,16,Mexico,29,Costa Rica,0,0
+1371375,2025-06-23,22,CONCACAF Gold Cup,Group Stage - 3,FT,5532,Dominican Republic,8171,Suriname,0,0
+1371377,2025-06-24,22,CONCACAF Gold Cup,Group Stage - 3,FT,11,Panama,2385,Jamaica,4,1
+1371376,2025-06-24,22,CONCACAF Gold Cup,Group Stage - 3,FT,10983,Guadeloupe,5161,Guatemala,2,3
+1371379,2025-06-25,22,CONCACAF Gold Cup,Group Stage - 3,FT,4672,Honduras,5530,Curaçao,2,1
+1371378,2025-06-25,22,CONCACAF Gold Cup,Group Stage - 3,FT,5529,Canada,5159,El Salvador,2,0
+1383917,2025-06-28,22,CONCACAF Gold Cup,Quarter-finals,PEN,11,Panama,4672,Honduras,1,1
+1383570,2025-06-29,22,CONCACAF Gold Cup,Quarter-finals,FT,16,Mexico,23,Saudi Arabia,2,0
+1383918,2025-06-29,22,CONCACAF Gold Cup,Quarter-finals,PEN,5529,Canada,5161,Guatemala,1,1
+1383571,2025-06-29,22,CONCACAF Gold Cup,Quarter-finals,PEN,2384,USA,29,Costa Rica,2,2
+1390638,2025-07-02,22,CONCACAF Gold Cup,Semi-finals,FT,2384,USA,5161,Guatemala,2,1
+1390639,2025-07-03,22,CONCACAF Gold Cup,Semi-finals,FT,16,Mexico,4672,Honduras,1,0
+1391246,2025-07-06,22,CONCACAF Gold Cup,Final,FT,2384,USA,16,Mexico,1,2

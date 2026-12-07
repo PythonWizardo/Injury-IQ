@@ -1,0 +1,63 @@
+league_id,name,season,players
+37,World Cup - Qualification Intercontinental Play-offs,2014,False
+37,World Cup - Qualification Intercontinental Play-offs,2018,True
+37,World Cup - Qualification Intercontinental Play-offs,2022,True
+37,World Cup - Qualification Intercontinental Play-offs,2026,True
+22,CONCACAF Gold Cup,2015,False
+22,CONCACAF Gold Cup,2017,False
+22,CONCACAF Gold Cup,2019,False
+22,CONCACAF Gold Cup,2021,True
+22,CONCACAF Gold Cup,2023,True
+22,CONCACAF Gold Cup,2025,True
+10,Friendlies,2017,False
+10,Friendlies,2018,False
+10,Friendlies,2019,False
+10,Friendlies,2020,False
+10,Friendlies,2021,False
+10,Friendlies,2022,True
+10,Friendlies,2023,True
+10,Friendlies,2024,True
+10,Friendlies,2025,True
+10,Friendlies,2026,True
+5,UEFA Nations League,2018,True
+5,UEFA Nations League,2020,True
+5,UEFA Nations League,2022,True
+5,UEFA Nations League,2024,True
+5,UEFA Nations League,2026,True
+31,World Cup - Qualification CONCACAF,2018,True
+31,World Cup - Qualification CONCACAF,2022,True
+31,World Cup - Qualification CONCACAF,2026,True
+32,World Cup - Qualification Europe,2018,True
+32,World Cup - Qualification Europe,2020,True
+32,World Cup - Qualification Europe,2024,True
+33,World Cup - Qualification Oceania,2018,False
+33,World Cup - Qualification Oceania,2022,False
+33,World Cup - Qualification Oceania,2026,False
+34,World Cup - Qualification South America,2018,True
+34,World Cup - Qualification South America,2022,True
+34,World Cup - Qualification South America,2026,True
+29,World Cup - Qualification Africa,2018,False
+29,World Cup - Qualification Africa,2022,True
+29,World Cup - Qualification Africa,2023,True
+30,World Cup - Qualification Asia,2018,True
+30,World Cup - Qualification Asia,2022,True
+30,World Cup - Qualification Asia,2026,True
+808,CONCACAF Nations League - Qualification,2018,False
+35,Asian Cup - Qualification,2019,False
+35,Asian Cup - Qualification,2022,False
+35,Asian Cup - Qualification,2024,False
+536,CONCACAF Nations League,2020,False
+536,CONCACAF Nations League,2022,True
+536,CONCACAF Nations League,2023,True
+536,CONCACAF Nations League,2024,True
+536,CONCACAF Nations League,2025,True
+36,Africa Cup of Nations - Qualification,2021,False
+36,Africa Cup of Nations - Qualification,2023,False
+36,Africa Cup of Nations - Qualification,2025,False
+36,Africa Cup of Nations - Qualification,2027,True
+858,CONCACAF Gold Cup - Qualification,2021,False
+858,CONCACAF Gold Cup - Qualification,2023,False
+858,CONCACAF Gold Cup - Qualification,2025,False
+960,Euro Championship - Qualification,2023,True
+1163,African Nations Championship - Qualification,2024,False
+1169,EAFF E-1 Football Championship - Qualification,2025,False

@@ -1,0 +1,279 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+256396,2016-09-04,32,World Cup - Qualification Europe,1st Round - 1,FT,21,Denmark,1094,Armenia,1,0
+256399,2016-09-04,32,World Cup - Qualification Europe,1st Round - 1,FT,773,Slovakia,10,England,0,1
+256397,2016-09-04,32,World Cup - Qualification Europe,1st Round - 1,FT,1095,Kazakhstan,24,Poland,2,2
+256398,2016-09-04,32,World Cup - Qualification Europe,1st Round - 1,FT,1097,Lithuania,1091,Slovenia,2,2
+256395,2016-09-04,32,World Cup - Qualification Europe,1st Round - 1,FT,1115,San Marino,1096,Azerbaijan,0,1
+256400,2016-09-04,32,World Cup - Qualification Europe,1st Round - 1,FT,770,Czech Republic,771,Northern Ireland,0,0
+256402,2016-09-04,32,World Cup - Qualification Europe,1st Round - 1,FT,774,Romania,1109,Montenegro,1,1
+256401,2016-09-04,32,World Cup - Qualification Europe,1st Round - 1,FT,1090,Norway,25,Germany,0,3
+256403,2016-09-04,32,World Cup - Qualification Europe,1st Round - 1,FT,1112,Malta,1108,Scotland,1,5
+256404,2016-09-05,32,World Cup - Qualification Europe,1st Round - 1,FT,1104,Georgia,775,Austria,1,2
+256409,2016-09-05,32,World Cup - Qualification Europe,1st Round - 1,FT,3,Croatia,777,Türkiye,1,1
+256408,2016-09-05,32,World Cup - Qualification Europe,1st Round - 1,FT,9,Spain,1107,Liechtenstein,8,0
+256405,2016-09-05,32,World Cup - Qualification Europe,1st Round - 1,FT,14,Serbia,776,Rep. Of Ireland,2,2
+256406,2016-09-05,32,World Cup - Qualification Europe,1st Round - 1,FT,767,Wales,1114,Moldova,4,0
+256410,2016-09-05,32,World Cup - Qualification Europe,1st Round - 1,FT,772,Ukraine,18,Iceland,1,1
+256411,2016-09-05,32,World Cup - Qualification Europe,1st Round - 1,FT,1099,Finland,1111,Kosovo,1,1
+256407,2016-09-05,32,World Cup - Qualification Europe,1st Round - 1,FT,1116,Israel,768,Italy,1,3
+256412,2016-09-06,32,World Cup - Qualification Europe,1st Round - 1,FT,778,Albania,1105,FYR Macedonia,2,1
+256415,2016-09-06,32,World Cup - Qualification Europe,1st Round - 1,FT,5,Sweden,1118,Netherlands,1,1
+256418,2016-09-06,32,World Cup - Qualification Europe,1st Round - 1,FT,15,Switzerland,27,Portugal,2,0
+256421,2016-09-06,32,World Cup - Qualification Europe,1st Round - 1,FT,1093,Gibraltar,1117,Greece,1,4
+256417,2016-09-06,32,World Cup - Qualification Europe,1st Round - 1,FT,1098,Faroe Islands,769,Hungary,0,0
+256413,2016-09-06,32,World Cup - Qualification Europe,1st Round - 1,FT,1100,Belarus,2,France,0,0
+256414,2016-09-06,32,World Cup - Qualification Europe,1st Round - 1,FT,1103,Bulgaria,1102,Luxembourg,4,3
+256420,2016-09-06,32,World Cup - Qualification Europe,1st Round - 1,FT,1106,Cyprus,1,Belgium,0,3
+256416,2016-09-06,32,World Cup - Qualification Europe,1st Round - 1,FT,1110,andorra,1092,Latvia,0,1
+256419,2016-09-06,32,World Cup - Qualification Europe,1st Round - 1,FT,1113,Bosnia & Herzegovina,1101,Estonia,5,0
+256428,2016-10-06,32,World Cup - Qualification Europe,1st Round - 2,FT,18,Iceland,1099,Finland,3,2
+256426,2016-10-06,32,World Cup - Qualification Europe,1st Round - 2,FT,768,Italy,9,Spain,1,1
+256422,2016-10-06,32,World Cup - Qualification Europe,1st Round - 2,FT,775,Austria,767,Wales,2,2
+256424,2016-10-06,32,World Cup - Qualification Europe,1st Round - 2,FT,776,Rep. Of Ireland,1104,Georgia,1,0
+256429,2016-10-06,32,World Cup - Qualification Europe,1st Round - 2,FT,777,Türkiye,772,Ukraine,2,2
+256425,2016-10-06,32,World Cup - Qualification Europe,1st Round - 2,FT,1105,FYR Macedonia,1116,Israel,1,2
+256427,2016-10-06,32,World Cup - Qualification Europe,1st Round - 2,FT,1107,Liechtenstein,778,Albania,0,2
+256430,2016-10-06,32,World Cup - Qualification Europe,1st Round - 2,FT,1111,Kosovo,3,Croatia,0,6
+256423,2016-10-06,32,World Cup - Qualification Europe,1st Round - 2,FT,1114,Moldova,14,Serbia,0,3
+256437,2016-10-07,32,World Cup - Qualification Europe,1st Round - 2,FT,1,Belgium,1113,Bosnia & Herzegovina,4,0
+256431,2016-10-07,32,World Cup - Qualification Europe,1st Round - 2,FT,2,France,1103,Bulgaria,4,1
+256436,2016-10-07,32,World Cup - Qualification Europe,1st Round - 2,FT,27,Portugal,1110,andorra,6,0
+256434,2016-10-07,32,World Cup - Qualification Europe,1st Round - 2,FT,769,Hungary,15,Switzerland,2,3
+256435,2016-10-07,32,World Cup - Qualification Europe,1st Round - 2,FT,1092,Latvia,1098,Faroe Islands,0,2
+256439,2016-10-07,32,World Cup - Qualification Europe,1st Round - 2,FT,1101,Estonia,1093,Gibraltar,4,0
+256432,2016-10-07,32,World Cup - Qualification Europe,1st Round - 2,FT,1102,Luxembourg,5,Sweden,0,1
+256438,2016-10-07,32,World Cup - Qualification Europe,1st Round - 2,FT,1117,Greece,1106,Cyprus,2,0
+256433,2016-10-07,32,World Cup - Qualification Europe,1st Round - 2,FT,1118,Netherlands,1100,Belarus,4,1
+256443,2016-10-08,32,World Cup - Qualification Europe,1st Round - 2,FT,10,England,1112,Malta,2,0
+256441,2016-10-08,32,World Cup - Qualification Europe,1st Round - 2,FT,1094,Armenia,774,Romania,0,5
+256440,2016-10-08,32,World Cup - Qualification Europe,1st Round - 2,FT,1096,Azerbaijan,1090,Norway,1,0
+256442,2016-10-08,32,World Cup - Qualification Europe,1st Round - 2,FT,1109,Montenegro,1095,Kazakhstan,5,0
+256446,2016-10-08,32,World Cup - Qualification Europe,1st Round - 2,FT,24,Poland,21,Denmark,3,2
+256444,2016-10-08,32,World Cup - Qualification Europe,1st Round - 2,FT,25,Germany,770,Czech Republic,3,0
+256445,2016-10-08,32,World Cup - Qualification Europe,1st Round - 2,FT,771,Northern Ireland,1115,San Marino,4,0
+256448,2016-10-08,32,World Cup - Qualification Europe,1st Round - 2,FT,1091,Slovenia,773,Slovakia,1,0
+256447,2016-10-08,32,World Cup - Qualification Europe,1st Round - 2,FT,1108,Scotland,1097,Lithuania,1,1
+256449,2016-10-09,32,World Cup - Qualification Europe,1st Round - 3,FT,767,Wales,1104,Georgia,1,1
+256452,2016-10-09,32,World Cup - Qualification Europe,1st Round - 3,FT,772,Ukraine,1111,Kosovo,3,0
+256451,2016-10-09,32,World Cup - Qualification Europe,1st Round - 3,FT,1099,Finland,3,Croatia,0,1
+256450,2016-10-09,32,World Cup - Qualification Europe,1st Round - 3,FT,1116,Israel,1107,Liechtenstein,2,1
+256454,2016-10-09,32,World Cup - Qualification Europe,1st Round - 3,FT,14,Serbia,775,Austria,3,2
+256457,2016-10-09,32,World Cup - Qualification Europe,1st Round - 3,FT,18,Iceland,777,Türkiye,2,0
+256455,2016-10-09,32,World Cup - Qualification Europe,1st Round - 3,FT,778,Albania,9,Spain,0,2
+256456,2016-10-09,32,World Cup - Qualification Europe,1st Round - 3,FT,1105,FYR Macedonia,768,Italy,2,3
+256453,2016-10-09,32,World Cup - Qualification Europe,1st Round - 3,FT,1114,Moldova,776,Rep. Of Ireland,1,3
+256460,2016-10-10,32,World Cup - Qualification Europe,1st Round - 3,FT,5,Sweden,1103,Bulgaria,3,0
+256463,2016-10-10,32,World Cup - Qualification Europe,1st Round - 3,FT,1092,Latvia,769,Hungary,0,2
+256466,2016-10-10,32,World Cup - Qualification Europe,1st Round - 3,FT,1093,Gibraltar,1,Belgium,0,6
+256462,2016-10-10,32,World Cup - Qualification Europe,1st Round - 3,FT,1098,Faroe Islands,27,Portugal,0,6
+256458,2016-10-10,32,World Cup - Qualification Europe,1st Round - 3,FT,1100,Belarus,1102,Luxembourg,1,1
+256465,2016-10-10,32,World Cup - Qualification Europe,1st Round - 3,FT,1101,Estonia,1117,Greece,0,2
+256461,2016-10-10,32,World Cup - Qualification Europe,1st Round - 3,FT,1110,andorra,15,Switzerland,1,2
+256464,2016-10-10,32,World Cup - Qualification Europe,1st Round - 3,FT,1113,Bosnia & Herzegovina,1106,Cyprus,2,0
+256459,2016-10-10,32,World Cup - Qualification Europe,1st Round - 3,FT,1118,Netherlands,2,France,0,1
+256467,2016-10-11,32,World Cup - Qualification Europe,1st Round - 3,FT,1095,Kazakhstan,774,Romania,0,0
+256471,2016-10-11,32,World Cup - Qualification Europe,1st Round - 3,FT,21,Denmark,1109,Montenegro,0,1
+256472,2016-10-11,32,World Cup - Qualification Europe,1st Round - 3,FT,24,Poland,1094,Armenia,2,1
+256469,2016-10-11,32,World Cup - Qualification Europe,1st Round - 3,FT,25,Germany,771,Northern Ireland,2,0
+256468,2016-10-11,32,World Cup - Qualification Europe,1st Round - 3,FT,770,Czech Republic,1096,Azerbaijan,0,0
+256474,2016-10-11,32,World Cup - Qualification Europe,1st Round - 3,FT,773,Slovakia,1108,Scotland,3,0
+256470,2016-10-11,32,World Cup - Qualification Europe,1st Round - 3,FT,1090,Norway,1115,San Marino,4,1
+256475,2016-10-11,32,World Cup - Qualification Europe,1st Round - 3,FT,1091,Slovenia,10,England,0,0
+256473,2016-10-11,32,World Cup - Qualification Europe,1st Round - 3,FT,1097,Lithuania,1112,Malta,2,0
+256476,2016-11-11,32,World Cup - Qualification Europe,1st Round - 4,FT,1094,Armenia,1109,Montenegro,3,2
+256477,2016-11-11,32,World Cup - Qualification Europe,1st Round - 4,FT,2,France,5,Sweden,2,1
+256483,2016-11-11,32,World Cup - Qualification Europe,1st Round - 4,FT,10,England,1108,Scotland,3,0
+256481,2016-11-11,32,World Cup - Qualification Europe,1st Round - 4,FT,21,Denmark,1095,Kazakhstan,4,1
+256478,2016-11-11,32,World Cup - Qualification Europe,1st Round - 4,FT,770,Czech Republic,1090,Norway,2,1
+256479,2016-11-11,32,World Cup - Qualification Europe,1st Round - 4,FT,771,Northern Ireland,1096,Azerbaijan,4,0
+256485,2016-11-11,32,World Cup - Qualification Europe,1st Round - 4,FT,773,Slovakia,1097,Lithuania,4,0
+256482,2016-11-11,32,World Cup - Qualification Europe,1st Round - 4,FT,774,Romania,24,Poland,0,3
+256484,2016-11-11,32,World Cup - Qualification Europe,1st Round - 4,FT,1112,Malta,1091,Slovenia,0,1
+256480,2016-11-11,32,World Cup - Qualification Europe,1st Round - 4,FT,1115,San Marino,25,Germany,0,8
+256488,2016-11-12,32,World Cup - Qualification Europe,1st Round - 4,FT,3,Croatia,18,Iceland,2,0
+256486,2016-11-12,32,World Cup - Qualification Europe,1st Round - 4,FT,775,Austria,776,Rep. Of Ireland,0,1
+256489,2016-11-12,32,World Cup - Qualification Europe,1st Round - 4,FT,777,Türkiye,1111,Kosovo,2,0
+256487,2016-11-12,32,World Cup - Qualification Europe,1st Round - 4,FT,1104,Georgia,1114,Moldova,1,1
+256493,2016-11-12,32,World Cup - Qualification Europe,1st Round - 4,FT,9,Spain,1105,FYR Macedonia,4,0
+256490,2016-11-12,32,World Cup - Qualification Europe,1st Round - 4,FT,767,Wales,14,Serbia,1,1
+256494,2016-11-12,32,World Cup - Qualification Europe,1st Round - 4,FT,772,Ukraine,1099,Finland,1,0
+256491,2016-11-12,32,World Cup - Qualification Europe,1st Round - 4,FT,778,Albania,1116,Israel,0,3
+256492,2016-11-12,32,World Cup - Qualification Europe,1st Round - 4,FT,1107,Liechtenstein,768,Italy,0,4
+256498,2016-11-13,32,World Cup - Qualification Europe,1st Round - 4,FT,15,Switzerland,1098,Faroe Islands,2,0
+256497,2016-11-13,32,World Cup - Qualification Europe,1st Round - 4,FT,769,Hungary,1110,andorra,4,0
+256496,2016-11-13,32,World Cup - Qualification Europe,1st Round - 4,FT,1102,Luxembourg,1118,Netherlands,1,3
+256495,2016-11-13,32,World Cup - Qualification Europe,1st Round - 4,FT,1103,Bulgaria,1100,Belarus,1,0
+256499,2016-11-13,32,World Cup - Qualification Europe,1st Round - 4,FT,1106,Cyprus,1093,Gibraltar,3,1
+256501,2016-11-13,32,World Cup - Qualification Europe,1st Round - 4,FT,1,Belgium,1101,Estonia,8,1
+256500,2016-11-13,32,World Cup - Qualification Europe,1st Round - 4,FT,27,Portugal,1092,Latvia,4,1
+256502,2016-11-13,32,World Cup - Qualification Europe,1st Round - 4,FT,1117,Greece,1113,Bosnia & Herzegovina,1,1
+256504,2017-03-24,32,World Cup - Qualification Europe,1st Round - 5,FT,777,Türkiye,1099,Finland,2,0
+256503,2017-03-24,32,World Cup - Qualification Europe,1st Round - 5,FT,1104,Georgia,14,Serbia,1,3
+256510,2017-03-24,32,World Cup - Qualification Europe,1st Round - 5,FT,3,Croatia,772,Ukraine,1,0
+256509,2017-03-24,32,World Cup - Qualification Europe,1st Round - 5,FT,9,Spain,1116,Israel,4,1
+256507,2017-03-24,32,World Cup - Qualification Europe,1st Round - 5,FT,768,Italy,778,Albania,2,0
+256505,2017-03-24,32,World Cup - Qualification Europe,1st Round - 5,FT,775,Austria,1114,Moldova,2,0
+256506,2017-03-24,32,World Cup - Qualification Europe,1st Round - 5,FT,776,Rep. Of Ireland,767,Wales,0,0
+256508,2017-03-24,32,World Cup - Qualification Europe,1st Round - 5,FT,1107,Liechtenstein,1105,FYR Macedonia,0,3
+256511,2017-03-24,32,World Cup - Qualification Europe,1st Round - 5,FT,1111,Kosovo,18,Iceland,1,2
+256512,2017-03-25,32,World Cup - Qualification Europe,1st Round - 5,FT,5,Sweden,1100,Belarus,4,0
+256514,2017-03-25,32,World Cup - Qualification Europe,1st Round - 5,FT,15,Switzerland,1092,Latvia,1,0
+256515,2017-03-25,32,World Cup - Qualification Europe,1st Round - 5,FT,1106,Cyprus,1101,Estonia,0,0
+256513,2017-03-25,32,World Cup - Qualification Europe,1st Round - 5,FT,1110,andorra,1098,Faroe Islands,0,0
+256516,2017-03-25,32,World Cup - Qualification Europe,1st Round - 5,FT,1113,Bosnia & Herzegovina,1093,Gibraltar,5,0
+256520,2017-03-25,32,World Cup - Qualification Europe,1st Round - 5,FT,1,Belgium,1117,Greece,1,1
+256519,2017-03-25,32,World Cup - Qualification Europe,1st Round - 5,FT,27,Portugal,769,Hungary,3,0
+256518,2017-03-25,32,World Cup - Qualification Europe,1st Round - 5,FT,1102,Luxembourg,2,France,1,3
+256517,2017-03-25,32,World Cup - Qualification Europe,1st Round - 5,FT,1103,Bulgaria,1118,Netherlands,2,0
+256524,2017-03-26,32,World Cup - Qualification Europe,1st Round - 5,FT,10,England,1097,Lithuania,2,0
+256523,2017-03-26,32,World Cup - Qualification Europe,1st Round - 5,FT,1094,Armenia,1095,Kazakhstan,2,0
+256521,2017-03-26,32,World Cup - Qualification Europe,1st Round - 5,FT,1096,Azerbaijan,25,Germany,1,4
+256522,2017-03-26,32,World Cup - Qualification Europe,1st Round - 5,FT,1115,San Marino,770,Czech Republic,0,6
+256525,2017-03-26,32,World Cup - Qualification Europe,1st Round - 5,FT,771,Northern Ireland,1090,Norway,2,0
+256527,2017-03-26,32,World Cup - Qualification Europe,1st Round - 5,FT,774,Romania,21,Denmark,0,0
+256529,2017-03-26,32,World Cup - Qualification Europe,1st Round - 5,FT,1108,Scotland,1091,Slovenia,1,0
+256526,2017-03-26,32,World Cup - Qualification Europe,1st Round - 5,FT,1109,Montenegro,24,Poland,1,2
+256528,2017-03-26,32,World Cup - Qualification Europe,1st Round - 5,FT,1112,Malta,773,Slovakia,1,3
+256532,2017-06-09,32,World Cup - Qualification Europe,1st Round - 6,FT,5,Sweden,2,France,2,1
+256535,2017-06-09,32,World Cup - Qualification Europe,1st Round - 6,FT,1092,Latvia,27,Portugal,0,3
+256538,2017-06-09,32,World Cup - Qualification Europe,1st Round - 6,FT,1093,Gibraltar,1106,Cyprus,1,2
+256534,2017-06-09,32,World Cup - Qualification Europe,1st Round - 6,FT,1098,Faroe Islands,15,Switzerland,0,2
+256530,2017-06-09,32,World Cup - Qualification Europe,1st Round - 6,FT,1100,Belarus,1103,Bulgaria,2,1
+256537,2017-06-09,32,World Cup - Qualification Europe,1st Round - 6,FT,1101,Estonia,1,Belgium,0,2
+256533,2017-06-09,32,World Cup - Qualification Europe,1st Round - 6,FT,1110,andorra,769,Hungary,1,0
+256536,2017-06-09,32,World Cup - Qualification Europe,1st Round - 6,FT,1113,Bosnia & Herzegovina,1117,Greece,0,0
+256531,2017-06-09,32,World Cup - Qualification Europe,1st Round - 6,FT,1118,Netherlands,1102,Luxembourg,5,0
+256542,2017-06-10,32,World Cup - Qualification Europe,1st Round - 6,FT,1091,Slovenia,1112,Malta,2,0
+256540,2017-06-10,32,World Cup - Qualification Europe,1st Round - 6,FT,1095,Kazakhstan,21,Denmark,1,3
+256539,2017-06-10,32,World Cup - Qualification Europe,1st Round - 6,FT,1096,Azerbaijan,771,Northern Ireland,0,1
+256541,2017-06-10,32,World Cup - Qualification Europe,1st Round - 6,FT,1108,Scotland,10,England,2,2
+256546,2017-06-10,32,World Cup - Qualification Europe,1st Round - 6,FT,24,Poland,774,Romania,3,1
+256543,2017-06-10,32,World Cup - Qualification Europe,1st Round - 6,FT,25,Germany,1115,San Marino,7,0
+256544,2017-06-10,32,World Cup - Qualification Europe,1st Round - 6,FT,1090,Norway,770,Czech Republic,1,1
+256547,2017-06-10,32,World Cup - Qualification Europe,1st Round - 6,FT,1097,Lithuania,773,Slovakia,1,2
+256545,2017-06-10,32,World Cup - Qualification Europe,1st Round - 6,FT,1109,Montenegro,1094,Armenia,4,1
+256549,2017-06-11,32,World Cup - Qualification Europe,1st Round - 6,FT,776,Rep. Of Ireland,775,Austria,1,1
+256550,2017-06-11,32,World Cup - Qualification Europe,1st Round - 6,FT,1099,Finland,772,Ukraine,1,2
+256548,2017-06-11,32,World Cup - Qualification Europe,1st Round - 6,FT,1114,Moldova,1104,Georgia,2,2
+256551,2017-06-11,32,World Cup - Qualification Europe,1st Round - 6,FT,14,Serbia,767,Wales,1,1
+256555,2017-06-11,32,World Cup - Qualification Europe,1st Round - 6,FT,18,Iceland,3,Croatia,1,0
+256554,2017-06-11,32,World Cup - Qualification Europe,1st Round - 6,FT,768,Italy,1107,Liechtenstein,5,0
+256552,2017-06-11,32,World Cup - Qualification Europe,1st Round - 6,FT,1105,FYR Macedonia,9,Spain,1,2
+256556,2017-06-11,32,World Cup - Qualification Europe,1st Round - 6,FT,1111,Kosovo,777,Türkiye,1,4
+256553,2017-06-11,32,World Cup - Qualification Europe,1st Round - 6,FT,1116,Israel,778,Albania,0,3
+256565,2017-08-31,32,World Cup - Qualification Europe,1st Round - 7,FT,1,Belgium,1093,Gibraltar,9,0
+256558,2017-08-31,32,World Cup - Qualification Europe,1st Round - 7,FT,2,France,1118,Netherlands,4,0
+256562,2017-08-31,32,World Cup - Qualification Europe,1st Round - 7,FT,15,Switzerland,1110,andorra,3,0
+256561,2017-08-31,32,World Cup - Qualification Europe,1st Round - 7,FT,27,Portugal,1098,Faroe Islands,5,1
+256560,2017-08-31,32,World Cup - Qualification Europe,1st Round - 7,FT,769,Hungary,1092,Latvia,3,1
+256559,2017-08-31,32,World Cup - Qualification Europe,1st Round - 7,FT,1102,Luxembourg,1100,Belarus,1,0
+256557,2017-08-31,32,World Cup - Qualification Europe,1st Round - 7,FT,1103,Bulgaria,5,Sweden,3,2
+256563,2017-08-31,32,World Cup - Qualification Europe,1st Round - 7,FT,1106,Cyprus,1113,Bosnia & Herzegovina,3,2
+256564,2017-08-31,32,World Cup - Qualification Europe,1st Round - 7,FT,1117,Greece,1101,Estonia,0,0
+256566,2017-09-01,32,World Cup - Qualification Europe,1st Round - 7,FT,1095,Kazakhstan,1109,Montenegro,0,3
+256570,2017-09-01,32,World Cup - Qualification Europe,1st Round - 7,FT,21,Denmark,24,Poland,4,0
+256567,2017-09-01,32,World Cup - Qualification Europe,1st Round - 7,FT,770,Czech Republic,25,Germany,1,2
+256574,2017-09-01,32,World Cup - Qualification Europe,1st Round - 7,FT,773,Slovakia,1091,Slovenia,1,0
+256571,2017-09-01,32,World Cup - Qualification Europe,1st Round - 7,FT,774,Romania,1094,Armenia,1,0
+256568,2017-09-01,32,World Cup - Qualification Europe,1st Round - 7,FT,1090,Norway,1096,Azerbaijan,2,0
+256572,2017-09-01,32,World Cup - Qualification Europe,1st Round - 7,FT,1097,Lithuania,1108,Scotland,0,3
+256573,2017-09-01,32,World Cup - Qualification Europe,1st Round - 7,FT,1112,Malta,10,England,0,4
+256569,2017-09-01,32,World Cup - Qualification Europe,1st Round - 7,FT,1115,San Marino,771,Northern Ireland,0,3
+256576,2017-09-02,32,World Cup - Qualification Europe,1st Round - 7,FT,14,Serbia,1114,Moldova,3,0
+256577,2017-09-02,32,World Cup - Qualification Europe,1st Round - 7,FT,778,Albania,1107,Liechtenstein,2,0
+256578,2017-09-02,32,World Cup - Qualification Europe,1st Round - 7,FT,1099,Finland,18,Iceland,1,0
+256575,2017-09-02,32,World Cup - Qualification Europe,1st Round - 7,FT,1104,Georgia,776,Rep. Of Ireland,1,1
+256581,2017-09-02,32,World Cup - Qualification Europe,1st Round - 7,FT,9,Spain,768,Italy,3,0
+256579,2017-09-02,32,World Cup - Qualification Europe,1st Round - 7,FT,767,Wales,775,Austria,1,0
+256582,2017-09-02,32,World Cup - Qualification Europe,1st Round - 7,FT,772,Ukraine,777,Türkiye,2,0
+256580,2017-09-02,32,World Cup - Qualification Europe,1st Round - 7,FT,1116,Israel,1105,FYR Macedonia,0,1
+256583,2017-09-03,32,World Cup - Qualification Europe,1st Round - 7,FT,3,Croatia,1111,Kosovo,1,0
+256586,2017-09-03,32,World Cup - Qualification Europe,1st Round - 8,FT,1098,Faroe Islands,1110,andorra,1,0
+256584,2017-09-03,32,World Cup - Qualification Europe,1st Round - 8,FT,1100,Belarus,5,Sweden,0,4
+256587,2017-09-03,32,World Cup - Qualification Europe,1st Round - 8,FT,1101,Estonia,1106,Cyprus,1,0
+256585,2017-09-03,32,World Cup - Qualification Europe,1st Round - 8,FT,1118,Netherlands,1103,Bulgaria,3,1
+256588,2017-09-03,32,World Cup - Qualification Europe,1st Round - 8,FT,2,France,1102,Luxembourg,0,0
+256589,2017-09-03,32,World Cup - Qualification Europe,1st Round - 8,FT,769,Hungary,27,Portugal,0,1
+256590,2017-09-03,32,World Cup - Qualification Europe,1st Round - 8,FT,1092,Latvia,15,Switzerland,0,3
+256592,2017-09-03,32,World Cup - Qualification Europe,1st Round - 8,FT,1093,Gibraltar,1113,Bosnia & Herzegovina,0,4
+256591,2017-09-03,32,World Cup - Qualification Europe,1st Round - 8,FT,1117,Greece,1,Belgium,1,2
+256594,2017-09-04,32,World Cup - Qualification Europe,1st Round - 8,FT,1094,Armenia,21,Denmark,1,4
+256593,2017-09-04,32,World Cup - Qualification Europe,1st Round - 8,FT,1096,Azerbaijan,1115,San Marino,5,1
+256599,2017-09-04,32,World Cup - Qualification Europe,1st Round - 8,FT,10,England,773,Slovakia,2,1
+256598,2017-09-04,32,World Cup - Qualification Europe,1st Round - 8,FT,24,Poland,1095,Kazakhstan,3,0
+256595,2017-09-04,32,World Cup - Qualification Europe,1st Round - 8,FT,25,Germany,1090,Norway,6,0
+256596,2017-09-04,32,World Cup - Qualification Europe,1st Round - 8,FT,771,Northern Ireland,770,Czech Republic,2,0
+256601,2017-09-04,32,World Cup - Qualification Europe,1st Round - 8,FT,1091,Slovenia,1097,Lithuania,4,0
+256600,2017-09-04,32,World Cup - Qualification Europe,1st Round - 8,FT,1108,Scotland,1112,Malta,2,0
+256597,2017-09-04,32,World Cup - Qualification Europe,1st Round - 8,FT,1109,Montenegro,774,Romania,1,0
+256608,2017-09-05,32,World Cup - Qualification Europe,1st Round - 8,FT,18,Iceland,772,Ukraine,2,0
+256606,2017-09-05,32,World Cup - Qualification Europe,1st Round - 8,FT,768,Italy,1116,Israel,1,0
+256602,2017-09-05,32,World Cup - Qualification Europe,1st Round - 8,FT,775,Austria,1104,Georgia,1,1
+256604,2017-09-05,32,World Cup - Qualification Europe,1st Round - 8,FT,776,Rep. Of Ireland,14,Serbia,0,1
+256609,2017-09-05,32,World Cup - Qualification Europe,1st Round - 8,FT,777,Türkiye,3,Croatia,1,0
+256605,2017-09-05,32,World Cup - Qualification Europe,1st Round - 8,FT,1105,FYR Macedonia,778,Albania,1,1
+256607,2017-09-05,32,World Cup - Qualification Europe,1st Round - 8,FT,1107,Liechtenstein,9,Spain,0,8
+256610,2017-09-05,32,World Cup - Qualification Europe,1st Round - 8,FT,1111,Kosovo,1099,Finland,0,1
+256603,2017-09-05,32,World Cup - Qualification Europe,1st Round - 8,FT,1114,Moldova,767,Wales,0,2
+256612,2017-10-05,32,World Cup - Qualification Europe,1st Round - 9,FT,1094,Armenia,24,Poland,1,6
+256611,2017-10-05,32,World Cup - Qualification Europe,1st Round - 9,FT,1096,Azerbaijan,770,Czech Republic,1,2
+256617,2017-10-05,32,World Cup - Qualification Europe,1st Round - 9,FT,10,England,1091,Slovenia,1,0
+256613,2017-10-05,32,World Cup - Qualification Europe,1st Round - 9,FT,771,Northern Ireland,25,Germany,1,3
+256616,2017-10-05,32,World Cup - Qualification Europe,1st Round - 9,FT,774,Romania,1095,Kazakhstan,3,1
+256619,2017-10-05,32,World Cup - Qualification Europe,1st Round - 9,FT,1108,Scotland,773,Slovakia,1,0
+256615,2017-10-05,32,World Cup - Qualification Europe,1st Round - 9,FT,1109,Montenegro,21,Denmark,0,1
+256618,2017-10-05,32,World Cup - Qualification Europe,1st Round - 9,FT,1112,Malta,1097,Lithuania,1,1
+256614,2017-10-05,32,World Cup - Qualification Europe,1st Round - 9,FT,1115,San Marino,1090,Norway,0,8
+256620,2017-10-06,32,World Cup - Qualification Europe,1st Round - 9,FT,1104,Georgia,767,Wales,0,1
+256626,2017-10-06,32,World Cup - Qualification Europe,1st Round - 9,FT,3,Croatia,1099,Finland,1,1
+256625,2017-10-06,32,World Cup - Qualification Europe,1st Round - 9,FT,9,Spain,778,Albania,3,0
+256623,2017-10-06,32,World Cup - Qualification Europe,1st Round - 9,FT,768,Italy,1105,FYR Macedonia,1,1
+256621,2017-10-06,32,World Cup - Qualification Europe,1st Round - 9,FT,775,Austria,14,Serbia,3,2
+256622,2017-10-06,32,World Cup - Qualification Europe,1st Round - 9,FT,776,Rep. Of Ireland,1114,Moldova,2,0
+256627,2017-10-06,32,World Cup - Qualification Europe,1st Round - 9,FT,777,Türkiye,18,Iceland,0,3
+256624,2017-10-06,32,World Cup - Qualification Europe,1st Round - 9,FT,1107,Liechtenstein,1116,Israel,0,1
+256628,2017-10-06,32,World Cup - Qualification Europe,1st Round - 9,FT,1111,Kosovo,772,Ukraine,0,2
+256629,2017-10-07,32,World Cup - Qualification Europe,1st Round - 9,FT,5,Sweden,1102,Luxembourg,8,0
+256632,2017-10-07,32,World Cup - Qualification Europe,1st Round - 9,FT,1093,Gibraltar,1101,Estonia,0,6
+256630,2017-10-07,32,World Cup - Qualification Europe,1st Round - 9,FT,1098,Faroe Islands,1092,Latvia,0,0
+256631,2017-10-07,32,World Cup - Qualification Europe,1st Round - 9,FT,1113,Bosnia & Herzegovina,1,Belgium,3,4
+256636,2017-10-07,32,World Cup - Qualification Europe,1st Round - 9,FT,15,Switzerland,769,Hungary,5,2
+256633,2017-10-07,32,World Cup - Qualification Europe,1st Round - 9,FT,1100,Belarus,1118,Netherlands,1,3
+256634,2017-10-07,32,World Cup - Qualification Europe,1st Round - 9,FT,1103,Bulgaria,2,France,0,1
+256637,2017-10-07,32,World Cup - Qualification Europe,1st Round - 9,FT,1106,Cyprus,1117,Greece,1,2
+256635,2017-10-07,32,World Cup - Qualification Europe,1st Round - 9,FT,1110,andorra,27,Portugal,0,2
+256638,2017-10-08,32,World Cup - Qualification Europe,1st Round - 10,FT,21,Denmark,774,Romania,1,1
+256640,2017-10-08,32,World Cup - Qualification Europe,1st Round - 10,FT,24,Poland,1109,Montenegro,4,2
+256642,2017-10-08,32,World Cup - Qualification Europe,1st Round - 10,FT,773,Slovakia,1112,Malta,3,0
+256643,2017-10-08,32,World Cup - Qualification Europe,1st Round - 10,FT,1091,Slovenia,1108,Scotland,2,2
+256639,2017-10-08,32,World Cup - Qualification Europe,1st Round - 10,FT,1095,Kazakhstan,1094,Armenia,1,1
+256641,2017-10-08,32,World Cup - Qualification Europe,1st Round - 10,FT,1097,Lithuania,10,England,0,1
+256645,2017-10-08,32,World Cup - Qualification Europe,1st Round - 10,FT,25,Germany,1096,Azerbaijan,5,1
+256644,2017-10-08,32,World Cup - Qualification Europe,1st Round - 10,FT,770,Czech Republic,1115,San Marino,5,0
+256646,2017-10-08,32,World Cup - Qualification Europe,1st Round - 10,FT,1090,Norway,771,Northern Ireland,1,0
+256648,2017-10-09,32,World Cup - Qualification Europe,1st Round - 10,FT,14,Serbia,1104,Georgia,1,0
+256655,2017-10-09,32,World Cup - Qualification Europe,1st Round - 10,FT,18,Iceland,1111,Kosovo,2,0
+256649,2017-10-09,32,World Cup - Qualification Europe,1st Round - 10,FT,767,Wales,776,Rep. Of Ireland,0,1
+256654,2017-10-09,32,World Cup - Qualification Europe,1st Round - 10,FT,772,Ukraine,3,Croatia,0,2
+256650,2017-10-09,32,World Cup - Qualification Europe,1st Round - 10,FT,778,Albania,768,Italy,0,1
+256653,2017-10-09,32,World Cup - Qualification Europe,1st Round - 10,FT,1099,Finland,777,Türkiye,2,2
+256651,2017-10-09,32,World Cup - Qualification Europe,1st Round - 10,FT,1105,FYR Macedonia,1107,Liechtenstein,4,0
+256647,2017-10-09,32,World Cup - Qualification Europe,1st Round - 10,FT,1114,Moldova,775,Austria,0,1
+256652,2017-10-09,32,World Cup - Qualification Europe,1st Round - 10,FT,1116,Israel,9,Spain,0,1
+256662,2017-10-10,32,World Cup - Qualification Europe,1st Round - 10,FT,1,Belgium,1106,Cyprus,4,0
+256656,2017-10-10,32,World Cup - Qualification Europe,1st Round - 10,FT,2,France,1100,Belarus,2,1
+256661,2017-10-10,32,World Cup - Qualification Europe,1st Round - 10,FT,27,Portugal,15,Switzerland,2,0
+256659,2017-10-10,32,World Cup - Qualification Europe,1st Round - 10,FT,769,Hungary,1098,Faroe Islands,1,0
+256660,2017-10-10,32,World Cup - Qualification Europe,1st Round - 10,FT,1092,Latvia,1110,andorra,4,0
+256663,2017-10-10,32,World Cup - Qualification Europe,1st Round - 10,FT,1101,Estonia,1113,Bosnia & Herzegovina,1,2
+256657,2017-10-10,32,World Cup - Qualification Europe,1st Round - 10,FT,1102,Luxembourg,1103,Bulgaria,1,1
+256664,2017-10-10,32,World Cup - Qualification Europe,1st Round - 10,FT,1117,Greece,1093,Gibraltar,4,0
+256658,2017-10-10,32,World Cup - Qualification Europe,1st Round - 10,FT,1118,Netherlands,5,Sweden,2,0
+256389,2017-11-09,32,World Cup - Qualification Europe,2nd Round,FT,3,Croatia,1117,Greece,4,1
+256387,2017-11-09,32,World Cup - Qualification Europe,2nd Round,FT,771,Northern Ireland,15,Switzerland,0,1
+256391,2017-11-10,32,World Cup - Qualification Europe,2nd Round,FT,5,Sweden,768,Italy,1,0
+256393,2017-11-11,32,World Cup - Qualification Europe,2nd Round,FT,21,Denmark,776,Rep. Of Ireland,0,0
+256388,2017-11-12,32,World Cup - Qualification Europe,2nd Round,FT,15,Switzerland,771,Northern Ireland,0,0
+256390,2017-11-12,32,World Cup - Qualification Europe,2nd Round,FT,1117,Greece,3,Croatia,0,0
+256392,2017-11-13,32,World Cup - Qualification Europe,2nd Round,FT,768,Italy,5,Sweden,0,0
+256394,2017-11-14,32,World Cup - Qualification Europe,2nd Round,FT,776,Rep. Of Ireland,21,Denmark,1,5

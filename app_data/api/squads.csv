@@ -72,7 +72,7 @@ team_id,team,player_id,name,age,number,position
 162,Werder Bremen,444984,Mick Schmetgens,18,33.0,Defender
 162,Werder Bremen,2916,N. Stark,30,4.0,Defender
 162,Werder Bremen,270836,O. Wójcik,22,3.0,Defender
-162,Werder Bremen,193720,S. Alvero,23,80.0,Midfielder
+162,Werder Bremen,193720,S. Alvero,23,28.0,Midfielder
 162,Werder Bremen,331004,Chuky San José,21,20.0,Midfielder
 162,Werder Bremen,38798,S. Lynen,26,14.0,Midfielder
 162,Werder Bremen,161883,Y. Regeer,22,44.0,Midfielder
@@ -80,9 +80,9 @@ team_id,team,player_id,name,age,number,position
 162,Werder Bremen,585661,D. Soylu,19,34.0,Midfielder
 162,Werder Bremen,15592,J. Stage,29,6.0,Midfielder
 162,Werder Bremen,323507,Dariusz Stalmach,20,23.0,Midfielder
-162,Werder Bremen,973,M. Weiser,31,8.0,Defender
+162,Werder Bremen,973,M. Weiser,31,8.0,Midfielder
 162,Werder Bremen,202526,E. Dinkçi,24,18.0,Midfielder
-162,Werder Bremen,623771,P. Erevbenagie,18,38.0,Midfielder
+162,Werder Bremen,623771,P. Erevbenagie,18,38.0,Attacker
 162,Werder Bremen,25391,N. Füllkrug,32,10.0,Attacker
 162,Werder Bremen,7073,M. Grüll,27,17.0,Attacker
 162,Werder Bremen,48497,C. Itten,29,26.0,Attacker
@@ -199,10 +199,10 @@ team_id,team,player_id,name,age,number,position
 167,1899 Hoffenheim,24823,K. Gjasula,36,52.0,Midfielder
 167,1899 Hoffenheim,418888,Cajetan Benjamin Lenz,19,32.0,Midfielder
 167,1899 Hoffenheim,7327,A. Prass,24,22.0,Midfielder
-167,1899 Hoffenheim,202501,F. Asllani,23,11.0,Attacker
+167,1899 Hoffenheim,202501,F. Asllani,23,11.0,Midfielder
 167,1899 Hoffenheim,362564,A. Daghim,20,14.0,Midfielder
 167,1899 Hoffenheim,404024,J. Fields,18,11.0,Attacker
-167,1899 Hoffenheim,548549,O. Hencke,18,7.0,Attacker
+167,1899 Hoffenheim,548549,O. Hencke,18,41.0,Attacker
 167,1899 Hoffenheim,66019,A. Hložek,23,10.0,Attacker
 167,1899 Hoffenheim,726,A. Kramarić,34,27.0,Midfielder
 167,1899 Hoffenheim,203040,T. Lemperle,23,19.0,Attacker
