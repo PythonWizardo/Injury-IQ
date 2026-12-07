@@ -23,6 +23,11 @@ from features import CATEGORICAL, FINAL, PARAMS, TEST_SEASON
 os.makedirs("app_data", exist_ok=True)
 
 
+if os.path.exists("daten/.incomplete") or not os.path.exists("daten/player_weeks.csv"):
+    print("no rebuilt player-weeks (raw data not available): keeping the current app_data")
+    raise SystemExit(0)
+
+
 def src(rel):
     for p in ("daten/" + rel + ".csv", "daten/" + rel + ".csv.gz"):
         if os.path.exists(p):

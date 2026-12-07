@@ -11,6 +11,9 @@ import pandas as pd
 import glob
 import os
 
+if os.path.exists("daten/.incomplete") or not glob.glob("daten/transfermarkt_dcaribou/appearances.csv*"):
+    print("raw data not available (download failed or not done): keeping the current app_data")
+    raise SystemExit(0)
 D = "daten/"
 
 
