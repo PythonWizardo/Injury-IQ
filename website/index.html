@@ -61,7 +61,7 @@ nav a.l{text-decoration:none;font-weight:500;font-size:15px;padding:10px 0}
         <a class="btn solid demo-link" href="#demo">Try the live demo →</a>
         <a class="btn" href="#results">See how well it works</a>
       </div>
-      <p class="note">Learned from 890,000 player-weeks of the five top European leagues, 2014/15–2025/26. Tested on a Bundesliga season the model had never seen.</p>
+      <p class="note">Built on 155,186 player-weeks of public Bundesliga data, 2014/15–2025/26. Tested on a season the model had never seen.</p>
     </div>
     <figure class="chart" style="margin:0">
       <div class="hd"><b>Jonas Wind, VfL Wolfsburg, 2025/26</b><span>risk of a muscle injury in the next 14 days</span></div>
@@ -83,7 +83,7 @@ nav a.l{text-decoration:none;font-weight:500;font-size:15px;padding:10px 0}
   <div class="three" style="margin-top:28px">
     <div><div class="k">Who</div><h3>The fitness coach, every Monday</h3><p>Clubs without a sports-science department decide on rotation by gut feeling. Commercial tools such as Zone7 or Kitman Labs need GPS data and a data team; InjuryIQ runs on public data the club already has.</p></div>
     <div><div class="k">2,300</div><h3>muscle injuries in 12 seasons</h3><p>In our data, Bundesliga players suffered about 2,300 muscle injuries, with a median of 15 days out each. Almost half were hamstring, adductor or calf injuries; the rest were other muscle problems.</p></div>
-    <div><div class="k">5.8×</div><h3>more injuries in red than in green</h3><p>On the unseen season 2025/26, 7.2% of players flagged red were injured within 14 days, against 1.2% in the green zone and 2.7% on average. That tells the staff where to look first.</p></div>
+    <div><div class="k">4.6×</div><h3>more injuries in red than in green</h3><p>On the unseen season 2025/26, 6.9% of players flagged red were injured within 14 days, against 1.5% in the green zone and 2.7% on average. That tells the staff where to look first.</p></div>
   </div>
 </div></section>
 
@@ -101,7 +101,7 @@ nav a.l{text-decoration:none;font-weight:500;font-size:15px;padding:10px 0}
   <p style="color:var(--ink2)">The same path runs live in the demo for the coming matchday: pick a club, check this week’s minutes, and the whole squad is scored.</p>
   <div class="flow">
     <div class="st" style="background:var(--bg)"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="7" width="30" height="26" rx="4" fill="none" stroke="#4fb3e8" stroke-width="3"/><path d="M11 15h18M11 21h18M11 27h10" stroke="#4fb3e8" stroke-width="3" stroke-linecap="round"/></svg><h3>1 · Input</h3><p>Minutes in all competitions, short-rest games, injury history, the club’s fixtures in the next 14 days, injured teammates, coach changes, age and position: 32 features per player and week.</p></div>
-    <div class="st" style="background:var(--bg)"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6v8M20 14l-9 9M20 14l9 9M11 23l-4 9M11 23l4 9M29 23l-4 9M29 23l4 9" stroke="#4fb3e8" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="20" cy="6" r="3" fill="#ff7a1a"/></svg><h3>2 · Model</h3><p>XGBoost, a gradient-boosted decision-tree model for tables of data, trained on five top leagues and calibrated so that 5% means about 5 in 100.</p></div>
+    <div class="st" style="background:var(--bg)"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6v8M20 14l-9 9M20 14l9 9M11 23l-4 9M11 23l4 9M29 23l-4 9M29 23l4 9" stroke="#4fb3e8" stroke-width="3" stroke-linecap="round" fill="none"/><circle cx="20" cy="6" r="3" fill="#ff7a1a"/></svg><h3>2 · Model</h3><p>LightGBM, a gradient-boosted decision-tree model for tables of data, calibrated so that 5% means about 5 in 100.</p></div>
     <div class="st" style="background:var(--bg)"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="12" cy="20" r="5" fill="#2e9e5b"/><circle cx="20" cy="20" r="5" fill="#e0a800"/><circle cx="28" cy="20" r="5" fill="#d64545"/></svg><h3>3 · Risk + confidence</h3><p>A 14-day risk, a traffic light, the drivers behind it (SHAP), and its track record: how often similar scores were followed by an injury.</p></div>
     <div class="st" style="background:var(--bg)"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 21l8 8 16-17" fill="none" stroke="#ff7a1a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>4 · Action</h3><p>A concrete suggestion for the staff, a what-if for planned minutes, and a weekly report for the head coach.</p></div>
   </div>
@@ -129,15 +129,14 @@ tr.win td{font-weight:600}tr.win td:first-child{box-shadow:inset 4px 0 0 var(--o
           <tr><td>Logistic regression, 32 features</td><td class="n">0.704 (0.679–0.730)</td><td class="n">6.8%</td></tr>
           <tr><td>Small neural network (MLP)</td><td class="n">0.703 (0.676–0.729)</td><td class="n">6.7%</td></tr>
           <tr><td>LightGBM, mid-term version</td><td class="n">0.694 (0.672–0.717)</td><td class="n">6.1%</td></tr>
-          <tr><td>LightGBM, 32 features, Bundesliga only</td><td class="n">0.730 (0.708–0.754)</td><td class="n">6.4%</td></tr>
-          <tr class="win"><td>XGBoost final, trained on five top leagues</td><td class="n">0.738 (0.717–0.761)</td><td class="n">8.3%</td></tr>
+          <tr class="win"><td>LightGBM, final</td><td class="n">0.730 (0.708–0.754)</td><td class="n">6.4%</td></tr>
         </tbody>
       </table>
-      <p class="small" style="margin-top:12px">Test season 2025/26: 13,045 player-weeks, 350 muscle injuries (2.7%). AUC: the chance that a player who got injured was ranked above one who did not (0.5 = coin flip). All models are tested on Bundesliga weeks. Final vs baseline: +0.077 AUC (95% CI +0.057 to +0.100); vs mid-term: +0.045 (+0.027 to +0.062); vs LightGBM on the Bundesliga alone: +0.008 (−0.002 to +0.018).</p>
-      <p>The biggest gain came from <b>better information</b>, not a fancier algorithm: adding injury history, load patterns, the coming fixtures and injured teammates lifted every model. We tested 12 data sources in total; substitutions for injury, yellow cards, transfers, team form, national-team tournaments, international breaks and match statistics such as duels, dribbles and fouls did not help, so we left them out. In a second round we compared LightGBM, CatBoost, XGBoost, logistic regression and averages of them, each trained on the Bundesliga alone or on all five top leagues. On the same data all tree models were within 0.002 AUC of each other; what helped was five times more injuries to learn from. XGBoost on the five leagues passed our rule (better AUC and PR-AUC, better in 4 of 5 validation seasons) and keeps exact explanations per player, so it is our final model.</p>
+      <p class="small" style="margin-top:12px">Test season 2025/26: 13,045 player-weeks, 350 muscle injuries (2.7%). AUC: the chance that a player who got injured was ranked above one who did not (0.5 = coin flip). Final vs baseline: +0.069 AUC (95% CI +0.047 to +0.093); vs mid-term: +0.036 (+0.019 to +0.053).</p>
+      <p>The biggest gain came from <b>better information</b>, not a fancier algorithm: adding injury history, load patterns, the coming fixtures and injured teammates lifted every model. We tested 11 data sources in total; substitutions for injury, yellow cards, transfers, team form, national-team tournaments and international breaks did not help, so we left them out. LightGBM stays our choice because it had the best PR-AUC, the measure for a rare event, and gives exact explanations per player.</p>
     </div>
     <figure style="margin:0">
-      <img src="fig_auc_per_season.jpg" alt="Line chart of AUC per season from 2020/21 to 2025/26 for the baseline, the mid-term LightGBM and the final XGBoost. The final model beats the baseline and the mid-term model in every season, between 0.66 and 0.74." width="1400" height="700">
+      <img src="fig_auc_per_season.jpg" alt="Line chart of AUC per season from 2020/21 to 2025/26 for the baseline, the mid-term LightGBM and the final LightGBM. The final model beats the baseline and the mid-term model in every season, between 0.65 and 0.73." width="1400" height="700">
       <figcaption class="small" style="margin-top:8px">AUC per season. Each season is scored by a model trained only on earlier seasons; 2025/26 is the untouched test. Performance varies by season, so we report the range, not a single best number.</figcaption>
     </figure>
   </div>
@@ -154,7 +153,7 @@ tr.win td{font-weight:600}tr.win td:first-child{box-shadow:inset 4px 0 0 var(--o
   <h2>Try it yourself</h2>
   <div class="demo">
     <div>
-      <img src="shot_matchday.jpg" alt="InjuryIQ for Borussia Dortmund before matchday 13 of 2026/27: players who are out, with reason, and the available squad with traffic lights, risk and track record" width="1300" height="842" loading="lazy">
+      <img src="shot_matchday.jpg" alt="InjuryIQ for Borussia Dortmund before matchday 13 of 2026/27: games in the last and next 14 days, last results and next fixtures, and the squad with traffic lights, risk and track record" width="1300" height="842" loading="lazy">
       <div class="thumbs" style="grid-template-columns:1fr">
         <img src="shot_detail.jpg" alt="Player detail: risk, how reliable it is, recommended action, SHAP drivers and a what-if for planned minutes" width="1300" height="842" loading="lazy">
       </div>
@@ -162,9 +161,9 @@ tr.win td{font-weight:600}tr.win td:first-child{box-shadow:inset 4px 0 0 var(--o
     <div>
       <ol>
         <li><b>Pick your club.</b> The running season is already there: results, the next games in Bundesliga, DFB-Pokal and European cups, and the international windows, updated every day.</li>
-        <li><b>See who is out</b> and this week’s real minutes of every player, filled in every morning from API-Football. Change a number only to test a what-if.</li>
+        <li><b>Check this week’s numbers.</b> The staff enter minutes and who is unavailable; injury history comes in automatically.</li>
         <li><b>See the squad</b> with a traffic light, the 14-day risk and its track record.</li>
-        <li><b>Open a player:</b> why the risk is high, what to do, and how planned minutes change it. One click writes the weekly report for the head coach.</li>
+        <li><b>Click a player:</b> why the risk is high, what to do, and how planned minutes change it. One click writes the weekly report for the head coach.</li>
       </ol>
       <a class="btn solid demo-link" href="#demo">Open the live demo →</a>
       <p class="small" style="margin-top:12px" id="demo-note">Free hosting: the first load can take up to a minute.</p>
@@ -180,7 +179,7 @@ tr.win td{font-weight:600}tr.win td:first-child{box-shadow:inset 4px 0 0 var(--o
   <h2>How we built and tested it</h2>
   <div class="two">
     <ul>
-      <li><b>Data:</b> match minutes in all competitions, fixtures and coaches (public Transfermarkt dataset by David Cariboo), the published fixture list and Transfermarkt injury histories: 155,186 Bundesliga player-weeks (1,980 players) for validation and testing, plus the same seasons of the Premier League, La Liga, Serie A and Ligue 1 for training (890,000 player-weeks in all). The running season 2026/27 (minutes, injuries, squads, coaches) comes every morning from API-Football.</li>
+      <li><b>Data:</b> match minutes in all competitions, fixtures and coaches (public Transfermarkt dataset by David Cariboo), the published fixture list and Transfermarkt injury histories. 155,186 player-weeks, 1,980 players.</li>
       <li><b>Question:</b> does a muscle injury start in the next 14 days? Yes in 2.4% of player-weeks. Players who are already injured are left out.</li>
       <li><b>Features:</b> only information available before that Monday, so the model never sees the future.</li>
     </ul>
@@ -207,7 +206,7 @@ tr.win td{font-weight:600}tr.win td:first-child{box-shadow:inset 4px 0 0 var(--o
     <div><h3>Noisy labels</h3><p>Transfermarkt under-reports minor injuries, and about 30,000 entries are only “unknown injury”. Some real muscle injuries are missing from our labels.</p></div>
     <div><h3>Associations, not causes</h3><p>The what-if shows how the score moves when minutes change. It does not prove that resting a player prevents an injury.</p></div>
     <div><h3>Privacy and fairness</h3><p>Injury history is health data: under GDPR it needs consent and access limited to medical staff. The score must never be used for contracts or transfers.</p></div>
-    <div><h3>Drift</h3><p>Injuries were more frequent in 2025/26 and the model slightly underestimated the level (2.5% vs 2.7%). It must be retrained every season.</p></div>
+    <div><h3>Drift</h3><p>Injuries were more frequent in 2025/26 and the model slightly underestimated the level (2.3% vs 2.7%). It must be retrained every season.</p></div>
   </div>
 </div></section>
 
@@ -228,7 +227,7 @@ footer p{margin:0}
 <script>
 {
   // Set the address of the hosted Streamlit app here once it is online.
-  const DEMO_URL = "";
+  const DEMO_URL = "https://injury-iq.streamlit.app";
   if (DEMO_URL) {
     for (const a of document.querySelectorAll(".demo-link")) { a.href = DEMO_URL; a.target = "_blank"; a.rel = "noopener"; }
   } else {

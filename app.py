@@ -6,6 +6,7 @@ The app reads what the daily update writes to app_data/: this week's features fo
 injury history, fixtures), the list of players who are out, the fixtures, and the trained model. Nothing is
 typed in by hand; the what-if table is only there to try out changes.
 """
+import base64
 import csv
 import datetime as dt
 import gzip
@@ -68,7 +69,7 @@ def fmt(f, v):
         return f"{v:.0f} y"
     if f.startswith("min_"):
         return f"{v:.0f} min"
-    if f.startswith("days_"):
+    if f.startswith("days_") or f == "last_muscle_days_missed":
         return f"{v:.0f} days"
     if f == "height_in_cm":
         return f"{v:.0f} cm"
@@ -171,16 +172,6 @@ div[class*="st-key-card_"] {{background: #fff; border: 1px solid #dbe3ee !import
 .iq-kpi b {{display: block; font-size: 28px; color: {INK}; font-weight: 650}}
 .iq-sec {{font-size: 13px; font-weight: 650; letter-spacing: .06em; text-transform: uppercase; color: {MUTED};
     margin: 0 0 6px}}
-table.iq {{width: 100%; border-collapse: collapse; font-size: 14.5px; border: none !important}}
-table.iq th, table.iq td {{border-left: none !important; border-right: none !important; border-top: none !important}}
-table.iq td.r {{white-space: nowrap}}
-table.iq th {{text-align: left; color: {MUTED}; font-weight: 600; font-size: 12.5px; text-transform: uppercase;
-    letter-spacing: .04em; padding: 6px 8px; border-bottom: 1px solid #e3e9f1}}
-table.iq td {{padding: 7px 8px; border-bottom: 1px solid #eef2f7; vertical-align: middle}}
-table.iq tr.out td {{color: #8a97a8}}
-.iq-bar {{background: #eef2f7; border-radius: 6px; height: 9px; width: 110px; display: inline-block;
-    vertical-align: middle; margin-right: 8px}}
-.iq-bar span {{display: block; height: 9px; border-radius: 6px}}
 </style>""", unsafe_allow_html=True)
 
 
@@ -193,6 +184,12 @@ def lamp(colour=None, size=16):
         for c, y in (("red", .2), ("yellow", .5), ("green", .8)))
     return (f'<svg width="{w:.0f}" height="{h:.0f}" viewBox="0 0 {w:.1f} {h:.1f}" style="vertical-align:middle">'
             f'<rect width="{w:.1f}" height="{h:.1f}" rx="{w * .3:.1f}" fill="#1c2733"/>{circles}</svg>')
+
+
+def lamp_uri(colour):
+    """The same traffic light as an image, for the clickable squad table."""
+    svg = lamp(colour, 18).replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ', 1)
+    return "data:image/svg+xml;base64," + base64.b64encode(svg.encode()).decode()
 
 
 def kpi(col, label, value, icon=""):
@@ -296,76 +293,87 @@ with tab_squad:
     by_name = res.set_index("Player")
     log_request("matchday", club=club, week=str(week.date()), players=len(res), unavailable=n_out)
 
-    left, right = st.columns([3, 2], gap="medium")
-    with left, st.container(border=True, key="card_squad"):
-        st.markdown('<p class="iq-sec">Squad</p>', unsafe_allow_html=True)
-        k = st.columns(4)
-        kpi(k[0], "Available", len(res))
-        for i, a in enumerate(["red", "yellow", "green"]):
-            kpi(k[i + 1], a.capitalize(), int((res.light == a).sum()), lamp(a, 15))
-        rows = []
-        for r in res.itertuples():
-            pct = min(r.risk / 0.15, 1) * 100
-            note = "doubtful" if r.Player in doubtful else ""
-            rows.append(f'<tr><td>{lamp(r.light)}</td><td>{r.Player}</td>'
-                        f'<td class="r"><span class="iq-bar"><span style="width:{pct:.0f}%;background:{LAMP[r.light]}"></span></span>'
-                        f'{r.risk:.1%}</td><td>{r.hit:.1%}</td><td>{note}</td></tr>')
-        for r in club_out[club_out.status.fillna("Out") == "Out"].itertuples():
-            if r.player not in by_name.index:
-                rows.append(f'<tr class="out"><td>{lamp(None)}</td><td>{r.player}</td><td>out</td><td></td>'
-                            f'<td>{r.reason if isinstance(r.reason, str) else "injured"}</td></tr>')
-        st.markdown('<table class="iq"><tr><th></th><th>Player</th><th>Risk</th><th>Similar scores</th><th></th></tr>'
-                    + "".join(rows) + "</table>", unsafe_allow_html=True)
-        st.caption("Similar scores: share of past player-weeks at this risk level that ended in a muscle injury.")
-        with st.expander("What-if: change minutes or availability"):
-            st.data_editor(grid, hide_index=True, width="stretch", key=f"ed_{club}", disabled=["Player"])
+    # squad (click a row) on the left, the selected player on the right
+    reason_of = dict(zip(club_out.player, club_out.reason.fillna("")))
+    table = pd.DataFrame({
+        "": [lamp_uri(x) for x in res.light],
+        "Player": res.Player,
+        "Risk": res.risk * 100,
+        "Similar scores": res.hit * 100,
+        "Note": [("doubtful" + (f": {reason_of[p]}" if reason_of.get(p) else "")) if p in doubtful else ""
+                 for p in res.Player]})
+    left, right = st.columns([5, 4], gap="medium")
+    with left:
+        with st.container(border=True, key="card_squad"):
+            st.markdown('<p class="iq-sec">Squad · click a player</p>', unsafe_allow_html=True)
+            k = st.columns(4)
+            kpi(k[0], "Available", len(res))
+            for i, a in enumerate(["red", "yellow", "green"]):
+                kpi(k[i + 1], a.capitalize(), int((res.light == a).sum()), lamp(a, 15))
+            pick = st.dataframe(
+                table, hide_index=True, width="stretch", height=36 * (len(table) + 1) + 4, row_height=36,
+                key=f"sq_{club}", on_select="rerun", selection_mode="single-cell",
+                column_config={
+                    "": st.column_config.ImageColumn("", width=34),
+                    "Player": st.column_config.TextColumn("Player"),
+                    "Risk": st.column_config.ProgressColumn("Risk", min_value=0, max_value=15, format="%.1f%%",
+                                                            color="#5b6b80"),
+                    "Similar scores": st.column_config.NumberColumn(
+                        "Similar scores", format="%.1f%%",
+                        help="Share of past player-weeks at this risk level that ended in a muscle injury"),
+                    "Note": st.column_config.TextColumn("Note")})
+            with st.expander("What-if: change minutes or availability"):
+                st.data_editor(grid, hide_index=True, width="stretch", key=f"ed_{club}", disabled=["Player"])
 
-    with right, st.container(border=True, key="card_out"):
-        st.markdown(f'<p class="iq-sec">Out ({len(out_names)})</p>', unsafe_allow_html=True)
-        if len(club_out):
-            st.dataframe(club_out[["player", "reason", "status"]].fillna("–").rename(
-                columns={"player": "Player", "reason": "Reason", "status": "Status"}), hide_index=True, width="stretch")
-            st.caption(f"API-Football, {club_out.as_of.dropna().max()}")
-        else:
-            st.caption("No absences reported.")
+        out_rows = club_out[(club_out.status.fillna("Out") == "Out") | ~club_out.player.isin(res.Player)]
+        with st.container(border=True, key="card_out"):
+            st.markdown(f'<p class="iq-sec">Out ({len(out_rows)})</p>', unsafe_allow_html=True)
+            if len(out_rows):
+                st.dataframe(out_rows[["player", "reason", "status"]].fillna("–").rename(
+                    columns={"player": "Player", "reason": "Reason", "status": "Status"}), hide_index=True, width="stretch")
+                st.caption(f"API-Football, {club_out.as_of.dropna().max()}")
+            else:
+                st.caption("No absences reported.")
 
     # ---------------------------------------------------------- one player
-    with st.container(border=True, key="card_player"):
-        st.markdown('<p class="iq-sec">Player</p>', unsafe_allow_html=True)
-        pl = st.selectbox("Player", res.Player.tolist(), label_visibility="collapsed",
-                          format_func=lambda n: f"{n} · {by_name.loc[n, 'risk']:.1%}")
-        rd = feats[names.index(pl)]
-        rr = float(by_name.loc[pl, "risk"])
-        sd = drivers(rd)
-        log_request("player", club=club, player=pl, risk=round(rr, 4))
-        a, b = st.columns([2, 3], gap="large")
-        with a:
-            st.markdown(f'<div style="display:flex;align-items:center;gap:14px">{lamp(light(rr), 34)}'
-                        f'<div><p class="iq-kpi">Risk, next 14 days<b>{rr:.1%}</b></p></div></div>',
-                        unsafe_allow_html=True)
-            rate, lo, hi, n = track_record(rr)
-            st.markdown(f"Similar scores in the past: **{rate:.1%}** injured (95% CI {lo:.1%}–{hi:.1%}, "
-                        f"n = {n:,}; average {W.label.mean():.1%})")
-            st.markdown("**Suggested action**\n\n" + "\n".join(f"- {x}" for x in recommend(rr, sd)))
-            plan = st.slider("Planned minutes, next 7 days", 0, 270, int(min(rd["min_7d"], 270)), step=15,
-                             key=f"wi_{club}_{pl}")
-            sim = dict(rd)
-            sim["min_28d"] = max(rd["min_28d"] - rd["min_7d"] + plan, plan)
-            sim["min_7d"] = plan
-            sim["acr"] = sim["ewma_acwr"] = plan / (sim["min_28d"] / 4) if sim["min_28d"] > 0 else np.nan
-            sim["bench_jump"] = int(plan >= 60 and (rd["min_28d"] - rd["min_7d"]) <= 15)
-            new = float(scores([sim])[0])
-            st.markdown(f"With this plan: **{new:.1%}** ({(new - rr) * 100:+.1f} points)")
-            if plan != int(min(rd["min_7d"], 270)):
-                log_request("what_if", club=club, player=pl, minutes=plan, scenario=round(new, 4))
-        with b:
-            top = sd.reindex(sd.abs().sort_values(ascending=False).index).head(8)[::-1]
-            fig = go.Figure(go.Bar(x=top.values, y=[f"{LABELS[f]}: {fmt(f, rd[f])}" for f in top.index],
-                                   orientation="h", marker_color=[RED if v > 0 else GREEN for v in top.values]))
-            fig.update_layout(height=320, margin=dict(l=0, r=10, t=30, b=0), title="Drivers (SHAP)",
-                              paper_bgcolor="white", plot_bgcolor="white", font=dict(color=INK),
-                              xaxis=dict(gridcolor="#eef2f7", zerolinecolor="#c9d3df"))
-            st.plotly_chart(fig, width="stretch")
+    # a click on any cell of a row picks that player; the pick is kept when the click is undone
+    cells = pick.selection.get("cells", []) if pick is not None else []
+    if cells:
+        st.session_state[f"pl_{club}"] = res.Player.iloc[int(cells[0][0])]
+    pl = st.session_state.get(f"pl_{club}")
+    if pl not in by_name.index:
+        pl = res.Player.iloc[0]
+    rd = feats[names.index(pl)]
+    rr = float(by_name.loc[pl, "risk"])
+    sd = drivers(rd)
+    log_request("player", club=club, player=pl, risk=round(rr, 4))
+    with right, st.container(border=True, key="card_player"):
+        st.markdown(f'<div style="display:flex;align-items:center;gap:14px">{lamp(light(rr), 34)}'
+                    f'<div><p class="iq-kpi">{pl}<b>{rr:.1%}</b></p></div></div>', unsafe_allow_html=True)
+        rate, lo, hi, n = track_record(rr)
+        st.caption(f"Risk of a muscle injury in the next 14 days. Similar scores in the past: {rate:.1%} injured "
+                   f"(95% CI {lo:.1%}–{hi:.1%}, n = {n:,}; average {W.label.mean():.1%}).")
+        top = sd.reindex(sd.abs().sort_values(ascending=False).index).head(8)[::-1]
+        fig = go.Figure(go.Bar(x=top.values, y=[f"{LABELS[f]}: {fmt(f, rd[f])}" for f in top.index],
+                               orientation="h", marker_color=[RED if v > 0 else GREEN for v in top.values],
+                               hovertemplate="%{y}<br>%{x:+.3f}<extra></extra>"))
+        fig.update_layout(height=330, margin=dict(l=0, r=10, t=34, b=0),
+                          title=dict(text="Drivers (SHAP): red raises the risk, green lowers it", font=dict(size=14)),
+                          paper_bgcolor="white", plot_bgcolor="white", font=dict(color=INK),
+                          xaxis=dict(gridcolor="#eef2f7", zerolinecolor="#c9d3df"))
+        st.plotly_chart(fig, width="stretch", key=f"shap_{club}_{pl}")
+        st.markdown("**Suggested action**\n\n" + "\n".join(f"- {x}" for x in recommend(rr, sd)))
+        plan = st.slider("Planned minutes, next 7 days", 0, 270, int(min(rd["min_7d"], 270)), step=15,
+                         key=f"wi_{club}_{pl}")
+        sim = dict(rd)
+        sim["min_28d"] = max(rd["min_28d"] - rd["min_7d"] + plan, plan)
+        sim["min_7d"] = plan
+        sim["acr"] = sim["ewma_acwr"] = plan / (sim["min_28d"] / 4) if sim["min_28d"] > 0 else np.nan
+        sim["bench_jump"] = int(plan >= 60 and (rd["min_28d"] - rd["min_7d"]) <= 15)
+        new = float(scores([sim])[0])
+        st.markdown(f"With this plan: **{new:.1%}** ({(new - rr) * 100:+.1f} points)")
+        if plan != int(min(rd["min_7d"], 270)):
+            log_request("what_if", club=club, player=pl, minutes=plan, scenario=round(new, 4))
 
     # ---------------------------------------------------------- weekly report
     with st.container(border=True, key="card_report"):

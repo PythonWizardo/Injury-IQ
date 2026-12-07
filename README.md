@@ -6,8 +6,8 @@ shows why, and suggests what the staff could do about it (rotate, cap minutes, t
 Course project for *Introduction to Machine Learning and Deep Learning*, University of St. Gallen, HS 2026.
 Moritz Berlemann and Linus Bucher.
 
-- Live demo: `<add Streamlit link here>`
-- Website: `<add website link here>`
+- Live demo: https://injury-iq.streamlit.app
+- Website: https://claude.ai/artifact/WovjvEWsVkxjMHVUvycEFp
 
 ## Results
 
