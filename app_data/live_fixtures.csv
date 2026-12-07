@@ -1,63 +1,19 @@
 date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_against,season
-2026-08-21,DFB-Pokal,1,SC St. Tönis,SC St. Tönis,Eintracht Frankfurt,True,True,0.0,11.0,2026
 2026-08-21,DFB-Pokal,1,Eintracht Frankfurt,Eintracht Frankfurt,SC St. Tönis,False,True,11.0,0.0,2026
-2026-08-21,DFB-Pokal,1,Preußen Münster,Preußen Münster,Karlsruher SC,True,True,1.0,2.0,2026
-2026-08-21,DFB-Pokal,1,Karlsruher SC,Karlsruher SC,Preußen Münster,False,True,2.0,1.0,2026
-2026-08-21,DFB-Pokal,1,SV Waldhof Mannheim,SV Waldhof Mannheim,1. FC Kaiserslautern,True,True,0.0,0.0,2026
-2026-08-21,DFB-Pokal,1,1. FC Kaiserslautern,1. FC Kaiserslautern,SV Waldhof Mannheim,False,True,0.0,0.0,2026
-2026-08-21,DFB-Pokal,1,Hansa Rostock,Hansa Rostock,VfB Stuttgart,True,True,0.0,4.0,2026
 2026-08-21,DFB-Pokal,1,VfB Stuttgart,VfB Stuttgart,Hansa Rostock,False,True,4.0,0.0,2026
-2026-08-22,DFB-Pokal,1,SV Wehen Wiesbaden,SV Wehen Wiesbaden,Bayer 04 Leverkusen,True,True,0.0,4.0,2026
 2026-08-22,DFB-Pokal,1,Bayer 04 Leverkusen,Bayer 04 Leverkusen,SV Wehen Wiesbaden,False,True,4.0,0.0,2026
-2026-08-22,DFB-Pokal,1,Energie Cottbus,Energie Cottbus,FC Augsburg,True,True,0.0,2.0,2026
 2026-08-22,DFB-Pokal,1,FC Augsburg,FC Augsburg,Energie Cottbus,False,True,2.0,0.0,2026
-2026-08-22,DFB-Pokal,1,Erzgebirge Aue,Erzgebirge Aue,TSG Hoffenheim,True,True,0.0,4.0,2026
 2026-08-22,DFB-Pokal,1,TSG Hoffenheim,TSG 1899 Hoffenheim,Erzgebirge Aue,False,True,4.0,0.0,2026
-2026-08-22,DFB-Pokal,1,SV Hemelingen,SV Hemelingen,Hannover 96,True,True,1.0,9.0,2026
-2026-08-22,DFB-Pokal,1,Hannover 96,Hannover 96,SV Hemelingen,False,True,9.0,1.0,2026
-2026-08-22,DFB-Pokal,1,1. FC Saarbrücken,1. FC Saarbrücken,Hertha BSC,True,True,1.0,1.0,2026
-2026-08-22,DFB-Pokal,1,Hertha BSC,Hertha BSC,1. FC Saarbrücken,False,True,1.0,1.0,2026
-2026-08-22,DFB-Pokal,1,Viktoria Köln,Viktoria Köln,1. FC Nürnberg,True,True,1.0,1.0,2026
-2026-08-22,DFB-Pokal,1,1. FC Nürnberg,1. FC Nürnberg,Viktoria Köln,False,True,1.0,1.0,2026
-2026-08-22,DFB-Pokal,1,MSV Duisburg,MSV Duisburg,SV 07 Elversberg,True,True,1.0,3.0,2026
 2026-08-22,DFB-Pokal,1,SV 07 Elversberg,SV 07 Elversberg,MSV Duisburg,False,True,3.0,1.0,2026
-2026-08-22,DFB-Pokal,1,Lüneburger SK Hansa,Lüneburger SK Hansa,SV Werder Bremen,True,True,0.0,3.0,2026
 2026-08-22,DFB-Pokal,1,SV Werder Bremen,SV Werder Bremen,Lüneburger SK Hansa,False,True,3.0,0.0,2026
-2026-08-22,DFB-Pokal,1,Eintracht Trier,Eintracht Trier,RB Leipzig,True,True,0.0,6.0,2026
 2026-08-22,DFB-Pokal,1,RB Leipzig,RB Leipzig,Eintracht Trier,False,True,6.0,0.0,2026
-2026-08-22,DFB-Pokal,1,SG Sonnenhof Großaspach,SG Sonnenhof Großaspach,DSC Arminia Bielefeld,True,True,2.0,2.0,2026
-2026-08-22,DFB-Pokal,1,DSC Arminia Bielefeld,DSC Arminia Bielefeld,SG Sonnenhof Großaspach,False,True,2.0,2.0,2026
-2026-08-22,DFB-Pokal,1,TSV 1860 München,TSV 1860 München,Holstein Kiel,True,True,0.0,2.0,2026
-2026-08-22,DFB-Pokal,1,Holstein Kiel,Holstein Kiel,TSV 1860 München,False,True,2.0,0.0,2026
-2026-08-23,DFB-Pokal,1,SSV Jeddeloh II,SSV Jeddeloh II,1. FC Heidenheim 1846,True,True,5.0,2.0,2026
-2026-08-23,DFB-Pokal,1,1. FC Heidenheim 1846,1. Fußballclub Heidenheim 1846,SSV Jeddeloh II,False,True,2.0,5.0,2026
-2026-08-23,DFB-Pokal,1,SpVgg Greuther Fürth,SpVgg Greuther Fürth,VfL Bochum,True,True,1.0,2.0,2026
-2026-08-23,DFB-Pokal,1,VfL Bochum,VfL Bochum,SpVgg Greuther Fürth,False,True,2.0,1.0,2026
-2026-08-23,DFB-Pokal,1,Eintracht Braunschweig,Eintracht Braunschweig,1. FC Union Berlin,True,True,2.0,4.0,2026
 2026-08-23,DFB-Pokal,1,1. FC Union Berlin,1.FC Union Berlin,Eintracht Braunschweig,False,True,4.0,2.0,2026
-2026-08-23,DFB-Pokal,1,TSV Schott Mainz,TSV Schott Mainz,Borussia Mönchengladbach,True,True,0.0,5.0,2026
 2026-08-23,DFB-Pokal,1,Borussia Mönchengladbach,Borussia Mönchengladbach,TSV Schott Mainz,False,True,5.0,0.0,2026
-2026-08-23,DFB-Pokal,1,VfB 1921 Krieschow ,VfB 1921 Krieschow ,1. FSV Mainz 05,True,True,0.0,9.0,2026
 2026-08-23,DFB-Pokal,1,1. FSV Mainz 05,1.FSV Mainz 05,VfB 1921 Krieschow ,False,True,9.0,0.0,2026
-2026-08-23,DFB-Pokal,1,FC Carl Zeiss Jena,FC Carl Zeiss Jena,SV Darmstadt 98,True,True,1.0,2.0,2026
-2026-08-23,DFB-Pokal,1,SV Darmstadt 98,SV Darmstadt 98,FC Carl Zeiss Jena,False,True,2.0,1.0,2026
-2026-08-23,DFB-Pokal,1,Bahlinger SC,Bahlinger SC,1. FC Magdeburg,True,True,0.0,4.0,2026
-2026-08-23,DFB-Pokal,1,1. FC Magdeburg,1. FC Magdeburg,Bahlinger SC,False,True,4.0,0.0,2026
-2026-08-23,DFB-Pokal,1,SV Westfalia Rhynern,SV Westfalia Rhynern,Dynamo Dresden,True,True,0.0,6.0,2026
-2026-08-23,DFB-Pokal,1,Dynamo Dresden,Dynamo Dresden,SV Westfalia Rhynern,False,True,6.0,0.0,2026
-2026-08-23,DFB-Pokal,1,Fortuna Düsseldorf,Fortuna Düsseldorf,SC Freiburg,True,True,1.0,5.0,2026
 2026-08-23,DFB-Pokal,1,SC Freiburg,SC Freiburg,Fortuna Düsseldorf,False,True,5.0,1.0,2026
-2026-08-23,DFB-Pokal,1,Rot-Weiss Essen,Rot-Weiss Essen,FC St. Pauli,True,True,2.0,0.0,2026
-2026-08-23,DFB-Pokal,1,FC St. Pauli,FC St. Pauli,Rot-Weiss Essen,False,True,0.0,2.0,2026
-2026-08-23,DFB-Pokal,1,1. FC Phönix Lübeck,1. FC Phönix Lübeck,SC Paderborn 07,True,True,2.0,4.0,2026
 2026-08-23,DFB-Pokal,1,SC Paderborn 07,SC Paderborn 07,1. FC Phönix Lübeck,False,True,4.0,2.0,2026
-2026-08-24,DFB-Pokal,1,SC Verl,SC Verl,Hamburger SV,True,True,0.0,3.0,2026
 2026-08-24,DFB-Pokal,1,Hamburger SV,Hamburger SV,SC Verl,False,True,3.0,0.0,2026
-2026-08-24,DFB-Pokal,1,VSG Altglienicke Berlin,VSG Altglienicke Berlin,VfL Wolfsburg,True,True,2.0,2.0,2026
-2026-08-24,DFB-Pokal,1,VfL Wolfsburg,VfL Wolfsburg,VSG Altglienicke Berlin,False,True,2.0,2.0,2026
-2026-08-24,DFB-Pokal,1,Würzburger Kickers,Würzburger Kickers,1. FC Köln,True,True,1.0,2.0,2026
 2026-08-24,DFB-Pokal,1,1. FC Köln,1.FC Köln,Würzburger Kickers,False,True,2.0,1.0,2026
-2026-08-24,DFB-Pokal,1,Hallescher FC,Hallescher FC,FC Schalke 04,True,True,2.0,2.0,2026
 2026-08-24,DFB-Pokal,1,FC Schalke 04,FC Schalke 04,Hallescher FC,False,True,2.0,2.0,2026
 2026-08-28,Bundesliga,1,FC Bayern München,Bayern Munich,VfB Stuttgart,True,True,5.0,1.0,2026
 2026-08-28,Bundesliga,1,VfB Stuttgart,VfB Stuttgart,FC Bayern München,False,True,1.0,5.0,2026
@@ -77,9 +33,7 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-08-30,Bundesliga,1,SV Werder Bremen,SV Werder Bremen,SC Freiburg,False,True,1.0,4.0,2026
 2026-08-30,Bundesliga,1,FC Augsburg,FC Augsburg,FC Schalke 04,True,True,3.0,0.0,2026
 2026-08-30,Bundesliga,1,FC Schalke 04,FC Schalke 04,FC Augsburg,False,True,0.0,3.0,2026
-2026-09-01,DFB-Pokal,1,Hamburg Eimsbütteler BC,Hamburg Eimsbütteler BC,Borussia Dortmund,True,True,0.0,5.0,2026
 2026-09-01,DFB-Pokal,1,Borussia Dortmund,Borussia Dortmund,Hamburg Eimsbütteler BC,False,True,5.0,0.0,2026
-2026-09-02,DFB-Pokal,1,VfL Osnabrück,VfL Osnabrück,FC Bayern München,True,True,1.0,4.0,2026
 2026-09-02,DFB-Pokal,1,FC Bayern München,Bayern Munich,VfL Osnabrück,False,True,4.0,1.0,2026
 2026-09-04,Bundesliga,2,VfB Stuttgart,VfB Stuttgart,1. FC Köln,True,True,4.0,1.0,2026
 2026-09-04,Bundesliga,2,1. FC Köln,1.FC Köln,VfB Stuttgart,False,True,1.0,4.0,2026
@@ -99,6 +53,10 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-09-06,Bundesliga,2,1. FSV Mainz 05,1.FSV Mainz 05,Hamburger SV,False,True,5.0,0.0,2026
 2026-09-06,Bundesliga,2,Eintracht Frankfurt,Eintracht Frankfurt,FC Augsburg,True,True,1.0,4.0,2026
 2026-09-06,Bundesliga,2,FC Augsburg,FC Augsburg,Eintracht Frankfurt,False,True,4.0,1.0,2026
+2026-09-08,Champions League,1,Borussia Dortmund,Borussia Dortmund,Villarreal CF,True,True,3.0,2.0,2026
+2026-09-09,Champions League,1,VfB Stuttgart,VfB Stuttgart,Viking,True,True,3.0,1.0,2026
+2026-09-10,Champions League,1,FC Bayern München,Bayern Munich,FK Bodö/Glimt,True,True,5.0,0.0,2026
+2026-09-10,Champions League,1,RB Leipzig,RB Leipzig,Como 1907,False,True,1.0,4.0,2026
 2026-09-11,Bundesliga,3,1. FC Union Berlin,1.FC Union Berlin,FC Schalke 04,True,True,1.0,3.0,2026
 2026-09-11,Bundesliga,3,FC Schalke 04,FC Schalke 04,1. FC Union Berlin,False,True,3.0,1.0,2026
 2026-09-12,Bundesliga,3,Borussia Dortmund,Borussia Dortmund,SC Paderborn 07,True,True,3.0,0.0,2026
@@ -117,6 +75,8 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-09-13,Bundesliga,3,Hamburger SV,Hamburger SV,RB Leipzig,False,True,0.0,5.0,2026
 2026-09-13,Bundesliga,3,SV 07 Elversberg,SV 07 Elversberg,FC Bayern München,True,True,1.0,2.0,2026
 2026-09-13,Bundesliga,3,FC Bayern München,Bayern Munich,SV 07 Elversberg,False,True,2.0,1.0,2026
+2026-09-16,Europa League,1,Bayer 04 Leverkusen,Bayer 04 Leverkusen,NK Celje,True,True,2.0,0.0,2026
+2026-09-17,Europa League,1,TSG Hoffenheim,TSG 1899 Hoffenheim,OFI Kreta,False,True,0.0,2.0,2026
 2026-09-18,Bundesliga,4,FC Bayern München,Bayern Munich,1. FC Union Berlin,True,True,7.0,0.0,2026
 2026-09-18,Bundesliga,4,1. FC Union Berlin,1.FC Union Berlin,FC Bayern München,False,True,0.0,7.0,2026
 2026-09-19,Bundesliga,4,Eintracht Frankfurt,Eintracht Frankfurt,SC Freiburg,True,True,2.0,2.0,2026
@@ -153,6 +113,13 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-10-11,Bundesliga,5,Borussia Mönchengladbach,Borussia Mönchengladbach,1. FC Köln,False,True,1.0,2.0,2026
 2026-10-11,Bundesliga,5,SC Freiburg,SC Freiburg,FC Schalke 04,True,True,2.0,1.0,2026
 2026-10-11,Bundesliga,5,FC Schalke 04,FC Schalke 04,SC Freiburg,False,True,1.0,2.0,2026
+2026-10-13,Champions League,2,FC Bayern München,Bayern Munich,Viking,False,True,3.0,3.0,2026
+2026-10-13,Champions League,2,RB Leipzig,RB Leipzig,PSV Eindhoven,True,True,1.0,0.0,2026
+2026-10-14,Champions League,2,Borussia Dortmund,Borussia Dortmund,FK Bodö/Glimt,False,True,0.0,1.0,2026
+2026-10-14,Champions League,2,VfB Stuttgart,VfB Stuttgart,Slovan Bratislava,False,True,3.0,0.0,2026
+2026-10-15,Conference League,1,SC Freiburg,SC Freiburg,FK Jablonec,True,True,3.0,2.0,2026
+2026-10-15,Europa League,2,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Lech Poznan,False,True,4.0,0.0,2026
+2026-10-15,Europa League,2,TSG Hoffenheim,TSG 1899 Hoffenheim,Besiktas Istanbul,True,True,2.0,3.0,2026
 2026-10-16,Bundesliga,6,Eintracht Frankfurt,Eintracht Frankfurt,1. FC Köln,True,True,1.0,0.0,2026
 2026-10-16,Bundesliga,6,1. FC Köln,1.FC Köln,Eintracht Frankfurt,False,True,0.0,1.0,2026
 2026-10-17,Bundesliga,6,1. FC Union Berlin,1.FC Union Berlin,Borussia Dortmund,True,True,0.0,0.0,2026
@@ -171,6 +138,13 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-10-18,Bundesliga,6,SC Freiburg,SC Freiburg,Bayer 04 Leverkusen,False,True,1.0,2.0,2026
 2026-10-18,Bundesliga,6,Borussia Mönchengladbach,Borussia Mönchengladbach,TSG Hoffenheim,True,True,1.0,2.0,2026
 2026-10-18,Bundesliga,6,TSG Hoffenheim,TSG 1899 Hoffenheim,Borussia Mönchengladbach,False,True,2.0,1.0,2026
+2026-10-20,Champions League,3,Borussia Dortmund,Borussia Dortmund,Sabah,False,True,2.0,1.0,2026
+2026-10-20,Champions League,3,VfB Stuttgart,VfB Stuttgart,Atletico Madrid,True,True,1.0,1.0,2026
+2026-10-21,Champions League,3,RB Leipzig,RB Leipzig,Real Madrid,False,True,1.0,4.0,2026
+2026-10-21,Champions League,3,FC Bayern München,Bayern Munich,FC Arsenal,True,True,2.0,2.0,2026
+2026-10-22,Conference League,2,SC Freiburg,SC Freiburg,AS Monaco,False,True,0.0,3.0,2026
+2026-10-22,Europa League,3,Bayer 04 Leverkusen,Bayer 04 Leverkusen,OFI Kreta,False,True,2.0,0.0,2026
+2026-10-22,Europa League,3,TSG Hoffenheim,TSG 1899 Hoffenheim,Olympique Lyon,True,True,3.0,0.0,2026
 2026-10-23,Bundesliga,7,VfB Stuttgart,VfB Stuttgart,Borussia Mönchengladbach,True,True,2.0,3.0,2026
 2026-10-23,Bundesliga,7,Borussia Mönchengladbach,Borussia Mönchengladbach,VfB Stuttgart,False,True,3.0,2.0,2026
 2026-10-24,Bundesliga,7,RB Leipzig,RB Leipzig,SV 07 Elversberg,True,True,4.0,0.0,2026
@@ -189,11 +163,8 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-10-25,Bundesliga,7,Bayer 04 Leverkusen,Bayer 04 Leverkusen,TSG Hoffenheim,False,True,0.0,3.0,2026
 2026-10-25,Bundesliga,7,SC Freiburg,SC Freiburg,FC Bayern München,True,True,1.0,3.0,2026
 2026-10-25,Bundesliga,7,FC Bayern München,Bayern Munich,SC Freiburg,False,True,3.0,1.0,2026
-2026-10-27,DFB-Pokal,2,SG Sonnenhof Großaspach,SG Sonnenhof Großaspach,FC Augsburg,True,True,2.0,4.0,2026
 2026-10-27,DFB-Pokal,2,FC Augsburg,FC Augsburg,SG Sonnenhof Großaspach,False,True,4.0,2.0,2026
-2026-10-27,DFB-Pokal,2,Rot-Weiss Essen,Rot-Weiss Essen,RB Leipzig,True,True,1.0,2.0,2026
 2026-10-27,DFB-Pokal,2,RB Leipzig,RB Leipzig,Rot-Weiss Essen,False,True,2.0,1.0,2026
-2026-10-27,DFB-Pokal,2,VfL Bochum,VfL Bochum,1. FSV Mainz 05,True,True,2.0,0.0,2026
 2026-10-27,DFB-Pokal,2,1. FSV Mainz 05,1.FSV Mainz 05,VfL Bochum,False,True,0.0,2.0,2026
 2026-10-27,DFB-Pokal,2,Hamburger SV,Hamburger SV,Eintracht Frankfurt,True,True,1.0,3.0,2026
 2026-10-27,DFB-Pokal,2,Eintracht Frankfurt,Eintracht Frankfurt,Hamburger SV,False,True,3.0,1.0,2026
@@ -202,25 +173,14 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-10-27,DFB-Pokal,2,Borussia Dortmund,Borussia Dortmund,SV Werder Bremen,True,True,3.0,2.0,2026
 2026-10-27,DFB-Pokal,2,SV Werder Bremen,SV Werder Bremen,Borussia Dortmund,False,True,2.0,3.0,2026
 2026-10-27,DFB-Pokal,2,Borussia Mönchengladbach,Borussia Mönchengladbach,Karlsruher SC,True,True,2.0,0.0,2026
-2026-10-27,DFB-Pokal,2,Karlsruher SC,Karlsruher SC,Borussia Mönchengladbach,False,True,0.0,2.0,2026
 2026-10-27,DFB-Pokal,2,SV 07 Elversberg,SV 07 Elversberg,SV Darmstadt 98,True,True,0.0,2.0,2026
-2026-10-27,DFB-Pokal,2,SV Darmstadt 98,SV Darmstadt 98,SV 07 Elversberg,False,True,2.0,0.0,2026
-2026-10-28,DFB-Pokal,2,SSV Jeddeloh II,SSV Jeddeloh II,Hertha BSC,True,True,0.0,2.0,2026
-2026-10-28,DFB-Pokal,2,Hertha BSC,Hertha BSC,SSV Jeddeloh II,False,True,2.0,0.0,2026
-2026-10-28,DFB-Pokal,2,Dynamo Dresden,Dynamo Dresden,FC Schalke 04,True,True,2.0,0.0,2026
 2026-10-28,DFB-Pokal,2,FC Schalke 04,FC Schalke 04,Dynamo Dresden,False,True,0.0,2.0,2026
 2026-10-28,DFB-Pokal,2,SC Paderborn 07,SC Paderborn 07,VfB Stuttgart,True,True,0.0,1.0,2026
 2026-10-28,DFB-Pokal,2,VfB Stuttgart,VfB Stuttgart,SC Paderborn 07,False,True,1.0,0.0,2026
 2026-10-28,DFB-Pokal,2,SC Freiburg,SC Freiburg,VfL Wolfsburg,True,True,3.0,2.0,2026
-2026-10-28,DFB-Pokal,2,VfL Wolfsburg,VfL Wolfsburg,SC Freiburg,False,True,2.0,3.0,2026
-2026-10-28,DFB-Pokal,2,Holstein Kiel,Holstein Kiel,TSG Hoffenheim,True,True,1.0,1.0,2026
 2026-10-28,DFB-Pokal,2,TSG Hoffenheim,TSG 1899 Hoffenheim,Holstein Kiel,False,True,1.0,1.0,2026
 2026-10-28,DFB-Pokal,2,Bayer 04 Leverkusen,Bayer 04 Leverkusen,1. FC Nürnberg,True,True,5.0,2.0,2026
-2026-10-28,DFB-Pokal,2,1. FC Nürnberg,1. FC Nürnberg,Bayer 04 Leverkusen,False,True,2.0,5.0,2026
-2026-10-28,DFB-Pokal,2,Hannover 96,Hannover 96,1. FC Kaiserslautern,True,True,0.0,2.0,2026
-2026-10-28,DFB-Pokal,2,1. FC Kaiserslautern,1. FC Kaiserslautern,Hannover 96,False,True,2.0,0.0,2026
 2026-10-28,DFB-Pokal,2,FC Bayern München,Bayern Munich,1. FC Magdeburg,True,True,6.0,1.0,2026
-2026-10-28,DFB-Pokal,2,1. FC Magdeburg,1. FC Magdeburg,FC Bayern München,False,True,1.0,6.0,2026
 2026-10-30,Bundesliga,8,SV 07 Elversberg,SV 07 Elversberg,1. FSV Mainz 05,True,True,4.0,1.0,2026
 2026-10-30,Bundesliga,8,1. FSV Mainz 05,1.FSV Mainz 05,SV 07 Elversberg,False,True,1.0,4.0,2026
 2026-10-31,Bundesliga,8,Bayer 04 Leverkusen,Bayer 04 Leverkusen,VfB Stuttgart,True,True,2.0,4.0,2026
@@ -239,6 +199,13 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-11-01,Bundesliga,8,1. FC Köln,1.FC Köln,1. FC Union Berlin,False,True,1.0,1.0,2026
 2026-11-01,Bundesliga,8,Eintracht Frankfurt,Eintracht Frankfurt,Hamburger SV,True,True,3.0,1.0,2026
 2026-11-01,Bundesliga,8,Hamburger SV,Hamburger SV,Eintracht Frankfurt,False,True,1.0,3.0,2026
+2026-11-03,Champions League,4,VfB Stuttgart,VfB Stuttgart,Galatasaray Istanbul,False,True,0.0,2.0,2026
+2026-11-03,Champions League,4,FC Bayern München,Bayern Munich,Atletico Madrid,False,True,2.0,0.0,2026
+2026-11-04,Champions League,4,RB Leipzig,RB Leipzig,Manchester City,True,True,2.0,3.0,2026
+2026-11-04,Champions League,4,Borussia Dortmund,Borussia Dortmund,Real Betis,True,True,2.0,1.0,2026
+2026-11-05,Conference League,3,SC Freiburg,SC Freiburg,Trabzonspor,False,True,1.0,0.0,2026
+2026-11-05,Europa League,4,TSG Hoffenheim,TSG 1899 Hoffenheim,Crystal Palace FC,False,True,1.0,1.0,2026
+2026-11-05,Europa League,4,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Olympique Marseille,True,True,0.0,1.0,2026
 2026-11-06,Bundesliga,9,Hamburger SV,Hamburger SV,Borussia Mönchengladbach,True,True,3.0,1.0,2026
 2026-11-06,Bundesliga,9,Borussia Mönchengladbach,Borussia Mönchengladbach,Hamburger SV,False,True,1.0,3.0,2026
 2026-11-07,Bundesliga,9,Borussia Dortmund,Borussia Dortmund,SV 07 Elversberg,True,True,2.0,1.0,2026
@@ -275,6 +242,13 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-11-22,Bundesliga,10,1. FSV Mainz 05,1.FSV Mainz 05,FC Augsburg,False,True,1.0,3.0,2026
 2026-11-22,Bundesliga,10,SV Werder Bremen,SV Werder Bremen,Hamburger SV,True,True,4.0,0.0,2026
 2026-11-22,Bundesliga,10,Hamburger SV,Hamburger SV,SV Werder Bremen,False,True,0.0,4.0,2026
+2026-11-24,Champions League,5,Borussia Dortmund,Borussia Dortmund,FC Arsenal,False,True,1.0,1.0,2026
+2026-11-24,Champions League,5,RB Leipzig,RB Leipzig,RC Lens,True,True,3.0,1.0,2026
+2026-11-25,Champions League,5,VfB Stuttgart,VfB Stuttgart,Inter Mailand,False,True,0.0,2.0,2026
+2026-11-25,Champions League,5,FC Bayern München,Bayern Munich,Lille OSC,False,True,1.0,2.0,2026
+2026-11-26,Conference League,4,SC Freiburg,SC Freiburg,FC Twente Enschede,True,True,2.0,1.0,2026
+2026-11-26,Europa League,5,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Dinamo Zagreb,False,True,2.0,0.0,2026
+2026-11-26,Europa League,5,TSG Hoffenheim,TSG 1899 Hoffenheim,SK Puntigamer Sturm Graz,True,True,3.0,1.0,2026
 2026-11-27,Bundesliga,11,SV Werder Bremen,SV Werder Bremen,Borussia Mönchengladbach,True,True,3.0,3.0,2026
 2026-11-27,Bundesliga,11,Borussia Mönchengladbach,Borussia Mönchengladbach,SV Werder Bremen,False,True,3.0,3.0,2026
 2026-11-28,Bundesliga,11,1. FSV Mainz 05,1.FSV Mainz 05,1. FC Union Berlin,True,True,2.0,1.0,2026
@@ -294,20 +268,14 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-11-29,Bundesliga,11,Borussia Dortmund,Borussia Dortmund,Bayer 04 Leverkusen,True,True,1.0,2.0,2026
 2026-11-29,Bundesliga,11,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Borussia Dortmund,False,True,2.0,1.0,2026
 2026-12-01,DFB-Pokal,3,VfB Stuttgart,VfB Stuttgart,Dynamo Dresden,True,True,2.0,1.0,2026
-2026-12-01,DFB-Pokal,3,Dynamo Dresden,Dynamo Dresden,VfB Stuttgart,False,True,1.0,2.0,2026
-2026-12-01,DFB-Pokal,3,Holstein Kiel,Holstein Kiel,1. FC Köln,True,True,5.0,2.0,2026
 2026-12-01,DFB-Pokal,3,1. FC Köln,1.FC Köln,Holstein Kiel,False,True,2.0,5.0,2026
 2026-12-01,DFB-Pokal,3,FC Bayern München,Bayern Munich,Hertha BSC,True,True,6.0,1.0,2026
-2026-12-01,DFB-Pokal,3,Hertha BSC,Hertha BSC,FC Bayern München,False,True,1.0,6.0,2026
 2026-12-01,DFB-Pokal,3,Borussia Mönchengladbach,Borussia Mönchengladbach,SV Darmstadt 98,True,True,1.0,2.0,2026
-2026-12-01,DFB-Pokal,3,SV Darmstadt 98,SV Darmstadt 98,Borussia Mönchengladbach,False,True,2.0,1.0,2026
 2026-12-02,DFB-Pokal,3,Bayer 04 Leverkusen,Bayer 04 Leverkusen,RB Leipzig,True,True,3.0,3.0,2026
 2026-12-02,DFB-Pokal,3,RB Leipzig,RB Leipzig,Bayer 04 Leverkusen,False,True,3.0,3.0,2026
-2026-12-02,DFB-Pokal,3,1. FC Kaiserslautern,1. FC Kaiserslautern,SC Freiburg,True,True,1.0,2.0,2026
 2026-12-02,DFB-Pokal,3,SC Freiburg,SC Freiburg,1. FC Kaiserslautern,False,True,2.0,1.0,2026
 2026-12-02,DFB-Pokal,3,Eintracht Frankfurt,Eintracht Frankfurt,Borussia Dortmund,True,True,5.0,2.0,2026
 2026-12-02,DFB-Pokal,3,Borussia Dortmund,Borussia Dortmund,Eintracht Frankfurt,False,True,2.0,5.0,2026
-2026-12-02,DFB-Pokal,3,VfL Bochum,VfL Bochum,FC Augsburg,True,True,1.0,2.0,2026
 2026-12-02,DFB-Pokal,3,FC Augsburg,FC Augsburg,VfL Bochum,False,True,2.0,1.0,2026
 2026-12-04,Bundesliga,12,FC Bayern München,Bayern Munich,SC Paderborn 07,True,True,1.0,0.0,2026
 2026-12-04,Bundesliga,12,SC Paderborn 07,SC Paderborn 07,FC Bayern München,False,True,0.0,1.0,2026
@@ -327,6 +295,13 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-12-06,Bundesliga,12,Borussia Dortmund,Borussia Dortmund,FC Schalke 04,False,True,1.0,0.0,2026
 2026-12-06,Bundesliga,12,SV 07 Elversberg,SV 07 Elversberg,VfB Stuttgart,True,True,5.0,2.0,2026
 2026-12-06,Bundesliga,12,VfB Stuttgart,VfB Stuttgart,SV 07 Elversberg,False,True,2.0,5.0,2026
+2026-12-08,Champions League,6,FC Bayern München,Bayern Munich,Slavia Prag,True,False,,,2026
+2026-12-08,Champions League,6,RB Leipzig,RB Leipzig,Manchester United FC,False,False,,,2026
+2026-12-09,Champions League,6,Borussia Dortmund,Borussia Dortmund,Inter Mailand,True,False,,,2026
+2026-12-09,Champions League,6,VfB Stuttgart,VfB Stuttgart,Lille OSC,True,False,,,2026
+2026-12-10,Conference League,5,SC Freiburg,SC Freiburg,Panathinaikos FC,True,False,,,2026
+2026-12-10,Europa League,6,TSG Hoffenheim,TSG 1899 Hoffenheim,RSC Anderlecht,False,False,,,2026
+2026-12-10,Europa League,6,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Besiktas Istanbul,True,False,,,2026
 2026-12-11,Bundesliga,13,Hamburger SV,Hamburger SV,FC Schalke 04,True,False,,,2026
 2026-12-11,Bundesliga,13,FC Schalke 04,FC Schalke 04,Hamburger SV,False,False,,,2026
 2026-12-12,Bundesliga,13,Borussia Dortmund,Borussia Dortmund,FC Augsburg,True,False,,,2026
@@ -345,6 +320,7 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-12-13,Bundesliga,13,FC Bayern München,Bayern Munich,TSG Hoffenheim,False,False,,,2026
 2026-12-13,Bundesliga,13,SV Werder Bremen,SV Werder Bremen,Bayer 04 Leverkusen,True,False,,,2026
 2026-12-13,Bundesliga,13,Bayer 04 Leverkusen,Bayer 04 Leverkusen,SV Werder Bremen,False,False,,,2026
+2026-12-17,Conference League,6,SC Freiburg,SC Freiburg,FK Kauno Žalgiris,False,False,,,2026
 2026-12-18,Bundesliga,14,FC Bayern München,Bayern Munich,SV Werder Bremen,True,False,,,2026
 2026-12-18,Bundesliga,14,SV Werder Bremen,SV Werder Bremen,FC Bayern München,False,False,,,2026
 2026-12-19,Bundesliga,14,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Eintracht Frankfurt,True,False,,,2026
@@ -417,6 +393,12 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2027-01-17,Bundesliga,17,SV 07 Elversberg,SV 07 Elversberg,SV Werder Bremen,False,False,,,2026
 2027-01-17,Bundesliga,17,Bayer 04 Leverkusen,Bayer 04 Leverkusen,FC Schalke 04,True,False,,,2026
 2027-01-17,Bundesliga,17,FC Schalke 04,FC Schalke 04,Bayer 04 Leverkusen,False,False,,,2026
+2027-01-19,Champions League,7,VfB Stuttgart,VfB Stuttgart,FC Brügge,True,False,,,2026
+2027-01-19,Champions League,7,Borussia Dortmund,Borussia Dortmund,Aston Villa,False,False,,,2026
+2027-01-20,Champions League,7,FC Bayern München,Bayern Munich,Manchester United FC,False,False,,,2026
+2027-01-20,Champions League,7,RB Leipzig,RB Leipzig,Shakhtar Donetsk,True,False,,,2026
+2027-01-21,Europa League,7,TSG Hoffenheim,TSG 1899 Hoffenheim,Olympiakos Piräus,False,False,,,2026
+2027-01-21,Europa League,7,Bayer 04 Leverkusen,Bayer 04 Leverkusen,FC Red Bull Salzburg,True,False,,,2026
 2027-01-22,Bundesliga,18,SV Werder Bremen,SV Werder Bremen,SC Freiburg,True,False,,,2026
 2027-01-22,Bundesliga,18,SC Freiburg,SC Freiburg,SV Werder Bremen,False,False,,,2026
 2027-01-23,Bundesliga,18,VfB Stuttgart,VfB Stuttgart,FC Bayern München,True,False,,,2026
@@ -435,6 +417,12 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2027-01-24,Bundesliga,18,SV 07 Elversberg,SV 07 Elversberg,Bayer 04 Leverkusen,False,False,,,2026
 2027-01-24,Bundesliga,18,TSG Hoffenheim,TSG 1899 Hoffenheim,1. FC Köln,True,False,,,2026
 2027-01-24,Bundesliga,18,1. FC Köln,1.FC Köln,TSG Hoffenheim,False,False,,,2026
+2027-01-27,Champions League,8,FC Bayern München,Bayern Munich,Real Betis,True,False,,,2026
+2027-01-27,Champions League,8,Borussia Dortmund,Borussia Dortmund,AEK Athen,True,False,,,2026
+2027-01-27,Champions League,8,VfB Stuttgart,VfB Stuttgart,PSV Eindhoven,False,False,,,2026
+2027-01-27,Champions League,8,RB Leipzig,RB Leipzig,Feyenoord Rotterdam,False,False,,,2026
+2027-01-28,Europa League,8,TSG Hoffenheim,TSG 1899 Hoffenheim,Ferencváros Budapest,True,False,,,2026
+2027-01-28,Europa League,8,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Olympique Lyon,False,False,,,2026
 2027-01-30,Bundesliga,19,FC Bayern München,Bayern Munich,FC Schalke 04,True,False,,,2026
 2027-01-30,Bundesliga,19,FC Schalke 04,FC Schalke 04,FC Bayern München,False,False,,,2026
 2027-01-30,Bundesliga,19,Borussia Dortmund,Borussia Dortmund,TSG Hoffenheim,True,False,,,2026

@@ -103,6 +103,9 @@ scored[keep].to_pickle("app_data/weeks_scored.pkl.gz")
 inj = pd.read_csv(sorted(glob.glob("daten/verletzungen/player_injuries*.csv"), key=os.path.getmtime)[-1], parse_dates=["from_date", "end_date"])
 inj[inj.player_id.isin(scored.player_id.unique())][["player_id", "from_date", "injury_reason", "days_missed", "games_missed"]] \
     .to_pickle("app_data/injuries.pkl.gz")
+# national-team status (snapshot of today, shown in the live tab only, not a model feature)
+pl = pd.read_csv(src("transfermarkt_dcaribou/players"), usecols=["player_id", "country_of_citizenship", "international_caps"])
+pl[pl.player_id.isin(scored.player_id.unique())].to_csv("app_data/players_nt.csv", index=False)
 metrics = pd.read_csv("ergebnisse/metrics_test.csv", index_col=0) if os.path.exists("ergebnisse/metrics_test.csv") else None
 with open("app_data/model.pkl", "wb") as f:
     pickle.dump(dict(cal=cal, gbm=gbm, features=FINAL, cats=CATS, thr=thr, reliability=rel, light_stats=lt,

@@ -125,11 +125,16 @@ the risk window right after a return, and gives fast exact SHAP explanations. Th
 | 31 + days since a transfer | 0.680 | 0.057 |
 | 31 + team form (points per game, league position) | 0.680 | 0.056 |
 | 31 + minutes at national-team tournaments (World Cup, Africa Cup) | 0.679 | 0.057 |
+| 32 + week after an international break (FIFA window) | 0.683 | 0.058 |
 
 Rule: a source is kept only if it raises both AUC and PR-AUC on the validation seasons and AUC in at least 4 of the 5
 seasons. Only the coming fixtures and the injured teammates passed. The others are still computed in
-`build_player_weeks.py` but not used. Per-match national-team data (friendlies, qualifiers) are not in any public
-dataset we could use; only tournaments are, and they affect too few player-weeks.
+`build_player_weeks.py` but not used. Per-match national-team appearances (friendlies, qualifiers) are not in any public
+dataset we could use; only tournaments are, and they affect too few player-weeks. The international-break calendar
+is known (weeks after a FIFA window have more injuries: 3.0% vs 2.3%), but it adds nothing once the fixtures of the
+next 14 days are in the model. European cup games were in the model from the start: match load counts minutes in all
+competitions, and the club's fixtures in the last and next 14 days include Champions League, Europa League,
+Conference League and DFB-Pokal.
 
 **Transparency note.** The test season was evaluated after each round of new data: 30 features AUC 0.712,
 31 features 0.732, 32 features 0.730. Every decision was taken on the validation seasons; the test numbers were not
@@ -138,17 +143,19 @@ used to choose. Differences of ±0.01 are within the uncertainty.
 ## Current matchday (running season) and automatic updates
 
 - **Fixtures and results of the running season** come from OpenLigaDB (free, open community API):
-  `python3 update_live.py` writes `app_data/live_fixtures.csv` (as of 7 Dec 2026: 2026/27, 12 matchdays played).
-  The tab **“This week (live)”** shows the current matchday, the club's last results and next fixtures, and fills in
-  the club's fixtures in the last and next 14 days automatically.
+  `python3 update_live.py` writes `app_data/live_fixtures.csv` with all games of the Bundesliga clubs in the
+  Bundesliga, DFB-Pokal, Champions League, Europa League and Conference League, and `app_data/live_national.csv` with
+  national-team games (Nations League, Germany internationals). As of 7 Dec 2026: 2026/27, 12 matchdays played.
+  The tab **“This week (live)”** shows the current matchday, the club's last results and next fixtures in all
+  competitions, the last and next international window, and for internationals how many games their country played
+  in the last 14 days; it fills in the club's fixtures in the last and next 14 days automatically.
 - **Player minutes and injuries of the running season** are not in any open dataset: the public Transfermarkt
   datasets stop at 28 Jun 2026 (matches) and 29 Sep 2026 (injuries), and Transfermarkt itself forbids automated and
   AI access (robots.txt, licence). In the live tab the staff therefore enter this week's minutes and who is
   unavailable (or paste them from Excel); the model, trained on all completed seasons, scores the squad at once.
   That is also how a club would use the product: it has these numbers from its own match sheets every week.
-- **Automatic updates for every matchday:** the GitHub Action `.github/workflows/weekly_update.yml` (shipped as
-  `weekly_update.yml` in the main folder: put it at `.github/workflows/weekly_update.yml` in the repository) runs every Monday
-  and Friday: `update_live.py` → `update_data.py` → `build_player_weeks.py` → `prepare_dashboard.py`, then commits
+- **Automatic updates for every matchday:** the GitHub Action `.github/workflows/weekly_update.yml` runs every
+  morning: `update_live.py` → `update_data.py` → `build_player_weeks.py` → `prepare_dashboard.py`, then commits
   `app_data/`. Streamlit Cloud redeploys the app. As soon as the public datasets contain 2026/27, the pipeline detects
   the running season by itself, builds weeks up to the newest match, and marks weeks whose 14-day outcome is not yet
   known (`label_known = 0`; excluded from training, shown as “not known yet”).

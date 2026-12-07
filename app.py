@@ -37,14 +37,17 @@ M, W, INJ, EXPL = load()
 
 @st.cache_data(ttl=3600)
 def load_live():
-    """Current-season fixtures and results (update_live.py, from OpenLigaDB)."""
-    try:
-        return pd.read_csv("app_data/live_fixtures.csv", parse_dates=["date"])
-    except (OSError, ValueError):
-        return None
+    """Current-season fixtures of all competitions and national-team matches (update_live.py, from OpenLigaDB)."""
+    out = []
+    for f in ("app_data/live_fixtures.csv", "app_data/live_national.csv", "app_data/players_nt.csv"):
+        try:
+            out.append(pd.read_csv(f, parse_dates=["date"] if "live_" in f else None))
+        except (OSError, ValueError):
+            out.append(None)
+    return out
 
 
-LIVE = load_live()
+LIVE, NAT, PNT = load_live()
 FEATS, THR, REL, LT = M["features"], M["thr"], M["reliability"], M["light_stats"]
 
 
@@ -300,7 +303,21 @@ with tab_live:
         ssn = int(LIVE.season.iloc[0])
         st.success(f"**Season {ssn}/{(ssn + 1) % 100:02d}:** {int(done.matchday.max())} matchdays played, last game "
                    f"{done.date.max():%d %b %Y}" + (f"; next game {nxt_games.date.min():%a %d %b %Y}." if len(nxt_games) else ".")
-                   + " Fixtures and results update every matchday (OpenLigaDB).")
+                   + " Fixtures and results of Bundesliga, DFB-Pokal and European cups update daily (OpenLigaDB).")
+        if NAT is not None and len(NAT):
+            nd = NAT.copy()
+            nd["gap"] = nd.date.diff().dt.days.fillna(99) > 10
+            nd["window"] = nd.gap.cumsum()
+            wins = nd.groupby("window").agg(start=("date", "min"), end=("date", "max"), done=("finished", "all"))
+            last_w = wins[wins.end < today].tail(1)
+            next_w = wins[wins.start >= today].head(1)
+            txt = []
+            if len(last_w):
+                txt.append(f"last international window {last_w.start.iloc[0]:%d %b}–{last_w.end.iloc[0]:%d %b %Y}")
+            if len(next_w):
+                txt.append(f"next {next_w.start.iloc[0]:%d %b}–{next_w.end.iloc[0]:%d %b %Y}")
+            if txt:
+                st.caption("National teams: " + ", ".join(txt) + " (Nations League and internationals).")
         live_clubs = sorted(LIVE.club.dropna().unique())
         club_l = st.selectbox("Club", live_clubs, index=live_clubs.index(club) if club in live_clubs else 0, key="club_live")
     else:
@@ -337,7 +354,25 @@ with tab_live:
         "Games last 7 d": base.games_7d.values.astype(int), "Short-rest games 21 d": base.games_lt72h_21d.values.astype(int),
         "Days since muscle-injury return": (base.days_since_muscle_return + (monday - base.week).dt.days).values,
         "Muscle injuries last 365 d": base.muscle_365d.values.astype(int), "Muscle injuries career": base.muscle_career.values.astype(int)})
+    if NAT is not None and PNT is not None and len(base):
+        recent_nat = NAT[(NAT.date < monday) & (NAT.date >= monday - pd.Timedelta(days=14)) & NAT.finished]
+        games_by_country = recent_nat.groupby("country").size()
+        p = PNT.set_index("player_id")
+        info = []
+        for pid in base.player_id:
+            if pid in p.index and p.loc[pid, "international_caps"] >= 1:
+                c = p.loc[pid, "country_of_citizenship"]
+                n = int(games_by_country.get(c, 0))
+                info.append(f"{c}: {n} game{'s' if n != 1 else ''}" if n else f"{c}: –")
+            else:
+                info.append("")
+        grid["National team, last 14 d"] = info
+    if "National team, last 14 d" in grid:
+        st.caption("“National team, last 14 d”: games of the player’s country for internationals (from the fixture list; "
+                   "whether he played is not in open data). Shown for context, not used by the model: international "
+                   "breaks did not improve it on past seasons.")
     ed = st.data_editor(grid, hide_index=True, num_rows="dynamic", width="stretch", key=f"live_{club_l}_{monday.date()}",
+                        disabled=["National team, last 14 d"],
                         column_config={"Days since muscle-injury return": st.column_config.NumberColumn(help="Empty = never had one")})
     if st.button("Score this week", type="primary"):
         n_out = int((ed.Available == False).sum())  # noqa: E712

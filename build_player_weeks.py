@@ -57,7 +57,7 @@ app = pd.read_csv(src("transfermarkt_dcaribou/appearances"),
                   usecols=["game_id", "player_id", "player_club_id", "date", "minutes_played", "competition_id", "yellow_cards"],
                   parse_dates=["date"])
 players = pd.read_csv(src("transfermarkt_dcaribou/players"),
-                      usecols=["player_id", "date_of_birth", "position", "sub_position", "foot", "height_in_cm"],
+                      usecols=["player_id", "date_of_birth", "position", "sub_position", "foot", "height_in_cm", "international_caps"],
                       parse_dates=["date_of_birth"])
 vals = pd.read_csv(src("transfermarkt_dcaribou/player_valuations"), usecols=["player_id", "date", "market_value_in_eur"],
                    parse_dates=["date"])
@@ -112,6 +112,23 @@ club_pos = {c: (g.date.values[g.own_position.notna().values], g.own_position.dro
 transfers = transfers[transfers.player_id.isin(l1_players) & (transfers.from_club_id != transfers.to_club_id)]
 tr_by_p = {p: np.sort(g.transfer_date.values.astype("datetime64[D]")) for p, g in transfers.groupby("player_id")}
 coach_dates = {c: g.loc[g.coach_change, "date"].values for c, g in cg.groupby("club_id")}
+
+# International windows: weekends in the season without a Bundesliga matchday (outside winter and summer break)
+l1_days = np.sort(games[games.competition_id == "L1"].date.values.astype("datetime64[D]"))
+
+
+def intl_break_before(t):
+    """1 if the weekend before Monday t had no Bundesliga games although the season was running (FIFA window)."""
+    m = pd.Timestamp(t).month
+    if m in (6, 7, 8) or (m == 12 and pd.Timestamp(t).day > 18) or (m == 1 and pd.Timestamp(t).day < 20):
+        return 0
+    k = np.searchsorted(l1_days, t)
+    before = l1_days[:k]
+    after = l1_days[k:]
+    no_games_last_weekend = len(before) == 0 or (t - before[-1]) / DAY > 4
+    season_running = len(before) and (t - before[-1]) / DAY <= 16 and len(after) and (after[0] - t) / DAY <= 7
+    return int(bool(no_games_last_weekend and season_running))
+
 
 # --- Week grid -------------------------------------------------------------
 # per player and season: Mondays between first and last L1 appearance
@@ -188,6 +205,7 @@ for pid, g in pw.groupby("player_id"):
                    min_prev_season=am[(ad >= prev_start) & (ad < season_start)].sum(),
                    full90_streak=streak90, ewma_acwr=(ewa / ewc) if ewc > 1 else np.nan,
                    eu_games_28d=int((played & aeu & (d <= 28)).sum()),
+                   intl_break=intl_break_before(t),
                    # NEW: national-team tournaments (World Cup, Africa Cup) and club change
                    nt_tourn_min_120d=am[past & ant & (d <= 120)].sum(),
                    club_id=club)

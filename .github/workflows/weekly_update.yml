@@ -1,11 +1,11 @@
-# Keeps the app up to date for every matchday: runs every Monday and Friday morning (and on demand),
+# Keeps the app up to date: runs every morning (and on demand),
 # refreshes fixtures/results and the public data, rebuilds the scores and commits app_data/.
 # Streamlit Community Cloud redeploys the app automatically after the commit.
-name: Matchday update
+name: Daily update
 
 on:
   schedule:
-    - cron: "17 5 * * 1,5"   # Mondays and Fridays, 05:17 UTC
+    - cron: "17 5 * * *"   # every day, 05:17 UTC
   workflow_dispatch:
 
 permissions:
@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: "3.13"
       - run: pip install -r requirements.txt
-      - name: Fixtures and results of the running season (OpenLigaDB)
+      - name: Fixtures and results of the running season, European cups, national teams (OpenLigaDB)
         run: python update_live.py
       - name: Newest public match and injury data
         run: python update_data.py
@@ -34,5 +34,5 @@ jobs:
           git config user.name "injuryiq-bot"
           git config user.email "injuryiq-bot@users.noreply.github.com"
           git add app_data
-          git diff --cached --quiet || git commit -m "Matchday update $(date -u +%Y-%m-%d)"
+          git diff --cached --quiet || git commit -m "Daily update $(date -u +%Y-%m-%d)"
           git push

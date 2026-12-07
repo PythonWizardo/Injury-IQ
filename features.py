@@ -17,7 +17,7 @@ SQUAD = ["injured_teammates"]  # teammates injured on that Monday
 
 # Tested on the validation seasons and NOT kept (no gain): match events from game_events.csv
 TESTED_NOT_KEPT = ["inj_sub_7d", "inj_sub_28d", "inj_sub_365d", "days_since_inj_sub", "early_sub_14d", "rest_sub_28d", "yellow_28d",
-                   "days_since_transfer", "team_ppg_5", "league_position", "nt_tourn_min_120d"]
+                   "days_since_transfer", "team_ppg_5", "league_position", "nt_tourn_min_120d", "intl_break"]
 
 FINAL = MIDTERM + INJURY_HISTORY + LOAD_PATTERN + CLUB_CONTEXT + STATUS + SCHEDULE_AHEAD + SQUAD
 CATEGORICAL = ["position", "foot", "phase"]
