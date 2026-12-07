@@ -19,7 +19,10 @@ SQUAD = ["injured_teammates"]  # teammates injured on that Monday
 TESTED_NOT_KEPT = ["inj_sub_7d", "inj_sub_28d", "inj_sub_365d", "days_since_inj_sub", "early_sub_14d", "rest_sub_28d", "yellow_28d",
                    "days_since_transfer", "team_ppg_5", "league_position", "nt_tourn_min_120d", "intl_break",
                    # match statistics from API-Football, 2017/18 onwards (test_new_features.py)
-                   "duels_28d", "duels_7d", "duels_p90_28d", "dribbles_28d", "fouls_drawn_28d", "tackles_28d", "rating_28d"]
+                   "duels_28d", "duels_7d", "duels_p90_28d", "dribbles_28d", "fouls_drawn_28d", "tackles_28d", "rating_28d",
+                   # third round (test_ideas.py, extra_features.py)
+                   "min_since_muscle_return", "muscle_per_1000min", "muscle_per_1000min_365d", "rest_h_last",
+                   "min_rest_h_21d", "games_lt72h_exact_21d"]
 
 FINAL = MIDTERM + INJURY_HISTORY + LOAD_PATTERN + CLUB_CONTEXT + STATUS + SCHEDULE_AHEAD + SQUAD
 CATEGORICAL = ["position", "foot", "phase"]

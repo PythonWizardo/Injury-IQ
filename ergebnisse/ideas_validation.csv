@@ -1,0 +1,10 @@
+candidate,auc,d_auc,pr_auc,d_pr,seasons_better,keep,auc_2020,auc_2021,auc_2022,auc_2023,auc_2024,note
+"current model (XGBoost, 32 features)",0.6876,0.0,0.0575,0.0,–,–,0.674,0.71,0.707,0.696,0.664,
+minutes since muscle-injury return,0.6867,-0.0009,0.0571,-0.0004,1/5,False,0.673,0.709,0.705,0.696,0.663,
+"muscle injuries per 1000 min (career, 365 d)",0.6882,0.0006,0.0577,0.0001,4/5,False,0.675,0.711,0.707,0.697,0.665,"passes with seed 0 only; seeds 1 and 2: d_auc +0.0004 / 0.0000, d_pr -0.0005 / -0.0003"
+recent seasons weighted (0.85 per year),0.6864,-0.0012,0.0568,-0.0008,1/5,False,0.675,0.71,0.706,0.695,0.659,
+recent seasons weighted (0.7 per year),0.6847,-0.0029,0.0556,-0.0019,0/5,False,0.673,0.709,0.705,0.695,0.655,
+average XGBoost + LightGBM,0.6876,0.0,0.0573,-0.0002,2/5,False,0.675,0.71,0.708,0.695,0.664,
+monotone constraints,0.6878,0.0002,0.0566,-0.0009,3/5,False,0.675,0.71,0.708,0.695,0.664,
+training without unknown-injury weeks,0.6869,-0.0007,0.0572,-0.0003,1/5,False,0.674,0.707,0.707,0.697,0.663,
+rest in hours (kick-off times),0.6872,-0.0004,0.0574,-0.0001,1/5,False,0.674,0.71,0.705,0.695,0.664,

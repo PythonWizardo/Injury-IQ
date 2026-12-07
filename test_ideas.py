@@ -1,8 +1,8 @@
 """Third round: ideas for the existing data, tested with the same rule as everything before.
 
 Training on the five top leagues (seasons before the one predicted), validation on Bundesliga weeks of 2020/21-2024/25.
-A candidate is kept only if it raises both AUC and PR-AUC and the AUC in at least 4 of the 5 seasons. The test
-season is not touched.
+A candidate is kept only if it raises both AUC and PR-AUC and the AUC in at least 4 of the 5 seasons, and if the
+gain still holds on average when the model is trained with two other random seeds. The test season is not touched.
 
 Candidates
 - minutes played since the return from the last muscle injury
@@ -14,8 +14,10 @@ Candidates
 - national-team minutes outside tournaments and rest in hours, once the API data are there (api_football.py)
 
     python3 test_ideas.py      -> ergebnisse/ideas_validation.csv   (about 1 hour)
+    python3 test_ideas.py api  -> ergebnisse/ideas_validation_api.csv (only the API candidates)
 """
 import os
+import sys
 import warnings
 
 warnings.filterwarnings("ignore")
@@ -81,14 +83,14 @@ MONO_UP = ["muscle_365d", "muscle_career", "same_group_before", "days_missed_365
            "games_lt72h_21d", "club_games_next_14d", "injured_teammates"]
 
 
-def fit_xgb(X, y, w=None, mono=False):
-    p = dict(XGB_PARAMS, n_jobs=os.cpu_count())
+def fit_xgb(X, y, w=None, mono=False, seed=0):
+    p = dict(XGB_PARAMS, n_jobs=os.cpu_count(), random_state=seed)
     if mono:
         p["monotone_constraints"] = tuple(1 if f in MONO_UP else 0 for f in X.columns)
     return xgb.XGBClassifier(**p).fit(X, y, sample_weight=w)
 
 
-def run(feats, weight=None, mono=False, blend=False, drop_unknown=False):
+def run(feats, weight=None, mono=False, blend=False, drop_unknown=False, seed=0):
     ys, ps, per = [], [], []
     for s in VALIDATION_SEASONS:
         tr = df[df.season < s]
@@ -96,7 +98,7 @@ def run(feats, weight=None, mono=False, blend=False, drop_unknown=False):
             tr = tr[~(tr.unknown_next14 & (tr.label == 0))]
         va = df[(df.season == s) & (df.league == "L1")]
         w = None if weight is None else weight ** (s - 1 - tr.season.values)
-        p = fit_xgb(tr[feats], tr.label, w, mono).predict_proba(va[feats])[:, 1]
+        p = fit_xgb(tr[feats], tr.label, w, mono, seed).predict_proba(va[feats])[:, 1]
         if blend:
             q = lgb.LGBMClassifier(**PARAMS).fit(tr[feats], tr.label, sample_weight=w).predict_proba(va[feats])[:, 1]
             p = (p + q) / 2
@@ -114,6 +116,8 @@ CANDIDATES = {
     "monotone constraints": dict(feats=FINAL, mono=True),
     "training without unknown-injury weeks": dict(feats=FINAL, drop_unknown=True),
 }
+if len(sys.argv) > 1 and sys.argv[1] == "api":  # only the API candidates
+    CANDIDATES = {}
 if extra is not None:
     for name, (add, repl) in extra_features.CANDIDATES.items():
         feats = [repl.get(f, f) for f in FINAL] + add
@@ -129,13 +133,19 @@ for name, kw in CANDIDATES.items():
     auc, pr, per = run(**kw)
     wins = int((per > base_per).sum())
     keep = auc > base_auc and pr > base_pr and wins >= 4
+    if keep:  # must also hold with two other random seeds, on average
+        d = [(auc - base_auc, pr - base_pr)]
+        for sd in (1, 2):
+            b, c = run(FINAL, seed=sd), run(**kw, seed=sd)
+            d.append((c[0] - b[0], c[1] - b[1]))
+        keep = bool(np.mean([x[0] for x in d]) > 0 and np.mean([x[1] for x in d]) > 0)
+        print(f"  {name}: seeds 0-2 d_auc {[round(x[0], 4) for x in d]}, d_pr {[round(x[1], 4) for x in d]}", flush=True)
     if keep:
         kept[name] = kw
     rows.append(dict(candidate=name, auc=round(auc, 4), d_auc=round(auc - base_auc, 4), pr_auc=round(pr, 4),
                      d_pr=round(pr - base_pr, 4), seasons_better=f"{wins}/5", keep=keep,
                      **{f"auc_{s}": round(a, 3) for s, a in zip(VALIDATION_SEASONS, per)}))
     print(rows[-1], flush=True)
-    pd.DataFrame(rows).to_csv("ergebnisse/ideas_validation.csv", index=False)
 
 if len(kept) > 1:  # everything that passed, together
     combo = dict(feats=list(dict.fromkeys(f for kw in kept.values() for f in kw.get("feats", FINAL))))
@@ -148,5 +158,6 @@ if len(kept) > 1:  # everything that passed, together
                      keep=auc > base_auc and pr > base_pr and wins >= 4,
                      **{f"auc_{s}": round(a, 3) for s, a in zip(VALIDATION_SEASONS, per)}))
     print(rows[-1])
-pd.DataFrame(rows).to_csv("ergebnisse/ideas_validation.csv", index=False)
+OUT = "ergebnisse/ideas_validation_api.csv" if len(sys.argv) > 1 else "ergebnisse/ideas_validation.csv"
+pd.DataFrame(rows).to_csv(OUT, index=False)
 print(pd.DataFrame(rows).to_string(index=False))

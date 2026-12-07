@@ -117,6 +117,28 @@ pass, and is a single tree model, so SHAP and the what-if stay exact. On the sam
 0.002 AUC of each other; what helped was having five times more injuries to learn from. That is our main lesson:
 **better information beat a fancier algorithm.**
 
+**Third round: more out of the data we have.** Shortly before the final presentation we tried a last set of ideas
+(`test_ideas.py`, same rule as above, pooled over the validation seasons, XGBoost on the five leagues). Because the
+differences were so small, a candidate also had to keep its gain when the model was trained with two other random
+seeds.
+
+| Candidate | AUC | PR-AUC | Seasons better |
+|---|---|---|---|
+| Current model | 0.6876 | 0.0575 | – |
+| Minutes played since the return from the last muscle injury | 0.6867 | 0.0571 | 1 of 5 |
+| Muscle injuries per 1000 minutes played (career, last 365 days) | 0.6882 | 0.0577 | 4 of 5, but not with other seeds |
+| More weight on recent seasons (0.85 / 0.7 per year) | 0.6864 / 0.6847 | 0.0568 / 0.0556 | 1 / 0 of 5 |
+| Average of XGBoost and LightGBM | 0.6876 | 0.0573 | 2 of 5 |
+| Monotone constraints (more past injuries never lower the risk) | 0.6878 | 0.0566 | 3 of 5 |
+| Training without weeks followed by an "unknown injury" | 0.6869 | 0.0572 | 1 of 5 |
+| Rest in hours from the kick-off times (API-Football) | 0.6872 | 0.0574 | 1 of 5 |
+
+Nothing passed, so the model stays as it is. The one candidate that passed at first, injuries per 1000 minutes, did
+not hold up with other seeds (AUC +0.0004 and 0.0000, PR-AUC lower both times): a gain of that size is noise. Still
+open: national-team minutes outside tournaments (qualifiers, Nations League, friendlies). API-Football has them with
+player minutes from 2018 (friendlies from 2022); the daily update is downloading them and the test follows with
+`python3 test_ideas.py api`.
+
 **Two injury sources.** We also tried to take everything from API-Football, injuries included, to have a single
 source. Before training we compared the injuries for the 495 players that are in both sources
 (`compare_injury_sources.py`):
@@ -160,6 +182,7 @@ python3 build_player_weeks.py             # 1) Bundesliga player-weeks -> daten/
 INJURYIQ_LEAGUES=L1,GB1,ES1,IT1,FR1 python3 build_player_weeks.py    #    five leagues -> daten/player_weeks_top5.csv (8 min)
 python3 compare_models.py                 # 2) second model round, validation only (30 min)
 python3 test_new_features.py              #    match statistics as features, validation only (4 min)
+python3 test_ideas.py                     #    third round, validation only (about 1 hour)
 python3 train_evaluate.py                 # 3) validation + test, tables and figures -> ergebnisse/ (12 min)
 INJURYIQ_RETRAIN=1 python3 prepare_dashboard.py   # 4) final model and scores -> app_data/ (20 min)
 ```
@@ -187,10 +210,10 @@ the app goes to `logs/requests.csv`.
 | `update_data.py` | Downloads the public Transfermarkt data |
 | `update_live.py` | Fixtures and results of the running season (OpenLigaDB) |
 | `update_injuries.py` | Players out for the next match, then calls `api_football.py` |
-| `api_football.py` | Minutes per player and game, squads, coaches, injury periods, match statistics (`app_data/api/`) |
+| `api_football.py` | Minutes per player and game, squads, coaches, injury periods, match statistics, kick-off times and national-team minutes (`app_data/api/`) |
 | `api_bridge.py` | Matches API clubs and players to Transfermarkt and adds the running season |
 | `build_player_weeks.py` | The player-week table with label and features |
-| `compare_models.py`, `test_new_features.py`, `compare_injury_sources.py` | The experiments behind the decisions above |
+| `compare_models.py`, `test_new_features.py`, `test_ideas.py` (with `extra_features.py`), `compare_injury_sources.py` | The experiments behind the decisions above |
 | `train_evaluate.py` | Validation and test of six models, bootstrap, calibration, traffic light, SHAP, figures |
 | `prepare_dashboard.py` | Out-of-sample scores, traffic-light thresholds, track record, saved model |
 | `app.py` | The Streamlit app |
