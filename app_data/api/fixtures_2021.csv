@@ -1,0 +1,309 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+719349,2021-08-13,78,Bundesliga,Regular Season - 1,FT,163,Borussia Monchengladbach,157,Bayern Munich,1,1
+719351,2021-08-14,78,Bundesliga,Regular Season - 1,FT,161,VfL Wolfsburg,176,Vfl Bochum,1,0
+719355,2021-08-14,78,Bundesliga,Regular Season - 1,FT,170,FC Augsburg,167,1899 Hoffenheim,0,4
+719353,2021-08-14,78,Bundesliga,Regular Season - 1,FT,172,VfB Stuttgart,178,SpVgg Greuther Furth,5,1
+719352,2021-08-14,78,Bundesliga,Regular Season - 1,FT,182,Union Berlin,168,Bayer Leverkusen,1,1
+719356,2021-08-14,78,Bundesliga,Regular Season - 1,FT,188,Arminia Bielefeld,160,SC Freiburg,0,0
+719350,2021-08-14,78,Bundesliga,Regular Season - 1,FT,165,Borussia Dortmund,169,Eintracht Frankfurt,5,2
+719354,2021-08-15,78,Bundesliga,Regular Season - 1,FT,164,FSV Mainz 05,173,RB Leipzig,1,0
+719357,2021-08-15,78,Bundesliga,Regular Season - 1,FT,192,1. FC Köln,159,Hertha Berlin,3,1
+719359,2021-08-20,78,Bundesliga,Regular Season - 2,FT,173,RB Leipzig,172,VfB Stuttgart,4,0
+719364,2021-08-21,78,Bundesliga,Regular Season - 2,FT,159,Hertha Berlin,161,VfL Wolfsburg,1,2
+719362,2021-08-21,78,Bundesliga,Regular Season - 2,FT,160,SC Freiburg,165,Borussia Dortmund,2,1
+719360,2021-08-21,78,Bundesliga,Regular Season - 2,FT,169,Eintracht Frankfurt,170,FC Augsburg,0,0
+719365,2021-08-21,78,Bundesliga,Regular Season - 2,FT,176,Vfl Bochum,164,FSV Mainz 05,2,0
+719366,2021-08-21,78,Bundesliga,Regular Season - 2,FT,178,SpVgg Greuther Furth,188,Arminia Bielefeld,1,1
+719361,2021-08-21,78,Bundesliga,Regular Season - 2,FT,168,Bayer Leverkusen,163,Borussia Monchengladbach,4,0
+719363,2021-08-22,78,Bundesliga,Regular Season - 2,FT,167,1899 Hoffenheim,182,Union Berlin,2,2
+719358,2021-08-22,78,Bundesliga,Regular Season - 2,FT,157,Bayern Munich,192,1. FC Köln,3,2
+719368,2021-08-27,78,Bundesliga,Regular Season - 3,FT,165,Borussia Dortmund,167,1899 Hoffenheim,3,2
+719372,2021-08-28,78,Bundesliga,Regular Season - 3,FT,164,FSV Mainz 05,178,SpVgg Greuther Furth,3,0
+719373,2021-08-28,78,Bundesliga,Regular Season - 3,FT,170,FC Augsburg,168,Bayer Leverkusen,1,4
+719371,2021-08-28,78,Bundesliga,Regular Season - 3,FT,172,VfB Stuttgart,160,SC Freiburg,2,3
+719374,2021-08-28,78,Bundesliga,Regular Season - 3,FT,188,Arminia Bielefeld,169,Eintracht Frankfurt,1,1
+719375,2021-08-28,78,Bundesliga,Regular Season - 3,FT,192,1. FC Köln,176,Vfl Bochum,2,1
+719367,2021-08-28,78,Bundesliga,Regular Season - 3,FT,157,Bayern Munich,159,Hertha Berlin,5,0
+719370,2021-08-29,78,Bundesliga,Regular Season - 3,FT,182,Union Berlin,163,Borussia Monchengladbach,2,1
+719369,2021-08-29,78,Bundesliga,Regular Season - 3,FT,161,VfL Wolfsburg,173,RB Leipzig,1,0
+719381,2021-09-11,78,Bundesliga,Regular Season - 4,FT,160,SC Freiburg,192,1. FC Köln,1,1
+719382,2021-09-11,78,Bundesliga,Regular Season - 4,FT,167,1899 Hoffenheim,164,FSV Mainz 05,0,2
+719378,2021-09-11,78,Bundesliga,Regular Season - 4,FT,168,Bayer Leverkusen,165,Borussia Dortmund,3,4
+719384,2021-09-11,78,Bundesliga,Regular Season - 4,FT,178,SpVgg Greuther Furth,161,VfL Wolfsburg,0,2
+719379,2021-09-11,78,Bundesliga,Regular Season - 4,FT,182,Union Berlin,170,FC Augsburg,0,0
+719376,2021-09-11,78,Bundesliga,Regular Season - 4,FT,173,RB Leipzig,157,Bayern Munich,1,4
+719377,2021-09-12,78,Bundesliga,Regular Season - 4,FT,169,Eintracht Frankfurt,172,VfB Stuttgart,1,1
+719383,2021-09-12,78,Bundesliga,Regular Season - 4,FT,176,Vfl Bochum,159,Hertha Berlin,1,3
+719380,2021-09-12,78,Bundesliga,Regular Season - 4,FT,163,Borussia Monchengladbach,188,Arminia Bielefeld,3,1
+719391,2021-09-17,78,Bundesliga,Regular Season - 5,FT,159,Hertha Berlin,178,SpVgg Greuther Furth,2,1
+719385,2021-09-18,78,Bundesliga,Regular Season - 5,FT,157,Bayern Munich,176,Vfl Bochum,7,0
+719389,2021-09-18,78,Bundesliga,Regular Season - 5,FT,164,FSV Mainz 05,160,SC Freiburg,0,0
+719390,2021-09-18,78,Bundesliga,Regular Season - 5,FT,170,FC Augsburg,163,Borussia Monchengladbach,1,0
+719392,2021-09-18,78,Bundesliga,Regular Season - 5,FT,188,Arminia Bielefeld,167,1899 Hoffenheim,0,0
+719393,2021-09-18,78,Bundesliga,Regular Season - 5,FT,192,1. FC Köln,173,RB Leipzig,1,1
+719388,2021-09-19,78,Bundesliga,Regular Season - 5,FT,172,VfB Stuttgart,168,Bayer Leverkusen,1,3
+719386,2021-09-19,78,Bundesliga,Regular Season - 5,FT,165,Borussia Dortmund,182,Union Berlin,4,2
+719387,2021-09-19,78,Bundesliga,Regular Season - 5,FT,161,VfL Wolfsburg,169,Eintracht Frankfurt,1,1
+719402,2021-09-24,78,Bundesliga,Regular Season - 6,FT,178,SpVgg Greuther Furth,157,Bayern Munich,1,3
+719400,2021-09-25,78,Bundesliga,Regular Season - 6,FT,167,1899 Hoffenheim,161,VfL Wolfsburg,3,1
+719396,2021-09-25,78,Bundesliga,Regular Season - 6,FT,168,Bayer Leverkusen,164,FSV Mainz 05,1,0
+719395,2021-09-25,78,Bundesliga,Regular Season - 6,FT,169,Eintracht Frankfurt,192,1. FC Köln,1,1
+719394,2021-09-25,78,Bundesliga,Regular Season - 6,FT,173,RB Leipzig,159,Hertha Berlin,6,0
+719397,2021-09-25,78,Bundesliga,Regular Season - 6,FT,182,Union Berlin,188,Arminia Bielefeld,1,0
+719398,2021-09-25,78,Bundesliga,Regular Season - 6,FT,163,Borussia Monchengladbach,165,Borussia Dortmund,1,0
+719401,2021-09-26,78,Bundesliga,Regular Season - 6,FT,176,Vfl Bochum,172,VfB Stuttgart,0,0
+719399,2021-09-26,78,Bundesliga,Regular Season - 6,FT,160,SC Freiburg,170,FC Augsburg,3,0
+719411,2021-10-01,78,Bundesliga,Regular Season - 7,FT,192,1. FC Köln,178,SpVgg Greuther Furth,3,1
+719409,2021-10-02,78,Bundesliga,Regular Season - 7,FT,159,Hertha Berlin,160,SC Freiburg,1,2
+719406,2021-10-02,78,Bundesliga,Regular Season - 7,FT,161,VfL Wolfsburg,163,Borussia Monchengladbach,1,3
+719405,2021-10-02,78,Bundesliga,Regular Season - 7,FT,165,Borussia Dortmund,170,FC Augsburg,2,1
+719407,2021-10-02,78,Bundesliga,Regular Season - 7,FT,172,VfB Stuttgart,167,1899 Hoffenheim,3,1
+719404,2021-10-02,78,Bundesliga,Regular Season - 7,FT,173,RB Leipzig,176,Vfl Bochum,3,0
+719408,2021-10-03,78,Bundesliga,Regular Season - 7,FT,164,FSV Mainz 05,182,Union Berlin,1,2
+719403,2021-10-03,78,Bundesliga,Regular Season - 7,FT,157,Bayern Munich,169,Eintracht Frankfurt,1,2
+719410,2021-10-03,78,Bundesliga,Regular Season - 7,FT,188,Arminia Bielefeld,168,Bayer Leverkusen,0,4
+719418,2021-10-15,78,Bundesliga,Regular Season - 8,FT,167,1899 Hoffenheim,192,1. FC Köln,5,0
+719417,2021-10-16,78,Bundesliga,Regular Season - 8,FT,160,SC Freiburg,173,RB Leipzig,1,1
+719412,2021-10-16,78,Bundesliga,Regular Season - 8,FT,165,Borussia Dortmund,164,FSV Mainz 05,3,1
+719413,2021-10-16,78,Bundesliga,Regular Season - 8,FT,169,Eintracht Frankfurt,159,Hertha Berlin,1,2
+719420,2021-10-16,78,Bundesliga,Regular Season - 8,FT,178,SpVgg Greuther Furth,176,Vfl Bochum,0,1
+719415,2021-10-16,78,Bundesliga,Regular Season - 8,FT,182,Union Berlin,161,VfL Wolfsburg,2,0
+719416,2021-10-16,78,Bundesliga,Regular Season - 8,FT,163,Borussia Monchengladbach,172,VfB Stuttgart,1,1
+719414,2021-10-17,78,Bundesliga,Regular Season - 8,FT,168,Bayer Leverkusen,157,Bayern Munich,1,5
+719419,2021-10-17,78,Bundesliga,Regular Season - 8,FT,170,FC Augsburg,188,Arminia Bielefeld,1,1
+719425,2021-10-22,78,Bundesliga,Regular Season - 9,FT,164,FSV Mainz 05,170,FC Augsburg,4,1
+719421,2021-10-23,78,Bundesliga,Regular Season - 9,FT,157,Bayern Munich,167,1899 Hoffenheim,4,0
+719423,2021-10-23,78,Bundesliga,Regular Season - 9,FT,161,VfL Wolfsburg,160,SC Freiburg,0,2
+719422,2021-10-23,78,Bundesliga,Regular Season - 9,FT,173,RB Leipzig,178,SpVgg Greuther Furth,4,1
+719427,2021-10-23,78,Bundesliga,Regular Season - 9,FT,188,Arminia Bielefeld,165,Borussia Dortmund,1,3
+719426,2021-10-23,78,Bundesliga,Regular Season - 9,FT,159,Hertha Berlin,163,Borussia Monchengladbach,1,0
+719428,2021-10-24,78,Bundesliga,Regular Season - 9,FT,192,1. FC Köln,168,Bayer Leverkusen,2,2
+719424,2021-10-24,78,Bundesliga,Regular Season - 9,FT,172,VfB Stuttgart,182,Union Berlin,1,1
+719429,2021-10-24,78,Bundesliga,Regular Season - 9,FT,176,Vfl Bochum,169,Eintracht Frankfurt,2,0
+719436,2021-10-29,78,Bundesliga,Regular Season - 10,FT,167,1899 Hoffenheim,159,Hertha Berlin,2,0
+719435,2021-10-30,78,Bundesliga,Regular Season - 10,FT,160,SC Freiburg,178,SpVgg Greuther Furth,3,1
+719430,2021-10-30,78,Bundesliga,Regular Season - 10,FT,165,Borussia Dortmund,192,1. FC Köln,2,0
+719432,2021-10-30,78,Bundesliga,Regular Season - 10,FT,168,Bayer Leverkusen,161,VfL Wolfsburg,0,2
+719433,2021-10-30,78,Bundesliga,Regular Season - 10,FT,182,Union Berlin,157,Bayern Munich,2,5
+719438,2021-10-30,78,Bundesliga,Regular Season - 10,FT,188,Arminia Bielefeld,164,FSV Mainz 05,1,2
+719431,2021-10-30,78,Bundesliga,Regular Season - 10,FT,169,Eintracht Frankfurt,173,RB Leipzig,1,1
+719437,2021-10-31,78,Bundesliga,Regular Season - 10,FT,170,FC Augsburg,172,VfB Stuttgart,4,1
+719434,2021-10-31,78,Bundesliga,Regular Season - 10,FT,163,Borussia Monchengladbach,176,Vfl Bochum,2,1
+719443,2021-11-05,78,Bundesliga,Regular Season - 11,FT,164,FSV Mainz 05,163,Borussia Monchengladbach,1,1
+719439,2021-11-06,78,Bundesliga,Regular Season - 11,FT,157,Bayern Munich,160,SC Freiburg,2,1
+719441,2021-11-06,78,Bundesliga,Regular Season - 11,FT,161,VfL Wolfsburg,170,FC Augsburg,1,0
+719442,2021-11-06,78,Bundesliga,Regular Season - 11,FT,172,VfB Stuttgart,188,Arminia Bielefeld,0,1
+719446,2021-11-06,78,Bundesliga,Regular Season - 11,FT,176,Vfl Bochum,167,1899 Hoffenheim,2,0
+719440,2021-11-06,78,Bundesliga,Regular Season - 11,FT,173,RB Leipzig,165,Borussia Dortmund,2,1
+719444,2021-11-07,78,Bundesliga,Regular Season - 11,FT,159,Hertha Berlin,168,Bayer Leverkusen,1,1
+719445,2021-11-07,78,Bundesliga,Regular Season - 11,FT,192,1. FC Köln,182,Union Berlin,2,2
+719447,2021-11-07,78,Bundesliga,Regular Season - 11,FT,178,SpVgg Greuther Furth,169,Eintracht Frankfurt,1,2
+719455,2021-11-19,78,Bundesliga,Regular Season - 12,FT,170,FC Augsburg,157,Bayern Munich,2,1
+719451,2021-11-20,78,Bundesliga,Regular Season - 12,FT,163,Borussia Monchengladbach,178,SpVgg Greuther Furth,4,0
+719448,2021-11-20,78,Bundesliga,Regular Season - 12,FT,165,Borussia Dortmund,172,VfB Stuttgart,2,1
+719453,2021-11-20,78,Bundesliga,Regular Season - 12,FT,167,1899 Hoffenheim,173,RB Leipzig,2,0
+719449,2021-11-20,78,Bundesliga,Regular Season - 12,FT,168,Bayer Leverkusen,176,Vfl Bochum,1,0
+719456,2021-11-20,78,Bundesliga,Regular Season - 12,FT,188,Arminia Bielefeld,161,VfL Wolfsburg,2,2
+719450,2021-11-20,78,Bundesliga,Regular Season - 12,FT,182,Union Berlin,159,Hertha Berlin,2,0
+719452,2021-11-21,78,Bundesliga,Regular Season - 12,FT,160,SC Freiburg,169,Eintracht Frankfurt,0,2
+719454,2021-11-21,78,Bundesliga,Regular Season - 12,FT,164,FSV Mainz 05,192,1. FC Köln,1,1
+719461,2021-11-26,78,Bundesliga,Regular Season - 13,FT,172,VfB Stuttgart,164,FSV Mainz 05,2,1
+719462,2021-11-27,78,Bundesliga,Regular Season - 13,FT,159,Hertha Berlin,170,FC Augsburg,1,1
+719459,2021-11-27,78,Bundesliga,Regular Season - 13,FT,161,VfL Wolfsburg,165,Borussia Dortmund,1,3
+719464,2021-11-27,78,Bundesliga,Regular Season - 13,FT,176,Vfl Bochum,160,SC Freiburg,2,1
+719465,2021-11-27,78,Bundesliga,Regular Season - 13,FT,178,SpVgg Greuther Furth,167,1899 Hoffenheim,3,6
+719463,2021-11-27,78,Bundesliga,Regular Season - 13,FT,192,1. FC Köln,163,Borussia Monchengladbach,4,1
+719457,2021-11-27,78,Bundesliga,Regular Season - 13,FT,157,Bayern Munich,188,Arminia Bielefeld,1,0
+719460,2021-11-28,78,Bundesliga,Regular Season - 13,FT,169,Eintracht Frankfurt,182,Union Berlin,2,1
+719458,2021-11-28,78,Bundesliga,Regular Season - 13,FT,173,RB Leipzig,168,Bayer Leverkusen,1,3
+719468,2021-12-03,78,Bundesliga,Regular Season - 14,FT,182,Union Berlin,173,RB Leipzig,2,1
+719472,2021-12-04,78,Bundesliga,Regular Season - 14,FT,164,FSV Mainz 05,161,VfL Wolfsburg,3,0
+719471,2021-12-04,78,Bundesliga,Regular Season - 14,FT,167,1899 Hoffenheim,169,Eintracht Frankfurt,3,2
+719467,2021-12-04,78,Bundesliga,Regular Season - 14,FT,168,Bayer Leverkusen,178,SpVgg Greuther Furth,7,1
+719473,2021-12-04,78,Bundesliga,Regular Season - 14,FT,170,FC Augsburg,176,Vfl Bochum,2,3
+719474,2021-12-04,78,Bundesliga,Regular Season - 14,FT,188,Arminia Bielefeld,192,1. FC Köln,1,1
+719466,2021-12-04,78,Bundesliga,Regular Season - 14,FT,165,Borussia Dortmund,157,Bayern Munich,2,3
+719470,2021-12-05,78,Bundesliga,Regular Season - 14,FT,172,VfB Stuttgart,159,Hertha Berlin,2,2
+719469,2021-12-05,78,Bundesliga,Regular Season - 14,FT,163,Borussia Monchengladbach,160,SC Freiburg,0,6
+719481,2021-12-10,78,Bundesliga,Regular Season - 15,FT,192,1. FC Köln,170,FC Augsburg,0,2
+719475,2021-12-11,78,Bundesliga,Regular Season - 15,FT,157,Bayern Munich,164,FSV Mainz 05,2,1
+719480,2021-12-11,78,Bundesliga,Regular Season - 15,FT,159,Hertha Berlin,188,Arminia Bielefeld,2,0
+719479,2021-12-11,78,Bundesliga,Regular Season - 15,FT,160,SC Freiburg,167,1899 Hoffenheim,1,2
+719476,2021-12-11,78,Bundesliga,Regular Season - 15,FT,173,RB Leipzig,163,Borussia Monchengladbach,4,1
+719482,2021-12-11,78,Bundesliga,Regular Season - 15,FT,176,Vfl Bochum,165,Borussia Dortmund,1,1
+719477,2021-12-11,78,Bundesliga,Regular Season - 15,FT,161,VfL Wolfsburg,172,VfB Stuttgart,0,2
+719483,2021-12-12,78,Bundesliga,Regular Season - 15,FT,178,SpVgg Greuther Furth,182,Union Berlin,1,0
+719478,2021-12-12,78,Bundesliga,Regular Season - 15,FT,169,Eintracht Frankfurt,168,Bayer Leverkusen,5,2
+719489,2021-12-14,78,Bundesliga,Regular Season - 16,FT,172,VfB Stuttgart,157,Bayern Munich,0,5
+719485,2021-12-14,78,Bundesliga,Regular Season - 16,FT,161,VfL Wolfsburg,192,1. FC Köln,2,3
+719490,2021-12-14,78,Bundesliga,Regular Season - 16,FT,164,FSV Mainz 05,159,Hertha Berlin,4,0
+719492,2021-12-14,78,Bundesliga,Regular Season - 16,FT,188,Arminia Bielefeld,176,Vfl Bochum,2,0
+719488,2021-12-15,78,Bundesliga,Regular Season - 16,FT,163,Borussia Monchengladbach,169,Eintracht Frankfurt,2,3
+719484,2021-12-15,78,Bundesliga,Regular Season - 16,FT,165,Borussia Dortmund,178,SpVgg Greuther Furth,3,0
+719486,2021-12-15,78,Bundesliga,Regular Season - 16,FT,168,Bayer Leverkusen,167,1899 Hoffenheim,2,2
+719491,2021-12-15,78,Bundesliga,Regular Season - 16,FT,170,FC Augsburg,173,RB Leipzig,1,1
+719487,2021-12-15,78,Bundesliga,Regular Season - 16,FT,182,Union Berlin,160,SC Freiburg,0,0
+719493,2021-12-17,78,Bundesliga,Regular Season - 17,FT,157,Bayern Munich,161,VfL Wolfsburg,4,0
+719497,2021-12-18,78,Bundesliga,Regular Season - 17,FT,167,1899 Hoffenheim,163,Borussia Monchengladbach,1,1
+719495,2021-12-18,78,Bundesliga,Regular Season - 17,FT,169,Eintracht Frankfurt,164,FSV Mainz 05,1,0
+719494,2021-12-18,78,Bundesliga,Regular Season - 17,FT,173,RB Leipzig,188,Arminia Bielefeld,0,2
+719500,2021-12-18,78,Bundesliga,Regular Season - 17,FT,176,Vfl Bochum,182,Union Berlin,0,1
+719501,2021-12-18,78,Bundesliga,Regular Season - 17,FT,178,SpVgg Greuther Furth,170,FC Augsburg,0,0
+719498,2021-12-18,78,Bundesliga,Regular Season - 17,FT,159,Hertha Berlin,165,Borussia Dortmund,3,2
+719496,2021-12-19,78,Bundesliga,Regular Season - 17,FT,160,SC Freiburg,168,Bayer Leverkusen,2,1
+719499,2021-12-19,78,Bundesliga,Regular Season - 17,FT,192,1. FC Köln,172,VfB Stuttgart,1,0
+719502,2022-01-07,78,Bundesliga,Regular Season - 18,FT,157,Bayern Munich,163,Borussia Monchengladbach,1,2
+719506,2022-01-08,78,Bundesliga,Regular Season - 18,FT,160,SC Freiburg,188,Arminia Bielefeld,2,2
+719507,2022-01-08,78,Bundesliga,Regular Season - 18,FT,167,1899 Hoffenheim,170,FC Augsburg,3,1
+719505,2022-01-08,78,Bundesliga,Regular Season - 18,FT,168,Bayer Leverkusen,182,Union Berlin,2,2
+719503,2022-01-08,78,Bundesliga,Regular Season - 18,FT,173,RB Leipzig,164,FSV Mainz 05,4,1
+719510,2022-01-08,78,Bundesliga,Regular Season - 18,FT,178,SpVgg Greuther Furth,172,VfB Stuttgart,0,0
+719504,2022-01-08,78,Bundesliga,Regular Season - 18,FT,169,Eintracht Frankfurt,165,Borussia Dortmund,2,3
+719508,2022-01-09,78,Bundesliga,Regular Season - 18,FT,159,Hertha Berlin,192,1. FC Köln,1,3
+719509,2022-01-09,78,Bundesliga,Regular Season - 18,FT,176,Vfl Bochum,161,VfL Wolfsburg,1,0
+719511,2022-01-14,78,Bundesliga,Regular Season - 19,FT,165,Borussia Dortmund,160,SC Freiburg,5,1
+719512,2022-01-15,78,Bundesliga,Regular Season - 19,FT,161,VfL Wolfsburg,159,Hertha Berlin,0,0
+719516,2022-01-15,78,Bundesliga,Regular Season - 19,FT,164,FSV Mainz 05,176,Vfl Bochum,1,0
+719515,2022-01-15,78,Bundesliga,Regular Season - 19,FT,172,VfB Stuttgart,173,RB Leipzig,0,2
+719513,2022-01-15,78,Bundesliga,Regular Season - 19,FT,182,Union Berlin,167,1899 Hoffenheim,2,1
+719519,2022-01-15,78,Bundesliga,Regular Season - 19,FT,192,1. FC Köln,157,Bayern Munich,0,4
+719514,2022-01-15,78,Bundesliga,Regular Season - 19,FT,163,Borussia Monchengladbach,168,Bayer Leverkusen,1,2
+719517,2022-01-16,78,Bundesliga,Regular Season - 19,FT,170,FC Augsburg,169,Eintracht Frankfurt,1,1
+719518,2022-01-16,78,Bundesliga,Regular Season - 19,FT,188,Arminia Bielefeld,178,SpVgg Greuther Furth,2,2
+719521,2022-01-21,78,Bundesliga,Regular Season - 20,FT,169,Eintracht Frankfurt,188,Arminia Bielefeld,0,2
+719524,2022-01-22,78,Bundesliga,Regular Season - 20,FT,160,SC Freiburg,172,VfB Stuttgart,2,0
+719523,2022-01-22,78,Bundesliga,Regular Season - 20,FT,163,Borussia Monchengladbach,182,Union Berlin,1,2
+719525,2022-01-22,78,Bundesliga,Regular Season - 20,FT,167,1899 Hoffenheim,165,Borussia Dortmund,2,3
+719522,2022-01-22,78,Bundesliga,Regular Season - 20,FT,168,Bayer Leverkusen,170,FC Augsburg,5,1
+719528,2022-01-22,78,Bundesliga,Regular Season - 20,FT,178,SpVgg Greuther Furth,164,FSV Mainz 05,2,1
+719527,2022-01-22,78,Bundesliga,Regular Season - 20,FT,176,Vfl Bochum,192,1. FC Köln,2,2
+719520,2022-01-23,78,Bundesliga,Regular Season - 20,FT,173,RB Leipzig,161,VfL Wolfsburg,2,0
+719526,2022-01-23,78,Bundesliga,Regular Season - 20,FT,159,Hertha Berlin,157,Bayern Munich,1,4
+719535,2022-02-04,78,Bundesliga,Regular Season - 21,FT,159,Hertha Berlin,176,Vfl Bochum,1,1
+719533,2022-02-05,78,Bundesliga,Regular Season - 21,FT,164,FSV Mainz 05,167,1899 Hoffenheim,2,0
+719534,2022-02-05,78,Bundesliga,Regular Season - 21,FT,170,FC Augsburg,182,Union Berlin,2,0
+719532,2022-02-05,78,Bundesliga,Regular Season - 21,FT,172,VfB Stuttgart,169,Eintracht Frankfurt,2,3
+719536,2022-02-05,78,Bundesliga,Regular Season - 21,FT,188,Arminia Bielefeld,163,Borussia Monchengladbach,1,1
+719537,2022-02-05,78,Bundesliga,Regular Season - 21,FT,192,1. FC Köln,160,SC Freiburg,1,0
+719529,2022-02-05,78,Bundesliga,Regular Season - 21,FT,157,Bayern Munich,173,RB Leipzig,3,2
+719530,2022-02-06,78,Bundesliga,Regular Season - 21,FT,165,Borussia Dortmund,168,Bayer Leverkusen,2,5
+719531,2022-02-06,78,Bundesliga,Regular Season - 21,FT,161,VfL Wolfsburg,178,SpVgg Greuther Furth,4,1
+719538,2022-02-11,78,Bundesliga,Regular Season - 22,FT,173,RB Leipzig,192,1. FC Köln,3,1
+719543,2022-02-12,78,Bundesliga,Regular Season - 22,FT,160,SC Freiburg,164,FSV Mainz 05,1,1
+719542,2022-02-12,78,Bundesliga,Regular Season - 22,FT,163,Borussia Monchengladbach,170,FC Augsburg,3,2
+719539,2022-02-12,78,Bundesliga,Regular Season - 22,FT,169,Eintracht Frankfurt,161,VfL Wolfsburg,0,2
+719545,2022-02-12,78,Bundesliga,Regular Season - 22,FT,176,Vfl Bochum,157,Bayern Munich,4,2
+719546,2022-02-12,78,Bundesliga,Regular Season - 22,FT,178,SpVgg Greuther Furth,159,Hertha Berlin,2,1
+719540,2022-02-12,78,Bundesliga,Regular Season - 22,FT,168,Bayer Leverkusen,172,VfB Stuttgart,4,2
+719541,2022-02-13,78,Bundesliga,Regular Season - 22,FT,182,Union Berlin,165,Borussia Dortmund,0,3
+719544,2022-02-13,78,Bundesliga,Regular Season - 22,FT,167,1899 Hoffenheim,188,Arminia Bielefeld,2,0
+719551,2022-02-18,78,Bundesliga,Regular Season - 23,FT,164,FSV Mainz 05,168,Bayer Leverkusen,3,2
+719549,2022-02-19,78,Bundesliga,Regular Season - 23,FT,161,VfL Wolfsburg,167,1899 Hoffenheim,1,2
+719552,2022-02-19,78,Bundesliga,Regular Season - 23,FT,170,FC Augsburg,160,SC Freiburg,1,2
+719550,2022-02-19,78,Bundesliga,Regular Season - 23,FT,172,VfB Stuttgart,176,Vfl Bochum,1,1
+719554,2022-02-19,78,Bundesliga,Regular Season - 23,FT,188,Arminia Bielefeld,182,Union Berlin,1,0
+719555,2022-02-19,78,Bundesliga,Regular Season - 23,FT,192,1. FC Köln,169,Eintracht Frankfurt,1,0
+719547,2022-02-20,78,Bundesliga,Regular Season - 23,FT,157,Bayern Munich,178,SpVgg Greuther Furth,4,1
+719548,2022-02-20,78,Bundesliga,Regular Season - 23,FT,165,Borussia Dortmund,163,Borussia Monchengladbach,6,0
+719553,2022-02-20,78,Bundesliga,Regular Season - 23,FT,159,Hertha Berlin,173,RB Leipzig,1,6
+719561,2022-02-25,78,Bundesliga,Regular Season - 24,FT,167,1899 Hoffenheim,172,VfB Stuttgart,2,1
+719560,2022-02-26,78,Bundesliga,Regular Season - 24,FT,160,SC Freiburg,159,Hertha Berlin,3,0
+719559,2022-02-26,78,Bundesliga,Regular Season - 24,FT,163,Borussia Monchengladbach,161,VfL Wolfsburg,2,2
+719557,2022-02-26,78,Bundesliga,Regular Season - 24,FT,168,Bayer Leverkusen,188,Arminia Bielefeld,3,0
+719564,2022-02-26,78,Bundesliga,Regular Season - 24,FT,178,SpVgg Greuther Furth,192,1. FC Köln,1,1
+719558,2022-02-26,78,Bundesliga,Regular Season - 24,FT,182,Union Berlin,164,FSV Mainz 05,3,1
+719556,2022-02-26,78,Bundesliga,Regular Season - 24,FT,169,Eintracht Frankfurt,157,Bayern Munich,0,1
+719563,2022-02-27,78,Bundesliga,Regular Season - 24,FT,176,Vfl Bochum,173,RB Leipzig,0,1
+719562,2022-02-27,78,Bundesliga,Regular Season - 24,FT,170,FC Augsburg,165,Borussia Dortmund,1,1
+719571,2022-03-04,78,Bundesliga,Regular Season - 25,FT,188,Arminia Bielefeld,170,FC Augsburg,0,1
+719565,2022-03-05,78,Bundesliga,Regular Season - 25,FT,157,Bayern Munich,168,Bayer Leverkusen,1,1
+719570,2022-03-05,78,Bundesliga,Regular Season - 25,FT,159,Hertha Berlin,169,Eintracht Frankfurt,1,4
+719567,2022-03-05,78,Bundesliga,Regular Season - 25,FT,161,VfL Wolfsburg,182,Union Berlin,1,0
+719566,2022-03-05,78,Bundesliga,Regular Season - 25,FT,173,RB Leipzig,160,SC Freiburg,1,1
+719573,2022-03-05,78,Bundesliga,Regular Season - 25,FT,176,Vfl Bochum,178,SpVgg Greuther Furth,2,1
+719568,2022-03-05,78,Bundesliga,Regular Season - 25,FT,172,VfB Stuttgart,163,Borussia Monchengladbach,3,2
+719572,2022-03-06,78,Bundesliga,Regular Season - 25,FT,192,1. FC Köln,167,1899 Hoffenheim,0,1
+719579,2022-03-12,78,Bundesliga,Regular Season - 26,FT,160,SC Freiburg,161,VfL Wolfsburg,3,2
+719580,2022-03-12,78,Bundesliga,Regular Season - 26,FT,167,1899 Hoffenheim,157,Bayern Munich,1,1
+719577,2022-03-12,78,Bundesliga,Regular Season - 26,FT,182,Union Berlin,172,VfB Stuttgart,1,1
+719578,2022-03-12,78,Bundesliga,Regular Season - 26,FT,163,Borussia Monchengladbach,159,Hertha Berlin,2,0
+719576,2022-03-13,78,Bundesliga,Regular Season - 26,FT,168,Bayer Leverkusen,192,1. FC Köln,0,1
+719574,2022-03-13,78,Bundesliga,Regular Season - 26,FT,165,Borussia Dortmund,188,Arminia Bielefeld,1,0
+719575,2022-03-13,78,Bundesliga,Regular Season - 26,FT,169,Eintracht Frankfurt,176,Vfl Bochum,2,1
+719582,2022-03-13,78,Bundesliga,Regular Season - 26,FT,178,SpVgg Greuther Furth,173,RB Leipzig,1,6
+719569,2022-03-16,78,Bundesliga,Regular Season - 25,FT,164,FSV Mainz 05,165,Borussia Dortmund,0,1
+719590,2022-03-18,78,Bundesliga,Regular Season - 27,FT,176,Vfl Bochum,163,Borussia Monchengladbach,0,2
+719588,2022-03-19,78,Bundesliga,Regular Season - 27,FT,159,Hertha Berlin,167,1899 Hoffenheim,3,0
+719587,2022-03-19,78,Bundesliga,Regular Season - 27,FT,164,FSV Mainz 05,188,Arminia Bielefeld,4,0
+719586,2022-03-19,78,Bundesliga,Regular Season - 27,FT,172,VfB Stuttgart,170,FC Augsburg,3,2
+719591,2022-03-19,78,Bundesliga,Regular Season - 27,FT,178,SpVgg Greuther Furth,160,SC Freiburg,0,0
+719583,2022-03-19,78,Bundesliga,Regular Season - 27,FT,157,Bayern Munich,182,Union Berlin,4,0
+719584,2022-03-20,78,Bundesliga,Regular Season - 27,FT,173,RB Leipzig,169,Eintracht Frankfurt,0,0
+719585,2022-03-20,78,Bundesliga,Regular Season - 27,FT,161,VfL Wolfsburg,168,Bayer Leverkusen,0,2
+719589,2022-03-20,78,Bundesliga,Regular Season - 27,FT,192,1. FC Köln,165,Borussia Dortmund,1,1
+719595,2022-04-01,78,Bundesliga,Regular Season - 28,FT,182,Union Berlin,192,1. FC Köln,1,0
+719597,2022-04-02,78,Bundesliga,Regular Season - 28,FT,160,SC Freiburg,157,Bayern Munich,1,4
+719598,2022-04-02,78,Bundesliga,Regular Season - 28,FT,167,1899 Hoffenheim,176,Vfl Bochum,1,2
+719594,2022-04-02,78,Bundesliga,Regular Season - 28,FT,168,Bayer Leverkusen,159,Hertha Berlin,2,1
+719593,2022-04-02,78,Bundesliga,Regular Season - 28,FT,169,Eintracht Frankfurt,178,SpVgg Greuther Furth,0,0
+719600,2022-04-02,78,Bundesliga,Regular Season - 28,FT,188,Arminia Bielefeld,172,VfB Stuttgart,1,1
+719592,2022-04-02,78,Bundesliga,Regular Season - 28,FT,165,Borussia Dortmund,173,RB Leipzig,1,4
+719599,2022-04-03,78,Bundesliga,Regular Season - 28,FT,170,FC Augsburg,161,VfL Wolfsburg,3,0
+719596,2022-04-03,78,Bundesliga,Regular Season - 28,FT,163,Borussia Monchengladbach,164,FSV Mainz 05,1,1
+719581,2022-04-06,78,Bundesliga,Regular Season - 26,FT,170,FC Augsburg,164,FSV Mainz 05,2,1
+719605,2022-04-08,78,Bundesliga,Regular Season - 29,FT,172,VfB Stuttgart,165,Borussia Dortmund,0,2
+719601,2022-04-09,78,Bundesliga,Regular Season - 29,FT,157,Bayern Munich,170,FC Augsburg,1,0
+719603,2022-04-09,78,Bundesliga,Regular Season - 29,FT,161,VfL Wolfsburg,188,Arminia Bielefeld,4,0
+719609,2022-04-09,78,Bundesliga,Regular Season - 29,FT,178,SpVgg Greuther Furth,163,Borussia Monchengladbach,0,2
+719607,2022-04-09,78,Bundesliga,Regular Season - 29,FT,192,1. FC Köln,164,FSV Mainz 05,3,2
+719606,2022-04-09,78,Bundesliga,Regular Season - 29,FT,159,Hertha Berlin,182,Union Berlin,1,4
+719608,2022-04-10,78,Bundesliga,Regular Season - 29,FT,176,Vfl Bochum,168,Bayer Leverkusen,0,0
+719604,2022-04-10,78,Bundesliga,Regular Season - 29,FT,169,Eintracht Frankfurt,160,SC Freiburg,1,2
+719602,2022-04-10,78,Bundesliga,Regular Season - 29,FT,173,RB Leipzig,167,1899 Hoffenheim,3,0
+719614,2022-04-16,78,Bundesliga,Regular Season - 30,FT,160,SC Freiburg,176,Vfl Bochum,3,0
+719616,2022-04-16,78,Bundesliga,Regular Season - 30,FT,164,FSV Mainz 05,172,VfB Stuttgart,0,0
+719610,2022-04-16,78,Bundesliga,Regular Season - 30,FT,165,Borussia Dortmund,161,VfL Wolfsburg,6,1
+719617,2022-04-16,78,Bundesliga,Regular Season - 30,FT,170,FC Augsburg,159,Hertha Berlin,0,1
+719613,2022-04-16,78,Bundesliga,Regular Season - 30,FT,163,Borussia Monchengladbach,192,1. FC Köln,1,3
+719618,2022-04-17,78,Bundesliga,Regular Season - 30,FT,188,Arminia Bielefeld,157,Bayern Munich,0,3
+719615,2022-04-17,78,Bundesliga,Regular Season - 30,FT,167,1899 Hoffenheim,178,SpVgg Greuther Furth,0,0
+719612,2022-04-17,78,Bundesliga,Regular Season - 30,FT,182,Union Berlin,169,Eintracht Frankfurt,2,0
+719611,2022-04-17,78,Bundesliga,Regular Season - 30,FT,168,Bayer Leverkusen,173,RB Leipzig,0,1
+719621,2022-04-22,78,Bundesliga,Regular Season - 31,FT,161,VfL Wolfsburg,164,FSV Mainz 05,5,0
+719623,2022-04-23,78,Bundesliga,Regular Season - 31,FT,160,SC Freiburg,163,Borussia Monchengladbach,3,3
+719622,2022-04-23,78,Bundesliga,Regular Season - 31,FT,169,Eintracht Frankfurt,167,1899 Hoffenheim,2,2
+719620,2022-04-23,78,Bundesliga,Regular Season - 31,FT,173,RB Leipzig,182,Union Berlin,1,2
+719627,2022-04-23,78,Bundesliga,Regular Season - 31,FT,178,SpVgg Greuther Furth,168,Bayer Leverkusen,1,4
+719625,2022-04-23,78,Bundesliga,Regular Season - 31,FT,192,1. FC Köln,188,Arminia Bielefeld,3,1
+719619,2022-04-23,78,Bundesliga,Regular Season - 31,FT,157,Bayern Munich,165,Borussia Dortmund,3,1
+719626,2022-04-24,78,Bundesliga,Regular Season - 31,FT,176,Vfl Bochum,170,FC Augsburg,0,2
+719624,2022-04-24,78,Bundesliga,Regular Season - 31,FT,159,Hertha Berlin,172,VfB Stuttgart,2,0
+719630,2022-04-29,78,Bundesliga,Regular Season - 32,FT,182,Union Berlin,178,SpVgg Greuther Furth,1,1
+719634,2022-04-30,78,Bundesliga,Regular Season - 32,FT,164,FSV Mainz 05,157,Bayern Munich,3,1
+719628,2022-04-30,78,Bundesliga,Regular Season - 32,FT,165,Borussia Dortmund,176,Vfl Bochum,3,4
+719635,2022-04-30,78,Bundesliga,Regular Season - 32,FT,170,FC Augsburg,192,1. FC Köln,1,4
+719632,2022-04-30,78,Bundesliga,Regular Season - 32,FT,172,VfB Stuttgart,161,VfL Wolfsburg,1,1
+719636,2022-04-30,78,Bundesliga,Regular Season - 32,FT,188,Arminia Bielefeld,159,Hertha Berlin,1,1
+719633,2022-04-30,78,Bundesliga,Regular Season - 32,FT,167,1899 Hoffenheim,160,SC Freiburg,3,4
+719631,2022-05-02,78,Bundesliga,Regular Season - 32,FT,163,Borussia Monchengladbach,173,RB Leipzig,3,1
+719629,2022-05-02,78,Bundesliga,Regular Season - 32,FT,168,Bayer Leverkusen,169,Eintracht Frankfurt,2,0
+719644,2022-05-06,78,Bundesliga,Regular Season - 33,FT,176,Vfl Bochum,188,Arminia Bielefeld,2,1
+719640,2022-05-07,78,Bundesliga,Regular Season - 33,FT,160,SC Freiburg,182,Union Berlin,1,4
+719641,2022-05-07,78,Bundesliga,Regular Season - 33,FT,167,1899 Hoffenheim,168,Bayer Leverkusen,2,4
+719645,2022-05-07,78,Bundesliga,Regular Season - 33,FT,178,SpVgg Greuther Furth,165,Borussia Dortmund,1,3
+719643,2022-05-07,78,Bundesliga,Regular Season - 33,FT,192,1. FC Köln,161,VfL Wolfsburg,0,1
+719642,2022-05-07,78,Bundesliga,Regular Season - 33,FT,159,Hertha Berlin,164,FSV Mainz 05,1,2
+719639,2022-05-08,78,Bundesliga,Regular Season - 33,FT,169,Eintracht Frankfurt,163,Borussia Monchengladbach,1,1
+719637,2022-05-08,78,Bundesliga,Regular Season - 33,FT,157,Bayern Munich,172,VfB Stuttgart,2,2
+719638,2022-05-08,78,Bundesliga,Regular Season - 33,FT,173,RB Leipzig,170,FC Augsburg,4,0
+719647,2022-05-14,78,Bundesliga,Regular Season - 34,FT,161,VfL Wolfsburg,157,Bayern Munich,2,2
+719650,2022-05-14,78,Bundesliga,Regular Season - 34,FT,163,Borussia Monchengladbach,167,1899 Hoffenheim,5,1
+719652,2022-05-14,78,Bundesliga,Regular Season - 34,FT,164,FSV Mainz 05,169,Eintracht Frankfurt,2,2
+719646,2022-05-14,78,Bundesliga,Regular Season - 34,FT,165,Borussia Dortmund,159,Hertha Berlin,2,1
+719648,2022-05-14,78,Bundesliga,Regular Season - 34,FT,168,Bayer Leverkusen,160,SC Freiburg,2,1
+719653,2022-05-14,78,Bundesliga,Regular Season - 34,FT,170,FC Augsburg,178,SpVgg Greuther Furth,2,1
+719651,2022-05-14,78,Bundesliga,Regular Season - 34,FT,172,VfB Stuttgart,192,1. FC Köln,2,1
+719649,2022-05-14,78,Bundesliga,Regular Season - 34,FT,182,Union Berlin,176,Vfl Bochum,3,2
+719654,2022-05-14,78,Bundesliga,Regular Season - 34,FT,188,Arminia Bielefeld,173,RB Leipzig,1,1
+862167,2022-05-19,78,Bundesliga,Relegation Round,FT,159,Hertha Berlin,175,Hamburger SV,0,1
+862168,2022-05-23,78,Bundesliga,Relegation Round,FT,175,Hamburger SV,159,Hertha Berlin,0,2
