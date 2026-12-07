@@ -23,6 +23,10 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Fixtures and results of the running season, European cups, national teams (OpenLigaDB)
         run: python update_live.py
+      - name: Current injuries and suspensions of all Bundesliga clubs (API-Football)
+        env:
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: python update_injuries.py
       - name: Newest public match and injury data
         run: python update_data.py
       - name: Rebuild player-weeks and scores
