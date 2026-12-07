@@ -7,6 +7,8 @@ Writes app_data/api/, which the GitHub Action commits, so the next run only has 
   squads.csv, coaches.csv          current squads and coaches of the Bundesliga clubs
   injuries_season.csv              every "missing / doubtful" report of the running season
   sidelined.csv                    injury periods per player (type, start, end)
+  kickoffs/<league>_<season>.csv   kick-off times of the five top leagues, their cups and European games
+  national/                        national-team matches outside tournaments and the minutes per player
 
 The first run fetches seasons 2016/17 onwards, about 8,000 requests, so it takes two days on the Pro plan
 (7,500 a day). Later runs need a few hundred. If the daily limit is reached, the run stops cleanly and the
@@ -235,6 +237,92 @@ def season_fixtures(season, refresh):
     return allfx, set(bl.home_id) | set(bl.away_id), teams
 
 
+# ---------------------------------------------------------------- third model round (test_ideas.py)
+# kick-off times: Bundesliga, Premier League, La Liga, Serie A, Ligue 1, DFB-Pokal, FA Cup, Copa del Rey,
+# Coppa Italia, Champions League, Europa League
+KICKOFF_LEAGUES = [78, 39, 140, 135, 61, 81, 45, 143, 137, 2, 3]
+KO_COLS = ["fixture_id", "kickoff", "league_id", "season", "status", "home_id", "home", "away_id", "away",
+           "goals_home", "goals_away"]
+
+
+def kickoffs():
+    """About 150 requests once, then the running season again every day (11 requests)."""
+    os.makedirs(f"{DIR}/kickoffs", exist_ok=True)
+    cur = season_now()
+    for s in range(cur, 2013, -1):
+        for lid in KICKOFF_LEAGUES:
+            p = f"{DIR}/kickoffs/{lid}_{s}.csv"
+            if os.path.exists(p) and s < cur:
+                continue
+            rows = [dict(fixture_id=f["fixture"]["id"], kickoff=f["fixture"]["date"], league_id=lid, season=s,
+                         status=f["fixture"]["status"]["short"], home_id=f["teams"]["home"]["id"],
+                         home=f["teams"]["home"]["name"], away_id=f["teams"]["away"]["id"],
+                         away=f["teams"]["away"]["name"], goals_home=f["goals"]["home"], goals_away=f["goals"]["away"])
+                    for f in get("fixtures", league=lid, season=s)]
+            pd.DataFrame(rows, columns=KO_COLS).to_csv(p, index=False)
+    print(f"  kick-off times up to date ({used[0]} requests so far)")
+
+
+NT_TAKE = ("friendlies", "qualification", "nations league", "gold cup", "play-off")
+NT_SKIP = ("women", "u17", "u18", "u19", "u20", "u21", "u23", "olymp", "youth", "club", "beach", "futsal")
+
+
+def national_leagues():
+    """National-team competitions outside the tournaments (those are already in the Transfermarkt minutes)."""
+    p = f"{DIR}/national/leagues.csv"
+    if os.path.exists(p) and time.time() - os.path.getmtime(p) < 7 * 86400:
+        return pd.read_csv(p)
+    rows = []
+    for it in get("leagues", country="World"):
+        name = it["league"]["name"]
+        low = name.lower()
+        if not any(x in low for x in NT_TAKE) or any(x in low for x in NT_SKIP):
+            continue
+        for s in it.get("seasons") or []:
+            if s.get("year", 0) >= 2014:
+                cov = ((s.get("coverage") or {}).get("fixtures") or {}).get("statistics_players")
+                rows.append(dict(league_id=it["league"]["id"], name=name, season=s["year"], players=bool(cov)))
+    out = pd.DataFrame(rows, columns=["league_id", "name", "season", "players"])
+    out.to_csv(p, index=False)
+    return out
+
+
+def national():
+    """Fixtures of all those competitions, then the player minutes of every finished match, newest first.
+    Roughly 1,000-1,500 matches a year; spread over several days by the daily limit."""
+    for d in ("fx", "pm"):
+        os.makedirs(f"{DIR}/national/{d}", exist_ok=True)
+    lg = national_leagues()
+    lg = lg[lg.players].sort_values("season", ascending=False)
+    this_year = dt.date.today().year
+    fxs = []
+    for r in lg.itertuples():
+        p = f"{DIR}/national/fx/{r.league_id}_{r.season}.csv"
+        if os.path.exists(p) and r.season < this_year - 1:
+            f = pd.read_csv(p)
+        else:
+            f = fixtures(r.league_id, r.season)
+            f.to_csv(p, index=False)
+        fxs.append((r.league_id, r.season, f))
+    print(f"  national teams: {len(lg)} competitions/seasons, "
+          f"{sum(len(f) for *_, f in fxs):,} fixtures ({used[0]} requests so far)")
+    left = 0
+    with ThreadPoolExecutor(4) as ex:
+        for lid, s, f in fxs:
+            path = f"{DIR}/national/pm/{lid}_{s}.csv.gz"
+            old = pd.read_csv(path) if os.path.exists(path) else pd.DataFrame(columns=["fixture_id"])
+            todo = f[f.status.isin(["FT", "AET", "PEN"]) & ~f.fixture_id.isin(set(old.fixture_id))].fixture_id.tolist()
+            for k in range(0, len(todo), 100):
+                if time.time() - T0 > TIME_BUDGET:
+                    left += len(todo) - k
+                    break
+                new = [x for rows in ex.map(match_players, todo[k:k + 100]) for x in rows]
+                if new:
+                    old = pd.concat([old, pd.DataFrame(new)], ignore_index=True)
+                    old.to_csv(path, index=False)
+    print("  national teams: " + (f"{left:,} matches left for the next run" if left else "all matches fetched"))
+
+
 def _run():
     season = season_now()
     # 1) running season: fixtures and player minutes
@@ -271,7 +359,15 @@ def _run():
     squad_ids = set(pd.DataFrame(sq).player_id)
     sidelined_update(squad_ids, refresh=squad_ids)
     print(f"current season done ({used[0]} requests so far)")
-    # 5) past seasons, newest first: Bundesliga and cup games, then the injury periods of all those players,
+    # 5) for the third model round: kick-off times and national-team minutes (a failure here never stops the run)
+    for step in (kickoffs, national):
+        try:
+            step()
+        except QuotaError:
+            raise
+        except Exception as e:  # noqa: BLE001
+            print(f"  {step.__name__} skipped: {type(e).__name__} {e}")
+    # 6) past seasons, newest first: Bundesliga and cup games, then the injury periods of all those players,
     #    then the 2. Bundesliga
     hist = {}
     for s in sorted(HISTORY, reverse=True):
