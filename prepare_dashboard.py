@@ -106,6 +106,11 @@ inj[inj.player_id.isin(scored.player_id.unique())][["player_id", "from_date", "i
 # national-team status (snapshot of today, shown in the live tab only, not a model feature)
 pl = pd.read_csv(src("transfermarkt_dcaribou/players"), usecols=["player_id", "country_of_citizenship", "international_caps"])
 pl[pl.player_id.isin(scored.player_id.unique())].to_csv("app_data/players_nt.csv", index=False)
+# transfers since the last season (to place players at their current club in the live view)
+tr = pd.read_csv(src("transfermarkt_dcaribou/transfers"), usecols=["player_id", "transfer_date", "to_club_id"],
+                 parse_dates=["transfer_date"])
+tr[tr.player_id.isin(scored.player_id.unique()) & (tr.transfer_date >= f"{TEST_SEASON}-07-01")].to_csv(
+    "app_data/transfers_recent.csv", index=False)
 metrics = pd.read_csv("ergebnisse/metrics_test.csv", index_col=0) if os.path.exists("ergebnisse/metrics_test.csv") else None
 with open("app_data/model.pkl", "wb") as f:
     pickle.dump(dict(cal=cal, gbm=gbm, features=FINAL, cats=CATS, thr=thr, reliability=rel, light_stats=lt,

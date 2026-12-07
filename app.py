@@ -1,8 +1,9 @@
-"""InjuryIQ dashboard.
+"""InjuryIQ – muscle-injury risk for the coming matchday.
 
-Start locally:  python3 -m streamlit run app.py        (needs app_data/, built by prepare_dashboard.py)
-One path, end to end:  input (club, week, player or your own player profile)  ->  LightGBM model
-                       ->  calibrated 14-day risk + track record (confidence)  ->  recommended action.
+Start locally:  python3 -m streamlit run app.py
+One path, end to end:  club and this week's numbers (input)  ->  LightGBM trained on 12 past seasons (model)
+                       ->  14-day risk + track record (prediction + confidence)  ->  recommended action.
+The past seasons are only used to train and test the model; the app shows the coming matchday.
 """
 import csv
 import datetime as dt
@@ -19,41 +20,52 @@ from features import LABELS
 
 st.set_page_config(page_title="InjuryIQ", page_icon="⚽", layout="wide")
 
-GRP = {"hamstring": "hamstring", "adductor_groin": "adductor/groin", "calf": "calf", "other_muscle": "muscle injury"}
-PHASE = {"season_start": "season start", "winter": "winter", "final_stretch": "final stretch", "mid_season": "mid-season"}
 GREEN, YELLOW, RED = "#2e9e5b", "#e0a800", "#d64545"
 ICON = {"red": "🔴", "yellow": "🟡", "green": "🟢"}
+PHASE = {"season_start": "season start", "winter": "winter", "final_stretch": "final stretch", "mid_season": "mid-season"}
+MUSCLE = r"muscle|muscular|hamstring|thigh|calf|groin|adductor|torn|strain|pulled|tear"
+EXCL = r"cruciate|ligament|meniscus|ankle|knee|bone|fracture|concussion|ill|flu|corona"
 LOG = "logs/requests.csv"
+EUROPE = ("Champions League", "Europa League", "Conference League")
 
 
+# ------------------------------------------------------------------ data
 @st.cache_resource
 def load():
     m = pickle.load(open("app_data/model.pkl", "rb"))
-    return m, pd.read_pickle("app_data/weeks_scored.pkl.gz"), pd.read_pickle("app_data/injuries.pkl.gz"), shap.TreeExplainer(m["gbm"])
-
-
-M, W, INJ, EXPL = load()
+    w = pd.read_pickle("app_data/weeks_scored.pkl.gz")
+    inj = pd.read_pickle("app_data/injuries.pkl.gz")
+    inj["end"] = inj.from_date + pd.to_timedelta(inj.days_missed.fillna(7), unit="D")
+    inj["muscle"] = inj.injury_reason.str.contains(MUSCLE, case=False, na=False) & ~inj.injury_reason.str.contains(
+        EXCL, case=False, na=False)
+    return m, w, inj, shap.TreeExplainer(m["gbm"])
 
 
 @st.cache_data(ttl=3600)
 def load_live():
-    """Current-season fixtures of all competitions and national-team matches (update_live.py, from OpenLigaDB)."""
     out = []
-    for f in ("app_data/live_fixtures.csv", "app_data/live_national.csv", "app_data/players_nt.csv"):
+    for f in ("live_fixtures", "live_national", "players_nt", "transfers_recent"):
         try:
-            out.append(pd.read_csv(f, parse_dates=["date"] if "live_" in f else None))
+            out.append(pd.read_csv(f"app_data/{f}.csv", parse_dates=["date"] if f.startswith("live") else
+                                   (["transfer_date"] if f == "transfers_recent" else None)))
         except (OSError, ValueError):
             out.append(None)
     return out
 
 
-LIVE, NAT, PNT = load_live()
+M, W, INJ, EXPL = load()
+LIVE, NAT, PNT, TRANS = load_live()
 FEATS, THR, REL, LT = M["features"], M["thr"], M["reliability"], M["light_stats"]
+CLUB_NAME = W.dropna(subset=["player_club_id"]).drop_duplicates("player_club_id").set_index("player_club_id").club.to_dict()
 
 
 # ------------------------------------------------------------------ helpers
 def light(r):
     return "red" if r >= THR["red"] else "yellow" if r >= THR["yellow"] else "green"
+
+
+def phase(m):
+    return "season_start" if m in (7, 8, 9) else "winter" if m in (12, 1) else "final_stretch" if m in (4, 5) else "mid_season"
 
 
 def fmt(f, v):
@@ -75,37 +87,34 @@ def fmt(f, v):
         return f"€{10 ** v / 1e6:.1f}m"
     if f == "phase":
         return PHASE.get(v, str(v))
-    if f == "last_muscle_days_missed":
-        return f"{v:.0f} days out"
     return f"{v:.0f}" if isinstance(v, (int, float, np.integer, np.floating)) else str(v)
 
 
-def to_X(row):
-    X = pd.DataFrame([row])[FEATS]
+def to_X(rows):
+    X = pd.DataFrame(rows)[FEATS]
     for c, cats in M["cats"].items():
         X[c] = pd.Categorical(X[c], categories=cats)
     return X
 
 
-def score(row):
-    return float(M["cal"].predict_proba(to_X(row))[0, 1])
+def scores(rows):
+    return M["cal"].predict_proba(to_X(rows))[:, 1]
 
 
 def drivers(row):
-    sv = EXPL.shap_values(to_X(row))
+    sv = EXPL.shap_values(to_X([row]))
     sv = sv[1] if isinstance(sv, list) else sv
     return pd.Series(sv[0], index=FEATS)
 
 
 def track_record(r):
-    """Confidence: how often were past out-of-sample scores in the same band followed by an injury?"""
     b = REL[(REL.lo_edge <= r) & (r < REL.hi_edge)]
     b = REL.iloc[[-1]] if b.empty and r >= REL.hi_edge.max() else (REL.iloc[[0]] if b.empty else b)
     b = b.iloc[0]
     return b["rate"], b["ci_lo"], b["ci_hi"], int(b["size"])
 
 
-ACTIONS = [  # (features that point to it, action text)
+ACTIONS = [
     ({"days_since_muscle_return", "days_since_return"},
      "Recently back from injury: build minutes up step by step and avoid two full games within 4 days."),
     ({"min_7d", "acr", "ewma_acwr", "bench_jump", "games_7d"},
@@ -123,21 +132,19 @@ ACTIONS = [  # (features that point to it, action text)
 def recommend(r, s):
     lv = light(r)
     if lv == "green":
-        return lv, ["No action needed: normal training and selection."]
-    pos = s[s > 0].sort_values(ascending=False)
+        return ["No action needed: normal training and selection."]
     out = []
-    for f in pos.index[:6]:
+    for f in s[s > 0].sort_values(ascending=False).index[:6]:
         for feats, text in ACTIONS:
             if f in feats and text not in out:
                 out.append(text)
     out = out[:2] or ["Review training load with the fitness coach."]
     if lv == "red":
         out.insert(0, "Discuss with the medical and fitness staff before the next match.")
-    return lv, out
+    return out
 
 
 def log_request(kind, **kw):
-    """Log every request: the first real-world test set (club, week, player, score shown)."""
     key = (kind, tuple(sorted((k, str(v)) for k, v in kw.items())))
     done = st.session_state.setdefault("_logged", set())
     if key in done:
@@ -150,360 +157,248 @@ def log_request(kind, **kw):
             w = csv.writer(f)
             if new:
                 w.writerow(["timestamp_utc", "kind", "details"])
-            w.writerow([dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), kind, "; ".join(f"{k}={v}" for k, v in kw.items())])
+            w.writerow([dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), kind,
+                        "; ".join(f"{k}={v}" for k, v in kw.items())])
     except OSError:
         pass
 
 
-def day(d):
-    return pd.Timestamp(d).strftime("%d %b %Y")
+def injury_state(pid, t):
+    """Injury history of a player as of Monday t (from the injury data)."""
+    i = INJ[(INJ.player_id == pid) & (INJ.from_date < t)]
+    mus = i[i.muscle]
+    ended = i[i.end < t]
+    mended = mus[mus.end < t]
+    y365 = i[i.from_date >= t - pd.Timedelta(days=365)]
+    return dict(
+        muscle_365d=int((y365.muscle).sum()), muscle_career=int(len(mus)), same_group_before=int(len(mus) > 0),
+        any_inj_365d=int(len(y365)), days_missed_365d=float(y365.days_missed.fillna(0).sum()),
+        last_muscle_days_missed=float(mus.sort_values("from_date").days_missed.iloc[-1]) if len(mus) else np.nan,
+        days_since_muscle_return=float((t - mended.end.max()).days) if len(mended) else np.nan,
+        days_since_return=float((t - ended.end.max()).days) if len(ended) else np.nan,
+        injured_now=bool(((i.from_date <= t) & (i.end >= t)).any()))
 
 
-def confidence_box(r):
-    rate, lo, hi, n = track_record(r)
-    st.markdown(f"**How reliable is this?** Of {n:,} past player-weeks with a similar score (all scored out-of-sample, "
-                f"2018–2026), **{rate:.1%}** were followed by a muscle injury within 14 days "
-                f"(95% interval {lo:.1%}–{hi:.1%}). The average is {W.label.mean():.1%}.")
+# ------------------------------------------------------------------ header: running season
+today = pd.Timestamp.today().normalize()
+monday = today - pd.Timedelta(days=today.weekday())
+st.title("⚽ InjuryIQ")
+if LIVE is None:
+    st.error("Live fixtures are missing: run update_live.py.")
+    st.stop()
+bl = LIVE[LIVE.competition == "Bundesliga"]
+done_games, open_games = bl[bl.finished], bl[~bl.finished]
+ssn = int(LIVE.season.iloc[0])
+next_md = int(open_games.matchday.min()) if len(open_games) else None
+st.markdown(f"**Muscle-injury risk for the coming matchday** · Bundesliga {ssn}/{(ssn + 1) % 100:02d}, "
+            f"{int(done_games.matchday.max())} matchdays played"
+            + (f" · next: matchday {next_md} from {open_games.date.min():%a %d %b %Y}" if next_md else ""))
 
+clubs = sorted(c for c in LIVE[LIVE.competition == "Bundesliga"].club.dropna().unique())
+qp = st.query_params.get("club", "Borussia Dortmund")
+c0, c1, c2, c3 = st.columns([2.2, 1, 1, 1])
+club = c0.selectbox("Club", clubs, index=clubs.index(qp) if qp in clubs else 0)
+cf = LIVE[LIVE.club == club]
+last14 = cf[(cf.date < monday) & (cf.date >= monday - pd.Timedelta(days=14))]
+next14 = cf[(cf.date >= monday) & (cf.date < monday + pd.Timedelta(days=14))]
+c1.metric("Games last 14 days", len(last14))
+c2.metric("Games next 14 days", len(next14))
+c3.metric("European games next 14 d", int(next14.competition.isin(EUROPE).sum()))
+recent = cf[cf.finished & (cf.date < monday)].tail(4)
+coming = cf[cf.date >= monday].head(3)
+st.caption("Last: " + " · ".join(f"{r.date:%d %b} {'vs' if r.home else 'at'} {r.opponent} {int(r.goals_for)}:{int(r.goals_against)}"
+                                  for r in recent.itertuples()) +
+           "  |  Next: " + " · ".join(f"{r.date:%a %d %b} {'vs' if r.home else 'at'} {r.opponent} ({r.competition})"
+                                     for r in coming.itertuples()))
+if NAT is not None and len(NAT):
+    nd = NAT.sort_values("date").copy()
+    nd["w"] = (nd.date.diff().dt.days.fillna(99) > 10).cumsum()
+    wins = nd.groupby("w").agg(start=("date", "min"), end=("date", "max"))
+    lw, nw = wins[wins.end < today].tail(1), wins[wins.start >= today].head(1)
+    parts = ([f"last international window {lw.start.iloc[0]:%d %b}–{lw.end.iloc[0]:%d %b}"] if len(lw) else []) + \
+            ([f"next {nw.start.iloc[0]:%d %b}–{nw.end.iloc[0]:%d %b %Y}"] if len(nw) else [])
+    if parts:
+        st.caption("National teams: " + ", ".join(parts) + ".")
 
-def action_box(r, s):
-    lv, acts = recommend(r, s)
-    box = {"red": st.error, "yellow": st.warning, "green": st.success}[lv]
-    box("**Recommended action**\n\n" + "\n".join(f"- {a}" for a in acts))
+tab_squad, tab_about = st.tabs(["This matchday", "How it works & limits"])
 
+# ------------------------------------------------------------------ squad of the club, as of today
+last_rows = W[W.season == W.season.max()].sort_values("week").groupby("player_id").tail(1)
+cur_club = last_rows.set_index("player_id").club.to_dict()
+if TRANS is not None:  # summer transfers: move players to their new club, drop those who left the league
+    for r in TRANS[TRANS.transfer_date <= today].sort_values("transfer_date").itertuples():
+        if r.player_id in cur_club and r.transfer_date > last_rows.set_index("player_id").week.get(r.player_id):
+            cur_club[r.player_id] = CLUB_NAME.get(r.to_club_id)
+squad = last_rows[last_rows.player_id.map(cur_club) == club]
+season_avg = W[W.season == W.season.max()].groupby("player_id")[["min_7d", "min_28d", "games_7d", "games_lt72h_21d"]].mean()
 
-# ------------------------------------------------------------------ sidebar
-st.sidebar.title("⚽ InjuryIQ")
-st.sidebar.caption("Muscle-injury risk for the next 14 days for Bundesliga players. Every score comes from a model "
-                   "that only saw earlier seasons.")
-seasons = sorted(W.season.unique(), reverse=True)
-QP = st.query_params
-season = st.sidebar.selectbox("Season", seasons, index=seasons.index(int(QP["season"])) if "season" in QP else 0,
-                              format_func=lambda y: f"{y}/{str(y + 1)[2:]}")
-Ws = W[W.season == season]
-clubs = sorted(Ws.club.unique())
-club_default = QP.get("club", "Bayern Munich")
-club = st.sidebar.selectbox("Club", clubs, index=clubs.index(club_default) if club_default in clubs else 0)
-weeks = sorted(Ws[Ws.club == club].week.unique())
-wk_q = pd.Timestamp(QP["week"]) if "week" in QP else None
-wk = st.sidebar.select_slider("Week (Monday)", options=weeks, value=wk_q if wk_q in weeks else weeks[-1],
-                              format_func=day)
-st.sidebar.markdown(f"**Traffic light**  \n🟡 from {THR['yellow']:.1%} · 🔴 from {THR['red']:.1%}")
-st.sidebar.caption(f"Red = top 10% of scores. In past seasons {LT.loc['red', 'rate']:.1%} of red player-weeks were followed "
-                   f"by a muscle injury, vs {LT.loc['green', 'rate']:.1%} of green ones.")
-st.sidebar.caption(f"Public data up to the week of {day(W.week.max())}. For the current matchday use the tab "
-                   "“This week (live)”.")
-st.sidebar.caption("Decision support for coaching and medical staff, not a medical diagnosis.")
+with tab_squad:
+    if len(squad) < 15:
+        st.warning(f"Only {len(squad)} players of {club} have Bundesliga history in our data (newly promoted or many "
+                   "new signings). Add the others as rows in “This week’s numbers”.")
+    rows = []
+    for b in squad.itertuples():
+        stt = injury_state(b.player_id, monday)
+        avg = season_avg.loc[b.player_id] if b.player_id in season_avg.index else None
+        rows.append({"Player": b.name, "Available": not stt["injured_now"],
+                     "Min. last 7 d": int(round(avg.min_7d)) if avg is not None else 0,
+                     "Min. last 28 d": int(round(avg.min_28d)) if avg is not None else 0,
+                     "Games last 7 d": int(round(avg.games_7d)) if avg is not None else 0,
+                     "Days since muscle-injury return": stt["days_since_muscle_return"],
+                     "Muscle injuries last 365 d": stt["muscle_365d"]})
+    grid = pd.DataFrame(rows, columns=["Player", "Available", "Min. last 7 d", "Min. last 28 d", "Games last 7 d",
+                                       "Days since muscle-injury return", "Muscle injuries last 365 d"])
+    with st.expander("This week’s numbers: minutes and availability (click to edit)", expanded=False):
+        st.caption("Player minutes of the running season are not in any open dataset, so these start as each player’s "
+                   "average from last season; the staff overwrite them with this week’s numbers from their match "
+                   "sheets (or paste from Excel). Injury history comes from the injury data (up to Sep 2026). "
+                   "Fixtures above are filled in automatically and cannot be changed.")
+        ed = st.data_editor(grid, hide_index=True, num_rows="dynamic", width="stretch", key=f"ed_{club}")
 
-squad = Ws[(Ws.club == club) & (Ws.week == wk)].copy()
-squad["light"] = squad.risk.map(light)
-squad = squad.sort_values("risk", ascending=False)
-
-tab1, tab2, tab_live, tab3, tab4, tab5 = st.tabs(["Squad overview", "Player & what-if", "This week (live)",
-                                                  "Try your own player", "Weekly report", "How it works & limits"])
-
-# ------------------------------------------------------------------ squad
-with tab1:
-    log_request("squad", club=club, week=str(pd.Timestamp(wk).date()))
-    c = st.columns(4)
-    c[0].metric("Players available", len(squad))
-    for i, a in enumerate(["red", "yellow", "green"]):
-        c[i + 1].metric(f"{ICON[a]} {a}", int((squad.light == a).sum()))
-    show = squad.assign(Risk=squad.risk * 100, Light=squad.light.map(lambda a: ICON[a] + " " + a))
-    show = show.assign(**{"Min. 7 d": squad.min_7d, "Min. 28 d": squad.min_28d,
-                          "Days since muscle-injury return": squad.days_since_muscle_return})
-    st.dataframe(show[["name", "position", "age", "Light", "Risk", "Min. 7 d", "Min. 28 d", "Days since muscle-injury return"]]
-                 .rename(columns={"name": "Player", "position": "Position", "age": "Age"}),
-                 hide_index=True, width="stretch",
-                 column_config={"Risk": st.column_config.ProgressColumn("Risk 14 d", format="%.1f%%", min_value=0, max_value=15),
-                                "Age": st.column_config.NumberColumn(format="%d")})
-    st.caption("Players who are currently injured are not listed: they cannot suffer a new injury this week.")
-
-# ------------------------------------------------------------------ player
-with tab2:
-    names_ = squad.name.tolist()
-    S = squad.set_index("name")
-    pl = st.selectbox("Player", names_, index=names_.index(QP["player"]) if QP.get("player") in names_ else 0,
-                      format_func=lambda n: f"{ICON[S.loc[n, 'light']]} {n} ({S.loc[n, 'risk']:.1%})")
-    row = squad[squad.name == pl].iloc[0]
-    rd = row[FEATS].to_dict()
-    pid = row.player_id
-    hist = W[W.player_id == pid].sort_values("week")
-    s = drivers(rd)
-    log_request("player", club=club, week=str(pd.Timestamp(wk).date()), player=pl, risk=round(row.risk, 4))
-
-    left, right = st.columns([3, 2])
-    with left:
-        st.subheader(f"{pl} · {row.position}, {row.age:.0f} y")
-        fig = go.Figure(go.Scatter(x=hist.week, y=hist.risk, mode="lines", line=dict(color="#257de0", width=2), name="Risk"))
-        fig.add_hline(y=THR["red"], line_dash="dot", line_color=RED)
-        fig.add_hline(y=THR["yellow"], line_dash="dot", line_color=YELLOW)
-        hit = hist[hist.label == 1]
-        fig.add_trace(go.Scatter(x=hit.week, y=hit.risk, mode="markers", name="Muscle injury followed within 14 days",
-                                 marker=dict(color=RED, size=11, symbol="x")))
-        fig.add_vline(x=pd.Timestamp(wk).timestamp() * 1000, line_color="gray")
-        fig.update_layout(height=300, margin=dict(l=0, r=0, t=10, b=0), yaxis=dict(tickformat=".0%", title="14-day risk"),
-                          legend=dict(orientation="h", y=1.15), hovermode="x unified")
-        st.plotly_chart(fig, width="stretch")
-        if not row.get("label_known", 1):
-            st.info("What actually happened: not known yet (the 14 days have not passed in the injury data).")
-        elif row.label == 1:
-            st.info(f"What actually happened: muscle injury within 14 days ({GRP.get(row.next_group, row.next_group)}, "
-                    f"{row.days_missed_next:.0f} days out).")
-        else:
-            st.info("What actually happened: no muscle injury in the following 14 days.")
-        i = INJ[(INJ.player_id == pid) & (INJ.from_date >= "2016-07-01") & (INJ.from_date < wk)].sort_values(
-            "from_date", ascending=False)
-        st.markdown("**Injury history before this week (since 2016)**")
-        st.dataframe(i.assign(from_date=i.from_date.dt.strftime("%Y-%m-%d"))[["from_date", "injury_reason", "days_missed", "games_missed"]]
-                     .rename(columns={"from_date": "Start", "injury_reason": "Type", "days_missed": "Days", "games_missed": "Games"}),
-                     hide_index=True, width="stretch", height=200)
-    with right:
-        st.metric("Risk of a muscle injury in the next 14 days", f"{row.risk:.1%}",
-                  delta=f"{ICON[light(row.risk)]} {light(row.risk)}", delta_color="off")
-        confidence_box(row.risk)
-        action_box(row.risk, s)
-        top = s.reindex(s.abs().sort_values(ascending=False).index).head(8)[::-1]
-        fig2 = go.Figure(go.Bar(x=top.values, y=[f"{LABELS[f]}: {fmt(f, rd[f])}" for f in top.index], orientation="h",
-                                marker_color=[RED if v > 0 else GREEN for v in top.values]))
-        fig2.update_layout(height=320, margin=dict(l=0, r=0, t=30, b=0),
-                           title="Why? (SHAP) red raises the risk, green lowers it")
-        st.plotly_chart(fig2, width="stretch")
-
-    st.markdown("### What-if: what happens if we rotate him?")
-    a, b, c = st.columns([2, 2, 3])
-    m7 = a.slider("Minutes over the next 7 days", 0, 270, int(min(rd["min_7d"], 270)), step=15,
-                  help="Replaces the minutes of the last 7 days with the planned workload.")
-    short = b.slider("Games with ≤4 days rest (21 d)", 0, 6, int(rd["games_lt72h_21d"]))
-    sim = dict(rd)
-    sim["min_28d"] = max(rd["min_28d"] - rd["min_7d"] + m7, m7)
-    sim["min_7d"] = m7
-    sim["acr"] = m7 / (sim["min_28d"] / 4) if sim["min_28d"] > 0 else np.nan
-    sim["bench_jump"] = int(m7 >= 60 and (rd["min_28d"] - rd["min_7d"]) <= 15)
-    sim["games_lt72h_21d"] = short
-    new, base = score(sim), score(rd)
-    with c:
-        x, y_ = st.columns(2)
-        x.metric("Current", f"{base:.1%}")
-        y_.metric("Scenario", f"{new:.1%}", delta=f"{(new - base) * 100:+.2f} pts", delta_color="inverse")
-    if (m7, short) != (int(min(rd["min_7d"], 270)), int(rd["games_lt72h_21d"])):
-        log_request("what_if", player=pl, week=str(pd.Timestamp(wk).date()), minutes=m7, short_rest=short, scenario=round(new, 4))
-    st.caption("Uses the model trained up to 2024/25, so “Current” can differ slightly from the score above for older "
-               "seasons. Only the two inputs change; all other features stay as they are. The model learned associations "
-               "from past data, not causes, so treat the scenario as a direction, not a guarantee.")
-
-# ------------------------------------------------------------------ this week (live): the club's own current numbers
-PH = lambda m: "season_start" if m in (7, 8, 9) else "winter" if m in (12, 1) else "final_stretch" if m in (4, 5) else "mid_season"
-with tab_live:
-    today = pd.Timestamp.today().normalize()
-    if LIVE is not None:
-        bl = LIVE[LIVE.competition == "Bundesliga"]
-        done = bl[bl.finished]
-        nxt_games = bl[~bl.finished]
-        ssn = int(LIVE.season.iloc[0])
-        st.success(f"**Season {ssn}/{(ssn + 1) % 100:02d}:** {int(done.matchday.max())} matchdays played, last game "
-                   f"{done.date.max():%d %b %Y}" + (f"; next game {nxt_games.date.min():%a %d %b %Y}." if len(nxt_games) else ".")
-                   + " Fixtures and results of Bundesliga, DFB-Pokal and European cups update daily (OpenLigaDB).")
-        if NAT is not None and len(NAT):
-            nd = NAT.copy()
-            nd["gap"] = nd.date.diff().dt.days.fillna(99) > 10
-            nd["window"] = nd.gap.cumsum()
-            wins = nd.groupby("window").agg(start=("date", "min"), end=("date", "max"), done=("finished", "all"))
-            last_w = wins[wins.end < today].tail(1)
-            next_w = wins[wins.start >= today].head(1)
-            txt = []
-            if len(last_w):
-                txt.append(f"last international window {last_w.start.iloc[0]:%d %b}–{last_w.end.iloc[0]:%d %b %Y}")
-            if len(next_w):
-                txt.append(f"next {next_w.start.iloc[0]:%d %b}–{next_w.end.iloc[0]:%d %b %Y}")
-            if txt:
-                st.caption("National teams: " + ", ".join(txt) + " (Nations League and internationals).")
-        live_clubs = sorted(LIVE.club.dropna().unique())
-        club_l = st.selectbox("Club", live_clubs, index=live_clubs.index(club) if club in live_clubs else 0, key="club_live")
-    else:
-        club_l = club
-    st.subheader(f"This week: score {club_l} for the coming matchday")
-    st.caption("Fixtures come in automatically. Player minutes and injuries of the running season are not in any open "
-               "dataset, so the staff enter this week’s numbers from their own match sheets (or paste them from Excel). "
-               "Each row starts with the player’s last known values; add or delete rows for new or departed players.")
-    c1, c2, c3 = st.columns(3)
-    monday = pd.Timestamp(c1.date_input("Monday of the matchday week", today - pd.Timedelta(days=today.weekday())))
-    if LIVE is not None:
-        cf = LIVE[LIVE.club == club_l]
-        nxt_def = int(((cf.date >= monday) & (cf.date < monday + pd.Timedelta(days=14))).sum())
-        last_def = int(((cf.date < monday) & (cf.date >= monday - pd.Timedelta(days=14))).sum())
-        recent = cf[cf.finished & (cf.date < monday)].tail(5)
-        coming = cf[cf.date >= monday].head(3)
-        if len(recent) or len(coming):
-            fmt_r = lambda r: f"{r.date:%d %b} {'vs' if r.home else 'at'} {r.opponent} {int(r.goals_for)}:{int(r.goals_against)}"
-            fmt_c = lambda r: f"{r.date:%a %d %b} {'vs' if r.home else 'at'} {r.opponent} ({r.competition})"
-            st.markdown("**Last results:** " + " · ".join(fmt_r(r) for r in recent.itertuples()) +
-                        "  \n**Next:** " + " · ".join(fmt_c(r) for r in coming.itertuples()))
-    else:
-        nxt_def, last_def = 2, 2
-    nxt_l = c2.number_input("Club fixtures in the next 14 days", 0, 6, nxt_def, key=f"nxt_live_{club_l}_{monday.date()}")
-    last_l = c3.number_input("Club fixtures in the last 14 days", 0, 6, last_def, key=f"last_live_{club_l}_{monday.date()}")
-    base = W[W.club == club_l].sort_values("week").groupby("player_id").tail(1)
-    base = base[base.week >= base.week.max() - pd.Timedelta(days=120)].sort_values("name") if len(base) else base
-    if base.empty:
-        st.warning(f"{club_l} has no players in our data yet (newly promoted). Add the squad as rows below.")
-        base = W[W.season == W.season.max()].head(0)
-    grid = pd.DataFrame({
-        "Player": base.name.values, "Available": True,
-        "Min. last 7 d": base.min_7d.values.astype(int), "Min. last 28 d": base.min_28d.values.astype(int),
-        "Games last 7 d": base.games_7d.values.astype(int), "Short-rest games 21 d": base.games_lt72h_21d.values.astype(int),
-        "Days since muscle-injury return": (base.days_since_muscle_return + (monday - base.week).dt.days).values,
-        "Muscle injuries last 365 d": base.muscle_365d.values.astype(int), "Muscle injuries career": base.muscle_career.values.astype(int)})
-    if NAT is not None and PNT is not None and len(base):
-        recent_nat = NAT[(NAT.date < monday) & (NAT.date >= monday - pd.Timedelta(days=14)) & NAT.finished]
-        games_by_country = recent_nat.groupby("country").size()
-        p = PNT.set_index("player_id")
-        info = []
-        for pid in base.player_id:
-            if pid in p.index and p.loc[pid, "international_caps"] >= 1:
-                c = p.loc[pid, "country_of_citizenship"]
-                n = int(games_by_country.get(c, 0))
-                info.append(f"{c}: {n} game{'s' if n != 1 else ''}" if n else f"{c}: –")
-            else:
-                info.append("")
-        grid["National team, last 14 d"] = info
-    if "National team, last 14 d" in grid:
-        st.caption("“National team, last 14 d”: games of the player’s country for internationals (from the fixture list; "
-                   "whether he played is not in open data). Shown for context, not used by the model: international "
-                   "breaks did not improve it on past seasons.")
-    ed = st.data_editor(grid, hide_index=True, num_rows="dynamic", width="stretch", key=f"live_{club_l}_{monday.date()}",
-                        disabled=["National team, last 14 d"],
-                        column_config={"Days since muscle-injury return": st.column_config.NumberColumn(help="Empty = never had one")})
-    if st.button("Score this week", type="primary"):
-        n_out = int((ed.Available == False).sum())  # noqa: E712
-        out = []
-        med = W[W.season == W.season.max()][FEATS].median(numeric_only=True)
-        bmap = {n: b for n, (_, b) in zip(base.name, base.iterrows())}
-        for _, e in ed.fillna({"Available": True}).iterrows():
-            if not e.Available or pd.isna(e.Player) or pd.isna(e["Min. last 7 d"]) or pd.isna(e["Min. last 28 d"]):
-                continue
-            b = bmap.get(e.Player)
-            if b is None:  # new player: typical values for everything not entered
-                b = pd.Series({**{f: med.get(f, np.nan) for f in FEATS}, "position": "Midfield", "foot": "right",
-                               "age": 25, "week": monday, "days_since_return": np.nan})
-                for col in ("Games last 7 d", "Short-rest games 21 d", "Muscle injuries last 365 d", "Muscle injuries career"):
-                    e[col] = 0 if pd.isna(e[col]) else e[col]
-            r = b[FEATS].to_dict()
-            dd = (monday - b.week).days
-            m7, m28 = float(e["Min. last 7 d"]), float(e["Min. last 28 d"])
-            r.update(age=b.age + dd / 365.25, month=monday.month, phase=PH(monday.month), min_7d=m7, min_28d=max(m28, m7),
-                     acr=m7 / (max(m28, m7) / 4) if m28 else np.nan, ewma_acwr=m7 / (max(m28, m7) / 4) if m28 else np.nan,
-                     games_7d=int(e["Games last 7 d"]), games_lt72h_21d=int(e["Short-rest games 21 d"]),
-                     muscle_365d=int(e["Muscle injuries last 365 d"]), muscle_career=int(e["Muscle injuries career"]),
-                     same_group_before=int(e["Muscle injuries career"] > 0), club_games_next_14d=nxt_l, club_games_14d=last_l,
-                     injured_teammates=n_out, days_since_coach_change=min(r["days_since_coach_change"] + dd, 730),
-                     days_since_muscle_return=e["Days since muscle-injury return"])
-            if pd.notna(e["Days since muscle-injury return"]):
-                r["days_since_return"] = min(r["days_since_return"] + dd, e["Days since muscle-injury return"]) \
-                    if pd.notna(r["days_since_return"]) else e["Days since muscle-injury return"]
-            rr = score(r)
-            sd = drivers(r)
-            top = sd.idxmax()
-            out.append(dict(Player=e.Player, Light=f"{ICON[light(rr)]} {light(rr)}", Risk=rr * 100,
-                            **{"Track record": f"{track_record(rr)[0]:.1%}", "Main reason": f"{LABELS[top]}: {fmt(top, r[top])}",
-                               "Suggested action": recommend(rr, sd)[1][-1]}))
-        if not out:
-            st.warning("Enter minutes for at least one available player.")
-            st.stop()
-        res = pd.DataFrame(out).sort_values("Risk", ascending=False)
-        log_request("live", club=club_l, week=str(monday.date()), players=len(res), unavailable=n_out)
-        st.dataframe(res, hide_index=True, width="stretch",
-                     column_config={"Risk": st.column_config.ProgressColumn("Risk 14 d", format="%.1f%%", min_value=0, max_value=15)})
-        st.caption("Track record: share of past player-weeks with a similar score that were followed by a muscle injury. "
-                   "Model trained on all completed seasons; unavailable players count as injured teammates.")
-
-# ------------------------------------------------------------------ your own player (input -> model -> answer)
-with tab3:
-    st.subheader("Try it: enter a player profile")
-    st.caption("For players outside our data or for “what if” questions. Fields you do not change keep typical values.")
+    # score every available player
     med = W[W.season == W.season.max()][FEATS].median(numeric_only=True)
-    with st.form("own"):
-        c1, c2, c3 = st.columns(3)
-        age = c1.number_input("Age", 17, 40, 27)
-        pos = c1.selectbox("Position", M["cats"]["position"], index=M["cats"]["position"].index("Midfield"))
-        m7f = c2.number_input("Minutes last 7 days", 0, 300, 90, step=15)
-        m28f = c2.number_input("Minutes last 28 days", 0, 900, 300, step=15)
-        gsh = c2.number_input("Games with ≤4 days rest (last 21 days)", 0, 6, 0)
-        nxt = c2.number_input("Club fixtures in the next 14 days", 0, 6, 2)
-        career = c3.number_input("Muscle injuries in career", 0, 30, 1)
-        mus365 = c3.number_input("Muscle injuries last 365 days", 0, 10, 0)
-        ret = c3.number_input("Days since return from last muscle injury (0 = never injured)", 0, 3000, 0)
-        go_ = st.form_submit_button("Estimate risk", type="primary")
-    if go_:
-        r = {f: med.get(f, np.nan) for f in FEATS}
-        r.update(dict(age=age, position=pos, foot="right", phase="mid_season", month=11, min_7d=m7f, min_28d=m28f,
-                      acr=m7f / (m28f / 4) if m28f else np.nan, games_lt72h_21d=gsh, muscle_career=career,
-                      muscle_365d=mus365, same_group_before=int(career > 0), club_games_next_14d=nxt,
-                      days_since_muscle_return=ret if (ret and career) else np.nan,
-                      days_since_return=ret if (ret and career) else np.nan,
-                      games_7d=min(3, round(m7f / 80)), bench_jump=0))
-        if not career:
-            r.update(last_muscle_days_missed=np.nan, days_missed_365d=0, any_inj_365d=0)
-        rr = score(r)
-        sr = drivers(r)
-        log_request("own_player", age=age, position=pos, min_7d=m7f, min_28d=m28f, career=career, risk=round(rr, 4))
-        a, b = st.columns([1, 2])
-        a.metric("Risk in the next 14 days", f"{rr:.1%}", delta=f"{ICON[light(rr)]} {light(rr)}", delta_color="off")
-        with b:
-            confidence_box(rr)
-            action_box(rr, sr)
+    n_out = int((ed.Available == False).sum())  # noqa: E712
+    base_by_name = {b.name: b for b in squad.itertuples()}
+    feats, names = [], []
+    for e in ed.fillna({"Available": True}).itertuples(index=False):
+        if not e.Available or pd.isna(e.Player):
+            continue
+        m7 = 0.0 if pd.isna(e[2]) else float(e[2])
+        m28 = max(0.0 if pd.isna(e[3]) else float(e[3]), m7)
+        g7 = 0 if pd.isna(e[4]) else int(e[4])
+        b = base_by_name.get(e.Player)
+        r = {f: med.get(f, np.nan) for f in FEATS} if b is None else {f: getattr(b, f) for f in FEATS}
+        if b is None:
+            r.update(position="Midfield", foot="right", age=25)
+        else:
+            r.update({k: v for k, v in injury_state(b.player_id, monday).items() if k in FEATS})
+            r["age"] = b.age + (monday - b.week).days / 365.25
+            r["min_prev_season"] = b.min_season
+            r["days_since_coach_change"] = min(b.days_since_coach_change + (monday - b.week).days, 730)
+        if not pd.isna(e[5]):
+            r["days_since_muscle_return"] = float(e[5])
+        r["muscle_365d"] = int(e[6]) if not pd.isna(e[6]) else r.get("muscle_365d", 0)
+        weeks_in = max((monday - pd.Timestamp(f"{ssn}-08-15")).days / 7, 1)
+        r.update(month=monday.month, phase=phase(monday.month), min_7d=m7, min_28d=m28,
+                 acr=m7 / (m28 / 4) if m28 else np.nan, ewma_acwr=m7 / (m28 / 4) if m28 else np.nan,
+                 games_7d=g7, games_14d=min(len(last14), g7 + int(m28 - m7 >= 60)),
+                 games_lt72h_21d=int(g7 >= 2), bench_jump=int(m7 >= 60 and m28 - m7 <= 15),
+                 full90_streak=int(m7 >= 90), min_season=m28 / 4 * weeks_in,
+                 eu_games_28d=int(cf[(cf.date < monday) & (cf.date >= monday - pd.Timedelta(days=28))]
+                                  .competition.isin(EUROPE).sum()) if m28 > 0 else 0,
+                 club_games_14d=len(last14), club_games_next_14d=len(next14),
+                 club_away_14d=int((~last14.home.astype(bool)).sum()), injured_teammates=n_out)
+        feats.append(r)
+        names.append(e.Player)
 
-# ------------------------------------------------------------------ weekly report
-with tab4:
-    st.subheader(f"Weekly report · {club} · week of {day(wk)}")
-    focus = squad[squad.light != "green"].head(5)
-    facts = []
-    for _, r in focus.iterrows():
-        sd = drivers(r[FEATS].to_dict())
-        pos_ = sd[sd > 0].sort_values(ascending=False).head(3)
-        facts.append(dict(name=r["name"], position=r.position, risk=f"{r.risk:.1%}", light=r.light,
-                          drivers=[f"{LABELS[f]}: {fmt(f, r[f])}" for f in pos_.index],
-                          action=recommend(r.risk, sd)[1][-1]))
-    n_red, n_yellow = int((squad.light == "red").sum()), int((squad.light == "yellow").sum())
+    if not feats:
+        st.info("Add the players and their minutes above.")
+        st.stop()
+    risk = scores(feats)
+    res = pd.DataFrame({"Player": names, "risk": risk})
+    res["light"] = res.risk.map(light)
+    res["Track record"] = [f"{track_record(x)[0]:.1%}" for x in risk]
+    res = res.sort_values("risk", ascending=False).reset_index(drop=True)
+    log_request("matchday", club=club, week=str(monday.date()), players=len(res), unavailable=n_out)
 
-    def template():
-        t = (f"**Situation:** {n_red} player(s) in the red zone, {n_yellow} in yellow (squad of {len(squad)}, average risk "
-             f"{squad.risk.mean():.1%}).\n\n")
-        for f in facts:
-            t += f"- **{f['name']}** ({f['position']}, {f['light']}, {f['risk']}): " + "; ".join(f["drivers"]) + f". → {f['action']}\n"
-        return t + "\n_Statistical estimate from public match and injury data; the final decision stays with the staff._"
+    k = st.columns(4)
+    k[0].metric("Players available", len(res))
+    for i, a in enumerate(["red", "yellow", "green"]):
+        k[i + 1].metric(f"{ICON[a]} {a}", int((res.light == a).sum()))
+    st.dataframe(res.assign(Light=res.light.map(lambda a: f"{ICON[a]} {a}"), Risk=res.risk * 100)
+                 [["Player", "Light", "Risk", "Track record"]], hide_index=True, width="stretch",
+                 column_config={"Risk": st.column_config.ProgressColumn("Risk next 14 days", format="%.1f%%",
+                                                                        min_value=0, max_value=15),
+                                "Track record": st.column_config.TextColumn(
+                                    help="Share of past player-weeks with a similar score that were followed by a "
+                                         "muscle injury (scored out-of-sample, 2018–2026)")})
 
-    if st.button("Generate weekly report", type="primary"):
-        log_request("report", club=club, week=str(pd.Timestamp(wk).date()))
-        text = None
+    # ---------------------------------------------------------- one player: why, how sure, what to do, what if
+    st.divider()
+    pl = st.selectbox("Player", res.Player.tolist(),
+                      format_func=lambda n: f"{ICON[res.set_index('Player').loc[n, 'light']]} {n} "
+                                            f"({res.set_index('Player').loc[n, 'risk']:.1%})")
+    rd = feats[names.index(pl)]
+    rr = float(res.set_index("Player").loc[pl, "risk"])
+    sd = drivers(rd)
+    log_request("player", club=club, player=pl, risk=round(rr, 4))
+    left, right = st.columns([2, 3])
+    with left:
+        st.metric(f"{pl}: risk of a muscle injury in the next 14 days", f"{rr:.1%}",
+                  delta=f"{ICON[light(rr)]} {light(rr)}", delta_color="off")
+        rate, lo, hi, n = track_record(rr)
+        st.markdown(f"**How reliable is this?** Of {n:,} past player-weeks with a similar score, **{rate:.1%}** were "
+                    f"followed by a muscle injury within 14 days (95% interval {lo:.1%}–{hi:.1%}); "
+                    f"the average is {W.label.mean():.1%}.")
+        box = {"red": st.error, "yellow": st.warning, "green": st.success}[light(rr)]
+        box("**Recommended action**\n\n" + "\n".join(f"- {a}" for a in recommend(rr, sd)))
+    with right:
+        top = sd.reindex(sd.abs().sort_values(ascending=False).index).head(8)[::-1]
+        fig = go.Figure(go.Bar(x=top.values, y=[f"{LABELS[f]}: {fmt(f, rd[f])}" for f in top.index], orientation="h",
+                               marker_color=[RED if v > 0 else GREEN for v in top.values]))
+        fig.update_layout(height=330, margin=dict(l=0, r=0, t=30, b=0),
+                          title="Why? (SHAP) red raises the risk, green lowers it")
+        st.plotly_chart(fig, width="stretch")
+
+    st.markdown("**What-if: planned minutes over the next 7 days**")
+    a, b = st.columns([3, 2])
+    plan = a.slider("Minutes", 0, 270, int(min(rd["min_7d"], 270)), step=15, key=f"wi_{club}_{pl}")
+    sim = dict(rd)
+    sim["min_28d"] = max(rd["min_28d"] - rd["min_7d"] + plan, plan)
+    sim["min_7d"] = plan
+    sim["acr"] = sim["ewma_acwr"] = plan / (sim["min_28d"] / 4) if sim["min_28d"] > 0 else np.nan
+    sim["bench_jump"] = int(plan >= 60 and (rd["min_28d"] - rd["min_7d"]) <= 15)
+    new = float(scores([sim])[0])
+    b.metric("Risk with this plan", f"{new:.1%}", delta=f"{(new - rr) * 100:+.2f} pts", delta_color="inverse")
+    if plan != int(min(rd["min_7d"], 270)):
+        log_request("what_if", club=club, player=pl, minutes=plan, scenario=round(new, 4))
+    st.caption("The model learned associations from past seasons, not causes: treat the what-if as a direction.")
+
+    # ---------------------------------------------------------- weekly report
+    st.divider()
+    if st.button("Weekly report for the head coach", type="primary"):
+        focus = res[res.light != "green"].head(5)
+        lines = []
+        for p_ in focus.Player:
+            r_ = feats[names.index(p_)]
+            s_ = drivers(r_)
+            pos = s_[s_ > 0].sort_values(ascending=False).head(3)
+            lines.append(f"- **{p_}** ({light(float(res.set_index('Player').loc[p_, 'risk']))}, "
+                         f"{float(res.set_index('Player').loc[p_, 'risk']):.1%}): "
+                         + "; ".join(f"{LABELS[f]}: {fmt(f, r_[f])}" for f in pos.index)
+                         + f". → {recommend(float(res.set_index('Player').loc[p_, 'risk']), s_)[-1]}")
+        text = (f"**{club}, week of {monday:%d %b %Y}** · next: " +
+                (f"{coming.iloc[0].date:%a %d %b} {'vs' if coming.iloc[0].home else 'at'} {coming.iloc[0].opponent}"
+                 if len(coming) else "–") +
+                f"\n\n{int((res.light == 'red').sum())} red, {int((res.light == 'yellow').sum())} yellow of {len(res)} "
+                f"available players ({n_out} unavailable).\n\n" + "\n".join(lines) +
+                "\n\n_Statistical estimate; the decision stays with the staff._")
         if os.environ.get("ANTHROPIC_API_KEY"):
             try:
                 import anthropic
-                prompt = ("Write a weekly report for the head coach (max. 120 words, English, plain language, no diagnoses) "
-                          f"on muscle-injury risk over the next 14 days. Club: {club}. {n_red} red, {n_yellow} yellow. "
-                          f"Notable players with main drivers and suggested action: {facts}. End with 1-2 concrete rotation "
-                          "recommendations. Briefly note that this is a statistical estimate.")
-                r = anthropic.Anthropic().messages.create(model="claude-haiku-5-5", max_tokens=500,
-                                                          messages=[{"role": "user", "content": prompt}])
-                text = r.content[0].text
-            except Exception as e:
-                st.warning(f"LLM unavailable ({type(e).__name__}), using the template.")
-        st.session_state["report"] = text or template()
-    st.markdown(st.session_state.get("report", "_Click “Generate”. With `ANTHROPIC_API_KEY` set, an LLM writes the text "
-                                                "from the model's facts; otherwise a template is used._"))
+                msg = anthropic.Anthropic().messages.create(
+                    model="claude-haiku-5-5", max_tokens=500,
+                    messages=[{"role": "user", "content": "Rewrite as a weekly report for a head coach, max. 120 words, "
+                                                          "plain English, no diagnoses, keep all numbers:\n" + text}])
+                text = msg.content[0].text
+            except Exception as ex:  # noqa: BLE001
+                st.warning(f"LLM unavailable ({type(ex).__name__}), using the template.")
+        log_request("report", club=club, week=str(monday.date()))
+        st.markdown(text)
 
 # ------------------------------------------------------------------ model card
-with tab5:
+with tab_about:
     st.subheader("How InjuryIQ works")
-    st.markdown("""
-1. **Data:** public Bundesliga data, 2014/15–2025/26: match minutes in all competitions (Transfermarkt via the
-   dcaribou dataset), injury history (Transfermarkt), fixtures and coaches. One row = one player in one week:
-   155,186 player-weeks, 1,980 players.
-2. **Question:** will this player suffer a **muscle injury in the next 14 days**? (2.4% of player-weeks: yes)
-3. **Model:** LightGBM with 32 features (load, injury history, schedule incl. the fixtures of the next 14 days, injured teammates, club context), calibrated so that a score of
-   5% means roughly 5 in 100.
-4. **Honest testing:** settings chosen on seasons 2020/21–2024/25 (each scored by a model trained on earlier seasons
-   only), then **one** test on the unseen season 2025/26.
+    st.markdown(f"""
+1. **Learned from the past:** 12 Bundesliga seasons (2014/15–2025/26, 155,186 player-weeks, 1,980 players):
+   minutes in all competitions, injury histories, fixtures, coaches, market values (public Transfermarkt datasets).
+2. **Question:** will this player suffer a **muscle injury in the next 14 days**?
+3. **Model:** LightGBM with 32 features (load, injury history, coming fixtures, injured teammates, club context),
+   calibrated so that 5% means about 5 in 100.
+4. **Honest testing:** choices made on the seasons 2020/21–2024/25, each predicted by a model trained only on
+   earlier seasons; then **one** test on the unseen season 2025/26.
+5. **This matchday:** fixtures, results and international windows of {ssn}/{(ssn + 1) % 100:02d} come from OpenLigaDB
+   and update daily; the staff enter this week's minutes.
 """)
     tm = M.get("test_metrics")
     if tm is not None:
@@ -513,18 +408,19 @@ with tab5:
         st.markdown("**Results on the unseen season 2025/26** (350 muscle injuries in 13,045 player-weeks)")
         st.dataframe(t[["AUC (95% interval)", "PR_AUC", "Top-10% flagged: injured"]].rename(columns={"PR_AUC": "PR-AUC"}),
                      width="stretch")
+    st.markdown(f"Traffic light: 🟡 from {THR['yellow']:.1%}, 🔴 from {THR['red']:.1%} (top 30% and top 10% of past "
+                f"scores). In past seasons {LT.loc['red', 'rate']:.1%} of red player-weeks were followed by a muscle "
+                f"injury, against {LT.loc['green', 'rate']:.1%} of green ones.")
     st.subheader("Limits and risks")
     st.markdown("""
 - **Moderate signal.** The model ranks risk clearly better than chance and than a simple baseline, but most red
-  weeks are *not* followed by an injury. It supports decisions, it does not make them.
-- **No training data.** GPS load, sleep and medical tests stay inside clubs. With them, accuracy would rise; without
-  them the model only sees match minutes.
-- **Noisy labels.** Transfermarkt under-reports minor injuries and lists ~30,000 entries as “unknown injury”.
+  weeks are *not* followed by an injury. It supports decisions, it does not make them, and it is not a diagnosis.
+- **Live player data.** Minutes of the running season are not in open data; the staff enter them. Injury data reach
+  Sep 2026; newer injuries must be marked as “not available”.
+- **No training data.** GPS load, sleep and medical tests stay inside clubs.
+- **Noisy labels.** Transfermarkt under-reports minor injuries; ~30,000 entries are only “unknown injury”.
 - **Associations, not causes.** The what-if shows how the score moves, not what will happen.
-- **Fairness and privacy.** Injury history is health data: in a real club it falls under GDPR (consent, access
-  limited to medical staff). The model must never be used for contract or transfer decisions about a player.
-- **Drift.** In 2025/26 injuries were more frequent than before; the model slightly underestimated the level
-  (2.3% predicted vs 2.7% actual). Retrain every season.
+- **Fairness and privacy.** Injury history is health data (GDPR): consent, access limited to medical staff, never
+  for contracts or transfers.
+- **Drift.** Retrain every season; every request is logged as a real-world test set.
 """)
-    if os.path.exists(LOG):
-        st.caption(f"Requests logged on this server so far: {sum(1 for _ in open(LOG)) - 1}")

@@ -85,7 +85,7 @@ We do not scrape anything ourselves; both sources are published datasets.
 | `build_player_weeks.py` | One row per player and Monday (2014/15–2025/26). Label: a muscle injury starts in the next 14 days. All features use only information from before that Monday. Players who are currently injured are removed. |
 | `train_evaluate.py` | Compares 5 models on validation seasons and on the test season, bootstrap intervals, calibration, traffic light, SHAP, figures |
 | `prepare_dashboard.py` | Scores every season 2018/19–2025/26 with a model trained on earlier seasons only; builds the reliability table |
-| `app.py` | Streamlit dashboard: squad view, player view with what-if, "try your own player" form, weekly report, model card |
+| `app.py` | Streamlit app for the **coming matchday**: pick a club; fixtures, results and international windows of the running season come in automatically; the staff enter this week's minutes and availability; the squad is scored (traffic light, risk, track record); per player: drivers (SHAP), recommended action, what-if for planned minutes; weekly report; model card with results and limits. The past seasons are only used to train and test the model. |
 
 **Features (32).** Match load (minutes 7/28 days, load spike 7d vs 28d, EWMA load trend, games in 7/14 days,
 short-rest games, minutes this and last season, full-90 streak, European games), injury history (muscle injuries in
@@ -146,16 +146,17 @@ used to choose. Differences of ±0.01 are within the uncertainty.
   `python3 update_live.py` writes `app_data/live_fixtures.csv` with all games of the Bundesliga clubs in the
   Bundesliga, DFB-Pokal, Champions League, Europa League and Conference League, and `app_data/live_national.csv` with
   national-team games (Nations League, Germany internationals). As of 7 Dec 2026: 2026/27, 12 matchdays played.
-  The tab **“This week (live)”** shows the current matchday, the club's last results and next fixtures in all
-  competitions, the last and next international window, and for internationals how many games their country played
-  in the last 14 days; it fills in the club's fixtures in the last and next 14 days automatically.
+  The app shows the coming matchday, the club's last results and next fixtures in all competitions and the last and
+  next international window; the club's games in the last and next 14 days are filled in automatically and cannot be
+  changed. Summer transfers (up to 1 Jul 2026) move players to their current club.
 - **Player minutes and injuries of the running season** are not in any open dataset: the public Transfermarkt
   datasets stop at 28 Jun 2026 (matches) and 29 Sep 2026 (injuries), and Transfermarkt itself forbids automated and
-  AI access (robots.txt, licence). In the live tab the staff therefore enter this week's minutes and who is
-  unavailable (or paste them from Excel); the model, trained on all completed seasons, scores the squad at once.
+  AI access (robots.txt, licence). In the app the staff therefore enter this week's minutes and who is unavailable
+  (or paste them from Excel; the fields start from each player's average of last season); the model, trained on all
+  completed seasons, scores the squad at once.
   That is also how a club would use the product: it has these numbers from its own match sheets every week.
 - **Automatic updates for every matchday:** the GitHub Action `.github/workflows/weekly_update.yml` runs every
   morning: `update_live.py` → `update_data.py` → `build_player_weeks.py` → `prepare_dashboard.py`, then commits
   `app_data/`. Streamlit Cloud redeploys the app. As soon as the public datasets contain 2026/27, the pipeline detects
   the running season by itself, builds weeks up to the newest match, and marks weeks whose 14-day outcome is not yet
-  known (`label_known = 0`; excluded from training, shown as “not known yet”).
+  known (`label_known = 0`; excluded from training).
