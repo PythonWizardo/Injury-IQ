@@ -83,10 +83,14 @@ We do not scrape anything ourselves; both sources are published datasets.
 | File | Role |
 |---|---|
 | `features.py` | Feature lists, model settings, validation and test seasons: one place for every choice |
-| `build_player_weeks.py` | One row per player and Monday (2014/15–2025/26). Label: a muscle injury starts in the next 14 days. All features use only information from before that Monday. Players who are currently injured are removed. |
+| `build_player_weeks.py` | One row per player and Monday (2014/15 up to this Monday; the running season from API-Football via `api_bridge.py`). Label: a muscle injury starts in the next 14 days. All features use only information from before that Monday. Players who are currently injured are removed. |
 | `train_evaluate.py` | Compares 5 models on validation seasons and on the test season, bootstrap intervals, calibration, traffic light, SHAP, figures |
 | `prepare_dashboard.py` | Scores every season 2018/19–2025/26 with a model trained on earlier seasons only; builds the reliability table |
-| `app.py` | Streamlit app for the **coming matchday**: pick a club; fixtures, results and international windows of the running season come in automatically; the staff enter this week's minutes and availability; the squad is scored (traffic light, risk, track record); per player: drivers (SHAP), recommended action, what-if for planned minutes; weekly report; model card with results and limits. The past seasons are only used to train and test the model. |
+| `update_live.py` | Fixtures and results of the running season (OpenLigaDB) |
+| `update_injuries.py`, `api_football.py` | API-Football: who is out for the next match, minutes per player and match, squads, coaches, injury periods, match statistics 2017–2025 (`app_data/api/`) |
+| `api_bridge.py` | Matches API-Football clubs and players to the Transfermarkt data and appends the running season (minutes, fixtures, coach changes, injuries after Sep 2026) |
+| `test_new_features.py` | Adoption-rule test for new candidate features (validation seasons only) |
+| `app.py` | Streamlit app for the **coming matchday**: pick a club; fixtures, results, international windows, this week's minutes and who is out come in automatically every morning; the squad is scored (traffic light, risk, track record); per player: drivers (SHAP), recommended action, what-if for planned minutes; weekly report; model card with results and limits. The past seasons are only used to train and test the model. |
 
 **Features (32).** Match load (minutes 7/28 days, load spike 7d vs 28d, EWMA load trend, games in 7/14 days,
 short-rest games, minutes this and last season, full-90 streak, European games), injury history (muscle injuries in
@@ -127,6 +131,12 @@ the risk window right after a return, and gives fast exact SHAP explanations. Th
 | 31 + team form (points per game, league position) | 0.680 | 0.056 |
 | 31 + minutes at national-team tournaments (World Cup, Africa Cup) | 0.679 | 0.057 |
 | 32 + week after an international break (FIFA window) | 0.683 | 0.058 |
+| 32 + API-Football match statistics, 28 days: duels / dribbles / fouls drawn / tackles / rating (each alone or all physical actions together) | 0.678–0.680 | 0.053–0.055 |
+
+The last row was tested on a re-built table that includes the running season (validation pooled AUC of the 32 features
+0.679 / PR-AUC 0.054 on that table). None of the statistics passed: fouls drawn and tackles improved AUC in 4 of 5 seasons but
+lowered PR-AUC, the rating raised both a little but only in 3 of 5 seasons. Physical actions in matches add nothing
+beyond minutes, schedule and injury history; tracking data (sprints, high-speed running) would be the next thing to try.
 
 Rule: a source is kept only if it raises both AUC and PR-AUC on the validation seasons and AUC in at least 4 of the 5
 seasons. Only the coming fixtures and the injured teammates passed. The others are still computed in
@@ -150,20 +160,30 @@ used to choose. Differences of ±0.01 are within the uncertainty.
   The app shows the coming matchday, the club's last results and next fixtures in all competitions and the last and
   next international window; the club's games in the last and next 14 days are filled in automatically and cannot be
   changed. Summer transfers (up to 1 Jul 2026) move players to their current club.
-- **Player minutes and injuries of the running season** are not in any open dataset: the public Transfermarkt
-  datasets stop at 28 Jun 2026 (matches) and 29 Sep 2026 (injuries), and Transfermarkt itself forbids automated and
-  AI access (robots.txt, licence). In the app the staff therefore enter this week's minutes and who is unavailable
-  (or paste them from Excel; the fields start from each player's average of last season); the model, trained on all
-  completed seasons, scores the squad at once.
+- **Player minutes and injuries of the running season** come from API-Football (api-sports.io, Pro plan), because
+  the public Transfermarkt datasets stop at 28 Jun 2026 (matches) and 29 Sep 2026 (injuries) and Transfermarkt itself
+  forbids automated and AI access (robots.txt, licence). `api_football.py` fetches, every morning, the minutes of every
+  player in every match of the Bundesliga clubs (Bundesliga, DFB-Pokal, Champions League, Europa League, Conference
+  League), the current squads, the coaches, and injury periods with start and end ("sidelined"); finished matches
+  are cached, so a daily run needs at most about 1,500 requests (the plan allows 7,500). `api_bridge.py` matches clubs by
+  their common match dates and players by club, date, surname and minutes (1,647 API players matched to
+  Transfermarkt; current players without a match, mostly at the promoted clubs Elversberg and Paderborn, whose
+  2. Bundesliga past is not in the data, get an id of their own and no injury history before this season). The
+  running season is then built with exactly the same feature code as the past seasons, up to this Monday: in the app
+  every number of this week is real; the staff only change a number to test a what-if. Weeks of 2026/27 whose
+  14-day outcome is known (up to three days ago) are added to the training data of the live model.
 - **Who is injured or suspended right now, for all 18 clubs:** `update_injuries.py` asks the API-Football
   `/injuries` endpoint (api-sports.io) every morning which players each club will miss in its next Bundesliga match
   ("Missing Fixture" = out, "Questionable" = doubtful, with the reason, e.g. hamstring injury or yellow cards) and
-  writes `app_data/unavailable_api.csv`. It needs a free API key (100 requests per day; the script uses 10) stored
-  as the GitHub repository secret `API_FOOTBALL_KEY`; if the API fails, the last list is kept. Players who are out get no risk score and count as injured
+  writes `app_data/unavailable_api.csv`. These reports appear a few days before a match; until then the list shows
+  who missed the club's last match. The key is stored as the GitHub repository secret `API_FOOTBALL_KEY` (the free
+  plan only covers seasons 2022–2024, so the running season needs a paid plan); if the API fails, the last list is kept. Players who are out get no risk score and count as injured
   teammates for the others; doubtful players are scored and marked.
-  That is also how a club would use the product: it has these numbers from its own match sheets every week.
 - **Automatic updates for every matchday:** the GitHub Action `.github/workflows/weekly_update.yml` runs every
   morning: `update_live.py` → `update_injuries.py` → `update_data.py` → `build_player_weeks.py` → `prepare_dashboard.py`, then commits
-  `app_data/`. Streamlit Cloud redeploys the app. As soon as the public datasets contain 2026/27, the pipeline detects
-  the running season by itself, builds weeks up to the newest match, and marks weeks whose 14-day outcome is not yet
-  known (`label_known = 0`; excluded from training).
+  `app_data/`. Streamlit Cloud redeploys the app. Weeks whose 14-day outcome is not yet known are marked
+  (`label_known = 0`) and excluded from training. If a source fails, the update keeps the last data and still runs.
+- **Limits of the live data:** two sources joined by name and date (a few players may be matched wrongly or not at
+  all); coach changes in the running season come from API-Football's coach list, which is incomplete; injury
+  periods after Sep 2026 come from API-Football instead of Transfermarkt, so the labels of 2026/27 are from a different
+  source than the training seasons; market values stay at their last public value (Jun 2026).

@@ -1,0 +1,9 @@
+candidate,auc,d_auc,pr_auc,d_pr,seasons_better,keep
+duels_28d,0.6785,-0.0004,0.0541,-0.0,2/5,False
+duels_7d,0.6798,0.0008,0.0543,0.0002,3/5,False
+duels_p90_28d,0.6788,-0.0002,0.0539,-0.0003,3/5,False
+dribbles_28d,0.6794,0.0005,0.0535,-0.0006,3/5,False
+fouls_drawn_28d,0.6799,0.0009,0.0537,-0.0005,4/5,False
+tackles_28d,0.6795,0.0006,0.0538,-0.0003,4/5,False
+rating_28d,0.6803,0.0014,0.0547,0.0006,3/5,False
+all physical actions,0.6783,-0.0007,0.055,0.0009,2/5,False

@@ -2,6 +2,8 @@
 
 Source: API-Football (api-sports.io), endpoint /injuries: the players each club is expected to miss
 in its next Bundesliga match (injured, ill or suspended), "Missing Fixture" = out, "Questionable" = doubtful.
+Until the reports for the next match are published (a few days before it), the list shows who missed the
+club's last match.
 Then runs api_football.py for all other API-Football data.
 
 Needs an API key in the environment variable API_FOOTBALL_KEY (in GitHub: repository secret
@@ -112,6 +114,24 @@ def main(fetch=get):
     if not fixtures:
         print("No upcoming Bundesliga fixtures returned (winter/summer break?): list not refreshed.")
         return 0
+    if not rows:  # reports for the next match appear only a few days before it: use each club's last match
+        try:
+            entries = fetch("injuries", key, league=LEAGUE, season=season)
+        except Exception as e:
+            print("season injury list failed:", e)
+            entries = []
+        last = {}
+        for it in entries:
+            d = it["fixture"]["date"][:10]
+            if d <= today.isoformat():
+                last[it["team"]["name"]] = max(last.get(it["team"]["name"], ""), d)
+        for it in entries:
+            d = it["fixture"]["date"][:10]
+            if last.get(it["team"]["name"]) == d:
+                rows.append(dict(team=it["team"]["name"], player=it["player"]["name"],
+                                 type=it["player"].get("type") or "", reason=it["player"].get("reason") or "",
+                                 fixture_date=d))
+        print(f"no reports for the next match yet: {len(rows)} players who missed their club's last match")
     names = roster_names()
     out = pd.DataFrame(rows, columns=["team", "player", "type", "reason", "fixture_date"])
     out["club"] = out.team.map(club_of)

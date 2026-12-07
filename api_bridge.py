@@ -95,20 +95,35 @@ def map_players(pm, app, names, club_map, squads):
     j = j[j.ok & ((j.minutes - j.minutes_played).abs() <= 3)]
     votes = j.groupby(["player_id", "tm_id"]).size().reset_index(name="n").sort_values("n", ascending=False)
     m = votes.drop_duplicates("player_id").set_index("player_id").tm_id.to_dict()
-    # running-season players without match history: full name (squads) + birth year
+    # running-season players without match history: name (often "E. Dzeko") + age via the current squads
     if squads is not None:
-        pl = names.dropna(subset=["name"]).copy()
-        pl["key"] = pl.name.map(lambda s: " ".join(norm(s)))
+        pl = names.dropna(subset=["name", "date_of_birth"]).copy()
+        pl["tok"] = pl.name.map(norm)
         pl["age"] = (pd.Timestamp.today() - pl.date_of_birth).dt.days / 365.25
-        by_key = {k: g for k, g in pl.groupby("key")}
+        pl["sur"] = pl.tok.map(lambda t: t[-1] if t else "")
+        by_sur = {k: g for k, g in pl.groupby("sur")}
+        taken = set(m.values())
         for r in squads.drop_duplicates("player_id").itertuples():
-            if r.player_id in m:
+            if r.player_id in m or pd.isna(r.age):
                 continue
-            g = by_key.get(" ".join(norm(r.name)))
-            if g is not None:
-                g = g[(g.age - (r.age if pd.notna(r.age) else g.age)).abs() <= 1.5] if pd.notna(r.age) else g
-                if len(g) == 1:
-                    m[r.player_id] = int(g.player_id.iloc[0])
+            tok = norm(r.name)
+            if not tok:
+                continue
+            g = by_sur.get(tok[-1])
+            if g is None:
+                continue
+            g = g[(g.age - (r.age + 0.5)).abs() <= 1.0]
+            ini = initial(r.name)
+            if ini:
+                keep = [t[0][0] == ini for t in g.tok]
+            elif len(tok) > 1:
+                keep = [" ".join(t) == " ".join(tok) for t in g.tok]
+            else:
+                keep = [True] * len(g)
+            g = g[np.array(keep, dtype=bool) & ~g.player_id.isin(taken).to_numpy()]
+            if len(g) == 1:
+                m[r.player_id] = int(g.player_id.iloc[0])
+                taken.add(int(g.player_id.iloc[0]))
     return m
 
 
@@ -129,26 +144,34 @@ def extend(games, app, club_games, players, inj, tm_end, inj_end, names):
     new_fx["competition_id"] = new_fx.league_id.map(lambda x: COMP[x][0])
     new_fx["competition_type"] = new_fx.league_id.map(lambda x: COMP[x][1])
     g_new = new_fx[["game_id", "season", "date", "competition_type", "competition_id"]]
+    # coach: the last Transfermarkt coach, replaced only by a coach the API lists as appointed after that
+    last_tm = club_games.merge(games[["game_id", "date"]], on="game_id").dropna(subset=["own_manager_name"]) \
+        .sort_values("date").groupby("club_id").agg(coach=("own_manager_name", "last"), last=("date", "max"))
+    change = {}
     coaches = opt["coaches"]
+    if coaches is not None and len(coaches):
+        co = coaches.assign(start=pd.to_datetime(coaches.start, errors="coerce")).dropna(subset=["start"])
+        for tid, g in co.groupby("team_id"):
+            c = g.sort_values("start").iloc[-1]
+            club = club_map.get(tid)
+            if club in last_tm.index and c.start > last_tm.loc[club, "last"] and \
+                    surname(c.coach) != surname(last_tm.loc[club, "coach"]):
+                change[club] = (c.start, c.coach)
     cg_rows = []
     for r in new_fx.itertuples():
         for side, other, host in (("home", "away", "Home"), ("away", "home", "Away")):
             tid = getattr(r, f"{side}_id")
             if tid not in club_map:
                 continue
-            coach = np.nan
-            if coaches is not None:
-                c = coaches[(coaches.team_id == tid) & (pd.to_datetime(coaches.start) <= r.date)
-                            & (pd.to_datetime(coaches.end).isna() | (pd.to_datetime(coaches.end) >= r.date))]
-                coach = c.coach.iloc[-1] if len(c) else np.nan
-            cg_rows.append(dict(game_id=r.game_id, club_id=club_map[tid], own_manager_name=coach, hosting=host,
+            club = club_map[tid]
+            coach = last_tm.coach.get(club, f"coach of {club}")
+            if club in change and r.date >= change[club][0]:
+                coach = change[club][1]
+            cg_rows.append(dict(game_id=r.game_id, club_id=club, own_manager_name=coach, hosting=host,
                                 own_goals=getattr(r, f"goals_{side}"), opponent_goals=getattr(r, f"goals_{other}"),
                                 own_position=np.nan))
     cg_new = pd.DataFrame(cg_rows)
-    if coaches is None or cg_new.own_manager_name.isna().all():  # no coach data: keep the last known coach
-        last = club_games.merge(games[["game_id", "date"]], on="game_id").sort_values("date").groupby(
-            "club_id").own_manager_name.last()
-        cg_new["own_manager_name"] = cg_new.own_manager_name.fillna(cg_new.club_id.map(last))
+    print("coach changes in the running season:", {k: v[1] for k, v in change.items()})
     p_new = pm[(pm.date > tm_end) & (pm.minutes > 0) & pm.fixture_id.isin(new_fx.fixture_id)]
     a_new = pd.DataFrame(dict(game_id=900_000_000 + p_new.fixture_id, player_id=p_new.tm_id,
                               player_club_id=p_new.club_id, date=p_new.date.dt.normalize(),
@@ -199,6 +222,11 @@ def extend(games, app, club_games, players, inj, tm_end, inj_end, names):
     inj_new.loc[inj_new.end_date.isna(), "days_missed"] = np.nan
 
     # --- match statistics for the new features ------------------------------------------------------------------
+    # a statistic missing for a whole season is "not recorded" (NaN); otherwise a missing value means 0
+    for c in ["duels", "dribbles", "fouls_drawn", "tackles"]:
+        cov = pm[pm.minutes > 0].groupby("season")[c].apply(lambda x: x.notna().mean())
+        ok = pm.season.map(cov).fillna(0) >= 0.3
+        pm.loc[ok, c] = pm.loc[ok, c].fillna(0)
     st = pm[pm.minutes > 0][["tm_id", "date", "minutes", "duels", "dribbles", "fouls_drawn", "tackles", "rating"]]
     st = st.rename(columns={"tm_id": "player_id"})
     st["date"] = st.date.dt.normalize()

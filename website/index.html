@@ -133,7 +133,7 @@ tr.win td{font-weight:600}tr.win td:first-child{box-shadow:inset 4px 0 0 var(--o
         </tbody>
       </table>
       <p class="small" style="margin-top:12px">Test season 2025/26: 13,045 player-weeks, 350 muscle injuries (2.7%). AUC: the chance that a player who got injured was ranked above one who did not (0.5 = coin flip). Final vs baseline: +0.069 AUC (95% CI +0.047 to +0.093); vs mid-term: +0.036 (+0.019 to +0.053).</p>
-      <p>The biggest gain came from <b>better information</b>, not a fancier algorithm: adding injury history, load patterns, the coming fixtures and injured teammates lifted every model. We tested 11 data sources in total; substitutions for injury, yellow cards, transfers, team form, national-team tournaments and international breaks did not help, so we left them out. LightGBM stays our choice because it had the best PR-AUC, the measure for a rare event, and gives exact explanations per player.</p>
+      <p>The biggest gain came from <b>better information</b>, not a fancier algorithm: adding injury history, load patterns, the coming fixtures and injured teammates lifted every model. We tested 12 data sources in total; substitutions for injury, yellow cards, transfers, team form, national-team tournaments, international breaks and match statistics such as duels, dribbles and fouls did not help, so we left them out. LightGBM stays our choice because it had the best PR-AUC, the measure for a rare event, and gives exact explanations per player.</p>
     </div>
     <figure style="margin:0">
       <img src="fig_auc_per_season.jpg" alt="Line chart of AUC per season from 2020/21 to 2025/26 for the baseline, the mid-term LightGBM and the final LightGBM. The final model beats the baseline and the mid-term model in every season, between 0.65 and 0.73." width="1400" height="700">
@@ -153,7 +153,7 @@ tr.win td{font-weight:600}tr.win td:first-child{box-shadow:inset 4px 0 0 var(--o
   <h2>Try it yourself</h2>
   <div class="demo">
     <div>
-      <img src="shot_matchday.jpg" alt="InjuryIQ for Borussia Dortmund before matchday 13 of 2026/27: games in the last and next 14 days, last results and next fixtures, and the squad with traffic lights, risk and track record" width="1300" height="842" loading="lazy">
+      <img src="shot_matchday.jpg" alt="InjuryIQ for Borussia Dortmund before matchday 13 of 2026/27: players who are out, with reason, and the available squad with traffic lights, risk and track record" width="1300" height="842" loading="lazy">
       <div class="thumbs" style="grid-template-columns:1fr">
         <img src="shot_detail.jpg" alt="Player detail: risk, how reliable it is, recommended action, SHAP drivers and a what-if for planned minutes" width="1300" height="842" loading="lazy">
       </div>
@@ -161,7 +161,7 @@ tr.win td{font-weight:600}tr.win td:first-child{box-shadow:inset 4px 0 0 var(--o
     <div>
       <ol>
         <li><b>Pick your club.</b> The running season is already there: results, the next games in Bundesliga, DFB-Pokal and European cups, and the international windows, updated every day.</li>
-        <li><b>Check this week’s numbers.</b> The staff enter minutes and who is unavailable; injury history comes in automatically.</li>
+        <li><b>See who is out</b> and this week’s real minutes of every player, filled in every morning from API-Football. Change a number only to test a what-if.</li>
         <li><b>See the squad</b> with a traffic light, the 14-day risk and its track record.</li>
         <li><b>Open a player:</b> why the risk is high, what to do, and how planned minutes change it. One click writes the weekly report for the head coach.</li>
       </ol>
@@ -179,7 +179,7 @@ tr.win td{font-weight:600}tr.win td:first-child{box-shadow:inset 4px 0 0 var(--o
   <h2>How we built and tested it</h2>
   <div class="two">
     <ul>
-      <li><b>Data:</b> match minutes in all competitions, fixtures and coaches (public Transfermarkt dataset by David Cariboo), the published fixture list and Transfermarkt injury histories. 155,186 player-weeks, 1,980 players.</li>
+      <li><b>Data:</b> match minutes in all competitions, fixtures and coaches (public Transfermarkt dataset by David Cariboo), the published fixture list and Transfermarkt injury histories: 155,186 player-weeks, 1,980 players for training and testing. The running season 2026/27 (minutes, injuries, squads, coaches) comes every morning from API-Football.</li>
       <li><b>Question:</b> does a muscle injury start in the next 14 days? Yes in 2.4% of player-weeks. Players who are already injured are left out.</li>
       <li><b>Features:</b> only information available before that Monday, so the model never sees the future.</li>
     </ul>

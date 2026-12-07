@@ -87,6 +87,7 @@ if api_bridge.available():
         STATS = EXT["stats"]
         pd.to_pickle({k: EXT[k] for k in ("names_new", "clubs_new", "app_new", "inj_new")}, D + "api_extension.pkl")
     except Exception as e:  # never break the daily update: continue with the Transfermarkt data only
+        import traceback; traceback.print_exc()
         print("API-Football data could not be joined:", type(e).__name__, e)
         if os.path.exists(D + "api_extension.pkl"):
             os.remove(D + "api_extension.pkl")
@@ -272,11 +273,13 @@ for pid, g in pw.groupby("player_id"):
         if s120.any() or (s28.any()):
             v28 = stv[s28]
             mins = np.nansum(v28[:, 0])
-            row["duels_28d"] = np.nansum(v28[:, 1])
-            row["duels_7d"] = np.nansum(stv[s7][:, 1])
-            row["dribbles_28d"] = np.nansum(v28[:, 2])
-            row["fouls_drawn_28d"] = np.nansum(v28[:, 3])
-            row["tackles_28d"] = np.nansum(v28[:, 4])
+            def tot(v, j):  # NaN if the statistic was not recorded in these games
+                return np.nansum(v[:, j]) if len(v) == 0 or not np.isnan(v[:, j]).all() else np.nan
+            row["duels_28d"] = tot(v28, 1)
+            row["duels_7d"] = tot(stv[s7], 1)
+            row["dribbles_28d"] = tot(v28, 2)
+            row["fouls_drawn_28d"] = tot(v28, 3)
+            row["tackles_28d"] = tot(v28, 4)
             row["duels_p90_28d"] = row["duels_28d"] / mins * 90 if mins >= 90 else np.nan
             row["rating_28d"] = np.nanmean(v28[:, 5]) if s28.any() and not np.isnan(v28[:, 5]).all() else np.nan
         # NEW: market value (latest valuation BEFORE the Monday, log10 EUR)

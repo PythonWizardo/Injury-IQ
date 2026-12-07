@@ -253,9 +253,10 @@ with tab_squad:
                     ": players who are out get no risk score and count as injured teammates; doubtful players are "
                     "scored but marked")
         st.dataframe(club_unav[["player", "status", "reason", "fixture_date"]].fillna("–").rename(
-            columns={"player": "Player", "status": "Status", "reason": "Reason", "fixture_date": "Misses match on"}), hide_index=True, width="stretch")
+            columns={"player": "Player", "status": "Status", "reason": "Reason", "fixture_date": "Reported for match on"}), hide_index=True, width="stretch")
         st.caption(f"Injury and suspension list as of {club_unav.as_of.dropna().max()}, refreshed every morning from "
-                   "API-Football (players missing the next Bundesliga match).")
+                   "API-Football (players reported missing for the next Bundesliga match; until those reports are out, "
+                   "the players who missed the club’s last match).")
     elif UNAV is not None:
         st.caption(f"No injured or suspended players reported for this club (API-Football, as of {UNAV.as_of.max()}).")
     else:
