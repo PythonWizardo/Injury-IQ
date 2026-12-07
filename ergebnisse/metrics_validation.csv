@@ -1,0 +1,6 @@
+model,AUC,PR_AUC,top10_hit_rate,lift_top10
+Baseline: logistic regression (3 features),0.6194,0.0414,0.0489,2.1018
+Logistic regression (32 features),0.686,0.0563,0.0645,2.7449
+"Neural network, MLP (32 features)",0.6574,0.0513,0.0517,2.186
+LightGBM mid-term (14 features),0.637,0.0406,0.046,1.9467
+LightGBM final (32 features),0.6827,0.059,0.0627,2.6626

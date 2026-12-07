@@ -1,0 +1,725 @@
+date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_against,season
+2026-08-21,DFB-Pokal,1,SC St. Tönis,SC St. Tönis,Eintracht Frankfurt,True,True,0.0,11.0,2026
+2026-08-21,DFB-Pokal,1,Eintracht Frankfurt,Eintracht Frankfurt,SC St. Tönis,False,True,11.0,0.0,2026
+2026-08-21,DFB-Pokal,1,Preußen Münster,Preußen Münster,Karlsruher SC,True,True,1.0,2.0,2026
+2026-08-21,DFB-Pokal,1,Karlsruher SC,Karlsruher SC,Preußen Münster,False,True,2.0,1.0,2026
+2026-08-21,DFB-Pokal,1,SV Waldhof Mannheim,SV Waldhof Mannheim,1. FC Kaiserslautern,True,True,0.0,0.0,2026
+2026-08-21,DFB-Pokal,1,1. FC Kaiserslautern,1. FC Kaiserslautern,SV Waldhof Mannheim,False,True,0.0,0.0,2026
+2026-08-21,DFB-Pokal,1,Hansa Rostock,Hansa Rostock,VfB Stuttgart,True,True,0.0,4.0,2026
+2026-08-21,DFB-Pokal,1,VfB Stuttgart,VfB Stuttgart,Hansa Rostock,False,True,4.0,0.0,2026
+2026-08-22,DFB-Pokal,1,SV Wehen Wiesbaden,SV Wehen Wiesbaden,Bayer 04 Leverkusen,True,True,0.0,4.0,2026
+2026-08-22,DFB-Pokal,1,Bayer 04 Leverkusen,Bayer 04 Leverkusen,SV Wehen Wiesbaden,False,True,4.0,0.0,2026
+2026-08-22,DFB-Pokal,1,Energie Cottbus,Energie Cottbus,FC Augsburg,True,True,0.0,2.0,2026
+2026-08-22,DFB-Pokal,1,FC Augsburg,FC Augsburg,Energie Cottbus,False,True,2.0,0.0,2026
+2026-08-22,DFB-Pokal,1,Erzgebirge Aue,Erzgebirge Aue,TSG Hoffenheim,True,True,0.0,4.0,2026
+2026-08-22,DFB-Pokal,1,TSG Hoffenheim,TSG 1899 Hoffenheim,Erzgebirge Aue,False,True,4.0,0.0,2026
+2026-08-22,DFB-Pokal,1,SV Hemelingen,SV Hemelingen,Hannover 96,True,True,1.0,9.0,2026
+2026-08-22,DFB-Pokal,1,Hannover 96,Hannover 96,SV Hemelingen,False,True,9.0,1.0,2026
+2026-08-22,DFB-Pokal,1,1. FC Saarbrücken,1. FC Saarbrücken,Hertha BSC,True,True,1.0,1.0,2026
+2026-08-22,DFB-Pokal,1,Hertha BSC,Hertha BSC,1. FC Saarbrücken,False,True,1.0,1.0,2026
+2026-08-22,DFB-Pokal,1,Viktoria Köln,Viktoria Köln,1. FC Nürnberg,True,True,1.0,1.0,2026
+2026-08-22,DFB-Pokal,1,1. FC Nürnberg,1. FC Nürnberg,Viktoria Köln,False,True,1.0,1.0,2026
+2026-08-22,DFB-Pokal,1,MSV Duisburg,MSV Duisburg,SV 07 Elversberg,True,True,1.0,3.0,2026
+2026-08-22,DFB-Pokal,1,SV 07 Elversberg,SV 07 Elversberg,MSV Duisburg,False,True,3.0,1.0,2026
+2026-08-22,DFB-Pokal,1,Lüneburger SK Hansa,Lüneburger SK Hansa,SV Werder Bremen,True,True,0.0,3.0,2026
+2026-08-22,DFB-Pokal,1,SV Werder Bremen,SV Werder Bremen,Lüneburger SK Hansa,False,True,3.0,0.0,2026
+2026-08-22,DFB-Pokal,1,Eintracht Trier,Eintracht Trier,RB Leipzig,True,True,0.0,6.0,2026
+2026-08-22,DFB-Pokal,1,RB Leipzig,RB Leipzig,Eintracht Trier,False,True,6.0,0.0,2026
+2026-08-22,DFB-Pokal,1,SG Sonnenhof Großaspach,SG Sonnenhof Großaspach,DSC Arminia Bielefeld,True,True,2.0,2.0,2026
+2026-08-22,DFB-Pokal,1,DSC Arminia Bielefeld,DSC Arminia Bielefeld,SG Sonnenhof Großaspach,False,True,2.0,2.0,2026
+2026-08-22,DFB-Pokal,1,TSV 1860 München,TSV 1860 München,Holstein Kiel,True,True,0.0,2.0,2026
+2026-08-22,DFB-Pokal,1,Holstein Kiel,Holstein Kiel,TSV 1860 München,False,True,2.0,0.0,2026
+2026-08-23,DFB-Pokal,1,SSV Jeddeloh II,SSV Jeddeloh II,1. FC Heidenheim 1846,True,True,5.0,2.0,2026
+2026-08-23,DFB-Pokal,1,1. FC Heidenheim 1846,1. Fußballclub Heidenheim 1846,SSV Jeddeloh II,False,True,2.0,5.0,2026
+2026-08-23,DFB-Pokal,1,SpVgg Greuther Fürth,SpVgg Greuther Fürth,VfL Bochum,True,True,1.0,2.0,2026
+2026-08-23,DFB-Pokal,1,VfL Bochum,VfL Bochum,SpVgg Greuther Fürth,False,True,2.0,1.0,2026
+2026-08-23,DFB-Pokal,1,Eintracht Braunschweig,Eintracht Braunschweig,1. FC Union Berlin,True,True,2.0,4.0,2026
+2026-08-23,DFB-Pokal,1,1. FC Union Berlin,1.FC Union Berlin,Eintracht Braunschweig,False,True,4.0,2.0,2026
+2026-08-23,DFB-Pokal,1,TSV Schott Mainz,TSV Schott Mainz,Borussia Mönchengladbach,True,True,0.0,5.0,2026
+2026-08-23,DFB-Pokal,1,Borussia Mönchengladbach,Borussia Mönchengladbach,TSV Schott Mainz,False,True,5.0,0.0,2026
+2026-08-23,DFB-Pokal,1,VfB 1921 Krieschow ,VfB 1921 Krieschow ,1. FSV Mainz 05,True,True,0.0,9.0,2026
+2026-08-23,DFB-Pokal,1,1. FSV Mainz 05,1.FSV Mainz 05,VfB 1921 Krieschow ,False,True,9.0,0.0,2026
+2026-08-23,DFB-Pokal,1,FC Carl Zeiss Jena,FC Carl Zeiss Jena,SV Darmstadt 98,True,True,1.0,2.0,2026
+2026-08-23,DFB-Pokal,1,SV Darmstadt 98,SV Darmstadt 98,FC Carl Zeiss Jena,False,True,2.0,1.0,2026
+2026-08-23,DFB-Pokal,1,Bahlinger SC,Bahlinger SC,1. FC Magdeburg,True,True,0.0,4.0,2026
+2026-08-23,DFB-Pokal,1,1. FC Magdeburg,1. FC Magdeburg,Bahlinger SC,False,True,4.0,0.0,2026
+2026-08-23,DFB-Pokal,1,SV Westfalia Rhynern,SV Westfalia Rhynern,Dynamo Dresden,True,True,0.0,6.0,2026
+2026-08-23,DFB-Pokal,1,Dynamo Dresden,Dynamo Dresden,SV Westfalia Rhynern,False,True,6.0,0.0,2026
+2026-08-23,DFB-Pokal,1,Fortuna Düsseldorf,Fortuna Düsseldorf,SC Freiburg,True,True,1.0,5.0,2026
+2026-08-23,DFB-Pokal,1,SC Freiburg,SC Freiburg,Fortuna Düsseldorf,False,True,5.0,1.0,2026
+2026-08-23,DFB-Pokal,1,Rot-Weiss Essen,Rot-Weiss Essen,FC St. Pauli,True,True,2.0,0.0,2026
+2026-08-23,DFB-Pokal,1,FC St. Pauli,FC St. Pauli,Rot-Weiss Essen,False,True,0.0,2.0,2026
+2026-08-23,DFB-Pokal,1,1. FC Phönix Lübeck,1. FC Phönix Lübeck,SC Paderborn 07,True,True,2.0,4.0,2026
+2026-08-23,DFB-Pokal,1,SC Paderborn 07,SC Paderborn 07,1. FC Phönix Lübeck,False,True,4.0,2.0,2026
+2026-08-24,DFB-Pokal,1,SC Verl,SC Verl,Hamburger SV,True,True,0.0,3.0,2026
+2026-08-24,DFB-Pokal,1,Hamburger SV,Hamburger SV,SC Verl,False,True,3.0,0.0,2026
+2026-08-24,DFB-Pokal,1,VSG Altglienicke Berlin,VSG Altglienicke Berlin,VfL Wolfsburg,True,True,2.0,2.0,2026
+2026-08-24,DFB-Pokal,1,VfL Wolfsburg,VfL Wolfsburg,VSG Altglienicke Berlin,False,True,2.0,2.0,2026
+2026-08-24,DFB-Pokal,1,Würzburger Kickers,Würzburger Kickers,1. FC Köln,True,True,1.0,2.0,2026
+2026-08-24,DFB-Pokal,1,1. FC Köln,1.FC Köln,Würzburger Kickers,False,True,2.0,1.0,2026
+2026-08-24,DFB-Pokal,1,Hallescher FC,Hallescher FC,FC Schalke 04,True,True,2.0,2.0,2026
+2026-08-24,DFB-Pokal,1,FC Schalke 04,FC Schalke 04,Hallescher FC,False,True,2.0,2.0,2026
+2026-08-28,Bundesliga,1,FC Bayern München,Bayern Munich,VfB Stuttgart,True,True,5.0,1.0,2026
+2026-08-28,Bundesliga,1,VfB Stuttgart,VfB Stuttgart,FC Bayern München,False,True,1.0,5.0,2026
+2026-08-29,Bundesliga,1,RB Leipzig,RB Leipzig,Borussia Mönchengladbach,True,True,3.0,0.0,2026
+2026-08-29,Bundesliga,1,Borussia Mönchengladbach,Borussia Mönchengladbach,RB Leipzig,False,True,0.0,3.0,2026
+2026-08-29,Bundesliga,1,1. FSV Mainz 05,1.FSV Mainz 05,SC Paderborn 07,True,True,0.0,0.0,2026
+2026-08-29,Bundesliga,1,SC Paderborn 07,SC Paderborn 07,1. FSV Mainz 05,False,True,0.0,0.0,2026
+2026-08-29,Bundesliga,1,1. FC Union Berlin,1.FC Union Berlin,Eintracht Frankfurt,True,True,3.0,3.0,2026
+2026-08-29,Bundesliga,1,Eintracht Frankfurt,Eintracht Frankfurt,1. FC Union Berlin,False,True,3.0,3.0,2026
+2026-08-29,Bundesliga,1,1. FC Köln,1.FC Köln,TSG Hoffenheim,True,True,3.0,2.0,2026
+2026-08-29,Bundesliga,1,TSG Hoffenheim,TSG 1899 Hoffenheim,1. FC Köln,False,True,2.0,3.0,2026
+2026-08-29,Bundesliga,1,SV 07 Elversberg,SV 07 Elversberg,Bayer 04 Leverkusen,True,True,3.0,2.0,2026
+2026-08-29,Bundesliga,1,Bayer 04 Leverkusen,Bayer 04 Leverkusen,SV 07 Elversberg,False,True,2.0,3.0,2026
+2026-08-29,Bundesliga,1,Borussia Dortmund,Borussia Dortmund,Hamburger SV,True,True,2.0,0.0,2026
+2026-08-29,Bundesliga,1,Hamburger SV,Hamburger SV,Borussia Dortmund,False,True,0.0,2.0,2026
+2026-08-30,Bundesliga,1,SC Freiburg,SC Freiburg,SV Werder Bremen,True,True,4.0,1.0,2026
+2026-08-30,Bundesliga,1,SV Werder Bremen,SV Werder Bremen,SC Freiburg,False,True,1.0,4.0,2026
+2026-08-30,Bundesliga,1,FC Augsburg,FC Augsburg,FC Schalke 04,True,True,3.0,0.0,2026
+2026-08-30,Bundesliga,1,FC Schalke 04,FC Schalke 04,FC Augsburg,False,True,0.0,3.0,2026
+2026-09-01,DFB-Pokal,1,Hamburg Eimsbütteler BC,Hamburg Eimsbütteler BC,Borussia Dortmund,True,True,0.0,5.0,2026
+2026-09-01,DFB-Pokal,1,Borussia Dortmund,Borussia Dortmund,Hamburg Eimsbütteler BC,False,True,5.0,0.0,2026
+2026-09-02,DFB-Pokal,1,VfL Osnabrück,VfL Osnabrück,FC Bayern München,True,True,1.0,4.0,2026
+2026-09-02,DFB-Pokal,1,FC Bayern München,Bayern Munich,VfL Osnabrück,False,True,4.0,1.0,2026
+2026-09-04,Bundesliga,2,VfB Stuttgart,VfB Stuttgart,1. FC Köln,True,True,4.0,1.0,2026
+2026-09-04,Bundesliga,2,1. FC Köln,1.FC Köln,VfB Stuttgart,False,True,1.0,4.0,2026
+2026-09-05,Bundesliga,2,TSG Hoffenheim,TSG 1899 Hoffenheim,Borussia Dortmund,True,True,2.0,3.0,2026
+2026-09-05,Bundesliga,2,Borussia Dortmund,Borussia Dortmund,TSG Hoffenheim,False,True,3.0,2.0,2026
+2026-09-05,Bundesliga,2,Bayer 04 Leverkusen,Bayer 04 Leverkusen,1. FC Union Berlin,True,True,4.0,0.0,2026
+2026-09-05,Bundesliga,2,1. FC Union Berlin,1.FC Union Berlin,Bayer 04 Leverkusen,False,True,0.0,4.0,2026
+2026-09-05,Bundesliga,2,Borussia Mönchengladbach,Borussia Mönchengladbach,SV 07 Elversberg,True,True,3.0,4.0,2026
+2026-09-05,Bundesliga,2,SV 07 Elversberg,SV 07 Elversberg,Borussia Mönchengladbach,False,True,4.0,3.0,2026
+2026-09-05,Bundesliga,2,SV Werder Bremen,SV Werder Bremen,RB Leipzig,True,True,3.0,1.0,2026
+2026-09-05,Bundesliga,2,RB Leipzig,RB Leipzig,SV Werder Bremen,False,True,1.0,3.0,2026
+2026-09-05,Bundesliga,2,SC Paderborn 07,SC Paderborn 07,SC Freiburg,True,True,0.0,1.0,2026
+2026-09-05,Bundesliga,2,SC Freiburg,SC Freiburg,SC Paderborn 07,False,True,1.0,0.0,2026
+2026-09-05,Bundesliga,2,FC Schalke 04,FC Schalke 04,FC Bayern München,True,True,0.0,0.0,2026
+2026-09-05,Bundesliga,2,FC Bayern München,Bayern Munich,FC Schalke 04,False,True,0.0,0.0,2026
+2026-09-06,Bundesliga,2,Hamburger SV,Hamburger SV,1. FSV Mainz 05,True,True,0.0,5.0,2026
+2026-09-06,Bundesliga,2,1. FSV Mainz 05,1.FSV Mainz 05,Hamburger SV,False,True,5.0,0.0,2026
+2026-09-06,Bundesliga,2,Eintracht Frankfurt,Eintracht Frankfurt,FC Augsburg,True,True,1.0,4.0,2026
+2026-09-06,Bundesliga,2,FC Augsburg,FC Augsburg,Eintracht Frankfurt,False,True,4.0,1.0,2026
+2026-09-11,Bundesliga,3,1. FC Union Berlin,1.FC Union Berlin,FC Schalke 04,True,True,1.0,3.0,2026
+2026-09-11,Bundesliga,3,FC Schalke 04,FC Schalke 04,1. FC Union Berlin,False,True,3.0,1.0,2026
+2026-09-12,Bundesliga,3,Borussia Dortmund,Borussia Dortmund,SC Paderborn 07,True,True,3.0,0.0,2026
+2026-09-12,Bundesliga,3,SC Paderborn 07,SC Paderborn 07,Borussia Dortmund,False,True,0.0,3.0,2026
+2026-09-12,Bundesliga,3,TSG Hoffenheim,TSG 1899 Hoffenheim,VfB Stuttgart,True,True,2.0,1.0,2026
+2026-09-12,Bundesliga,3,VfB Stuttgart,VfB Stuttgart,TSG Hoffenheim,False,True,1.0,2.0,2026
+2026-09-12,Bundesliga,3,SC Freiburg,SC Freiburg,Borussia Mönchengladbach,True,True,5.0,0.0,2026
+2026-09-12,Bundesliga,3,Borussia Mönchengladbach,Borussia Mönchengladbach,SC Freiburg,False,True,0.0,5.0,2026
+2026-09-12,Bundesliga,3,FC Augsburg,FC Augsburg,Bayer 04 Leverkusen,True,True,2.0,2.0,2026
+2026-09-12,Bundesliga,3,Bayer 04 Leverkusen,Bayer 04 Leverkusen,FC Augsburg,False,True,2.0,2.0,2026
+2026-09-12,Bundesliga,3,1. FSV Mainz 05,1.FSV Mainz 05,Eintracht Frankfurt,True,True,1.0,3.0,2026
+2026-09-12,Bundesliga,3,Eintracht Frankfurt,Eintracht Frankfurt,1. FSV Mainz 05,False,True,3.0,1.0,2026
+2026-09-12,Bundesliga,3,1. FC Köln,1.FC Köln,SV Werder Bremen,True,True,1.0,1.0,2026
+2026-09-12,Bundesliga,3,SV Werder Bremen,SV Werder Bremen,1. FC Köln,False,True,1.0,1.0,2026
+2026-09-13,Bundesliga,3,RB Leipzig,RB Leipzig,Hamburger SV,True,True,5.0,0.0,2026
+2026-09-13,Bundesliga,3,Hamburger SV,Hamburger SV,RB Leipzig,False,True,0.0,5.0,2026
+2026-09-13,Bundesliga,3,SV 07 Elversberg,SV 07 Elversberg,FC Bayern München,True,True,1.0,2.0,2026
+2026-09-13,Bundesliga,3,FC Bayern München,Bayern Munich,SV 07 Elversberg,False,True,2.0,1.0,2026
+2026-09-18,Bundesliga,4,FC Bayern München,Bayern Munich,1. FC Union Berlin,True,True,7.0,0.0,2026
+2026-09-18,Bundesliga,4,1. FC Union Berlin,1.FC Union Berlin,FC Bayern München,False,True,0.0,7.0,2026
+2026-09-19,Bundesliga,4,Eintracht Frankfurt,Eintracht Frankfurt,SC Freiburg,True,True,2.0,2.0,2026
+2026-09-19,Bundesliga,4,SC Freiburg,SC Freiburg,Eintracht Frankfurt,False,True,2.0,2.0,2026
+2026-09-19,Bundesliga,4,Borussia Mönchengladbach,Borussia Mönchengladbach,1. FSV Mainz 05,True,True,3.0,4.0,2026
+2026-09-19,Bundesliga,4,1. FSV Mainz 05,1.FSV Mainz 05,Borussia Mönchengladbach,False,True,4.0,3.0,2026
+2026-09-19,Bundesliga,4,Hamburger SV,Hamburger SV,1. FC Köln,True,True,2.0,1.0,2026
+2026-09-19,Bundesliga,4,1. FC Köln,1.FC Köln,Hamburger SV,False,True,1.0,2.0,2026
+2026-09-19,Bundesliga,4,SV Werder Bremen,SV Werder Bremen,FC Augsburg,True,True,3.0,2.0,2026
+2026-09-19,Bundesliga,4,FC Augsburg,FC Augsburg,SV Werder Bremen,False,True,2.0,3.0,2026
+2026-09-19,Bundesliga,4,VfB Stuttgart,VfB Stuttgart,Borussia Dortmund,True,True,0.0,1.0,2026
+2026-09-19,Bundesliga,4,Borussia Dortmund,Borussia Dortmund,VfB Stuttgart,False,True,1.0,0.0,2026
+2026-09-20,Bundesliga,4,Bayer 04 Leverkusen,Bayer 04 Leverkusen,RB Leipzig,True,True,2.0,0.0,2026
+2026-09-20,Bundesliga,4,RB Leipzig,RB Leipzig,Bayer 04 Leverkusen,False,True,0.0,2.0,2026
+2026-09-20,Bundesliga,4,FC Schalke 04,FC Schalke 04,SV 07 Elversberg,True,True,0.0,0.0,2026
+2026-09-20,Bundesliga,4,SV 07 Elversberg,SV 07 Elversberg,FC Schalke 04,False,True,0.0,0.0,2026
+2026-09-20,Bundesliga,4,SC Paderborn 07,SC Paderborn 07,TSG Hoffenheim,True,True,3.0,1.0,2026
+2026-09-20,Bundesliga,4,TSG Hoffenheim,TSG 1899 Hoffenheim,SC Paderborn 07,False,True,1.0,3.0,2026
+2026-10-09,Bundesliga,5,Borussia Dortmund,Borussia Dortmund,SV Werder Bremen,True,True,2.0,2.0,2026
+2026-10-09,Bundesliga,5,SV Werder Bremen,SV Werder Bremen,Borussia Dortmund,False,True,2.0,2.0,2026
+2026-10-10,Bundesliga,5,TSG Hoffenheim,TSG 1899 Hoffenheim,Hamburger SV,True,True,2.0,3.0,2026
+2026-10-10,Bundesliga,5,Hamburger SV,Hamburger SV,TSG Hoffenheim,False,True,3.0,2.0,2026
+2026-10-10,Bundesliga,5,FC Augsburg,FC Augsburg,FC Bayern München,True,True,2.0,2.0,2026
+2026-10-10,Bundesliga,5,FC Bayern München,Bayern Munich,FC Augsburg,False,True,2.0,2.0,2026
+2026-10-10,Bundesliga,5,1. FSV Mainz 05,1.FSV Mainz 05,Bayer 04 Leverkusen,True,True,3.0,4.0,2026
+2026-10-10,Bundesliga,5,Bayer 04 Leverkusen,Bayer 04 Leverkusen,1. FSV Mainz 05,False,True,4.0,3.0,2026
+2026-10-10,Bundesliga,5,1. FC Union Berlin,1.FC Union Berlin,SV 07 Elversberg,True,True,1.0,0.0,2026
+2026-10-10,Bundesliga,5,SV 07 Elversberg,SV 07 Elversberg,1. FC Union Berlin,False,True,0.0,1.0,2026
+2026-10-10,Bundesliga,5,SC Paderborn 07,SC Paderborn 07,VfB Stuttgart,True,True,0.0,2.0,2026
+2026-10-10,Bundesliga,5,VfB Stuttgart,VfB Stuttgart,SC Paderborn 07,False,True,2.0,0.0,2026
+2026-10-10,Bundesliga,5,RB Leipzig,RB Leipzig,Eintracht Frankfurt,True,True,6.0,0.0,2026
+2026-10-10,Bundesliga,5,Eintracht Frankfurt,Eintracht Frankfurt,RB Leipzig,False,True,0.0,6.0,2026
+2026-10-11,Bundesliga,5,1. FC Köln,1.FC Köln,Borussia Mönchengladbach,True,True,2.0,1.0,2026
+2026-10-11,Bundesliga,5,Borussia Mönchengladbach,Borussia Mönchengladbach,1. FC Köln,False,True,1.0,2.0,2026
+2026-10-11,Bundesliga,5,SC Freiburg,SC Freiburg,FC Schalke 04,True,True,2.0,1.0,2026
+2026-10-11,Bundesliga,5,FC Schalke 04,FC Schalke 04,SC Freiburg,False,True,1.0,2.0,2026
+2026-10-16,Bundesliga,6,Eintracht Frankfurt,Eintracht Frankfurt,1. FC Köln,True,True,1.0,0.0,2026
+2026-10-16,Bundesliga,6,1. FC Köln,1.FC Köln,Eintracht Frankfurt,False,True,0.0,1.0,2026
+2026-10-17,Bundesliga,6,1. FC Union Berlin,1.FC Union Berlin,Borussia Dortmund,True,True,0.0,0.0,2026
+2026-10-17,Bundesliga,6,Borussia Dortmund,Borussia Dortmund,1. FC Union Berlin,False,True,0.0,0.0,2026
+2026-10-17,Bundesliga,6,Hamburger SV,Hamburger SV,VfB Stuttgart,True,True,1.0,0.0,2026
+2026-10-17,Bundesliga,6,VfB Stuttgart,VfB Stuttgart,Hamburger SV,False,True,0.0,1.0,2026
+2026-10-17,Bundesliga,6,SV Werder Bremen,SV Werder Bremen,SC Paderborn 07,True,True,2.0,2.0,2026
+2026-10-17,Bundesliga,6,SC Paderborn 07,SC Paderborn 07,SV Werder Bremen,False,True,2.0,2.0,2026
+2026-10-17,Bundesliga,6,FC Schalke 04,FC Schalke 04,1. FSV Mainz 05,True,True,0.0,1.0,2026
+2026-10-17,Bundesliga,6,1. FSV Mainz 05,1.FSV Mainz 05,FC Schalke 04,False,True,1.0,0.0,2026
+2026-10-17,Bundesliga,6,SV 07 Elversberg,SV 07 Elversberg,FC Augsburg,True,True,4.0,3.0,2026
+2026-10-17,Bundesliga,6,FC Augsburg,FC Augsburg,SV 07 Elversberg,False,True,3.0,4.0,2026
+2026-10-17,Bundesliga,6,FC Bayern München,Bayern Munich,RB Leipzig,True,True,6.0,1.0,2026
+2026-10-17,Bundesliga,6,RB Leipzig,RB Leipzig,FC Bayern München,False,True,1.0,6.0,2026
+2026-10-18,Bundesliga,6,Bayer 04 Leverkusen,Bayer 04 Leverkusen,SC Freiburg,True,True,2.0,1.0,2026
+2026-10-18,Bundesliga,6,SC Freiburg,SC Freiburg,Bayer 04 Leverkusen,False,True,1.0,2.0,2026
+2026-10-18,Bundesliga,6,Borussia Mönchengladbach,Borussia Mönchengladbach,TSG Hoffenheim,True,True,1.0,2.0,2026
+2026-10-18,Bundesliga,6,TSG Hoffenheim,TSG 1899 Hoffenheim,Borussia Mönchengladbach,False,True,2.0,1.0,2026
+2026-10-23,Bundesliga,7,VfB Stuttgart,VfB Stuttgart,Borussia Mönchengladbach,True,True,2.0,3.0,2026
+2026-10-23,Bundesliga,7,Borussia Mönchengladbach,Borussia Mönchengladbach,VfB Stuttgart,False,True,3.0,2.0,2026
+2026-10-24,Bundesliga,7,RB Leipzig,RB Leipzig,SV 07 Elversberg,True,True,4.0,0.0,2026
+2026-10-24,Bundesliga,7,SV 07 Elversberg,SV 07 Elversberg,RB Leipzig,False,True,0.0,4.0,2026
+2026-10-24,Bundesliga,7,FC Augsburg,FC Augsburg,1. FC Union Berlin,True,True,1.0,1.0,2026
+2026-10-24,Bundesliga,7,1. FC Union Berlin,1.FC Union Berlin,FC Augsburg,False,True,1.0,1.0,2026
+2026-10-24,Bundesliga,7,1. FSV Mainz 05,1.FSV Mainz 05,SV Werder Bremen,True,True,2.0,3.0,2026
+2026-10-24,Bundesliga,7,SV Werder Bremen,SV Werder Bremen,1. FSV Mainz 05,False,True,3.0,2.0,2026
+2026-10-24,Bundesliga,7,1. FC Köln,1.FC Köln,FC Schalke 04,True,True,0.0,0.0,2026
+2026-10-24,Bundesliga,7,FC Schalke 04,FC Schalke 04,1. FC Köln,False,True,0.0,0.0,2026
+2026-10-24,Bundesliga,7,SC Paderborn 07,SC Paderborn 07,Hamburger SV,True,True,1.0,0.0,2026
+2026-10-24,Bundesliga,7,Hamburger SV,Hamburger SV,SC Paderborn 07,False,True,0.0,1.0,2026
+2026-10-24,Bundesliga,7,Borussia Dortmund,Borussia Dortmund,Eintracht Frankfurt,True,True,1.0,0.0,2026
+2026-10-24,Bundesliga,7,Eintracht Frankfurt,Eintracht Frankfurt,Borussia Dortmund,False,True,0.0,1.0,2026
+2026-10-25,Bundesliga,7,TSG Hoffenheim,TSG 1899 Hoffenheim,Bayer 04 Leverkusen,True,True,3.0,0.0,2026
+2026-10-25,Bundesliga,7,Bayer 04 Leverkusen,Bayer 04 Leverkusen,TSG Hoffenheim,False,True,0.0,3.0,2026
+2026-10-25,Bundesliga,7,SC Freiburg,SC Freiburg,FC Bayern München,True,True,1.0,3.0,2026
+2026-10-25,Bundesliga,7,FC Bayern München,Bayern Munich,SC Freiburg,False,True,3.0,1.0,2026
+2026-10-27,DFB-Pokal,2,SG Sonnenhof Großaspach,SG Sonnenhof Großaspach,FC Augsburg,True,True,2.0,4.0,2026
+2026-10-27,DFB-Pokal,2,FC Augsburg,FC Augsburg,SG Sonnenhof Großaspach,False,True,4.0,2.0,2026
+2026-10-27,DFB-Pokal,2,Rot-Weiss Essen,Rot-Weiss Essen,RB Leipzig,True,True,1.0,2.0,2026
+2026-10-27,DFB-Pokal,2,RB Leipzig,RB Leipzig,Rot-Weiss Essen,False,True,2.0,1.0,2026
+2026-10-27,DFB-Pokal,2,VfL Bochum,VfL Bochum,1. FSV Mainz 05,True,True,2.0,0.0,2026
+2026-10-27,DFB-Pokal,2,1. FSV Mainz 05,1.FSV Mainz 05,VfL Bochum,False,True,0.0,2.0,2026
+2026-10-27,DFB-Pokal,2,Hamburger SV,Hamburger SV,Eintracht Frankfurt,True,True,1.0,3.0,2026
+2026-10-27,DFB-Pokal,2,Eintracht Frankfurt,Eintracht Frankfurt,Hamburger SV,False,True,3.0,1.0,2026
+2026-10-27,DFB-Pokal,2,1. FC Köln,1.FC Köln,1. FC Union Berlin,True,True,5.0,0.0,2026
+2026-10-27,DFB-Pokal,2,1. FC Union Berlin,1.FC Union Berlin,1. FC Köln,False,True,0.0,5.0,2026
+2026-10-27,DFB-Pokal,2,Borussia Dortmund,Borussia Dortmund,SV Werder Bremen,True,True,3.0,2.0,2026
+2026-10-27,DFB-Pokal,2,SV Werder Bremen,SV Werder Bremen,Borussia Dortmund,False,True,2.0,3.0,2026
+2026-10-27,DFB-Pokal,2,Borussia Mönchengladbach,Borussia Mönchengladbach,Karlsruher SC,True,True,2.0,0.0,2026
+2026-10-27,DFB-Pokal,2,Karlsruher SC,Karlsruher SC,Borussia Mönchengladbach,False,True,0.0,2.0,2026
+2026-10-27,DFB-Pokal,2,SV 07 Elversberg,SV 07 Elversberg,SV Darmstadt 98,True,True,0.0,2.0,2026
+2026-10-27,DFB-Pokal,2,SV Darmstadt 98,SV Darmstadt 98,SV 07 Elversberg,False,True,2.0,0.0,2026
+2026-10-28,DFB-Pokal,2,SSV Jeddeloh II,SSV Jeddeloh II,Hertha BSC,True,True,0.0,2.0,2026
+2026-10-28,DFB-Pokal,2,Hertha BSC,Hertha BSC,SSV Jeddeloh II,False,True,2.0,0.0,2026
+2026-10-28,DFB-Pokal,2,Dynamo Dresden,Dynamo Dresden,FC Schalke 04,True,True,2.0,0.0,2026
+2026-10-28,DFB-Pokal,2,FC Schalke 04,FC Schalke 04,Dynamo Dresden,False,True,0.0,2.0,2026
+2026-10-28,DFB-Pokal,2,SC Paderborn 07,SC Paderborn 07,VfB Stuttgart,True,True,0.0,1.0,2026
+2026-10-28,DFB-Pokal,2,VfB Stuttgart,VfB Stuttgart,SC Paderborn 07,False,True,1.0,0.0,2026
+2026-10-28,DFB-Pokal,2,SC Freiburg,SC Freiburg,VfL Wolfsburg,True,True,3.0,2.0,2026
+2026-10-28,DFB-Pokal,2,VfL Wolfsburg,VfL Wolfsburg,SC Freiburg,False,True,2.0,3.0,2026
+2026-10-28,DFB-Pokal,2,Holstein Kiel,Holstein Kiel,TSG Hoffenheim,True,True,1.0,1.0,2026
+2026-10-28,DFB-Pokal,2,TSG Hoffenheim,TSG 1899 Hoffenheim,Holstein Kiel,False,True,1.0,1.0,2026
+2026-10-28,DFB-Pokal,2,Bayer 04 Leverkusen,Bayer 04 Leverkusen,1. FC Nürnberg,True,True,5.0,2.0,2026
+2026-10-28,DFB-Pokal,2,1. FC Nürnberg,1. FC Nürnberg,Bayer 04 Leverkusen,False,True,2.0,5.0,2026
+2026-10-28,DFB-Pokal,2,Hannover 96,Hannover 96,1. FC Kaiserslautern,True,True,0.0,2.0,2026
+2026-10-28,DFB-Pokal,2,1. FC Kaiserslautern,1. FC Kaiserslautern,Hannover 96,False,True,2.0,0.0,2026
+2026-10-28,DFB-Pokal,2,FC Bayern München,Bayern Munich,1. FC Magdeburg,True,True,6.0,1.0,2026
+2026-10-28,DFB-Pokal,2,1. FC Magdeburg,1. FC Magdeburg,FC Bayern München,False,True,1.0,6.0,2026
+2026-10-30,Bundesliga,8,SV 07 Elversberg,SV 07 Elversberg,1. FSV Mainz 05,True,True,4.0,1.0,2026
+2026-10-30,Bundesliga,8,1. FSV Mainz 05,1.FSV Mainz 05,SV 07 Elversberg,False,True,1.0,4.0,2026
+2026-10-31,Bundesliga,8,Bayer 04 Leverkusen,Bayer 04 Leverkusen,VfB Stuttgart,True,True,2.0,4.0,2026
+2026-10-31,Bundesliga,8,VfB Stuttgart,VfB Stuttgart,Bayer 04 Leverkusen,False,True,4.0,2.0,2026
+2026-10-31,Bundesliga,8,FC Augsburg,FC Augsburg,SC Freiburg,True,True,1.0,2.0,2026
+2026-10-31,Bundesliga,8,SC Freiburg,SC Freiburg,FC Augsburg,False,True,2.0,1.0,2026
+2026-10-31,Bundesliga,8,Borussia Mönchengladbach,Borussia Mönchengladbach,SC Paderborn 07,True,True,0.0,0.0,2026
+2026-10-31,Bundesliga,8,SC Paderborn 07,SC Paderborn 07,Borussia Mönchengladbach,False,True,0.0,0.0,2026
+2026-10-31,Bundesliga,8,SV Werder Bremen,SV Werder Bremen,TSG Hoffenheim,True,True,2.0,0.0,2026
+2026-10-31,Bundesliga,8,TSG Hoffenheim,TSG 1899 Hoffenheim,SV Werder Bremen,False,True,0.0,2.0,2026
+2026-10-31,Bundesliga,8,FC Schalke 04,FC Schalke 04,RB Leipzig,True,True,0.0,2.0,2026
+2026-10-31,Bundesliga,8,RB Leipzig,RB Leipzig,FC Schalke 04,False,True,2.0,0.0,2026
+2026-10-31,Bundesliga,8,FC Bayern München,Bayern Munich,Borussia Dortmund,True,True,2.0,2.0,2026
+2026-10-31,Bundesliga,8,Borussia Dortmund,Borussia Dortmund,FC Bayern München,False,True,2.0,2.0,2026
+2026-11-01,Bundesliga,8,1. FC Union Berlin,1.FC Union Berlin,1. FC Köln,True,True,1.0,1.0,2026
+2026-11-01,Bundesliga,8,1. FC Köln,1.FC Köln,1. FC Union Berlin,False,True,1.0,1.0,2026
+2026-11-01,Bundesliga,8,Eintracht Frankfurt,Eintracht Frankfurt,Hamburger SV,True,True,3.0,1.0,2026
+2026-11-01,Bundesliga,8,Hamburger SV,Hamburger SV,Eintracht Frankfurt,False,True,1.0,3.0,2026
+2026-11-06,Bundesliga,9,Hamburger SV,Hamburger SV,Borussia Mönchengladbach,True,True,3.0,1.0,2026
+2026-11-06,Bundesliga,9,Borussia Mönchengladbach,Borussia Mönchengladbach,Hamburger SV,False,True,1.0,3.0,2026
+2026-11-07,Bundesliga,9,Borussia Dortmund,Borussia Dortmund,SV 07 Elversberg,True,True,2.0,1.0,2026
+2026-11-07,Bundesliga,9,SV 07 Elversberg,SV 07 Elversberg,Borussia Dortmund,False,True,1.0,2.0,2026
+2026-11-07,Bundesliga,9,RB Leipzig,RB Leipzig,FC Augsburg,True,True,5.0,2.0,2026
+2026-11-07,Bundesliga,9,FC Augsburg,FC Augsburg,RB Leipzig,False,True,2.0,5.0,2026
+2026-11-07,Bundesliga,9,1. FSV Mainz 05,1.FSV Mainz 05,FC Bayern München,True,True,1.0,2.0,2026
+2026-11-07,Bundesliga,9,FC Bayern München,Bayern Munich,1. FSV Mainz 05,False,True,2.0,1.0,2026
+2026-11-07,Bundesliga,9,SC Paderborn 07,SC Paderborn 07,Eintracht Frankfurt,True,True,2.0,2.0,2026
+2026-11-07,Bundesliga,9,Eintracht Frankfurt,Eintracht Frankfurt,SC Paderborn 07,False,True,2.0,2.0,2026
+2026-11-07,Bundesliga,9,VfB Stuttgart,VfB Stuttgart,SV Werder Bremen,True,True,1.0,0.0,2026
+2026-11-07,Bundesliga,9,SV Werder Bremen,SV Werder Bremen,VfB Stuttgart,False,True,0.0,1.0,2026
+2026-11-08,Bundesliga,9,1. FC Köln,1.FC Köln,Bayer 04 Leverkusen,True,True,1.0,2.0,2026
+2026-11-08,Bundesliga,9,Bayer 04 Leverkusen,Bayer 04 Leverkusen,1. FC Köln,False,True,2.0,1.0,2026
+2026-11-08,Bundesliga,9,SC Freiburg,SC Freiburg,1. FC Union Berlin,True,True,2.0,0.0,2026
+2026-11-08,Bundesliga,9,1. FC Union Berlin,1.FC Union Berlin,SC Freiburg,False,True,0.0,2.0,2026
+2026-11-08,Bundesliga,9,TSG Hoffenheim,TSG 1899 Hoffenheim,FC Schalke 04,True,True,2.0,1.0,2026
+2026-11-08,Bundesliga,9,FC Schalke 04,FC Schalke 04,TSG Hoffenheim,False,True,1.0,2.0,2026
+2026-11-20,Bundesliga,10,FC Bayern München,Bayern Munich,1. FC Köln,True,True,1.0,1.0,2026
+2026-11-20,Bundesliga,10,1. FC Köln,1.FC Köln,FC Bayern München,False,True,1.0,1.0,2026
+2026-11-21,Bundesliga,10,Bayer 04 Leverkusen,Bayer 04 Leverkusen,SC Paderborn 07,True,True,4.0,0.0,2026
+2026-11-21,Bundesliga,10,SC Paderborn 07,SC Paderborn 07,Bayer 04 Leverkusen,False,True,0.0,4.0,2026
+2026-11-21,Bundesliga,10,Eintracht Frankfurt,Eintracht Frankfurt,TSG Hoffenheim,True,True,1.0,0.0,2026
+2026-11-21,Bundesliga,10,TSG Hoffenheim,TSG 1899 Hoffenheim,Eintracht Frankfurt,False,True,0.0,1.0,2026
+2026-11-21,Bundesliga,10,1. FC Union Berlin,1.FC Union Berlin,RB Leipzig,True,True,1.0,5.0,2026
+2026-11-21,Bundesliga,10,RB Leipzig,RB Leipzig,1. FC Union Berlin,False,True,5.0,1.0,2026
+2026-11-21,Bundesliga,10,Borussia Mönchengladbach,Borussia Mönchengladbach,Borussia Dortmund,True,True,0.0,1.0,2026
+2026-11-21,Bundesliga,10,Borussia Dortmund,Borussia Dortmund,Borussia Mönchengladbach,False,True,1.0,0.0,2026
+2026-11-21,Bundesliga,10,SV 07 Elversberg,SV 07 Elversberg,SC Freiburg,True,True,0.0,1.0,2026
+2026-11-21,Bundesliga,10,SC Freiburg,SC Freiburg,SV 07 Elversberg,False,True,1.0,0.0,2026
+2026-11-21,Bundesliga,10,FC Schalke 04,FC Schalke 04,VfB Stuttgart,True,True,0.0,0.0,2026
+2026-11-21,Bundesliga,10,VfB Stuttgart,VfB Stuttgart,FC Schalke 04,False,True,0.0,0.0,2026
+2026-11-22,Bundesliga,10,FC Augsburg,FC Augsburg,1. FSV Mainz 05,True,True,3.0,1.0,2026
+2026-11-22,Bundesliga,10,1. FSV Mainz 05,1.FSV Mainz 05,FC Augsburg,False,True,1.0,3.0,2026
+2026-11-22,Bundesliga,10,SV Werder Bremen,SV Werder Bremen,Hamburger SV,True,True,4.0,0.0,2026
+2026-11-22,Bundesliga,10,Hamburger SV,Hamburger SV,SV Werder Bremen,False,True,0.0,4.0,2026
+2026-11-27,Bundesliga,11,SV Werder Bremen,SV Werder Bremen,Borussia Mönchengladbach,True,True,3.0,3.0,2026
+2026-11-27,Bundesliga,11,Borussia Mönchengladbach,Borussia Mönchengladbach,SV Werder Bremen,False,True,3.0,3.0,2026
+2026-11-28,Bundesliga,11,1. FSV Mainz 05,1.FSV Mainz 05,1. FC Union Berlin,True,True,2.0,1.0,2026
+2026-11-28,Bundesliga,11,1. FC Union Berlin,1.FC Union Berlin,1. FSV Mainz 05,False,True,1.0,2.0,2026
+2026-11-28,Bundesliga,11,Hamburger SV,Hamburger SV,FC Bayern München,True,True,0.0,0.0,2026
+2026-11-28,Bundesliga,11,FC Bayern München,Bayern Munich,Hamburger SV,False,True,0.0,0.0,2026
+2026-11-28,Bundesliga,11,1. FC Köln,1.FC Köln,SV 07 Elversberg,True,True,5.0,0.0,2026
+2026-11-28,Bundesliga,11,SV 07 Elversberg,SV 07 Elversberg,1. FC Köln,False,True,0.0,5.0,2026
+2026-11-28,Bundesliga,11,SC Paderborn 07,SC Paderborn 07,FC Schalke 04,True,True,8.0,1.0,2026
+2026-11-28,Bundesliga,11,FC Schalke 04,FC Schalke 04,SC Paderborn 07,False,True,1.0,8.0,2026
+2026-11-28,Bundesliga,11,VfB Stuttgart,VfB Stuttgart,Eintracht Frankfurt,True,True,2.0,2.0,2026
+2026-11-28,Bundesliga,11,Eintracht Frankfurt,Eintracht Frankfurt,VfB Stuttgart,False,True,2.0,2.0,2026
+2026-11-29,Bundesliga,11,SC Freiburg,SC Freiburg,RB Leipzig,True,True,2.0,2.0,2026
+2026-11-29,Bundesliga,11,RB Leipzig,RB Leipzig,SC Freiburg,False,True,2.0,2.0,2026
+2026-11-29,Bundesliga,11,TSG Hoffenheim,TSG 1899 Hoffenheim,FC Augsburg,True,True,0.0,4.0,2026
+2026-11-29,Bundesliga,11,FC Augsburg,FC Augsburg,TSG Hoffenheim,False,True,4.0,0.0,2026
+2026-11-29,Bundesliga,11,Borussia Dortmund,Borussia Dortmund,Bayer 04 Leverkusen,True,True,1.0,2.0,2026
+2026-11-29,Bundesliga,11,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Borussia Dortmund,False,True,2.0,1.0,2026
+2026-12-01,DFB-Pokal,3,VfB Stuttgart,VfB Stuttgart,Dynamo Dresden,True,True,2.0,1.0,2026
+2026-12-01,DFB-Pokal,3,Dynamo Dresden,Dynamo Dresden,VfB Stuttgart,False,True,1.0,2.0,2026
+2026-12-01,DFB-Pokal,3,Holstein Kiel,Holstein Kiel,1. FC Köln,True,True,5.0,2.0,2026
+2026-12-01,DFB-Pokal,3,1. FC Köln,1.FC Köln,Holstein Kiel,False,True,2.0,5.0,2026
+2026-12-01,DFB-Pokal,3,FC Bayern München,Bayern Munich,Hertha BSC,True,True,6.0,1.0,2026
+2026-12-01,DFB-Pokal,3,Hertha BSC,Hertha BSC,FC Bayern München,False,True,1.0,6.0,2026
+2026-12-01,DFB-Pokal,3,Borussia Mönchengladbach,Borussia Mönchengladbach,SV Darmstadt 98,True,True,1.0,2.0,2026
+2026-12-01,DFB-Pokal,3,SV Darmstadt 98,SV Darmstadt 98,Borussia Mönchengladbach,False,True,2.0,1.0,2026
+2026-12-02,DFB-Pokal,3,Bayer 04 Leverkusen,Bayer 04 Leverkusen,RB Leipzig,True,True,3.0,3.0,2026
+2026-12-02,DFB-Pokal,3,RB Leipzig,RB Leipzig,Bayer 04 Leverkusen,False,True,3.0,3.0,2026
+2026-12-02,DFB-Pokal,3,1. FC Kaiserslautern,1. FC Kaiserslautern,SC Freiburg,True,True,1.0,2.0,2026
+2026-12-02,DFB-Pokal,3,SC Freiburg,SC Freiburg,1. FC Kaiserslautern,False,True,2.0,1.0,2026
+2026-12-02,DFB-Pokal,3,Eintracht Frankfurt,Eintracht Frankfurt,Borussia Dortmund,True,True,5.0,2.0,2026
+2026-12-02,DFB-Pokal,3,Borussia Dortmund,Borussia Dortmund,Eintracht Frankfurt,False,True,2.0,5.0,2026
+2026-12-02,DFB-Pokal,3,VfL Bochum,VfL Bochum,FC Augsburg,True,True,1.0,2.0,2026
+2026-12-02,DFB-Pokal,3,FC Augsburg,FC Augsburg,VfL Bochum,False,True,2.0,1.0,2026
+2026-12-04,Bundesliga,12,FC Bayern München,Bayern Munich,SC Paderborn 07,True,True,1.0,0.0,2026
+2026-12-04,Bundesliga,12,SC Paderborn 07,SC Paderborn 07,FC Bayern München,False,True,0.0,1.0,2026
+2026-12-05,Bundesliga,12,RB Leipzig,RB Leipzig,1. FSV Mainz 05,True,True,1.0,3.0,2026
+2026-12-05,Bundesliga,12,1. FSV Mainz 05,1.FSV Mainz 05,RB Leipzig,False,True,3.0,1.0,2026
+2026-12-05,Bundesliga,12,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Borussia Mönchengladbach,True,True,3.0,1.0,2026
+2026-12-05,Bundesliga,12,Borussia Mönchengladbach,Borussia Mönchengladbach,Bayer 04 Leverkusen,False,True,1.0,3.0,2026
+2026-12-05,Bundesliga,12,SC Freiburg,SC Freiburg,TSG Hoffenheim,True,True,1.0,1.0,2026
+2026-12-05,Bundesliga,12,TSG Hoffenheim,TSG 1899 Hoffenheim,SC Freiburg,False,True,1.0,1.0,2026
+2026-12-05,Bundesliga,12,FC Augsburg,FC Augsburg,1. FC Köln,True,True,2.0,0.0,2026
+2026-12-05,Bundesliga,12,1. FC Köln,1.FC Köln,FC Augsburg,False,True,0.0,2.0,2026
+2026-12-05,Bundesliga,12,1. FC Union Berlin,1.FC Union Berlin,Hamburger SV,True,True,1.0,2.0,2026
+2026-12-05,Bundesliga,12,Hamburger SV,Hamburger SV,1. FC Union Berlin,False,True,2.0,1.0,2026
+2026-12-05,Bundesliga,12,Eintracht Frankfurt,Eintracht Frankfurt,SV Werder Bremen,True,True,2.0,1.0,2026
+2026-12-05,Bundesliga,12,SV Werder Bremen,SV Werder Bremen,Eintracht Frankfurt,False,True,1.0,2.0,2026
+2026-12-06,Bundesliga,12,FC Schalke 04,FC Schalke 04,Borussia Dortmund,True,True,0.0,1.0,2026
+2026-12-06,Bundesliga,12,Borussia Dortmund,Borussia Dortmund,FC Schalke 04,False,True,1.0,0.0,2026
+2026-12-06,Bundesliga,12,SV 07 Elversberg,SV 07 Elversberg,VfB Stuttgart,True,True,5.0,2.0,2026
+2026-12-06,Bundesliga,12,VfB Stuttgart,VfB Stuttgart,SV 07 Elversberg,False,True,2.0,5.0,2026
+2026-12-11,Bundesliga,13,Hamburger SV,Hamburger SV,FC Schalke 04,True,False,,,2026
+2026-12-11,Bundesliga,13,FC Schalke 04,FC Schalke 04,Hamburger SV,False,False,,,2026
+2026-12-12,Bundesliga,13,Borussia Dortmund,Borussia Dortmund,FC Augsburg,True,False,,,2026
+2026-12-12,Bundesliga,13,FC Augsburg,FC Augsburg,Borussia Dortmund,False,False,,,2026
+2026-12-12,Bundesliga,13,VfB Stuttgart,VfB Stuttgart,1. FC Union Berlin,True,False,,,2026
+2026-12-12,Bundesliga,13,1. FC Union Berlin,1.FC Union Berlin,VfB Stuttgart,False,False,,,2026
+2026-12-12,Bundesliga,13,1. FC Köln,1.FC Köln,RB Leipzig,True,False,,,2026
+2026-12-12,Bundesliga,13,RB Leipzig,RB Leipzig,1. FC Köln,False,False,,,2026
+2026-12-12,Bundesliga,13,SC Paderborn 07,SC Paderborn 07,SV 07 Elversberg,True,False,,,2026
+2026-12-12,Bundesliga,13,SV 07 Elversberg,SV 07 Elversberg,SC Paderborn 07,False,False,,,2026
+2026-12-12,Bundesliga,13,Borussia Mönchengladbach,Borussia Mönchengladbach,Eintracht Frankfurt,True,False,,,2026
+2026-12-12,Bundesliga,13,Eintracht Frankfurt,Eintracht Frankfurt,Borussia Mönchengladbach,False,False,,,2026
+2026-12-13,Bundesliga,13,1. FSV Mainz 05,1.FSV Mainz 05,SC Freiburg,True,False,,,2026
+2026-12-13,Bundesliga,13,SC Freiburg,SC Freiburg,1. FSV Mainz 05,False,False,,,2026
+2026-12-13,Bundesliga,13,TSG Hoffenheim,TSG 1899 Hoffenheim,FC Bayern München,True,False,,,2026
+2026-12-13,Bundesliga,13,FC Bayern München,Bayern Munich,TSG Hoffenheim,False,False,,,2026
+2026-12-13,Bundesliga,13,SV Werder Bremen,SV Werder Bremen,Bayer 04 Leverkusen,True,False,,,2026
+2026-12-13,Bundesliga,13,Bayer 04 Leverkusen,Bayer 04 Leverkusen,SV Werder Bremen,False,False,,,2026
+2026-12-18,Bundesliga,14,FC Bayern München,Bayern Munich,SV Werder Bremen,True,False,,,2026
+2026-12-18,Bundesliga,14,SV Werder Bremen,SV Werder Bremen,FC Bayern München,False,False,,,2026
+2026-12-19,Bundesliga,14,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Eintracht Frankfurt,True,False,,,2026
+2026-12-19,Bundesliga,14,Eintracht Frankfurt,Eintracht Frankfurt,Bayer 04 Leverkusen,False,False,,,2026
+2026-12-19,Bundesliga,14,FC Augsburg,FC Augsburg,SC Paderborn 07,True,False,,,2026
+2026-12-19,Bundesliga,14,SC Paderborn 07,SC Paderborn 07,FC Augsburg,False,False,,,2026
+2026-12-19,Bundesliga,14,1. FSV Mainz 05,1.FSV Mainz 05,1. FC Köln,True,False,,,2026
+2026-12-19,Bundesliga,14,1. FC Köln,1.FC Köln,1. FSV Mainz 05,False,False,,,2026
+2026-12-19,Bundesliga,14,SV 07 Elversberg,SV 07 Elversberg,Hamburger SV,True,False,,,2026
+2026-12-19,Bundesliga,14,Hamburger SV,Hamburger SV,SV 07 Elversberg,False,False,,,2026
+2026-12-19,Bundesliga,14,RB Leipzig,RB Leipzig,Borussia Dortmund,True,False,,,2026
+2026-12-19,Bundesliga,14,Borussia Dortmund,Borussia Dortmund,RB Leipzig,False,False,,,2026
+2026-12-20,Bundesliga,14,SC Freiburg,SC Freiburg,VfB Stuttgart,True,False,,,2026
+2026-12-20,Bundesliga,14,VfB Stuttgart,VfB Stuttgart,SC Freiburg,False,False,,,2026
+2026-12-20,Bundesliga,14,1. FC Union Berlin,1.FC Union Berlin,TSG Hoffenheim,True,False,,,2026
+2026-12-20,Bundesliga,14,TSG Hoffenheim,TSG 1899 Hoffenheim,1. FC Union Berlin,False,False,,,2026
+2026-12-20,Bundesliga,14,FC Schalke 04,FC Schalke 04,Borussia Mönchengladbach,True,False,,,2026
+2026-12-20,Bundesliga,14,Borussia Mönchengladbach,Borussia Mönchengladbach,FC Schalke 04,False,False,,,2026
+2027-01-08,Bundesliga,15,Borussia Dortmund,Borussia Dortmund,1. FSV Mainz 05,True,False,,,2026
+2027-01-08,Bundesliga,15,1. FSV Mainz 05,1.FSV Mainz 05,Borussia Dortmund,False,False,,,2026
+2027-01-09,Bundesliga,15,VfB Stuttgart,VfB Stuttgart,FC Augsburg,True,False,,,2026
+2027-01-09,Bundesliga,15,FC Augsburg,FC Augsburg,VfB Stuttgart,False,False,,,2026
+2027-01-09,Bundesliga,15,TSG Hoffenheim,TSG 1899 Hoffenheim,SV 07 Elversberg,True,False,,,2026
+2027-01-09,Bundesliga,15,SV 07 Elversberg,SV 07 Elversberg,TSG Hoffenheim,False,False,,,2026
+2027-01-09,Bundesliga,15,Eintracht Frankfurt,Eintracht Frankfurt,FC Schalke 04,True,False,,,2026
+2027-01-09,Bundesliga,15,FC Schalke 04,FC Schalke 04,Eintracht Frankfurt,False,False,,,2026
+2027-01-09,Bundesliga,15,1. FC Köln,1.FC Köln,SC Freiburg,True,False,,,2026
+2027-01-09,Bundesliga,15,SC Freiburg,SC Freiburg,1. FC Köln,False,False,,,2026
+2027-01-09,Bundesliga,15,SC Paderborn 07,SC Paderborn 07,RB Leipzig,True,False,,,2026
+2027-01-09,Bundesliga,15,RB Leipzig,RB Leipzig,SC Paderborn 07,False,False,,,2026
+2027-01-09,Bundesliga,15,Borussia Mönchengladbach,Borussia Mönchengladbach,FC Bayern München,True,False,,,2026
+2027-01-09,Bundesliga,15,FC Bayern München,Bayern Munich,Borussia Mönchengladbach,False,False,,,2026
+2027-01-10,Bundesliga,15,SV Werder Bremen,SV Werder Bremen,1. FC Union Berlin,True,False,,,2026
+2027-01-10,Bundesliga,15,1. FC Union Berlin,1.FC Union Berlin,SV Werder Bremen,False,False,,,2026
+2027-01-10,Bundesliga,15,Hamburger SV,Hamburger SV,Bayer 04 Leverkusen,True,False,,,2026
+2027-01-10,Bundesliga,15,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Hamburger SV,False,False,,,2026
+2027-01-12,Bundesliga,16,RB Leipzig,RB Leipzig,VfB Stuttgart,True,False,,,2026
+2027-01-12,Bundesliga,16,VfB Stuttgart,VfB Stuttgart,RB Leipzig,False,False,,,2026
+2027-01-12,Bundesliga,16,FC Augsburg,FC Augsburg,Borussia Mönchengladbach,True,False,,,2026
+2027-01-12,Bundesliga,16,Borussia Mönchengladbach,Borussia Mönchengladbach,FC Augsburg,False,False,,,2026
+2027-01-12,Bundesliga,16,1. FSV Mainz 05,1.FSV Mainz 05,TSG Hoffenheim,True,False,,,2026
+2027-01-12,Bundesliga,16,TSG Hoffenheim,TSG 1899 Hoffenheim,1. FSV Mainz 05,False,False,,,2026
+2027-01-12,Bundesliga,16,1. FC Köln,1.FC Köln,Borussia Dortmund,True,False,,,2026
+2027-01-12,Bundesliga,16,Borussia Dortmund,Borussia Dortmund,1. FC Köln,False,False,,,2026
+2027-01-13,Bundesliga,16,SV 07 Elversberg,SV 07 Elversberg,Eintracht Frankfurt,True,False,,,2026
+2027-01-13,Bundesliga,16,Eintracht Frankfurt,Eintracht Frankfurt,SV 07 Elversberg,False,False,,,2026
+2027-01-13,Bundesliga,16,FC Bayern München,Bayern Munich,Bayer 04 Leverkusen,True,False,,,2026
+2027-01-13,Bundesliga,16,Bayer 04 Leverkusen,Bayer 04 Leverkusen,FC Bayern München,False,False,,,2026
+2027-01-13,Bundesliga,16,SC Freiburg,SC Freiburg,Hamburger SV,True,False,,,2026
+2027-01-13,Bundesliga,16,Hamburger SV,Hamburger SV,SC Freiburg,False,False,,,2026
+2027-01-13,Bundesliga,16,1. FC Union Berlin,1.FC Union Berlin,SC Paderborn 07,True,False,,,2026
+2027-01-13,Bundesliga,16,SC Paderborn 07,SC Paderborn 07,1. FC Union Berlin,False,False,,,2026
+2027-01-13,Bundesliga,16,FC Schalke 04,FC Schalke 04,SV Werder Bremen,True,False,,,2026
+2027-01-13,Bundesliga,16,SV Werder Bremen,SV Werder Bremen,FC Schalke 04,False,False,,,2026
+2027-01-15,Bundesliga,17,VfB Stuttgart,VfB Stuttgart,1. FSV Mainz 05,True,False,,,2026
+2027-01-15,Bundesliga,17,1. FSV Mainz 05,1.FSV Mainz 05,VfB Stuttgart,False,False,,,2026
+2027-01-16,Bundesliga,17,Borussia Dortmund,Borussia Dortmund,SC Freiburg,True,False,,,2026
+2027-01-16,Bundesliga,17,SC Freiburg,SC Freiburg,Borussia Dortmund,False,False,,,2026
+2027-01-16,Bundesliga,17,TSG Hoffenheim,TSG 1899 Hoffenheim,RB Leipzig,True,False,,,2026
+2027-01-16,Bundesliga,17,RB Leipzig,RB Leipzig,TSG Hoffenheim,False,False,,,2026
+2027-01-16,Bundesliga,17,Borussia Mönchengladbach,Borussia Mönchengladbach,1. FC Union Berlin,True,False,,,2026
+2027-01-16,Bundesliga,17,1. FC Union Berlin,1.FC Union Berlin,Borussia Mönchengladbach,False,False,,,2026
+2027-01-16,Bundesliga,17,Hamburger SV,Hamburger SV,FC Augsburg,True,False,,,2026
+2027-01-16,Bundesliga,17,FC Augsburg,FC Augsburg,Hamburger SV,False,False,,,2026
+2027-01-16,Bundesliga,17,SC Paderborn 07,SC Paderborn 07,1. FC Köln,True,False,,,2026
+2027-01-16,Bundesliga,17,1. FC Köln,1.FC Köln,SC Paderborn 07,False,False,,,2026
+2027-01-16,Bundesliga,17,Eintracht Frankfurt,Eintracht Frankfurt,FC Bayern München,True,False,,,2026
+2027-01-16,Bundesliga,17,FC Bayern München,Bayern Munich,Eintracht Frankfurt,False,False,,,2026
+2027-01-17,Bundesliga,17,SV Werder Bremen,SV Werder Bremen,SV 07 Elversberg,True,False,,,2026
+2027-01-17,Bundesliga,17,SV 07 Elversberg,SV 07 Elversberg,SV Werder Bremen,False,False,,,2026
+2027-01-17,Bundesliga,17,Bayer 04 Leverkusen,Bayer 04 Leverkusen,FC Schalke 04,True,False,,,2026
+2027-01-17,Bundesliga,17,FC Schalke 04,FC Schalke 04,Bayer 04 Leverkusen,False,False,,,2026
+2027-01-22,Bundesliga,18,SV Werder Bremen,SV Werder Bremen,SC Freiburg,True,False,,,2026
+2027-01-22,Bundesliga,18,SC Freiburg,SC Freiburg,SV Werder Bremen,False,False,,,2026
+2027-01-23,Bundesliga,18,VfB Stuttgart,VfB Stuttgart,FC Bayern München,True,False,,,2026
+2027-01-23,Bundesliga,18,FC Bayern München,Bayern Munich,VfB Stuttgart,False,False,,,2026
+2027-01-23,Bundesliga,18,Borussia Mönchengladbach,Borussia Mönchengladbach,RB Leipzig,True,False,,,2026
+2027-01-23,Bundesliga,18,RB Leipzig,RB Leipzig,Borussia Mönchengladbach,False,False,,,2026
+2027-01-23,Bundesliga,18,FC Schalke 04,FC Schalke 04,FC Augsburg,True,False,,,2026
+2027-01-23,Bundesliga,18,FC Augsburg,FC Augsburg,FC Schalke 04,False,False,,,2026
+2027-01-23,Bundesliga,18,SC Paderborn 07,SC Paderborn 07,1. FSV Mainz 05,True,False,,,2026
+2027-01-23,Bundesliga,18,1. FSV Mainz 05,1.FSV Mainz 05,SC Paderborn 07,False,False,,,2026
+2027-01-23,Bundesliga,18,Hamburger SV,Hamburger SV,Borussia Dortmund,True,False,,,2026
+2027-01-23,Bundesliga,18,Borussia Dortmund,Borussia Dortmund,Hamburger SV,False,False,,,2026
+2027-01-24,Bundesliga,18,Eintracht Frankfurt,Eintracht Frankfurt,1. FC Union Berlin,True,False,,,2026
+2027-01-24,Bundesliga,18,1. FC Union Berlin,1.FC Union Berlin,Eintracht Frankfurt,False,False,,,2026
+2027-01-24,Bundesliga,18,Bayer 04 Leverkusen,Bayer 04 Leverkusen,SV 07 Elversberg,True,False,,,2026
+2027-01-24,Bundesliga,18,SV 07 Elversberg,SV 07 Elversberg,Bayer 04 Leverkusen,False,False,,,2026
+2027-01-24,Bundesliga,18,TSG Hoffenheim,TSG 1899 Hoffenheim,1. FC Köln,True,False,,,2026
+2027-01-24,Bundesliga,18,1. FC Köln,1.FC Köln,TSG Hoffenheim,False,False,,,2026
+2027-01-30,Bundesliga,19,FC Bayern München,Bayern Munich,FC Schalke 04,True,False,,,2026
+2027-01-30,Bundesliga,19,FC Schalke 04,FC Schalke 04,FC Bayern München,False,False,,,2026
+2027-01-30,Bundesliga,19,Borussia Dortmund,Borussia Dortmund,TSG Hoffenheim,True,False,,,2026
+2027-01-30,Bundesliga,19,TSG Hoffenheim,TSG 1899 Hoffenheim,Borussia Dortmund,False,False,,,2026
+2027-01-30,Bundesliga,19,RB Leipzig,RB Leipzig,SV Werder Bremen,True,False,,,2026
+2027-01-30,Bundesliga,19,SV Werder Bremen,SV Werder Bremen,RB Leipzig,False,False,,,2026
+2027-01-30,Bundesliga,19,SC Freiburg,SC Freiburg,SC Paderborn 07,True,False,,,2026
+2027-01-30,Bundesliga,19,SC Paderborn 07,SC Paderborn 07,SC Freiburg,False,False,,,2026
+2027-01-30,Bundesliga,19,FC Augsburg,FC Augsburg,Eintracht Frankfurt,True,False,,,2026
+2027-01-30,Bundesliga,19,Eintracht Frankfurt,Eintracht Frankfurt,FC Augsburg,False,False,,,2026
+2027-01-30,Bundesliga,19,1. FSV Mainz 05,1.FSV Mainz 05,Hamburger SV,True,False,,,2026
+2027-01-30,Bundesliga,19,Hamburger SV,Hamburger SV,1. FSV Mainz 05,False,False,,,2026
+2027-01-30,Bundesliga,19,1. FC Union Berlin,1.FC Union Berlin,Bayer 04 Leverkusen,True,False,,,2026
+2027-01-30,Bundesliga,19,Bayer 04 Leverkusen,Bayer 04 Leverkusen,1. FC Union Berlin,False,False,,,2026
+2027-01-30,Bundesliga,19,1. FC Köln,1.FC Köln,VfB Stuttgart,True,False,,,2026
+2027-01-30,Bundesliga,19,VfB Stuttgart,VfB Stuttgart,1. FC Köln,False,False,,,2026
+2027-01-30,Bundesliga,19,SV 07 Elversberg,SV 07 Elversberg,Borussia Mönchengladbach,True,False,,,2026
+2027-01-30,Bundesliga,19,Borussia Mönchengladbach,Borussia Mönchengladbach,SV 07 Elversberg,False,False,,,2026
+2027-02-06,Bundesliga,20,FC Bayern München,Bayern Munich,SV 07 Elversberg,True,False,,,2026
+2027-02-06,Bundesliga,20,SV 07 Elversberg,SV 07 Elversberg,FC Bayern München,False,False,,,2026
+2027-02-06,Bundesliga,20,VfB Stuttgart,VfB Stuttgart,TSG Hoffenheim,True,False,,,2026
+2027-02-06,Bundesliga,20,TSG Hoffenheim,TSG 1899 Hoffenheim,VfB Stuttgart,False,False,,,2026
+2027-02-06,Bundesliga,20,Bayer 04 Leverkusen,Bayer 04 Leverkusen,FC Augsburg,True,False,,,2026
+2027-02-06,Bundesliga,20,FC Augsburg,FC Augsburg,Bayer 04 Leverkusen,False,False,,,2026
+2027-02-06,Bundesliga,20,Eintracht Frankfurt,Eintracht Frankfurt,1. FSV Mainz 05,True,False,,,2026
+2027-02-06,Bundesliga,20,1. FSV Mainz 05,1.FSV Mainz 05,Eintracht Frankfurt,False,False,,,2026
+2027-02-06,Bundesliga,20,Borussia Mönchengladbach,Borussia Mönchengladbach,SC Freiburg,True,False,,,2026
+2027-02-06,Bundesliga,20,SC Freiburg,SC Freiburg,Borussia Mönchengladbach,False,False,,,2026
+2027-02-06,Bundesliga,20,Hamburger SV,Hamburger SV,RB Leipzig,True,False,,,2026
+2027-02-06,Bundesliga,20,RB Leipzig,RB Leipzig,Hamburger SV,False,False,,,2026
+2027-02-06,Bundesliga,20,SV Werder Bremen,SV Werder Bremen,1. FC Köln,True,False,,,2026
+2027-02-06,Bundesliga,20,1. FC Köln,1.FC Köln,SV Werder Bremen,False,False,,,2026
+2027-02-06,Bundesliga,20,FC Schalke 04,FC Schalke 04,1. FC Union Berlin,True,False,,,2026
+2027-02-06,Bundesliga,20,1. FC Union Berlin,1.FC Union Berlin,FC Schalke 04,False,False,,,2026
+2027-02-06,Bundesliga,20,SC Paderborn 07,SC Paderborn 07,Borussia Dortmund,True,False,,,2026
+2027-02-06,Bundesliga,20,Borussia Dortmund,Borussia Dortmund,SC Paderborn 07,False,False,,,2026
+2027-02-13,Bundesliga,21,Borussia Dortmund,Borussia Dortmund,VfB Stuttgart,True,False,,,2026
+2027-02-13,Bundesliga,21,VfB Stuttgart,VfB Stuttgart,Borussia Dortmund,False,False,,,2026
+2027-02-13,Bundesliga,21,RB Leipzig,RB Leipzig,Bayer 04 Leverkusen,True,False,,,2026
+2027-02-13,Bundesliga,21,Bayer 04 Leverkusen,Bayer 04 Leverkusen,RB Leipzig,False,False,,,2026
+2027-02-13,Bundesliga,21,TSG Hoffenheim,TSG 1899 Hoffenheim,SC Paderborn 07,True,False,,,2026
+2027-02-13,Bundesliga,21,SC Paderborn 07,SC Paderborn 07,TSG Hoffenheim,False,False,,,2026
+2027-02-13,Bundesliga,21,SC Freiburg,SC Freiburg,Eintracht Frankfurt,True,False,,,2026
+2027-02-13,Bundesliga,21,Eintracht Frankfurt,Eintracht Frankfurt,SC Freiburg,False,False,,,2026
+2027-02-13,Bundesliga,21,FC Augsburg,FC Augsburg,SV Werder Bremen,True,False,,,2026
+2027-02-13,Bundesliga,21,SV Werder Bremen,SV Werder Bremen,FC Augsburg,False,False,,,2026
+2027-02-13,Bundesliga,21,1. FSV Mainz 05,1.FSV Mainz 05,Borussia Mönchengladbach,True,False,,,2026
+2027-02-13,Bundesliga,21,Borussia Mönchengladbach,Borussia Mönchengladbach,1. FSV Mainz 05,False,False,,,2026
+2027-02-13,Bundesliga,21,1. FC Union Berlin,1.FC Union Berlin,FC Bayern München,True,False,,,2026
+2027-02-13,Bundesliga,21,FC Bayern München,Bayern Munich,1. FC Union Berlin,False,False,,,2026
+2027-02-13,Bundesliga,21,1. FC Köln,1.FC Köln,Hamburger SV,True,False,,,2026
+2027-02-13,Bundesliga,21,Hamburger SV,Hamburger SV,1. FC Köln,False,False,,,2026
+2027-02-13,Bundesliga,21,SV 07 Elversberg,SV 07 Elversberg,FC Schalke 04,True,False,,,2026
+2027-02-13,Bundesliga,21,FC Schalke 04,FC Schalke 04,SV 07 Elversberg,False,False,,,2026
+2027-02-20,Bundesliga,22,FC Bayern München,Bayern Munich,FC Augsburg,True,False,,,2026
+2027-02-20,Bundesliga,22,FC Augsburg,FC Augsburg,FC Bayern München,False,False,,,2026
+2027-02-20,Bundesliga,22,VfB Stuttgart,VfB Stuttgart,SC Paderborn 07,True,False,,,2026
+2027-02-20,Bundesliga,22,SC Paderborn 07,SC Paderborn 07,VfB Stuttgart,False,False,,,2026
+2027-02-20,Bundesliga,22,Bayer 04 Leverkusen,Bayer 04 Leverkusen,1. FSV Mainz 05,True,False,,,2026
+2027-02-20,Bundesliga,22,1. FSV Mainz 05,1.FSV Mainz 05,Bayer 04 Leverkusen,False,False,,,2026
+2027-02-20,Bundesliga,22,Eintracht Frankfurt,Eintracht Frankfurt,RB Leipzig,True,False,,,2026
+2027-02-20,Bundesliga,22,RB Leipzig,RB Leipzig,Eintracht Frankfurt,False,False,,,2026
+2027-02-20,Bundesliga,22,Borussia Mönchengladbach,Borussia Mönchengladbach,1. FC Köln,True,False,,,2026
+2027-02-20,Bundesliga,22,1. FC Köln,1.FC Köln,Borussia Mönchengladbach,False,False,,,2026
+2027-02-20,Bundesliga,22,Hamburger SV,Hamburger SV,TSG Hoffenheim,True,False,,,2026
+2027-02-20,Bundesliga,22,TSG Hoffenheim,TSG 1899 Hoffenheim,Hamburger SV,False,False,,,2026
+2027-02-20,Bundesliga,22,SV Werder Bremen,SV Werder Bremen,Borussia Dortmund,True,False,,,2026
+2027-02-20,Bundesliga,22,Borussia Dortmund,Borussia Dortmund,SV Werder Bremen,False,False,,,2026
+2027-02-20,Bundesliga,22,FC Schalke 04,FC Schalke 04,SC Freiburg,True,False,,,2026
+2027-02-20,Bundesliga,22,SC Freiburg,SC Freiburg,FC Schalke 04,False,False,,,2026
+2027-02-20,Bundesliga,22,SV 07 Elversberg,SV 07 Elversberg,1. FC Union Berlin,True,False,,,2026
+2027-02-20,Bundesliga,22,1. FC Union Berlin,1.FC Union Berlin,SV 07 Elversberg,False,False,,,2026
+2027-02-27,Bundesliga,23,Borussia Dortmund,Borussia Dortmund,1. FC Union Berlin,True,False,,,2026
+2027-02-27,Bundesliga,23,1. FC Union Berlin,1.FC Union Berlin,Borussia Dortmund,False,False,,,2026
+2027-02-27,Bundesliga,23,RB Leipzig,RB Leipzig,FC Bayern München,True,False,,,2026
+2027-02-27,Bundesliga,23,FC Bayern München,Bayern Munich,RB Leipzig,False,False,,,2026
+2027-02-27,Bundesliga,23,VfB Stuttgart,VfB Stuttgart,Hamburger SV,True,False,,,2026
+2027-02-27,Bundesliga,23,Hamburger SV,Hamburger SV,VfB Stuttgart,False,False,,,2026
+2027-02-27,Bundesliga,23,TSG Hoffenheim,TSG 1899 Hoffenheim,Borussia Mönchengladbach,True,False,,,2026
+2027-02-27,Bundesliga,23,Borussia Mönchengladbach,Borussia Mönchengladbach,TSG Hoffenheim,False,False,,,2026
+2027-02-27,Bundesliga,23,SC Freiburg,SC Freiburg,Bayer 04 Leverkusen,True,False,,,2026
+2027-02-27,Bundesliga,23,Bayer 04 Leverkusen,Bayer 04 Leverkusen,SC Freiburg,False,False,,,2026
+2027-02-27,Bundesliga,23,FC Augsburg,FC Augsburg,SV 07 Elversberg,True,False,,,2026
+2027-02-27,Bundesliga,23,SV 07 Elversberg,SV 07 Elversberg,FC Augsburg,False,False,,,2026
+2027-02-27,Bundesliga,23,1. FSV Mainz 05,1.FSV Mainz 05,FC Schalke 04,True,False,,,2026
+2027-02-27,Bundesliga,23,FC Schalke 04,FC Schalke 04,1. FSV Mainz 05,False,False,,,2026
+2027-02-27,Bundesliga,23,1. FC Köln,1.FC Köln,Eintracht Frankfurt,True,False,,,2026
+2027-02-27,Bundesliga,23,Eintracht Frankfurt,Eintracht Frankfurt,1. FC Köln,False,False,,,2026
+2027-02-27,Bundesliga,23,SC Paderborn 07,SC Paderborn 07,SV Werder Bremen,True,False,,,2026
+2027-02-27,Bundesliga,23,SV Werder Bremen,SV Werder Bremen,SC Paderborn 07,False,False,,,2026
+2027-03-02,Bundesliga,24,FC Bayern München,Bayern Munich,SC Freiburg,True,False,,,2026
+2027-03-02,Bundesliga,24,SC Freiburg,SC Freiburg,FC Bayern München,False,False,,,2026
+2027-03-02,Bundesliga,24,Bayer 04 Leverkusen,Bayer 04 Leverkusen,TSG Hoffenheim,True,False,,,2026
+2027-03-02,Bundesliga,24,TSG Hoffenheim,TSG 1899 Hoffenheim,Bayer 04 Leverkusen,False,False,,,2026
+2027-03-02,Bundesliga,24,Eintracht Frankfurt,Eintracht Frankfurt,Borussia Dortmund,True,False,,,2026
+2027-03-02,Bundesliga,24,Borussia Dortmund,Borussia Dortmund,Eintracht Frankfurt,False,False,,,2026
+2027-03-02,Bundesliga,24,1. FC Union Berlin,1.FC Union Berlin,FC Augsburg,True,False,,,2026
+2027-03-02,Bundesliga,24,FC Augsburg,FC Augsburg,1. FC Union Berlin,False,False,,,2026
+2027-03-02,Bundesliga,24,Borussia Mönchengladbach,Borussia Mönchengladbach,VfB Stuttgart,True,False,,,2026
+2027-03-02,Bundesliga,24,VfB Stuttgart,VfB Stuttgart,Borussia Mönchengladbach,False,False,,,2026
+2027-03-02,Bundesliga,24,Hamburger SV,Hamburger SV,SC Paderborn 07,True,False,,,2026
+2027-03-02,Bundesliga,24,SC Paderborn 07,SC Paderborn 07,Hamburger SV,False,False,,,2026
+2027-03-02,Bundesliga,24,SV Werder Bremen,SV Werder Bremen,1. FSV Mainz 05,True,False,,,2026
+2027-03-02,Bundesliga,24,1. FSV Mainz 05,1.FSV Mainz 05,SV Werder Bremen,False,False,,,2026
+2027-03-02,Bundesliga,24,FC Schalke 04,FC Schalke 04,1. FC Köln,True,False,,,2026
+2027-03-02,Bundesliga,24,1. FC Köln,1.FC Köln,FC Schalke 04,False,False,,,2026
+2027-03-02,Bundesliga,24,SV 07 Elversberg,SV 07 Elversberg,RB Leipzig,True,False,,,2026
+2027-03-02,Bundesliga,24,RB Leipzig,RB Leipzig,SV 07 Elversberg,False,False,,,2026
+2027-03-06,Bundesliga,25,Borussia Dortmund,Borussia Dortmund,FC Bayern München,True,False,,,2026
+2027-03-06,Bundesliga,25,FC Bayern München,Bayern Munich,Borussia Dortmund,False,False,,,2026
+2027-03-06,Bundesliga,25,RB Leipzig,RB Leipzig,FC Schalke 04,True,False,,,2026
+2027-03-06,Bundesliga,25,FC Schalke 04,FC Schalke 04,RB Leipzig,False,False,,,2026
+2027-03-06,Bundesliga,25,VfB Stuttgart,VfB Stuttgart,Bayer 04 Leverkusen,True,False,,,2026
+2027-03-06,Bundesliga,25,Bayer 04 Leverkusen,Bayer 04 Leverkusen,VfB Stuttgart,False,False,,,2026
+2027-03-06,Bundesliga,25,TSG Hoffenheim,TSG 1899 Hoffenheim,SV Werder Bremen,True,False,,,2026
+2027-03-06,Bundesliga,25,SV Werder Bremen,SV Werder Bremen,TSG Hoffenheim,False,False,,,2026
+2027-03-06,Bundesliga,25,SC Freiburg,SC Freiburg,FC Augsburg,True,False,,,2026
+2027-03-06,Bundesliga,25,FC Augsburg,FC Augsburg,SC Freiburg,False,False,,,2026
+2027-03-06,Bundesliga,25,1. FSV Mainz 05,1.FSV Mainz 05,SV 07 Elversberg,True,False,,,2026
+2027-03-06,Bundesliga,25,SV 07 Elversberg,SV 07 Elversberg,1. FSV Mainz 05,False,False,,,2026
+2027-03-06,Bundesliga,25,Hamburger SV,Hamburger SV,Eintracht Frankfurt,True,False,,,2026
+2027-03-06,Bundesliga,25,Eintracht Frankfurt,Eintracht Frankfurt,Hamburger SV,False,False,,,2026
+2027-03-06,Bundesliga,25,1. FC Köln,1.FC Köln,1. FC Union Berlin,True,False,,,2026
+2027-03-06,Bundesliga,25,1. FC Union Berlin,1.FC Union Berlin,1. FC Köln,False,False,,,2026
+2027-03-06,Bundesliga,25,SC Paderborn 07,SC Paderborn 07,Borussia Mönchengladbach,True,False,,,2026
+2027-03-06,Bundesliga,25,Borussia Mönchengladbach,Borussia Mönchengladbach,SC Paderborn 07,False,False,,,2026
+2027-03-13,Bundesliga,26,FC Bayern München,Bayern Munich,1. FSV Mainz 05,True,False,,,2026
+2027-03-13,Bundesliga,26,1. FSV Mainz 05,1.FSV Mainz 05,FC Bayern München,False,False,,,2026
+2027-03-13,Bundesliga,26,Bayer 04 Leverkusen,Bayer 04 Leverkusen,1. FC Köln,True,False,,,2026
+2027-03-13,Bundesliga,26,1. FC Köln,1.FC Köln,Bayer 04 Leverkusen,False,False,,,2026
+2027-03-13,Bundesliga,26,Eintracht Frankfurt,Eintracht Frankfurt,SC Paderborn 07,True,False,,,2026
+2027-03-13,Bundesliga,26,SC Paderborn 07,SC Paderborn 07,Eintracht Frankfurt,False,False,,,2026
+2027-03-13,Bundesliga,26,FC Augsburg,FC Augsburg,RB Leipzig,True,False,,,2026
+2027-03-13,Bundesliga,26,RB Leipzig,RB Leipzig,FC Augsburg,False,False,,,2026
+2027-03-13,Bundesliga,26,1. FC Union Berlin,1.FC Union Berlin,SC Freiburg,True,False,,,2026
+2027-03-13,Bundesliga,26,SC Freiburg,SC Freiburg,1. FC Union Berlin,False,False,,,2026
+2027-03-13,Bundesliga,26,Borussia Mönchengladbach,Borussia Mönchengladbach,Hamburger SV,True,False,,,2026
+2027-03-13,Bundesliga,26,Hamburger SV,Hamburger SV,Borussia Mönchengladbach,False,False,,,2026
+2027-03-13,Bundesliga,26,SV Werder Bremen,SV Werder Bremen,VfB Stuttgart,True,False,,,2026
+2027-03-13,Bundesliga,26,VfB Stuttgart,VfB Stuttgart,SV Werder Bremen,False,False,,,2026
+2027-03-13,Bundesliga,26,FC Schalke 04,FC Schalke 04,TSG Hoffenheim,True,False,,,2026
+2027-03-13,Bundesliga,26,TSG Hoffenheim,TSG 1899 Hoffenheim,FC Schalke 04,False,False,,,2026
+2027-03-13,Bundesliga,26,SV 07 Elversberg,SV 07 Elversberg,Borussia Dortmund,True,False,,,2026
+2027-03-13,Bundesliga,26,Borussia Dortmund,Borussia Dortmund,SV 07 Elversberg,False,False,,,2026
+2027-03-20,Bundesliga,27,Borussia Dortmund,Borussia Dortmund,Borussia Mönchengladbach,True,False,,,2026
+2027-03-20,Bundesliga,27,Borussia Mönchengladbach,Borussia Mönchengladbach,Borussia Dortmund,False,False,,,2026
+2027-03-20,Bundesliga,27,RB Leipzig,RB Leipzig,1. FC Union Berlin,True,False,,,2026
+2027-03-20,Bundesliga,27,1. FC Union Berlin,1.FC Union Berlin,RB Leipzig,False,False,,,2026
+2027-03-20,Bundesliga,27,VfB Stuttgart,VfB Stuttgart,FC Schalke 04,True,False,,,2026
+2027-03-20,Bundesliga,27,FC Schalke 04,FC Schalke 04,VfB Stuttgart,False,False,,,2026
+2027-03-20,Bundesliga,27,TSG Hoffenheim,TSG 1899 Hoffenheim,Eintracht Frankfurt,True,False,,,2026
+2027-03-20,Bundesliga,27,Eintracht Frankfurt,Eintracht Frankfurt,TSG Hoffenheim,False,False,,,2026
+2027-03-20,Bundesliga,27,SC Freiburg,SC Freiburg,SV 07 Elversberg,True,False,,,2026
+2027-03-20,Bundesliga,27,SV 07 Elversberg,SV 07 Elversberg,SC Freiburg,False,False,,,2026
+2027-03-20,Bundesliga,27,1. FSV Mainz 05,1.FSV Mainz 05,FC Augsburg,True,False,,,2026
+2027-03-20,Bundesliga,27,FC Augsburg,FC Augsburg,1. FSV Mainz 05,False,False,,,2026
+2027-03-20,Bundesliga,27,Hamburger SV,Hamburger SV,SV Werder Bremen,True,False,,,2026
+2027-03-20,Bundesliga,27,SV Werder Bremen,SV Werder Bremen,Hamburger SV,False,False,,,2026
+2027-03-20,Bundesliga,27,1. FC Köln,1.FC Köln,FC Bayern München,True,False,,,2026
+2027-03-20,Bundesliga,27,FC Bayern München,Bayern Munich,1. FC Köln,False,False,,,2026
+2027-03-20,Bundesliga,27,SC Paderborn 07,SC Paderborn 07,Bayer 04 Leverkusen,True,False,,,2026
+2027-03-20,Bundesliga,27,Bayer 04 Leverkusen,Bayer 04 Leverkusen,SC Paderborn 07,False,False,,,2026
+2027-04-03,Bundesliga,28,FC Bayern München,Bayern Munich,Hamburger SV,True,False,,,2026
+2027-04-03,Bundesliga,28,Hamburger SV,Hamburger SV,FC Bayern München,False,False,,,2026
+2027-04-03,Bundesliga,28,RB Leipzig,RB Leipzig,SC Freiburg,True,False,,,2026
+2027-04-03,Bundesliga,28,SC Freiburg,SC Freiburg,RB Leipzig,False,False,,,2026
+2027-04-03,Bundesliga,28,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Borussia Dortmund,True,False,,,2026
+2027-04-03,Bundesliga,28,Borussia Dortmund,Borussia Dortmund,Bayer 04 Leverkusen,False,False,,,2026
+2027-04-03,Bundesliga,28,Eintracht Frankfurt,Eintracht Frankfurt,VfB Stuttgart,True,False,,,2026
+2027-04-03,Bundesliga,28,VfB Stuttgart,VfB Stuttgart,Eintracht Frankfurt,False,False,,,2026
+2027-04-03,Bundesliga,28,FC Augsburg,FC Augsburg,TSG Hoffenheim,True,False,,,2026
+2027-04-03,Bundesliga,28,TSG Hoffenheim,TSG 1899 Hoffenheim,FC Augsburg,False,False,,,2026
+2027-04-03,Bundesliga,28,1. FC Union Berlin,1.FC Union Berlin,1. FSV Mainz 05,True,False,,,2026
+2027-04-03,Bundesliga,28,1. FSV Mainz 05,1.FSV Mainz 05,1. FC Union Berlin,False,False,,,2026
+2027-04-03,Bundesliga,28,Borussia Mönchengladbach,Borussia Mönchengladbach,SV Werder Bremen,True,False,,,2026
+2027-04-03,Bundesliga,28,SV Werder Bremen,SV Werder Bremen,Borussia Mönchengladbach,False,False,,,2026
+2027-04-03,Bundesliga,28,FC Schalke 04,FC Schalke 04,SC Paderborn 07,True,False,,,2026
+2027-04-03,Bundesliga,28,SC Paderborn 07,SC Paderborn 07,FC Schalke 04,False,False,,,2026
+2027-04-03,Bundesliga,28,SV 07 Elversberg,SV 07 Elversberg,1. FC Köln,True,False,,,2026
+2027-04-03,Bundesliga,28,1. FC Köln,1.FC Köln,SV 07 Elversberg,False,False,,,2026
+2027-04-10,Bundesliga,29,Borussia Dortmund,Borussia Dortmund,FC Schalke 04,True,False,,,2026
+2027-04-10,Bundesliga,29,FC Schalke 04,FC Schalke 04,Borussia Dortmund,False,False,,,2026
+2027-04-10,Bundesliga,29,VfB Stuttgart,VfB Stuttgart,SV 07 Elversberg,True,False,,,2026
+2027-04-10,Bundesliga,29,SV 07 Elversberg,SV 07 Elversberg,VfB Stuttgart,False,False,,,2026
+2027-04-10,Bundesliga,29,TSG Hoffenheim,TSG 1899 Hoffenheim,SC Freiburg,True,False,,,2026
+2027-04-10,Bundesliga,29,SC Freiburg,SC Freiburg,TSG Hoffenheim,False,False,,,2026
+2027-04-10,Bundesliga,29,1. FSV Mainz 05,1.FSV Mainz 05,RB Leipzig,True,False,,,2026
+2027-04-10,Bundesliga,29,RB Leipzig,RB Leipzig,1. FSV Mainz 05,False,False,,,2026
+2027-04-10,Bundesliga,29,Borussia Mönchengladbach,Borussia Mönchengladbach,Bayer 04 Leverkusen,True,False,,,2026
+2027-04-10,Bundesliga,29,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Borussia Mönchengladbach,False,False,,,2026
+2027-04-10,Bundesliga,29,Hamburger SV,Hamburger SV,1. FC Union Berlin,True,False,,,2026
+2027-04-10,Bundesliga,29,1. FC Union Berlin,1.FC Union Berlin,Hamburger SV,False,False,,,2026
+2027-04-10,Bundesliga,29,1. FC Köln,1.FC Köln,FC Augsburg,True,False,,,2026
+2027-04-10,Bundesliga,29,FC Augsburg,FC Augsburg,1. FC Köln,False,False,,,2026
+2027-04-10,Bundesliga,29,SV Werder Bremen,SV Werder Bremen,Eintracht Frankfurt,True,False,,,2026
+2027-04-10,Bundesliga,29,Eintracht Frankfurt,Eintracht Frankfurt,SV Werder Bremen,False,False,,,2026
+2027-04-10,Bundesliga,29,SC Paderborn 07,SC Paderborn 07,FC Bayern München,True,False,,,2026
+2027-04-10,Bundesliga,29,FC Bayern München,Bayern Munich,SC Paderborn 07,False,False,,,2026
+2027-04-17,Bundesliga,30,FC Bayern München,Bayern Munich,TSG Hoffenheim,True,False,,,2026
+2027-04-17,Bundesliga,30,TSG Hoffenheim,TSG 1899 Hoffenheim,FC Bayern München,False,False,,,2026
+2027-04-17,Bundesliga,30,RB Leipzig,RB Leipzig,1. FC Köln,True,False,,,2026
+2027-04-17,Bundesliga,30,1. FC Köln,1.FC Köln,RB Leipzig,False,False,,,2026
+2027-04-17,Bundesliga,30,Bayer 04 Leverkusen,Bayer 04 Leverkusen,SV Werder Bremen,True,False,,,2026
+2027-04-17,Bundesliga,30,SV Werder Bremen,SV Werder Bremen,Bayer 04 Leverkusen,False,False,,,2026
+2027-04-17,Bundesliga,30,SC Freiburg,SC Freiburg,1. FSV Mainz 05,True,False,,,2026
+2027-04-17,Bundesliga,30,1. FSV Mainz 05,1.FSV Mainz 05,SC Freiburg,False,False,,,2026
+2027-04-17,Bundesliga,30,Eintracht Frankfurt,Eintracht Frankfurt,Borussia Mönchengladbach,True,False,,,2026
+2027-04-17,Bundesliga,30,Borussia Mönchengladbach,Borussia Mönchengladbach,Eintracht Frankfurt,False,False,,,2026
+2027-04-17,Bundesliga,30,FC Augsburg,FC Augsburg,Borussia Dortmund,True,False,,,2026
+2027-04-17,Bundesliga,30,Borussia Dortmund,Borussia Dortmund,FC Augsburg,False,False,,,2026
+2027-04-17,Bundesliga,30,1. FC Union Berlin,1.FC Union Berlin,VfB Stuttgart,True,False,,,2026
+2027-04-17,Bundesliga,30,VfB Stuttgart,VfB Stuttgart,1. FC Union Berlin,False,False,,,2026
+2027-04-17,Bundesliga,30,FC Schalke 04,FC Schalke 04,Hamburger SV,True,False,,,2026
+2027-04-17,Bundesliga,30,Hamburger SV,Hamburger SV,FC Schalke 04,False,False,,,2026
+2027-04-17,Bundesliga,30,SV 07 Elversberg,SV 07 Elversberg,SC Paderborn 07,True,False,,,2026
+2027-04-17,Bundesliga,30,SC Paderborn 07,SC Paderborn 07,SV 07 Elversberg,False,False,,,2026
+2027-04-24,Bundesliga,31,Borussia Dortmund,Borussia Dortmund,RB Leipzig,True,False,,,2026
+2027-04-24,Bundesliga,31,RB Leipzig,RB Leipzig,Borussia Dortmund,False,False,,,2026
+2027-04-24,Bundesliga,31,VfB Stuttgart,VfB Stuttgart,SC Freiburg,True,False,,,2026
+2027-04-24,Bundesliga,31,SC Freiburg,SC Freiburg,VfB Stuttgart,False,False,,,2026
+2027-04-24,Bundesliga,31,TSG Hoffenheim,TSG 1899 Hoffenheim,1. FC Union Berlin,True,False,,,2026
+2027-04-24,Bundesliga,31,1. FC Union Berlin,1.FC Union Berlin,TSG Hoffenheim,False,False,,,2026
+2027-04-24,Bundesliga,31,Eintracht Frankfurt,Eintracht Frankfurt,Bayer 04 Leverkusen,True,False,,,2026
+2027-04-24,Bundesliga,31,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Eintracht Frankfurt,False,False,,,2026
+2027-04-24,Bundesliga,31,Borussia Mönchengladbach,Borussia Mönchengladbach,FC Schalke 04,True,False,,,2026
+2027-04-24,Bundesliga,31,FC Schalke 04,FC Schalke 04,Borussia Mönchengladbach,False,False,,,2026
+2027-04-24,Bundesliga,31,Hamburger SV,Hamburger SV,SV 07 Elversberg,True,False,,,2026
+2027-04-24,Bundesliga,31,SV 07 Elversberg,SV 07 Elversberg,Hamburger SV,False,False,,,2026
+2027-04-24,Bundesliga,31,1. FC Köln,1.FC Köln,1. FSV Mainz 05,True,False,,,2026
+2027-04-24,Bundesliga,31,1. FSV Mainz 05,1.FSV Mainz 05,1. FC Köln,False,False,,,2026
+2027-04-24,Bundesliga,31,SV Werder Bremen,SV Werder Bremen,FC Bayern München,True,False,,,2026
+2027-04-24,Bundesliga,31,FC Bayern München,Bayern Munich,SV Werder Bremen,False,False,,,2026
+2027-04-24,Bundesliga,31,SC Paderborn 07,SC Paderborn 07,FC Augsburg,True,False,,,2026
+2027-04-24,Bundesliga,31,FC Augsburg,FC Augsburg,SC Paderborn 07,False,False,,,2026
+2027-05-08,Bundesliga,32,FC Bayern München,Bayern Munich,Borussia Mönchengladbach,True,False,,,2026
+2027-05-08,Bundesliga,32,Borussia Mönchengladbach,Borussia Mönchengladbach,FC Bayern München,False,False,,,2026
+2027-05-08,Bundesliga,32,RB Leipzig,RB Leipzig,SC Paderborn 07,True,False,,,2026
+2027-05-08,Bundesliga,32,SC Paderborn 07,SC Paderborn 07,RB Leipzig,False,False,,,2026
+2027-05-08,Bundesliga,32,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Hamburger SV,True,False,,,2026
+2027-05-08,Bundesliga,32,Hamburger SV,Hamburger SV,Bayer 04 Leverkusen,False,False,,,2026
+2027-05-08,Bundesliga,32,SC Freiburg,SC Freiburg,1. FC Köln,True,False,,,2026
+2027-05-08,Bundesliga,32,1. FC Köln,1.FC Köln,SC Freiburg,False,False,,,2026
+2027-05-08,Bundesliga,32,FC Augsburg,FC Augsburg,VfB Stuttgart,True,False,,,2026
+2027-05-08,Bundesliga,32,VfB Stuttgart,VfB Stuttgart,FC Augsburg,False,False,,,2026
+2027-05-08,Bundesliga,32,1. FSV Mainz 05,1.FSV Mainz 05,Borussia Dortmund,True,False,,,2026
+2027-05-08,Bundesliga,32,Borussia Dortmund,Borussia Dortmund,1. FSV Mainz 05,False,False,,,2026
+2027-05-08,Bundesliga,32,1. FC Union Berlin,1.FC Union Berlin,SV Werder Bremen,True,False,,,2026
+2027-05-08,Bundesliga,32,SV Werder Bremen,SV Werder Bremen,1. FC Union Berlin,False,False,,,2026
+2027-05-08,Bundesliga,32,FC Schalke 04,FC Schalke 04,Eintracht Frankfurt,True,False,,,2026
+2027-05-08,Bundesliga,32,Eintracht Frankfurt,Eintracht Frankfurt,FC Schalke 04,False,False,,,2026
+2027-05-08,Bundesliga,32,SV 07 Elversberg,SV 07 Elversberg,TSG Hoffenheim,True,False,,,2026
+2027-05-08,Bundesliga,32,TSG Hoffenheim,TSG 1899 Hoffenheim,SV 07 Elversberg,False,False,,,2026
+2027-05-15,Bundesliga,33,Borussia Dortmund,Borussia Dortmund,1. FC Köln,True,False,,,2026
+2027-05-15,Bundesliga,33,1. FC Köln,1.FC Köln,Borussia Dortmund,False,False,,,2026
+2027-05-15,Bundesliga,33,VfB Stuttgart,VfB Stuttgart,RB Leipzig,True,False,,,2026
+2027-05-15,Bundesliga,33,RB Leipzig,RB Leipzig,VfB Stuttgart,False,False,,,2026
+2027-05-15,Bundesliga,33,TSG Hoffenheim,TSG 1899 Hoffenheim,1. FSV Mainz 05,True,False,,,2026
+2027-05-15,Bundesliga,33,1. FSV Mainz 05,1.FSV Mainz 05,TSG Hoffenheim,False,False,,,2026
+2027-05-15,Bundesliga,33,Bayer 04 Leverkusen,Bayer 04 Leverkusen,FC Bayern München,True,False,,,2026
+2027-05-15,Bundesliga,33,FC Bayern München,Bayern Munich,Bayer 04 Leverkusen,False,False,,,2026
+2027-05-15,Bundesliga,33,Eintracht Frankfurt,Eintracht Frankfurt,SV 07 Elversberg,True,False,,,2026
+2027-05-15,Bundesliga,33,SV 07 Elversberg,SV 07 Elversberg,Eintracht Frankfurt,False,False,,,2026
+2027-05-15,Bundesliga,33,Borussia Mönchengladbach,Borussia Mönchengladbach,FC Augsburg,True,False,,,2026
+2027-05-15,Bundesliga,33,FC Augsburg,FC Augsburg,Borussia Mönchengladbach,False,False,,,2026
+2027-05-15,Bundesliga,33,Hamburger SV,Hamburger SV,SC Freiburg,True,False,,,2026
+2027-05-15,Bundesliga,33,SC Freiburg,SC Freiburg,Hamburger SV,False,False,,,2026
+2027-05-15,Bundesliga,33,SV Werder Bremen,SV Werder Bremen,FC Schalke 04,True,False,,,2026
+2027-05-15,Bundesliga,33,FC Schalke 04,FC Schalke 04,SV Werder Bremen,False,False,,,2026
+2027-05-15,Bundesliga,33,SC Paderborn 07,SC Paderborn 07,1. FC Union Berlin,True,False,,,2026
+2027-05-15,Bundesliga,33,1. FC Union Berlin,1.FC Union Berlin,SC Paderborn 07,False,False,,,2026
+2027-05-22,Bundesliga,34,FC Bayern München,Bayern Munich,Eintracht Frankfurt,True,False,,,2026
+2027-05-22,Bundesliga,34,Eintracht Frankfurt,Eintracht Frankfurt,FC Bayern München,False,False,,,2026
+2027-05-22,Bundesliga,34,RB Leipzig,RB Leipzig,TSG Hoffenheim,True,False,,,2026
+2027-05-22,Bundesliga,34,TSG Hoffenheim,TSG 1899 Hoffenheim,RB Leipzig,False,False,,,2026
+2027-05-22,Bundesliga,34,SC Freiburg,SC Freiburg,Borussia Dortmund,True,False,,,2026
+2027-05-22,Bundesliga,34,Borussia Dortmund,Borussia Dortmund,SC Freiburg,False,False,,,2026
+2027-05-22,Bundesliga,34,FC Augsburg,FC Augsburg,Hamburger SV,True,False,,,2026
+2027-05-22,Bundesliga,34,Hamburger SV,Hamburger SV,FC Augsburg,False,False,,,2026
+2027-05-22,Bundesliga,34,1. FSV Mainz 05,1.FSV Mainz 05,VfB Stuttgart,True,False,,,2026
+2027-05-22,Bundesliga,34,VfB Stuttgart,VfB Stuttgart,1. FSV Mainz 05,False,False,,,2026
+2027-05-22,Bundesliga,34,1. FC Union Berlin,1.FC Union Berlin,Borussia Mönchengladbach,True,False,,,2026
+2027-05-22,Bundesliga,34,Borussia Mönchengladbach,Borussia Mönchengladbach,1. FC Union Berlin,False,False,,,2026
+2027-05-22,Bundesliga,34,1. FC Köln,1.FC Köln,SC Paderborn 07,True,False,,,2026
+2027-05-22,Bundesliga,34,SC Paderborn 07,SC Paderborn 07,1. FC Köln,False,False,,,2026
+2027-05-22,Bundesliga,34,FC Schalke 04,FC Schalke 04,Bayer 04 Leverkusen,True,False,,,2026
+2027-05-22,Bundesliga,34,Bayer 04 Leverkusen,Bayer 04 Leverkusen,FC Schalke 04,False,False,,,2026
+2027-05-22,Bundesliga,34,SV 07 Elversberg,SV 07 Elversberg,SV Werder Bremen,True,False,,,2026
+2027-05-22,Bundesliga,34,SV Werder Bremen,SV Werder Bremen,SV 07 Elversberg,False,False,,,2026
