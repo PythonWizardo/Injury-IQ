@@ -27,10 +27,9 @@ CANDIDATES = {
 
 # API country names that differ from Transfermarkt's
 COUNTRY = {"usa": "united states", "south korea": "korea south", "korea republic": "korea south",
-           "ivory coast": "cote d ivoire", "bosnia herzegovina": "bosnia herzegovina", "turkey": "turkiye",
-           "republic of ireland": "ireland", "congo dr": "dr congo", "cape verde islands": "cape verde",
-           "china pr": "china", "czechia": "czech republic", "north korea": "korea north", "iran": "iran",
-           "gambia": "the gambia", "curacao": "curacao", "kosovo": "kosovo"}
+           "ivory coast": "cote d ivoire", "turkey": "turkiye", "republic of ireland": "ireland",
+           "congo dr": "dr congo", "cape verde islands": "cape verde", "china pr": "china",
+           "czechia": "czech republic", "north korea": "korea north", "gambia": "the gambia"}
 
 
 def country_key(s):
@@ -106,8 +105,8 @@ def kickoff_times():
     # 1) unique matches on competition, date and score teach us which API club is which Transfermarkt club
     key = ["competition_id", "date", "goals_home", "goals_away"]
     g2 = g.rename(columns={"home_club_goals": "goals_home", "away_club_goals": "goals_away"})
-    a = ko[ko.duplicated(key, keep=False) == False]  # noqa: E712
-    b = g2[g2.duplicated(key, keep=False) == False]  # noqa: E712
+    a = ko[~ko.duplicated(key, keep=False)]
+    b = g2[~g2.duplicated(key, keep=False)]
     m = a.merge(b, on=key)
     team = pd.concat([m[["home_id", "home_club_id"]].set_axis(["api", "tm"], axis=1),
                       m[["away_id", "away_club_id"]].set_axis(["api", "tm"], axis=1)])

@@ -40,10 +40,10 @@ df["cum_min"] = df.groupby("player_id").min_7d.cumsum()
 
 
 def minutes_since(group, days_back):
-    """Minutes played since a date given as 'days before this Monday' (NaN where days_back is NaN)."""
+    """Minutes played since a date given as 'days before this Monday': a column name or a number of days."""
     w = group.week.values.astype("datetime64[D]")
     c = group.cum_min.values
-    d = group[days_back].values
+    d = group[days_back].values if isinstance(days_back, str) else np.full(len(group), float(days_back))
     out = np.full(len(group), np.nan)
     ok = ~np.isnan(d)
     if ok.any():
@@ -55,8 +55,7 @@ def minutes_since(group, days_back):
 
 df["min_since_muscle_return"] = df.groupby("player_id", group_keys=False).apply(
     lambda g: minutes_since(g, "days_since_muscle_return"))
-df["_d365"] = 364.0
-df["min_365d"] = df.groupby("player_id", group_keys=False).apply(lambda g: minutes_since(g, "_d365"))
+df["min_365d"] = df.groupby("player_id", group_keys=False).apply(lambda g: minutes_since(g, 364))
 df["muscle_per_1000min"] = df.muscle_career / (df.cum_min / 1000 + 1)
 df["muscle_per_1000min_365d"] = df.muscle_365d / (df.min_365d / 1000 + 1)
 
