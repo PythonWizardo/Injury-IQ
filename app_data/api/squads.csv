@@ -97,7 +97,7 @@ team_id,team,player_id,name,age,number,position
 163,Borussia Mönchengladbach,31043,K. Diks,29,4.0,Defender
 163,Borussia Mönchengladbach,585708,E. Fard,17,,Defender
 163,Borussia Mönchengladbach,33095,D. Hashioka,26,14.0,Defender
-163,Borussia Mönchengladbach,162536,D. Herold,22,20.0,Defender
+163,Borussia Mönchengladbach,162536,D. Herold,22,20.0,Midfielder
 163,Borussia Mönchengladbach,38114,K. Itakura,28,6.0,Defender
 163,Borussia Mönchengladbach,125418,Y. Konoplya,26,22.0,Defender
 163,Borussia Mönchengladbach,462217,J. Leszczyński,18,5.0,Defender
@@ -118,7 +118,7 @@ team_id,team,player_id,name,age,number,position
 163,Borussia Mönchengladbach,725,R. Hack,27,25.0,Attacker
 163,Borussia Mönchengladbach,20784,F. Honorat,29,9.0,Midfielder
 163,Borussia Mönchengladbach,26256,T. Kleindienst,30,11.0,Attacker
-163,Borussia Mönchengladbach,38753,N. Kühn,25,19.0,Attacker
+163,Borussia Mönchengladbach,38753,N. Kühn,25,19.0,Midfielder
 163,Borussia Mönchengladbach,47895,I. Lidberg,27,3.0,Attacker
 163,Borussia Mönchengladbach,106851,S. Machino,26,18.0,Attacker
 164,FSV Mainz 05,280399,M. Kinzig,22,40.0,Goalkeeper

@@ -1,5 +1,4 @@
 fixture_id,kickoff,league_id,season,status,home_id,home,away_id,away,goals_home,goals_away
-1550219,2026-12-07T19:45:00+00:00,135,2026,HT,502,Fiorentina,490,Cagliari,2.0,1.0
 1550095,2026-08-22T16:30:00+00:00,135,2026,FT,494,Udinese,895,Como,1.0,1.0
 1550092,2026-08-22T16:30:00+00:00,135,2026,FT,505,Inter,1579,Monza,4.0,1.0
 1550091,2026-08-22T18:45:00+00:00,135,2026,FT,495,Genoa,492,Napoli,0.0,2.0
@@ -139,6 +138,7 @@ fixture_id,kickoff,league_id,season,status,home_id,home,away_id,away,goals_home,
 1550222,2026-12-06T17:00:00+00:00,135,2026,FT,496,Juventus,494,Udinese,4.0,0.0
 1550217,2026-12-06T19:45:00+00:00,135,2026,FT,489,AC Milan,523,Parma,1.0,0.0
 1550226,2026-12-07T17:30:00+00:00,135,2026,FT,517,Venezia,488,Sassuolo,2.0,1.0
+1550219,2026-12-07T19:45:00+00:00,135,2026,FT,502,Fiorentina,490,Cagliari,3.0,1.0
 1550236,2026-12-11T19:45:00+00:00,135,2026,NS,494,Udinese,512,Frosinone,,
 1550228,2026-12-12T14:00:00+00:00,135,2026,NS,490,Cagliari,517,Venezia,,
 1550233,2026-12-12T17:00:00+00:00,135,2026,NS,867,Lecce,488,Sassuolo,,

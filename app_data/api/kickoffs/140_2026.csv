@@ -1,5 +1,4 @@
 fixture_id,kickoff,league_id,season,status,home_id,home,away_id,away,goals_home,goals_away
-1570481,2026-12-07T20:00:00+00:00,140,2026,1H,536,Sevilla,535,Malaga,2.0,1.0
 1570333,2026-08-15T17:30:00+00:00,140,2026,FT,542,Alaves,546,Getafe,3.0,0.0
 1570341,2026-08-15T19:30:00+00:00,140,2026,FT,536,Sevilla,728,Rayo Vallecano,2.0,1.0
 1570339,2026-08-16T15:00:00+00:00,140,2026,FT,4665,Racing Santander,533,Villarreal,2.0,2.0
@@ -150,6 +149,7 @@ fixture_id,kickoff,league_id,season,status,home_id,home,away_id,away,goals_home,
 1570474,2026-12-06T15:15:00+00:00,140,2026,FT,531,Athletic Club,541,Real Madrid,1.0,1.0
 1570477,2026-12-06T17:30:00+00:00,140,2026,FT,546,Getafe,532,Valencia,0.0,3.0
 1570475,2026-12-06T20:00:00+00:00,140,2026,FT,530,Atletico Madrid,543,Real Betis,5.0,6.0
+1570481,2026-12-07T20:00:00+00:00,140,2026,FT,536,Sevilla,535,Malaga,6.0,1.0
 1570410,2026-12-09T19:00:00+00:00,140,2026,NS,728,Rayo Vallecano,531,Athletic Club,,
 1570486,2026-12-11T20:00:00+00:00,140,2026,NS,797,Elche,536,Sevilla,,
 1570488,2026-12-12T13:00:00+00:00,140,2026,NS,539,Levante,542,Alaves,,
