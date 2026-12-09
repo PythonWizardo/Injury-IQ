@@ -1,0 +1,309 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+871164,2022-08-05,78,Bundesliga,Regular Season - 1,FT,169,Eintracht Frankfurt,157,Bayern Munich,1,6
+871169,2022-08-06,78,Bundesliga,Regular Season - 1,FT,161,VfL Wolfsburg,162,Werder Bremen,2,2
+871168,2022-08-06,78,Bundesliga,Regular Season - 1,FT,163,Borussia Monchengladbach,167,1899 Hoffenheim,3,1
+871171,2022-08-06,78,Bundesliga,Regular Season - 1,FT,170,FC Augsburg,160,SC Freiburg,0,4
+871170,2022-08-06,78,Bundesliga,Regular Season - 1,FT,176,Vfl Bochum,164,FSV Mainz 05,1,2
+871166,2022-08-06,78,Bundesliga,Regular Season - 1,FT,182,Union Berlin,159,Hertha Berlin,3,1
+871165,2022-08-06,78,Bundesliga,Regular Season - 1,FT,165,Borussia Dortmund,168,Bayer Leverkusen,1,0
+871172,2022-08-07,78,Bundesliga,Regular Season - 1,FT,172,VfB Stuttgart,173,RB Leipzig,1,1
+871167,2022-08-07,78,Bundesliga,Regular Season - 1,FT,192,1. FC Köln,174,FC Schalke 04,3,1
+871176,2022-08-12,78,Bundesliga,Regular Season - 2,FT,160,SC Freiburg,165,Borussia Dortmund,1,3
+871179,2022-08-13,78,Bundesliga,Regular Season - 2,FT,159,Hertha Berlin,169,Eintracht Frankfurt,1,1
+871181,2022-08-13,78,Bundesliga,Regular Season - 2,FT,162,Werder Bremen,172,VfB Stuttgart,2,2
+871178,2022-08-13,78,Bundesliga,Regular Season - 2,FT,167,1899 Hoffenheim,176,Vfl Bochum,3,2
+871174,2022-08-13,78,Bundesliga,Regular Season - 2,FT,168,Bayer Leverkusen,170,FC Augsburg,1,2
+871175,2022-08-13,78,Bundesliga,Regular Season - 2,FT,173,RB Leipzig,192,1. FC Köln,2,2
+871180,2022-08-13,78,Bundesliga,Regular Season - 2,FT,174,FC Schalke 04,163,Borussia Monchengladbach,2,2
+871177,2022-08-14,78,Bundesliga,Regular Season - 2,FT,164,FSV Mainz 05,182,Union Berlin,0,0
+871173,2022-08-14,78,Bundesliga,Regular Season - 2,FT,157,Bayern Munich,161,VfL Wolfsburg,2,0
+871185,2022-08-19,78,Bundesliga,Regular Season - 3,FT,163,Borussia Monchengladbach,159,Hertha Berlin,1,0
+871187,2022-08-20,78,Bundesliga,Regular Season - 3,FT,161,VfL Wolfsburg,174,FC Schalke 04,0,0
+871182,2022-08-20,78,Bundesliga,Regular Season - 3,FT,165,Borussia Dortmund,162,Werder Bremen,2,3
+871183,2022-08-20,78,Bundesliga,Regular Season - 3,FT,168,Bayer Leverkusen,167,1899 Hoffenheim,0,3
+871189,2022-08-20,78,Bundesliga,Regular Season - 3,FT,170,FC Augsburg,164,FSV Mainz 05,1,2
+871190,2022-08-20,78,Bundesliga,Regular Season - 3,FT,172,VfB Stuttgart,160,SC Freiburg,0,1
+871184,2022-08-20,78,Bundesliga,Regular Season - 3,FT,182,Union Berlin,173,RB Leipzig,2,1
+871186,2022-08-21,78,Bundesliga,Regular Season - 3,FT,169,Eintracht Frankfurt,192,1. FC Köln,1,1
+871188,2022-08-21,78,Bundesliga,Regular Season - 3,FT,176,Vfl Bochum,157,Bayern Munich,0,7
+871193,2022-08-26,78,Bundesliga,Regular Season - 4,FT,160,SC Freiburg,176,Vfl Bochum,1,0
+871197,2022-08-27,78,Bundesliga,Regular Season - 4,FT,159,Hertha Berlin,165,Borussia Dortmund,0,1
+871195,2022-08-27,78,Bundesliga,Regular Season - 4,FT,164,FSV Mainz 05,168,Bayer Leverkusen,0,3
+871196,2022-08-27,78,Bundesliga,Regular Season - 4,FT,167,1899 Hoffenheim,170,FC Augsburg,1,0
+871192,2022-08-27,78,Bundesliga,Regular Season - 4,FT,173,RB Leipzig,161,VfL Wolfsburg,2,0
+871198,2022-08-27,78,Bundesliga,Regular Season - 4,FT,174,FC Schalke 04,182,Union Berlin,1,6
+871191,2022-08-27,78,Bundesliga,Regular Season - 4,FT,157,Bayern Munich,163,Borussia Monchengladbach,1,1
+871194,2022-08-28,78,Bundesliga,Regular Season - 4,FT,192,1. FC Köln,172,VfB Stuttgart,0,0
+871199,2022-08-28,78,Bundesliga,Regular Season - 4,FT,162,Werder Bremen,169,Eintracht Frankfurt,3,4
+871200,2022-09-02,78,Bundesliga,Regular Season - 5,FT,165,Borussia Dortmund,167,1899 Hoffenheim,1,0
+871205,2022-09-03,78,Bundesliga,Regular Season - 5,FT,161,VfL Wolfsburg,192,1. FC Köln,2,4
+871201,2022-09-03,78,Bundesliga,Regular Season - 5,FT,168,Bayer Leverkusen,160,SC Freiburg,2,3
+871208,2022-09-03,78,Bundesliga,Regular Season - 5,FT,172,VfB Stuttgart,174,FC Schalke 04,1,1
+871206,2022-09-03,78,Bundesliga,Regular Season - 5,FT,176,Vfl Bochum,162,Werder Bremen,0,2
+871202,2022-09-03,78,Bundesliga,Regular Season - 5,FT,182,Union Berlin,157,Bayern Munich,1,1
+871204,2022-09-03,78,Bundesliga,Regular Season - 5,FT,169,Eintracht Frankfurt,173,RB Leipzig,4,0
+871207,2022-09-04,78,Bundesliga,Regular Season - 5,FT,170,FC Augsburg,159,Hertha Berlin,0,2
+871203,2022-09-04,78,Bundesliga,Regular Season - 5,FT,163,Borussia Monchengladbach,164,FSV Mainz 05,0,1
+871217,2022-09-09,78,Bundesliga,Regular Season - 6,FT,162,Werder Bremen,170,FC Augsburg,0,1
+871209,2022-09-10,78,Bundesliga,Regular Season - 6,FT,157,Bayern Munich,172,VfB Stuttgart,2,2
+871215,2022-09-10,78,Bundesliga,Regular Season - 6,FT,159,Hertha Berlin,168,Bayer Leverkusen,2,2
+871213,2022-09-10,78,Bundesliga,Regular Season - 6,FT,167,1899 Hoffenheim,164,FSV Mainz 05,4,1
+871214,2022-09-10,78,Bundesliga,Regular Season - 6,FT,169,Eintracht Frankfurt,161,VfL Wolfsburg,0,1
+871210,2022-09-10,78,Bundesliga,Regular Season - 6,FT,173,RB Leipzig,165,Borussia Dortmund,3,0
+871216,2022-09-10,78,Bundesliga,Regular Season - 6,FT,174,FC Schalke 04,176,Vfl Bochum,3,1
+871212,2022-09-11,78,Bundesliga,Regular Season - 6,FT,192,1. FC Köln,182,Union Berlin,0,1
+871211,2022-09-11,78,Bundesliga,Regular Season - 6,FT,160,SC Freiburg,163,Borussia Monchengladbach,0,0
+871222,2022-09-16,78,Bundesliga,Regular Season - 7,FT,164,FSV Mainz 05,159,Hertha Berlin,1,1
+871226,2022-09-17,78,Bundesliga,Regular Season - 7,FT,165,Borussia Dortmund,174,FC Schalke 04,1,0
+871220,2022-09-17,78,Bundesliga,Regular Season - 7,FT,168,Bayer Leverkusen,162,Werder Bremen,1,1
+871218,2022-09-17,78,Bundesliga,Regular Season - 7,FT,170,FC Augsburg,157,Bayern Munich,1,0
+871225,2022-09-17,78,Bundesliga,Regular Season - 7,FT,172,VfB Stuttgart,169,Eintracht Frankfurt,1,3
+871219,2022-09-17,78,Bundesliga,Regular Season - 7,FT,163,Borussia Monchengladbach,173,RB Leipzig,3,0
+871221,2022-09-18,78,Bundesliga,Regular Season - 7,FT,182,Union Berlin,161,VfL Wolfsburg,2,0
+871223,2022-09-18,78,Bundesliga,Regular Season - 7,FT,176,Vfl Bochum,192,1. FC Köln,1,1
+871224,2022-09-18,78,Bundesliga,Regular Season - 7,FT,167,1899 Hoffenheim,160,SC Freiburg,0,0
+871227,2022-09-30,78,Bundesliga,Regular Season - 8,FT,157,Bayern Munich,168,Bayer Leverkusen,4,0
+871229,2022-10-01,78,Bundesliga,Regular Season - 8,FT,160,SC Freiburg,164,FSV Mainz 05,2,1
+871232,2022-10-01,78,Bundesliga,Regular Season - 8,FT,161,VfL Wolfsburg,172,VfB Stuttgart,3,2
+871231,2022-10-01,78,Bundesliga,Regular Season - 8,FT,169,Eintracht Frankfurt,182,Union Berlin,2,0
+871228,2022-10-01,78,Bundesliga,Regular Season - 8,FT,173,RB Leipzig,176,Vfl Bochum,4,0
+871230,2022-10-01,78,Bundesliga,Regular Season - 8,FT,192,1. FC Köln,165,Borussia Dortmund,3,2
+871235,2022-10-01,78,Bundesliga,Regular Season - 8,FT,162,Werder Bremen,163,Borussia Monchengladbach,5,1
+871233,2022-10-02,78,Bundesliga,Regular Season - 8,FT,159,Hertha Berlin,167,1899 Hoffenheim,1,1
+871234,2022-10-02,78,Bundesliga,Regular Season - 8,FT,174,FC Schalke 04,170,FC Augsburg,2,3
+871239,2022-10-07,78,Bundesliga,Regular Season - 9,FT,167,1899 Hoffenheim,162,Werder Bremen,1,2
+871238,2022-10-08,78,Bundesliga,Regular Season - 9,FT,164,FSV Mainz 05,173,RB Leipzig,1,1
+871237,2022-10-08,78,Bundesliga,Regular Season - 9,FT,168,Bayer Leverkusen,174,FC Schalke 04,4,0
+871242,2022-10-08,78,Bundesliga,Regular Season - 9,FT,170,FC Augsburg,161,VfL Wolfsburg,1,1
+871241,2022-10-08,78,Bundesliga,Regular Season - 9,FT,176,Vfl Bochum,169,Eintracht Frankfurt,3,0
+871236,2022-10-08,78,Bundesliga,Regular Season - 9,FT,165,Borussia Dortmund,157,Bayern Munich,2,2
+871240,2022-10-09,78,Bundesliga,Regular Season - 9,FT,163,Borussia Monchengladbach,192,1. FC Köln,5,2
+871244,2022-10-09,78,Bundesliga,Regular Season - 9,FT,159,Hertha Berlin,160,SC Freiburg,2,2
+871243,2022-10-09,78,Bundesliga,Regular Season - 9,FT,172,VfB Stuttgart,182,Union Berlin,0,1
+871252,2022-10-14,78,Bundesliga,Regular Season - 10,FT,174,FC Schalke 04,167,1899 Hoffenheim,0,3
+871250,2022-10-15,78,Bundesliga,Regular Season - 10,FT,161,VfL Wolfsburg,163,Borussia Monchengladbach,2,2
+871253,2022-10-15,78,Bundesliga,Regular Season - 10,FT,162,Werder Bremen,164,FSV Mainz 05,0,2
+871249,2022-10-15,78,Bundesliga,Regular Season - 10,FT,169,Eintracht Frankfurt,168,Bayer Leverkusen,5,1
+871251,2022-10-15,78,Bundesliga,Regular Season - 10,FT,172,VfB Stuttgart,176,Vfl Bochum,4,1
+871246,2022-10-15,78,Bundesliga,Regular Season - 10,FT,173,RB Leipzig,159,Hertha Berlin,3,2
+871248,2022-10-16,78,Bundesliga,Regular Season - 10,FT,192,1. FC Köln,170,FC Augsburg,3,2
+871247,2022-10-16,78,Bundesliga,Regular Season - 10,FT,182,Union Berlin,165,Borussia Dortmund,2,0
+871245,2022-10-16,78,Bundesliga,Regular Season - 10,FT,157,Bayern Munich,160,SC Freiburg,5,0
+871257,2022-10-21,78,Bundesliga,Regular Season - 11,FT,164,FSV Mainz 05,192,1. FC Köln,5,0
+871256,2022-10-22,78,Bundesliga,Regular Season - 11,FT,160,SC Freiburg,162,Werder Bremen,2,0
+871254,2022-10-22,78,Bundesliga,Regular Season - 11,FT,165,Borussia Dortmund,172,VfB Stuttgart,5,0
+871258,2022-10-22,78,Bundesliga,Regular Season - 11,FT,167,1899 Hoffenheim,157,Bayern Munich,0,2
+871255,2022-10-22,78,Bundesliga,Regular Season - 11,FT,168,Bayer Leverkusen,161,VfL Wolfsburg,2,2
+871261,2022-10-22,78,Bundesliga,Regular Season - 11,FT,170,FC Augsburg,173,RB Leipzig,3,3
+871259,2022-10-22,78,Bundesliga,Regular Season - 11,FT,163,Borussia Monchengladbach,169,Eintracht Frankfurt,1,3
+871260,2022-10-23,78,Bundesliga,Regular Season - 11,FT,176,Vfl Bochum,182,Union Berlin,2,1
+871262,2022-10-23,78,Bundesliga,Regular Season - 11,FT,159,Hertha Berlin,174,FC Schalke 04,2,1
+871271,2022-10-28,78,Bundesliga,Regular Season - 12,FT,162,Werder Bremen,159,Hertha Berlin,1,0
+871263,2022-10-29,78,Bundesliga,Regular Season - 12,FT,157,Bayern Munich,164,FSV Mainz 05,6,2
+871268,2022-10-29,78,Bundesliga,Regular Season - 12,FT,161,VfL Wolfsburg,176,Vfl Bochum,4,0
+871269,2022-10-29,78,Bundesliga,Regular Season - 12,FT,172,VfB Stuttgart,170,FC Augsburg,2,1
+871264,2022-10-29,78,Bundesliga,Regular Season - 12,FT,173,RB Leipzig,168,Bayer Leverkusen,2,0
+871267,2022-10-29,78,Bundesliga,Regular Season - 12,FT,169,Eintracht Frankfurt,165,Borussia Dortmund,1,2
+871265,2022-10-30,78,Bundesliga,Regular Season - 12,FT,182,Union Berlin,163,Borussia Monchengladbach,2,1
+871270,2022-10-30,78,Bundesliga,Regular Season - 12,FT,174,FC Schalke 04,160,SC Freiburg,0,2
+871266,2022-10-30,78,Bundesliga,Regular Season - 12,FT,192,1. FC Köln,167,1899 Hoffenheim,1,1
+871277,2022-11-04,78,Bundesliga,Regular Season - 13,FT,163,Borussia Monchengladbach,172,VfB Stuttgart,3,1
+871279,2022-11-05,78,Bundesliga,Regular Season - 13,FT,159,Hertha Berlin,157,Bayern Munich,2,3
+871275,2022-11-05,78,Bundesliga,Regular Season - 13,FT,164,FSV Mainz 05,161,VfL Wolfsburg,0,3
+871272,2022-11-05,78,Bundesliga,Regular Season - 13,FT,165,Borussia Dortmund,176,Vfl Bochum,3,0
+871276,2022-11-05,78,Bundesliga,Regular Season - 13,FT,167,1899 Hoffenheim,173,RB Leipzig,1,3
+871278,2022-11-05,78,Bundesliga,Regular Season - 13,FT,170,FC Augsburg,169,Eintracht Frankfurt,1,2
+871280,2022-11-05,78,Bundesliga,Regular Season - 13,FT,162,Werder Bremen,174,FC Schalke 04,2,1
+871273,2022-11-06,78,Bundesliga,Regular Season - 13,FT,168,Bayer Leverkusen,182,Union Berlin,5,0
+871274,2022-11-06,78,Bundesliga,Regular Season - 13,FT,160,SC Freiburg,192,1. FC Köln,2,0
+871286,2022-11-08,78,Bundesliga,Regular Season - 14,FT,161,VfL Wolfsburg,165,Borussia Dortmund,2,0
+871281,2022-11-08,78,Bundesliga,Regular Season - 14,FT,157,Bayern Munich,162,Werder Bremen,6,1
+871288,2022-11-08,78,Bundesliga,Regular Season - 14,FT,172,VfB Stuttgart,159,Hertha Berlin,2,1
+871287,2022-11-08,78,Bundesliga,Regular Season - 14,FT,176,Vfl Bochum,163,Borussia Monchengladbach,2,1
+871284,2022-11-09,78,Bundesliga,Regular Season - 14,FT,192,1. FC Köln,168,Bayer Leverkusen,1,2
+871285,2022-11-09,78,Bundesliga,Regular Season - 14,FT,169,Eintracht Frankfurt,167,1899 Hoffenheim,4,2
+871282,2022-11-09,78,Bundesliga,Regular Season - 14,FT,173,RB Leipzig,160,SC Freiburg,3,1
+871289,2022-11-09,78,Bundesliga,Regular Season - 14,FT,174,FC Schalke 04,164,FSV Mainz 05,1,0
+871283,2022-11-09,78,Bundesliga,Regular Season - 14,FT,182,Union Berlin,170,FC Augsburg,2,2
+871294,2022-11-11,78,Bundesliga,Regular Season - 15,FT,163,Borussia Monchengladbach,165,Borussia Dortmund,4,2
+871296,2022-11-12,78,Bundesliga,Regular Season - 15,FT,159,Hertha Berlin,192,1. FC Köln,2,0
+871298,2022-11-12,78,Bundesliga,Regular Season - 15,FT,162,Werder Bremen,173,RB Leipzig,1,2
+871293,2022-11-12,78,Bundesliga,Regular Season - 15,FT,167,1899 Hoffenheim,161,VfL Wolfsburg,1,2
+871290,2022-11-12,78,Bundesliga,Regular Season - 15,FT,168,Bayer Leverkusen,172,VfB Stuttgart,2,0
+871295,2022-11-12,78,Bundesliga,Regular Season - 15,FT,170,FC Augsburg,176,Vfl Bochum,0,1
+871297,2022-11-12,78,Bundesliga,Regular Season - 15,FT,174,FC Schalke 04,157,Bayern Munich,0,2
+871292,2022-11-13,78,Bundesliga,Regular Season - 15,FT,164,FSV Mainz 05,169,Eintracht Frankfurt,1,1
+871291,2022-11-13,78,Bundesliga,Regular Season - 15,FT,160,SC Freiburg,182,Union Berlin,4,1
+871300,2023-01-20,78,Bundesliga,Regular Season - 16,FT,173,RB Leipzig,157,Bayern Munich,1,1
+871305,2023-01-21,78,Bundesliga,Regular Season - 16,FT,161,VfL Wolfsburg,160,SC Freiburg,6,0
+871304,2023-01-21,78,Bundesliga,Regular Season - 16,FT,169,Eintracht Frankfurt,174,FC Schalke 04,3,0
+871307,2023-01-21,78,Bundesliga,Regular Season - 16,FT,172,VfB Stuttgart,164,FSV Mainz 05,1,1
+871306,2023-01-21,78,Bundesliga,Regular Season - 16,FT,176,Vfl Bochum,159,Hertha Berlin,3,1
+871301,2023-01-21,78,Bundesliga,Regular Season - 16,FT,182,Union Berlin,167,1899 Hoffenheim,3,1
+871302,2023-01-21,78,Bundesliga,Regular Season - 16,FT,192,1. FC Köln,162,Werder Bremen,7,1
+871299,2023-01-22,78,Bundesliga,Regular Season - 16,FT,165,Borussia Dortmund,170,FC Augsburg,4,3
+871303,2023-01-22,78,Bundesliga,Regular Season - 16,FT,163,Borussia Monchengladbach,168,Bayer Leverkusen,2,3
+871315,2023-01-24,78,Bundesliga,Regular Season - 17,FT,174,FC Schalke 04,173,RB Leipzig,1,6
+871308,2023-01-24,78,Bundesliga,Regular Season - 17,FT,157,Bayern Munich,192,1. FC Köln,1,1
+871314,2023-01-24,78,Bundesliga,Regular Season - 17,FT,159,Hertha Berlin,161,VfL Wolfsburg,0,5
+871312,2023-01-24,78,Bundesliga,Regular Season - 17,FT,167,1899 Hoffenheim,172,VfB Stuttgart,2,2
+871311,2023-01-25,78,Bundesliga,Regular Season - 17,FT,164,FSV Mainz 05,165,Borussia Dortmund,1,2
+871310,2023-01-25,78,Bundesliga,Regular Season - 17,FT,160,SC Freiburg,169,Eintracht Frankfurt,1,1
+871316,2023-01-25,78,Bundesliga,Regular Season - 17,FT,162,Werder Bremen,182,Union Berlin,1,2
+871309,2023-01-25,78,Bundesliga,Regular Season - 17,FT,168,Bayer Leverkusen,176,Vfl Bochum,2,0
+871313,2023-01-25,78,Bundesliga,Regular Season - 17,FT,170,FC Augsburg,163,Borussia Monchengladbach,1,0
+871319,2023-01-27,78,Bundesliga,Regular Season - 18,FT,173,RB Leipzig,172,VfB Stuttgart,2,1
+871323,2023-01-28,78,Bundesliga,Regular Season - 18,FT,159,Hertha Berlin,182,Union Berlin,0,2
+871320,2023-01-28,78,Bundesliga,Regular Season - 18,FT,160,SC Freiburg,170,FC Augsburg,3,1
+871325,2023-01-28,78,Bundesliga,Regular Season - 18,FT,162,Werder Bremen,161,VfL Wolfsburg,2,1
+871321,2023-01-28,78,Bundesliga,Regular Season - 18,FT,164,FSV Mainz 05,176,Vfl Bochum,5,2
+871322,2023-01-28,78,Bundesliga,Regular Season - 18,FT,167,1899 Hoffenheim,163,Borussia Monchengladbach,1,4
+871317,2023-01-28,78,Bundesliga,Regular Season - 18,FT,157,Bayern Munich,169,Eintracht Frankfurt,1,1
+871324,2023-01-29,78,Bundesliga,Regular Season - 18,FT,174,FC Schalke 04,192,1. FC Köln,0,0
+871318,2023-01-29,78,Bundesliga,Regular Season - 18,FT,168,Bayer Leverkusen,165,Borussia Dortmund,0,2
+871333,2023-02-03,78,Bundesliga,Regular Season - 19,FT,170,FC Augsburg,168,Bayer Leverkusen,1,0
+871326,2023-02-04,78,Bundesliga,Regular Season - 19,FT,165,Borussia Dortmund,160,SC Freiburg,5,1
+871330,2023-02-04,78,Bundesliga,Regular Season - 19,FT,169,Eintracht Frankfurt,159,Hertha Berlin,3,0
+871332,2023-02-04,78,Bundesliga,Regular Season - 19,FT,176,Vfl Bochum,167,1899 Hoffenheim,5,2
+871327,2023-02-04,78,Bundesliga,Regular Season - 19,FT,182,Union Berlin,164,FSV Mainz 05,2,1
+871328,2023-02-04,78,Bundesliga,Regular Season - 19,FT,192,1. FC Köln,173,RB Leipzig,0,0
+871329,2023-02-04,78,Bundesliga,Regular Season - 19,FT,163,Borussia Monchengladbach,174,FC Schalke 04,0,0
+871334,2023-02-05,78,Bundesliga,Regular Season - 19,FT,172,VfB Stuttgart,162,Werder Bremen,0,2
+871331,2023-02-05,78,Bundesliga,Regular Season - 19,FT,161,VfL Wolfsburg,157,Bayern Munich,2,4
+871342,2023-02-10,78,Bundesliga,Regular Season - 20,FT,174,FC Schalke 04,161,VfL Wolfsburg,0,0
+871335,2023-02-11,78,Bundesliga,Regular Season - 20,FT,157,Bayern Munich,176,Vfl Bochum,3,0
+871337,2023-02-11,78,Bundesliga,Regular Season - 20,FT,160,SC Freiburg,172,VfB Stuttgart,2,1
+871343,2023-02-11,78,Bundesliga,Regular Season - 20,FT,162,Werder Bremen,165,Borussia Dortmund,0,2
+871339,2023-02-11,78,Bundesliga,Regular Season - 20,FT,164,FSV Mainz 05,170,FC Augsburg,3,1
+871340,2023-02-11,78,Bundesliga,Regular Season - 20,FT,167,1899 Hoffenheim,168,Bayer Leverkusen,1,3
+871336,2023-02-11,78,Bundesliga,Regular Season - 20,FT,173,RB Leipzig,182,Union Berlin,1,2
+871341,2023-02-12,78,Bundesliga,Regular Season - 20,FT,159,Hertha Berlin,163,Borussia Monchengladbach,4,1
+871338,2023-02-12,78,Bundesliga,Regular Season - 20,FT,192,1. FC Köln,169,Eintracht Frankfurt,3,0
+871351,2023-02-17,78,Bundesliga,Regular Season - 21,FT,170,FC Augsburg,167,1899 Hoffenheim,1,0
+871349,2023-02-18,78,Bundesliga,Regular Season - 21,FT,161,VfL Wolfsburg,173,RB Leipzig,0,3
+871347,2023-02-18,78,Bundesliga,Regular Season - 21,FT,163,Borussia Monchengladbach,157,Bayern Munich,3,2
+871352,2023-02-18,78,Bundesliga,Regular Season - 21,FT,172,VfB Stuttgart,192,1. FC Köln,3,0
+871350,2023-02-18,78,Bundesliga,Regular Season - 21,FT,176,Vfl Bochum,160,SC Freiburg,0,2
+871348,2023-02-18,78,Bundesliga,Regular Season - 21,FT,169,Eintracht Frankfurt,162,Werder Bremen,2,0
+871346,2023-02-19,78,Bundesliga,Regular Season - 21,FT,182,Union Berlin,174,FC Schalke 04,0,0
+871344,2023-02-19,78,Bundesliga,Regular Season - 21,FT,165,Borussia Dortmund,159,Hertha Berlin,4,1
+871345,2023-02-19,78,Bundesliga,Regular Season - 21,FT,168,Bayer Leverkusen,164,FSV Mainz 05,2,3
+871357,2023-02-24,78,Bundesliga,Regular Season - 22,FT,164,FSV Mainz 05,163,Borussia Monchengladbach,4,0
+871359,2023-02-25,78,Bundesliga,Regular Season - 22,FT,159,Hertha Berlin,170,FC Augsburg,2,0
+871361,2023-02-25,78,Bundesliga,Regular Season - 22,FT,162,Werder Bremen,176,Vfl Bochum,3,0
+871358,2023-02-25,78,Bundesliga,Regular Season - 22,FT,167,1899 Hoffenheim,165,Borussia Dortmund,0,1
+871354,2023-02-25,78,Bundesliga,Regular Season - 22,FT,173,RB Leipzig,169,Eintracht Frankfurt,2,1
+871356,2023-02-25,78,Bundesliga,Regular Season - 22,FT,192,1. FC Köln,161,VfL Wolfsburg,0,2
+871360,2023-02-25,78,Bundesliga,Regular Season - 22,FT,174,FC Schalke 04,172,VfB Stuttgart,2,1
+871355,2023-02-26,78,Bundesliga,Regular Season - 22,FT,160,SC Freiburg,168,Bayer Leverkusen,1,1
+871353,2023-02-26,78,Bundesliga,Regular Season - 22,FT,157,Bayern Munich,182,Union Berlin,3,0
+871362,2023-03-03,78,Bundesliga,Regular Season - 23,FT,165,Borussia Dortmund,173,RB Leipzig,2,1
+871366,2023-03-04,78,Bundesliga,Regular Season - 23,FT,163,Borussia Monchengladbach,160,SC Freiburg,0,0
+871365,2023-03-04,78,Bundesliga,Regular Season - 23,FT,164,FSV Mainz 05,167,1899 Hoffenheim,1,0
+871369,2023-03-04,78,Bundesliga,Regular Season - 23,FT,170,FC Augsburg,162,Werder Bremen,2,1
+871368,2023-03-04,78,Bundesliga,Regular Season - 23,FT,176,Vfl Bochum,174,FC Schalke 04,0,2
+871364,2023-03-04,78,Bundesliga,Regular Season - 23,FT,182,Union Berlin,192,1. FC Köln,0,0
+871370,2023-03-04,78,Bundesliga,Regular Season - 23,FT,172,VfB Stuttgart,157,Bayern Munich,1,2
+871363,2023-03-05,78,Bundesliga,Regular Season - 23,FT,168,Bayer Leverkusen,159,Hertha Berlin,4,1
+871367,2023-03-05,78,Bundesliga,Regular Season - 23,FT,161,VfL Wolfsburg,169,Eintracht Frankfurt,2,2
+871374,2023-03-10,78,Bundesliga,Regular Season - 24,FT,192,1. FC Köln,176,Vfl Bochum,0,2
+871371,2023-03-11,78,Bundesliga,Regular Season - 24,FT,157,Bayern Munich,170,FC Augsburg,5,3
+871377,2023-03-11,78,Bundesliga,Regular Season - 24,FT,159,Hertha Berlin,164,FSV Mainz 05,1,1
+871375,2023-03-11,78,Bundesliga,Regular Season - 24,FT,169,Eintracht Frankfurt,172,VfB Stuttgart,1,1
+871372,2023-03-11,78,Bundesliga,Regular Season - 24,FT,173,RB Leipzig,163,Borussia Monchengladbach,3,0
+871378,2023-03-11,78,Bundesliga,Regular Season - 24,FT,174,FC Schalke 04,165,Borussia Dortmund,2,2
+871373,2023-03-12,78,Bundesliga,Regular Season - 24,FT,160,SC Freiburg,167,1899 Hoffenheim,2,1
+871379,2023-03-12,78,Bundesliga,Regular Season - 24,FT,162,Werder Bremen,168,Bayer Leverkusen,2,3
+871376,2023-03-12,78,Bundesliga,Regular Season - 24,FT,161,VfL Wolfsburg,182,Union Berlin,1,1
+871385,2023-03-17,78,Bundesliga,Regular Season - 25,FT,163,Borussia Monchengladbach,162,Werder Bremen,2,2
+871384,2023-03-18,78,Bundesliga,Regular Season - 25,FT,167,1899 Hoffenheim,159,Hertha Berlin,3,1
+871387,2023-03-18,78,Bundesliga,Regular Season - 25,FT,170,FC Augsburg,174,FC Schalke 04,1,1
+871388,2023-03-18,78,Bundesliga,Regular Season - 25,FT,172,VfB Stuttgart,161,VfL Wolfsburg,0,1
+871386,2023-03-18,78,Bundesliga,Regular Season - 25,FT,176,Vfl Bochum,173,RB Leipzig,1,0
+871380,2023-03-18,78,Bundesliga,Regular Season - 25,FT,165,Borussia Dortmund,192,1. FC Köln,6,1
+871382,2023-03-19,78,Bundesliga,Regular Season - 25,FT,182,Union Berlin,169,Eintracht Frankfurt,2,0
+871381,2023-03-19,78,Bundesliga,Regular Season - 25,FT,168,Bayer Leverkusen,157,Bayern Munich,2,1
+871383,2023-03-19,78,Bundesliga,Regular Season - 25,FT,164,FSV Mainz 05,160,SC Freiburg,1,1
+871394,2023-03-31,78,Bundesliga,Regular Season - 26,FT,169,Eintracht Frankfurt,176,Vfl Bochum,1,1
+871392,2023-04-01,78,Bundesliga,Regular Season - 26,FT,160,SC Freiburg,159,Hertha Berlin,1,1
+871395,2023-04-01,78,Bundesliga,Regular Season - 26,FT,161,VfL Wolfsburg,170,FC Augsburg,2,2
+871390,2023-04-01,78,Bundesliga,Regular Season - 26,FT,173,RB Leipzig,164,FSV Mainz 05,0,3
+871396,2023-04-01,78,Bundesliga,Regular Season - 26,FT,174,FC Schalke 04,168,Bayer Leverkusen,0,3
+871391,2023-04-01,78,Bundesliga,Regular Season - 26,FT,182,Union Berlin,172,VfB Stuttgart,3,0
+871389,2023-04-01,78,Bundesliga,Regular Season - 26,FT,157,Bayern Munich,165,Borussia Dortmund,4,2
+871393,2023-04-02,78,Bundesliga,Regular Season - 26,FT,192,1. FC Köln,163,Borussia Monchengladbach,0,0
+871397,2023-04-02,78,Bundesliga,Regular Season - 26,FT,162,Werder Bremen,167,1899 Hoffenheim,1,2
+871400,2023-04-08,78,Bundesliga,Regular Season - 27,FT,160,SC Freiburg,157,Bayern Munich,0,1
+871401,2023-04-08,78,Bundesliga,Regular Season - 27,FT,164,FSV Mainz 05,162,Werder Bremen,2,2
+871398,2023-04-08,78,Bundesliga,Regular Season - 27,FT,165,Borussia Dortmund,182,Union Berlin,2,1
+871399,2023-04-08,78,Bundesliga,Regular Season - 27,FT,168,Bayer Leverkusen,169,Eintracht Frankfurt,3,1
+871405,2023-04-08,78,Bundesliga,Regular Season - 27,FT,170,FC Augsburg,192,1. FC Köln,1,3
+871406,2023-04-08,78,Bundesliga,Regular Season - 27,FT,159,Hertha Berlin,173,RB Leipzig,0,1
+871403,2023-04-09,78,Bundesliga,Regular Season - 27,FT,163,Borussia Monchengladbach,161,VfL Wolfsburg,2,0
+871404,2023-04-09,78,Bundesliga,Regular Season - 27,FT,176,Vfl Bochum,172,VfB Stuttgart,2,3
+871402,2023-04-09,78,Bundesliga,Regular Season - 27,FT,167,1899 Hoffenheim,174,FC Schalke 04,2,0
+871414,2023-04-14,78,Bundesliga,Regular Season - 28,FT,174,FC Schalke 04,159,Hertha Berlin,5,2
+871407,2023-04-15,78,Bundesliga,Regular Season - 28,FT,157,Bayern Munich,167,1899 Hoffenheim,1,1
+871413,2023-04-15,78,Bundesliga,Regular Season - 28,FT,172,VfB Stuttgart,165,Borussia Dortmund,3,3
+871408,2023-04-15,78,Bundesliga,Regular Season - 28,FT,173,RB Leipzig,170,FC Augsburg,3,2
+871410,2023-04-15,78,Bundesliga,Regular Season - 28,FT,192,1. FC Köln,164,FSV Mainz 05,1,1
+871411,2023-04-15,78,Bundesliga,Regular Season - 28,FT,169,Eintracht Frankfurt,163,Borussia Monchengladbach,1,1
+871415,2023-04-16,78,Bundesliga,Regular Season - 28,FT,162,Werder Bremen,160,SC Freiburg,1,2
+871409,2023-04-16,78,Bundesliga,Regular Season - 28,FT,182,Union Berlin,176,Vfl Bochum,1,1
+871412,2023-04-16,78,Bundesliga,Regular Season - 28,FT,161,VfL Wolfsburg,168,Bayer Leverkusen,0,0
+871423,2023-04-21,78,Bundesliga,Regular Season - 29,FT,170,FC Augsburg,172,VfB Stuttgart,1,1
+871424,2023-04-22,78,Bundesliga,Regular Season - 29,FT,159,Hertha Berlin,162,Werder Bremen,2,4
+871419,2023-04-22,78,Bundesliga,Regular Season - 29,FT,164,FSV Mainz 05,157,Bayern Munich,3,1
+871420,2023-04-22,78,Bundesliga,Regular Season - 29,FT,167,1899 Hoffenheim,192,1. FC Köln,1,3
+871422,2023-04-22,78,Bundesliga,Regular Season - 29,FT,176,Vfl Bochum,161,VfL Wolfsburg,1,5
+871416,2023-04-22,78,Bundesliga,Regular Season - 29,FT,165,Borussia Dortmund,169,Eintracht Frankfurt,4,0
+871418,2023-04-23,78,Bundesliga,Regular Season - 29,FT,160,SC Freiburg,174,FC Schalke 04,4,0
+871417,2023-04-23,78,Bundesliga,Regular Season - 29,FT,168,Bayer Leverkusen,173,RB Leipzig,2,0
+871421,2023-04-23,78,Bundesliga,Regular Season - 29,FT,163,Borussia Monchengladbach,182,Union Berlin,0,1
+871431,2023-04-28,78,Bundesliga,Regular Season - 30,FT,176,Vfl Bochum,165,Borussia Dortmund,1,1
+871429,2023-04-29,78,Bundesliga,Regular Season - 30,FT,169,Eintracht Frankfurt,170,FC Augsburg,1,1
+871432,2023-04-29,78,Bundesliga,Regular Season - 30,FT,172,VfB Stuttgart,163,Borussia Monchengladbach,2,1
+871426,2023-04-29,78,Bundesliga,Regular Season - 30,FT,173,RB Leipzig,167,1899 Hoffenheim,1,0
+871427,2023-04-29,78,Bundesliga,Regular Season - 30,FT,182,Union Berlin,168,Bayer Leverkusen,0,0
+871428,2023-04-29,78,Bundesliga,Regular Season - 30,FT,192,1. FC Köln,160,SC Freiburg,0,1
+871433,2023-04-29,78,Bundesliga,Regular Season - 30,FT,174,FC Schalke 04,162,Werder Bremen,2,1
+871425,2023-04-30,78,Bundesliga,Regular Season - 30,FT,157,Bayern Munich,159,Hertha Berlin,2,0
+871430,2023-04-30,78,Bundesliga,Regular Season - 30,FT,161,VfL Wolfsburg,164,FSV Mainz 05,3,0
+871437,2023-05-05,78,Bundesliga,Regular Season - 31,FT,164,FSV Mainz 05,174,FC Schalke 04,2,3
+871435,2023-05-05,78,Bundesliga,Regular Season - 31,FT,168,Bayer Leverkusen,192,1. FC Köln,1,2
+871441,2023-05-06,78,Bundesliga,Regular Season - 31,FT,159,Hertha Berlin,172,VfB Stuttgart,2,1
+871436,2023-05-06,78,Bundesliga,Regular Season - 31,FT,160,SC Freiburg,173,RB Leipzig,0,1
+871439,2023-05-06,78,Bundesliga,Regular Season - 31,FT,163,Borussia Monchengladbach,176,Vfl Bochum,2,0
+871438,2023-05-06,78,Bundesliga,Regular Season - 31,FT,167,1899 Hoffenheim,169,Eintracht Frankfurt,3,1
+871440,2023-05-06,78,Bundesliga,Regular Season - 31,FT,170,FC Augsburg,182,Union Berlin,1,0
+871442,2023-05-06,78,Bundesliga,Regular Season - 31,FT,162,Werder Bremen,157,Bayern Munich,1,2
+871434,2023-05-07,78,Bundesliga,Regular Season - 31,FT,165,Borussia Dortmund,161,VfL Wolfsburg,6,0
+871447,2023-05-12,78,Bundesliga,Regular Season - 32,FT,192,1. FC Köln,159,Hertha Berlin,5,2
+871443,2023-05-13,78,Bundesliga,Regular Season - 32,FT,157,Bayern Munich,174,FC Schalke 04,6,0
+871449,2023-05-13,78,Bundesliga,Regular Season - 32,FT,161,VfL Wolfsburg,167,1899 Hoffenheim,2,1
+871448,2023-05-13,78,Bundesliga,Regular Season - 32,FT,169,Eintracht Frankfurt,164,FSV Mainz 05,3,0
+871450,2023-05-13,78,Bundesliga,Regular Season - 32,FT,176,Vfl Bochum,170,FC Augsburg,3,2
+871446,2023-05-13,78,Bundesliga,Regular Season - 32,FT,182,Union Berlin,160,SC Freiburg,4,2
+871444,2023-05-13,78,Bundesliga,Regular Season - 32,FT,165,Borussia Dortmund,163,Borussia Monchengladbach,5,2
+871451,2023-05-14,78,Bundesliga,Regular Season - 32,FT,172,VfB Stuttgart,168,Bayer Leverkusen,1,1
+871445,2023-05-14,78,Bundesliga,Regular Season - 32,FT,173,RB Leipzig,162,Werder Bremen,2,1
+871454,2023-05-19,78,Bundesliga,Regular Season - 33,FT,160,SC Freiburg,161,VfL Wolfsburg,2,0
+871458,2023-05-20,78,Bundesliga,Regular Season - 33,FT,159,Hertha Berlin,176,Vfl Bochum,1,1
+871460,2023-05-20,78,Bundesliga,Regular Season - 33,FT,162,Werder Bremen,192,1. FC Köln,1,1
+871456,2023-05-20,78,Bundesliga,Regular Season - 33,FT,167,1899 Hoffenheim,182,Union Berlin,4,2
+871459,2023-05-20,78,Bundesliga,Regular Season - 33,FT,174,FC Schalke 04,169,Eintracht Frankfurt,2,2
+871452,2023-05-20,78,Bundesliga,Regular Season - 33,FT,157,Bayern Munich,173,RB Leipzig,1,3
+871455,2023-05-21,78,Bundesliga,Regular Season - 33,FT,164,FSV Mainz 05,172,VfB Stuttgart,1,4
+871457,2023-05-21,78,Bundesliga,Regular Season - 33,FT,170,FC Augsburg,165,Borussia Dortmund,0,3
+871453,2023-05-21,78,Bundesliga,Regular Season - 33,FT,168,Bayer Leverkusen,163,Borussia Monchengladbach,2,2
+871467,2023-05-27,78,Bundesliga,Regular Season - 34,FT,161,VfL Wolfsburg,159,Hertha Berlin,1,2
+871465,2023-05-27,78,Bundesliga,Regular Season - 34,FT,163,Borussia Monchengladbach,170,FC Augsburg,2,0
+871461,2023-05-27,78,Bundesliga,Regular Season - 34,FT,165,Borussia Dortmund,164,FSV Mainz 05,2,2
+871466,2023-05-27,78,Bundesliga,Regular Season - 34,FT,169,Eintracht Frankfurt,160,SC Freiburg,2,1
+871469,2023-05-27,78,Bundesliga,Regular Season - 34,FT,172,VfB Stuttgart,167,1899 Hoffenheim,1,1
+871462,2023-05-27,78,Bundesliga,Regular Season - 34,FT,173,RB Leipzig,174,FC Schalke 04,4,2
+871468,2023-05-27,78,Bundesliga,Regular Season - 34,FT,176,Vfl Bochum,168,Bayer Leverkusen,3,0
+871463,2023-05-27,78,Bundesliga,Regular Season - 34,FT,182,Union Berlin,162,Werder Bremen,1,0
+871464,2023-05-27,78,Bundesliga,Regular Season - 34,FT,192,1. FC Köln,157,Bayern Munich,1,2
+1029007,2023-06-01,78,Bundesliga,Relegation Round,FT,172,VfB Stuttgart,175,Hamburger SV,3,0
+1029008,2023-06-05,78,Bundesliga,Relegation Round,FT,175,Hamburger SV,172,VfB Stuttgart,1,3

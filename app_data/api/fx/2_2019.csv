@@ -1,0 +1,211 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+158963,2019-06-25,2,UEFA Champions League,1st Qualifying Round,FT,700,Tre Penne,591,FC Santa Coloma,0,1
+158964,2019-06-25,2,UEFA Champions League,1st Qualifying Round,FT,4132,Feronikeli,667,Lincoln Red Imps FC,1,0
+185528,2019-06-28,2,UEFA Champions League,1st Qualifying Round,FT,4132,Feronikeli,591,FC Santa Coloma,2,1
+158971,2019-07-09,2,UEFA Champions League,1st Qualifying Round,FT,562,FC Astana,2246,CFR 1907 Cluj,1,0
+158969,2019-07-09,2,UEFA Champions League,1st Qualifying Round,FT,3683,Ararat-Armenia,377,AIK Stockholm,2,1
+158983,2019-07-09,2,UEFA Champions League,1st Qualifying Round,FT,649,HJK Helsinki,4133,HB Torshavn,3,0
+158965,2019-07-09,2,UEFA Champions League,1st Qualifying Round,FT,662,Kalju Nomme,609,Shkendija,0,1
+158978,2019-07-09,2,UEFA Champions League,1st Qualifying Round,FT,679,FK Sarajevo,247,Celtic,1,3
+185529,2019-07-09,2,UEFA Champions League,1st Qualifying Round,FT,354,The New Saints,4132,Feronikeli,2,2
+158979,2019-07-09,2,UEFA Champions League,1st Qualifying Round,FT,578,F91 Dudelange,659,Valletta FC,2,2
+158967,2019-07-09,2,UEFA Champions League,1st Qualifying Round,FT,612,Suduva Marijampole,598,FK Crvena Zvezda,0,0
+158991,2019-07-10,2,UEFA Champions League,1st Qualifying Round,FT,708,Partizani,556,Qarabag,0,0
+158987,2019-07-10,2,UEFA Champions League,1st Qualifying Round,FT,388,Bate Borisov,349,Piast Gliwice,1,1
+158993,2019-07-10,2,UEFA Champions League,1st Qualifying Round,FT,568,Sheriff Tiraspol,3502,FC Iberia 1999,0,3
+158974,2019-07-10,2,UEFA Champions League,1st Qualifying Round,FT,651,Ferencvarosi TC,566,Ludogorets,2,1
+158975,2019-07-10,2,UEFA Champions League,1st Qualifying Round,FT,656,Slovan Bratislava,673,Sutjeska,1,1
+158985,2019-07-10,2,UEFA Champions League,1st Qualifying Round,FT,583,Linfield,331,Rosenborg,0,2
+158989,2019-07-10,2,UEFA Champions League,1st Qualifying Round,FT,584,Dundalk,10124,Riga,0,0
+158982,2019-07-10,2,UEFA Champions League,1st Qualifying Round,FT,274,Valur Reykjavik,552,Maribor,0,3
+158966,2019-07-16,2,UEFA Champions League,1st Qualifying Round,FT,609,Shkendija,662,Kalju Nomme,1,2
+158994,2019-07-16,2,UEFA Champions League,1st Qualifying Round,FT,3502,FC Iberia 1999,568,Sheriff Tiraspol,1,3
+158980,2019-07-16,2,UEFA Champions League,1st Qualifying Round,FT,659,Valletta FC,578,F91 Dudelange,1,1
+158984,2019-07-16,2,UEFA Champions League,1st Qualifying Round,FT,4133,HB Torshavn,649,HJK Helsinki,2,2
+158968,2019-07-16,2,UEFA Champions League,1st Qualifying Round,FT,598,FK Crvena Zvezda,612,Suduva Marijampole,2,1
+185530,2019-07-16,2,UEFA Champions League,1st Qualifying Round,FT,4132,Feronikeli,354,The New Saints,0,1
+158990,2019-07-17,2,UEFA Champions League,1st Qualifying Round,PEN,10124,Riga,584,Dundalk,0,0
+158986,2019-07-17,2,UEFA Champions League,1st Qualifying Round,FT,331,Rosenborg,583,Linfield,4,0
+158970,2019-07-17,2,UEFA Champions League,1st Qualifying Round,FT,377,AIK Stockholm,3683,Ararat-Armenia,3,1
+158992,2019-07-17,2,UEFA Champions League,1st Qualifying Round,FT,556,Qarabag,708,Partizani,2,0
+158973,2019-07-17,2,UEFA Champions League,1st Qualifying Round,FT,566,Ludogorets,651,Ferencvarosi TC,2,3
+158988,2019-07-17,2,UEFA Champions League,1st Qualifying Round,FT,349,Piast Gliwice,388,Bate Borisov,1,2
+158972,2019-07-17,2,UEFA Champions League,1st Qualifying Round,FT,2246,CFR 1907 Cluj,562,FC Astana,3,1
+158981,2019-07-17,2,UEFA Champions League,1st Qualifying Round,FT,552,Maribor,274,Valur Reykjavik,2,0
+158976,2019-07-17,2,UEFA Champions League,1st Qualifying Round,PEN,673,Sutjeska,656,Slovan Bratislava,2,2
+158977,2019-07-17,2,UEFA Champions League,1st Qualifying Round,FT,247,Celtic,679,FK Sarajevo,2,1
+162489,2019-07-23,2,UEFA Champions League,2nd Qualifying Round,FT,567,Plzen,553,Olympiakos Piraeus ,0,0
+211072,2019-07-23,2,UEFA Champions League,2nd Qualifying Round,FT,3502,FC Iberia 1999,620,Dinamo Zagreb,0,2
+162491,2019-07-23,2,UEFA Champions League,2nd Qualifying Round,FT,197,PSV Eindhoven,551,FC Basel 1893,3,2
+211076,2019-07-23,2,UEFA Champions League,2nd Qualifying Round,FT,354,The New Saints,400,FC Copenhagen,0,2
+213732,2019-07-23,2,UEFA Champions League,2nd Qualifying Round,FT,673,Sutjeska,2247,Apoel Nicosia,0,1
+213734,2019-07-24,2,UEFA Champions League,2nd Qualifying Round,FT,388,Bate Borisov,331,Rosenborg,2,1
+213738,2019-07-24,2,UEFA Champions League,2nd Qualifying Round,FT,651,Ferencvarosi TC,659,Valletta FC,3,1
+213736,2019-07-24,2,UEFA Champions League,2nd Qualifying Round,FT,2246,CFR 1907 Cluj,604,Maccabi Tel Aviv,1,0
+213740,2019-07-24,2,UEFA Champions League,2nd Qualifying Round,FT,552,Maribor,377,AIK Stockholm,2,1
+213742,2019-07-24,2,UEFA Champions League,2nd Qualifying Round,FT,247,Celtic,662,Kalju Nomme,5,0
+213744,2019-07-24,2,UEFA Champions League,2nd Qualifying Round,FT,584,Dundalk,556,Qarabag,1,1
+211074,2019-07-24,2,UEFA Champions League,2nd Qualifying Round,FT,598,FK Crvena Zvezda,649,HJK Helsinki,2,0
+213737,2019-07-30,2,UEFA Champions League,2nd Qualifying Round,FT,604,Maccabi Tel Aviv,2246,CFR 1907 Cluj,2,2
+213743,2019-07-30,2,UEFA Champions League,2nd Qualifying Round,FT,662,Kalju Nomme,247,Celtic,0,2
+213733,2019-07-30,2,UEFA Champions League,2nd Qualifying Round,FT,2247,Apoel Nicosia,673,Sutjeska,3,0
+162492,2019-07-30,2,UEFA Champions League,2nd Qualifying Round,FT,551,FC Basel 1893,197,PSV Eindhoven,2,1
+211073,2019-07-30,2,UEFA Champions League,2nd Qualifying Round,FT,620,Dinamo Zagreb,3502,FC Iberia 1999,3,0
+213739,2019-07-30,2,UEFA Champions League,2nd Qualifying Round,FT,659,Valletta FC,651,Ferencvarosi TC,1,1
+162490,2019-07-30,2,UEFA Champions League,2nd Qualifying Round,FT,553,Olympiakos Piraeus ,567,Plzen,4,0
+211075,2019-07-31,2,UEFA Champions League,2nd Qualifying Round,FT,649,HJK Helsinki,598,FK Crvena Zvezda,2,1
+213735,2019-07-31,2,UEFA Champions League,2nd Qualifying Round,FT,331,Rosenborg,388,Bate Borisov,2,0
+213741,2019-07-31,2,UEFA Champions League,2nd Qualifying Round,AET,377,AIK Stockholm,552,Maribor,3,2
+213745,2019-07-31,2,UEFA Champions League,2nd Qualifying Round,FT,556,Qarabag,584,Dundalk,3,0
+211077,2019-07-31,2,UEFA Champions League,2nd Qualifying Round,FT,400,FC Copenhagen,354,The New Saints,1,0
+216917,2019-08-06,2,UEFA Champions League,3rd Qualifying Round,FT,619,PAOK,194,Ajax,2,2
+232970,2019-08-06,2,UEFA Champions League,3rd Qualifying Round,FT,2247,Apoel Nicosia,556,Qarabag,1,2
+232972,2019-08-06,2,UEFA Champions League,3rd Qualifying Round,FT,620,Dinamo Zagreb,651,Ferencvarosi TC,1,1
+216921,2019-08-06,2,UEFA Champions League,3rd Qualifying Round,FT,569,Club Brugge KV,572,Dynamo Kyiv,1,0
+232974,2019-08-06,2,UEFA Champions League,3rd Qualifying Round,FT,598,FK Crvena Zvezda,400,FC Copenhagen,1,1
+216919,2019-08-07,2,UEFA Champions League,3rd Qualifying Round,FT,621,Krasnodar,212,FC Porto,0,1
+232976,2019-08-07,2,UEFA Champions League,3rd Qualifying Round,FT,564,Başakşehir,553,Olympiakos Piraeus,0,1
+232978,2019-08-07,2,UEFA Champions League,3rd Qualifying Round,FT,551,FC Basel 1893,1026,Lask Linz,1,2
+232980,2019-08-07,2,UEFA Champions League,3rd Qualifying Round,FT,2246,CFR 1907 Cluj,247,Celtic,1,1
+232982,2019-08-07,2,UEFA Champions League,3rd Qualifying Round,FT,552,Maribor,331,Rosenborg,1,3
+232971,2019-08-13,2,UEFA Champions League,3rd Qualifying Round,FT,556,Qarabag,2247,Apoel Nicosia,0,2
+232983,2019-08-13,2,UEFA Champions League,3rd Qualifying Round,FT,331,Rosenborg,552,Maribor,3,1
+216922,2019-08-13,2,UEFA Champions League,3rd Qualifying Round,FT,572,Dynamo Kyiv,569,Club Brugge KV,3,3
+232975,2019-08-13,2,UEFA Champions League,3rd Qualifying Round,PEN,400,FC Copenhagen,598,FK Crvena Zvezda,1,1
+232973,2019-08-13,2,UEFA Champions League,3rd Qualifying Round,FT,651,Ferencvarosi TC,620,Dinamo Zagreb,0,4
+216918,2019-08-13,2,UEFA Champions League,3rd Qualifying Round,FT,194,Ajax,619,PAOK,3,2
+232977,2019-08-13,2,UEFA Champions League,3rd Qualifying Round,FT,553,Olympiakos Piraeus,564,Başakşehir,2,0
+232979,2019-08-13,2,UEFA Champions League,3rd Qualifying Round,FT,1026,Lask Linz,551,FC Basel 1893,3,1
+232981,2019-08-13,2,UEFA Champions League,3rd Qualifying Round,FT,247,Celtic,2246,CFR 1907 Cluj,3,4
+216920,2019-08-13,2,UEFA Champions League,3rd Qualifying Round,FT,212,FC Porto,621,Krasnodar,2,3
+234984,2019-08-20,2,UEFA Champions League,Play-offs,FT,1026,Lask Linz,569,Club Brugge KV,0,1
+234980,2019-08-20,2,UEFA Champions League,Play-offs,FT,2246,CFR 1907 Cluj,560,Slavia Praha,0,1
+234982,2019-08-20,2,UEFA Champions League,Play-offs,FT,2247,Apoel Nicosia,194,Ajax,0,0
+234990,2019-08-21,2,UEFA Champions League,Play-offs,FT,553,Olympiakos Piraeus,621,Krasnodar,4,0
+234988,2019-08-21,2,UEFA Champions League,Play-offs,FT,565,BSC Young Boys,598,FK Crvena Zvezda,2,2
+234986,2019-08-21,2,UEFA Champions League,Play-offs,FT,620,Dinamo Zagreb,331,Rosenborg,2,0
+234987,2019-08-27,2,UEFA Champions League,Play-offs,FT,331,Rosenborg,620,Dinamo Zagreb,1,1
+234989,2019-08-27,2,UEFA Champions League,Play-offs,FT,598,FK Crvena Zvezda,565,BSC Young Boys,1,1
+234991,2019-08-27,2,UEFA Champions League,Play-offs,FT,621,Krasnodar,553,Olympiakos Piraeus,1,2
+234983,2019-08-28,2,UEFA Champions League,Play-offs,FT,194,Ajax,2247,Apoel Nicosia,2,0
+234981,2019-08-28,2,UEFA Champions League,Play-offs,FT,560,Slavia Praha,2246,CFR 1907 Cluj,1,0
+234985,2019-08-28,2,UEFA Champions League,Play-offs,FT,569,Club Brugge KV,1026,Lask Linz,2,1
+240513,2019-09-17,2,UEFA Champions League,Group Stage - 1,FT,80,Lyon,596,Zenit Saint Petersburg,1,1
+240514,2019-09-17,2,UEFA Champions League,Group Stage - 1,FT,505,Inter,560,Slavia Praha,1,1
+240515,2019-09-17,2,UEFA Champions League,Group Stage - 1,FT,49,Chelsea,532,Valencia,0,1
+240518,2019-09-17,2,UEFA Champions League,Group Stage - 1,FT,165,Borussia Dortmund,529,Barcelona,0,0
+240516,2019-09-17,2,UEFA Champions League,Group Stage - 1,FT,194,Ajax,79,Lille,3,0
+240517,2019-09-17,2,UEFA Champions League,Group Stage - 1,FT,211,Benfica,173,RB Leipzig,1,2
+240519,2019-09-17,2,UEFA Champions League,Group Stage - 1,FT,492,Napoli,40,Liverpool,2,0
+240520,2019-09-17,2,UEFA Champions League,Group Stage - 1,FT,571,Red Bull Salzburg,742,Genk,6,2
+240522,2019-09-18,2,UEFA Champions League,Group Stage - 1,FT,553,Olympiakos Piraeus,47,Tottenham,2,2
+240521,2019-09-18,2,UEFA Champions League,Group Stage - 1,FT,569,Club Brugge KV,645,Galatasaray,0,0
+240523,2019-09-18,2,UEFA Champions League,Group Stage - 1,FT,85,Paris Saint Germain,541,Real Madrid,3,0
+240524,2019-09-18,2,UEFA Champions League,Group Stage - 1,FT,157,Bayern Munich,598,FK Crvena Zvezda,3,0
+240528,2019-09-18,2,UEFA Champions League,Group Stage - 1,FT,168,Bayer Leverkusen,597,Lokomotiv Moscow,1,2
+240527,2019-09-18,2,UEFA Champions League,Group Stage - 1,FT,530,Atletico Madrid,496,Juventus,2,2
+240525,2019-09-18,2,UEFA Champions League,Group Stage - 1,FT,550,Shakhtar Donetsk,50,Manchester City,0,3
+240526,2019-09-18,2,UEFA Champions League,Group Stage - 1,FT,620,Dinamo Zagreb,499,Atalanta,4,0
+240530,2019-10-01,2,UEFA Champions League,Group Stage - 2,FT,499,Atalanta,550,Shakhtar Donetsk,1,2
+240529,2019-10-01,2,UEFA Champions League,Group Stage - 2,FT,541,Real Madrid,569,Club Brugge KV,2,2
+240532,2019-10-01,2,UEFA Champions League,Group Stage - 2,FT,47,Tottenham,157,Bayern Munich,2,7
+240534,2019-10-01,2,UEFA Champions League,Group Stage - 2,FT,50,Manchester City,620,Dinamo Zagreb,2,0
+240535,2019-10-01,2,UEFA Champions League,Group Stage - 2,FT,496,Juventus,168,Bayer Leverkusen,3,0
+240536,2019-10-01,2,UEFA Champions League,Group Stage - 2,FT,597,Lokomotiv Moscow,530,Atletico Madrid,0,2
+240533,2019-10-01,2,UEFA Champions League,Group Stage - 2,FT,598,FK Crvena Zvezda,553,Olympiakos Piraeus,3,1
+240531,2019-10-01,2,UEFA Champions League,Group Stage - 2,FT,645,Galatasaray,85,Paris Saint Germain,0,1
+240538,2019-10-02,2,UEFA Champions League,Group Stage - 2,FT,560,Slavia Praha,165,Borussia Dortmund,0,2
+240537,2019-10-02,2,UEFA Champions League,Group Stage - 2,FT,742,Genk,492,Napoli,0,0
+240539,2019-10-02,2,UEFA Champions League,Group Stage - 2,FT,40,Liverpool,571,Red Bull Salzburg,4,3
+240544,2019-10-02,2,UEFA Champions League,Group Stage - 2,FT,79,Lille,49,Chelsea,1,2
+240541,2019-10-02,2,UEFA Champions League,Group Stage - 2,FT,173,RB Leipzig,80,Lyon,0,2
+240542,2019-10-02,2,UEFA Champions League,Group Stage - 2,FT,529,Barcelona,505,Inter,2,1
+240543,2019-10-02,2,UEFA Champions League,Group Stage - 2,FT,532,Valencia,194,Ajax,0,3
+240540,2019-10-02,2,UEFA Champions League,Group Stage - 2,FT,596,Zenit Saint Petersburg,211,Benfica,3,1
+240546,2019-10-22,2,UEFA Champions League,Group Stage - 3,FT,530,Atletico Madrid,168,Bayer Leverkusen,1,0
+240545,2019-10-22,2,UEFA Champions League,Group Stage - 3,FT,550,Shakhtar Donetsk,620,Dinamo Zagreb,2,2
+240549,2019-10-22,2,UEFA Champions League,Group Stage - 3,FT,47,Tottenham,598,FK Crvena Zvezda,5,0
+240551,2019-10-22,2,UEFA Champions League,Group Stage - 3,FT,50,Manchester City,499,Atalanta,5,1
+240552,2019-10-22,2,UEFA Champions League,Group Stage - 3,FT,496,Juventus,597,Lokomotiv Moscow,2,1
+240550,2019-10-22,2,UEFA Champions League,Group Stage - 3,FT,553,Olympiakos Piraeus,157,Bayern Munich,2,3
+240547,2019-10-22,2,UEFA Champions League,Group Stage - 3,FT,569,Club Brugge KV,85,Paris Saint Germain,0,5
+240548,2019-10-22,2,UEFA Champions League,Group Stage - 3,FT,645,Galatasaray,541,Real Madrid,0,1
+240553,2019-10-23,2,UEFA Champions League,Group Stage - 3,FT,173,RB Leipzig,596,Zenit Saint Petersburg,2,1
+240554,2019-10-23,2,UEFA Champions League,Group Stage - 3,FT,194,Ajax,49,Chelsea,0,1
+240560,2019-10-23,2,UEFA Champions League,Group Stage - 3,FT,79,Lille,532,Valencia,1,1
+240557,2019-10-23,2,UEFA Champions League,Group Stage - 3,FT,211,Benfica,80,Lyon,2,1
+240558,2019-10-23,2,UEFA Champions League,Group Stage - 3,FT,505,Inter,165,Borussia Dortmund,2,0
+240559,2019-10-23,2,UEFA Champions League,Group Stage - 3,FT,560,Slavia Praha,529,Barcelona,1,2
+240555,2019-10-23,2,UEFA Champions League,Group Stage - 3,FT,571,Red Bull Salzburg,492,Napoli,2,3
+240556,2019-10-23,2,UEFA Champions League,Group Stage - 3,FT,742,Genk,40,Liverpool,1,4
+240562,2019-11-05,2,UEFA Champions League,Group Stage - 4,FT,529,Barcelona,560,Slavia Praha,0,0
+240561,2019-11-05,2,UEFA Champions League,Group Stage - 4,FT,596,Zenit Saint Petersburg,173,RB Leipzig,0,2
+240563,2019-11-05,2,UEFA Champions League,Group Stage - 4,FT,40,Liverpool,742,Genk,2,1
+240567,2019-11-05,2,UEFA Champions League,Group Stage - 4,FT,49,Chelsea,194,Ajax,4,4
+240565,2019-11-05,2,UEFA Champions League,Group Stage - 4,FT,80,Lyon,211,Benfica,3,1
+240566,2019-11-05,2,UEFA Champions League,Group Stage - 4,FT,165,Borussia Dortmund,505,Inter,3,2
+240564,2019-11-05,2,UEFA Champions League,Group Stage - 4,FT,492,Napoli,571,Red Bull Salzburg,1,1
+240568,2019-11-05,2,UEFA Champions League,Group Stage - 4,FT,532,Valencia,79,Lille,4,1
+240569,2019-11-06,2,UEFA Champions League,Group Stage - 4,FT,157,Bayern Munich,553,Olympiakos Piraeus,2,0
+240570,2019-11-06,2,UEFA Champions League,Group Stage - 4,FT,597,Lokomotiv Moscow,496,Juventus,1,2
+240571,2019-11-06,2,UEFA Champions League,Group Stage - 4,FT,85,Paris Saint Germain,569,Club Brugge KV,1,0
+240576,2019-11-06,2,UEFA Champions League,Group Stage - 4,FT,168,Bayer Leverkusen,530,Atletico Madrid,2,1
+240575,2019-11-06,2,UEFA Champions League,Group Stage - 4,FT,499,Atalanta,50,Manchester City,1,1
+240572,2019-11-06,2,UEFA Champions League,Group Stage - 4,FT,541,Real Madrid,645,Galatasaray,6,0
+240573,2019-11-06,2,UEFA Champions League,Group Stage - 4,FT,598,FK Crvena Zvezda,47,Tottenham,0,4
+240574,2019-11-06,2,UEFA Champions League,Group Stage - 4,FT,620,Dinamo Zagreb,550,Shakhtar Donetsk,3,3
+240578,2019-11-26,2,UEFA Champions League,Group Stage - 5,FT,597,Lokomotiv Moscow,168,Bayer Leverkusen,0,2
+240577,2019-11-26,2,UEFA Champions League,Group Stage - 5,FT,645,Galatasaray,569,Club Brugge KV,1,1
+240580,2019-11-26,2,UEFA Champions League,Group Stage - 5,FT,47,Tottenham,553,Olympiakos Piraeus,4,2
+240582,2019-11-26,2,UEFA Champions League,Group Stage - 5,FT,50,Manchester City,550,Shakhtar Donetsk,1,1
+240584,2019-11-26,2,UEFA Champions League,Group Stage - 5,FT,496,Juventus,530,Atletico Madrid,1,0
+240583,2019-11-26,2,UEFA Champions League,Group Stage - 5,FT,499,Atalanta,620,Dinamo Zagreb,2,0
+240579,2019-11-26,2,UEFA Champions League,Group Stage - 5,FT,541,Real Madrid,85,Paris Saint Germain,2,2
+240581,2019-11-26,2,UEFA Champions League,Group Stage - 5,FT,598,FK Crvena Zvezda,157,Bayern Munich,0,6
+240586,2019-11-27,2,UEFA Champions League,Group Stage - 5,FT,532,Valencia,49,Chelsea,2,2
+240585,2019-11-27,2,UEFA Champions League,Group Stage - 5,FT,596,Zenit Saint Petersburg,80,Lyon,2,0
+240587,2019-11-27,2,UEFA Champions League,Group Stage - 5,FT,40,Liverpool,492,Napoli,1,1
+240592,2019-11-27,2,UEFA Champions League,Group Stage - 5,FT,79,Lille,194,Ajax,0,2
+240589,2019-11-27,2,UEFA Champions League,Group Stage - 5,FT,173,RB Leipzig,211,Benfica,2,2
+240590,2019-11-27,2,UEFA Champions League,Group Stage - 5,FT,529,Barcelona,165,Borussia Dortmund,3,1
+240591,2019-11-27,2,UEFA Champions League,Group Stage - 5,FT,560,Slavia Praha,505,Inter,1,3
+240588,2019-11-27,2,UEFA Champions League,Group Stage - 5,FT,742,Genk,571,Red Bull Salzburg,1,4
+240593,2019-12-10,2,UEFA Champions League,Group Stage - 6,FT,492,Napoli,742,Genk,4,0
+240594,2019-12-10,2,UEFA Champions League,Group Stage - 6,FT,571,Red Bull Salzburg,40,Liverpool,0,2
+240599,2019-12-10,2,UEFA Champions League,Group Stage - 6,FT,49,Chelsea,79,Lille,2,1
+240596,2019-12-10,2,UEFA Champions League,Group Stage - 6,FT,80,Lyon,173,RB Leipzig,2,2
+240597,2019-12-10,2,UEFA Champions League,Group Stage - 6,FT,165,Borussia Dortmund,560,Slavia Praha,2,1
+240600,2019-12-10,2,UEFA Champions League,Group Stage - 6,FT,194,Ajax,532,Valencia,0,1
+240595,2019-12-10,2,UEFA Champions League,Group Stage - 6,FT,211,Benfica,596,Zenit Saint Petersburg,3,0
+240598,2019-12-10,2,UEFA Champions League,Group Stage - 6,FT,505,Inter,529,Barcelona,1,2
+240601,2019-12-11,2,UEFA Champions League,Group Stage - 6,FT,550,Shakhtar Donetsk,499,Atalanta,0,3
+240602,2019-12-11,2,UEFA Champions League,Group Stage - 6,FT,620,Dinamo Zagreb,50,Manchester City,1,4
+240603,2019-12-11,2,UEFA Champions League,Group Stage - 6,FT,85,Paris Saint Germain,645,Galatasaray,5,0
+240605,2019-12-11,2,UEFA Champions League,Group Stage - 6,FT,157,Bayern Munich,47,Tottenham,3,1
+240608,2019-12-11,2,UEFA Champions League,Group Stage - 6,FT,168,Bayer Leverkusen,496,Juventus,0,2
+240607,2019-12-11,2,UEFA Champions League,Group Stage - 6,FT,530,Atletico Madrid,597,Lokomotiv Moscow,2,0
+240606,2019-12-11,2,UEFA Champions League,Group Stage - 6,FT,553,Olympiakos Piraeus,598,FK Crvena Zvezda,1,0
+240604,2019-12-11,2,UEFA Champions League,Group Stage - 6,FT,569,Club Brugge KV,541,Real Madrid,1,3
+292852,2020-02-18,2,UEFA Champions League,8th Finals,FT,165,Borussia Dortmund,85,Paris Saint Germain,2,1
+292854,2020-02-18,2,UEFA Champions League,8th Finals,FT,530,Atletico Madrid,40,Liverpool,1,0
+292858,2020-02-19,2,UEFA Champions League,8th Finals,FT,47,Tottenham,173,RB Leipzig,0,1
+292856,2020-02-19,2,UEFA Champions League,8th Finals,FT,499,Atalanta,532,Valencia,4,1
+292860,2020-02-25,2,UEFA Champions League,8th Finals,FT,49,Chelsea,157,Bayern Munich,0,3
+292862,2020-02-25,2,UEFA Champions League,8th Finals,FT,492,Napoli,529,Barcelona,1,1
+292866,2020-02-26,2,UEFA Champions League,8th Finals,FT,80,Lyon,496,Juventus,1,0
+292864,2020-02-26,2,UEFA Champions League,8th Finals,FT,541,Real Madrid,50,Manchester City,1,2
+292859,2020-03-10,2,UEFA Champions League,8th Finals,FT,173,RB Leipzig,47,Tottenham,3,0
+292857,2020-03-10,2,UEFA Champions League,8th Finals,FT,532,Valencia,499,Atalanta,3,4
+292855,2020-03-11,2,UEFA Champions League,8th Finals,AET,40,Liverpool,530,Atletico Madrid,2,3
+292853,2020-03-11,2,UEFA Champions League,8th Finals,FT,85,Paris Saint Germain,165,Borussia Dortmund,2,0
+292865,2020-08-07,2,UEFA Champions League,8th Finals,FT,50,Manchester City,541,Real Madrid,2,1
+292867,2020-08-07,2,UEFA Champions League,8th Finals,FT,496,Juventus,80,Lyon,2,1
+292861,2020-08-08,2,UEFA Champions League,8th Finals,FT,157,Bayern Munich,49,Chelsea,4,1
+292863,2020-08-08,2,UEFA Champions League,8th Finals,FT,529,Barcelona,492,Napoli,3,1
+570966,2020-08-12,2,UEFA Champions League,Quarter-finals,FT,499,Atalanta,85,Paris Saint Germain,1,2
+570967,2020-08-13,2,UEFA Champions League,Quarter-finals,FT,173,RB Leipzig,530,Atletico Madrid,2,1
+585042,2020-08-14,2,UEFA Champions League,Quarter-finals,FT,529,Barcelona,157,Bayern Munich,2,8
+584118,2020-08-15,2,UEFA Champions League,Quarter-finals,FT,50,Manchester City,80,Lyon,1,3
+589000,2020-08-18,2,UEFA Champions League,Semi-finals,FT,173,RB Leipzig,85,Paris Saint Germain,0,3
+589197,2020-08-19,2,UEFA Champions League,Semi-finals,FT,80,Lyon,157,Bayern Munich,0,3
+591151,2020-08-23,2,UEFA Champions League,Final,FT,85,Paris Saint Germain,157,Bayern Munich,0,1

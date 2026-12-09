@@ -1,0 +1,215 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+865411,2022-06-21,2,UEFA Champions League,Preliminary Round,FT,2249,La Fiorita,3342,Inter Club d'Escaldes,1,2
+865410,2022-06-21,2,UEFA Champions League,Preliminary Round,FT,2273,FC Levadia Tallinn,278,Vikingur Reykjavik,1,6
+871876,2022-06-24,2,UEFA Champions League,Preliminary Round,FT,3342,Inter Club d'Escaldes,278,Vikingur Reykjavik,0,1
+866829,2022-07-05,2,UEFA Champions League,1st Qualifying Round,FT,709,Pyunik Yerevan,2246,CFR 1907 Cluj,0,0
+878836,2022-07-05,2,UEFA Champions League,1st Qualifying Round,FT,375,Malmo FF,278,Vikingur Reykjavik,3,2
+866833,2022-07-05,2,UEFA Champions League,1st Qualifying Round,FT,566,Ludogorets,673,Sutjeska,2,0
+866849,2022-07-05,2,UEFA Champions League,1st Qualifying Round,FT,347,Lech Poznan,556,Qarabag,1,0
+866845,2022-07-05,2,UEFA Champions League,1st Qualifying Round,FT,354,The New Saints,583,Linfield,1,0
+866839,2022-07-05,2,UEFA Champions League,1st Qualifying Round,FT,12733,Ballkani,586,FK Zalgiris Vilnius,1,1
+866847,2022-07-05,2,UEFA Champions League,1st Qualifying Round,FT,652,Shamrock Rovers,3884,Hibernians,3,0
+866851,2022-07-05,2,UEFA Champions League,1st Qualifying Round,FT,2265,Shkupi 1927,667,Lincoln Red Imps FC,3,0
+866837,2022-07-06,2,UEFA Champions League,1st Qualifying Round,FT,2259,FK Tobol Kostanay,651,Ferencvarosi TC,0,0
+866843,2022-07-06,2,UEFA Champions League,1st Qualifying Round,FT,327,Bodo/Glimt,701,KI Klaksvik,3,0
+866841,2022-07-06,2,UEFA Champions League,1st Qualifying Round,FT,649,HJK Helsinki,4160,Rīgas FS,1,0
+866835,2022-07-06,2,UEFA Champions League,1st Qualifying Round,FT,578,F91 Dudelange,694,Tirana,1,0
+866853,2022-07-06,2,UEFA Champions League,1st Qualifying Round,FT,588,Zrinjski,568,Sheriff Tiraspol,0,0
+866831,2022-07-06,2,UEFA Champions League,1st Qualifying Round,FT,552,Maribor,392,Shakhter Soligorsk,0,0
+866855,2022-07-06,2,UEFA Champions League,1st Qualifying Round,FT,656,Slovan Bratislava,705,Dinamo Batumi,0,0
+866842,2022-07-12,2,UEFA Champions League,1st Qualifying Round,PEN,4160,Rīgas FS,649,HJK Helsinki,2,1
+866850,2022-07-12,2,UEFA Champions League,1st Qualifying Round,FT,556,Qarabag,347,Lech Poznan,5,1
+866840,2022-07-12,2,UEFA Champions League,1st Qualifying Round,AET,586,FK Zalgiris Vilnius,12733,Ballkani,1,0
+866852,2022-07-12,2,UEFA Champions League,1st Qualifying Round,FT,667,Lincoln Red Imps FC,2265,Shkupi 1927,2,0
+866854,2022-07-12,2,UEFA Champions League,1st Qualifying Round,FT,568,Sheriff Tiraspol,588,Zrinjski,1,0
+866836,2022-07-12,2,UEFA Champions League,1st Qualifying Round,FT,694,Tirana,578,F91 Dudelange,1,2
+866848,2022-07-12,2,UEFA Champions League,1st Qualifying Round,FT,3884,Hibernians,652,Shamrock Rovers,0,0
+866834,2022-07-12,2,UEFA Champions League,1st Qualifying Round,FT,673,Sutjeska,566,Ludogorets,0,1
+878837,2022-07-12,2,UEFA Champions League,1st Qualifying Round,FT,278,Vikingur Reykjavik,375,Malmo FF,3,3
+866832,2022-07-13,2,UEFA Champions League,1st Qualifying Round,FT,392,Shakhter Soligorsk,552,Maribor,0,2
+866844,2022-07-13,2,UEFA Champions League,1st Qualifying Round,FT,701,KI Klaksvik,327,Bodo/Glimt,3,1
+866856,2022-07-13,2,UEFA Champions League,1st Qualifying Round,AET,705,Dinamo Batumi,656,Slovan Bratislava,1,2
+866838,2022-07-13,2,UEFA Champions League,1st Qualifying Round,FT,651,Ferencvarosi TC,2259,FK Tobol Kostanay,5,1
+866830,2022-07-13,2,UEFA Champions League,1st Qualifying Round,PEN,2246,CFR 1907 Cluj,709,Pyunik Yerevan,2,2
+866846,2022-07-13,2,UEFA Champions League,1st Qualifying Round,AET,583,Linfield,354,The New Saints,2,0
+897750,2022-07-19,2,UEFA Champions League,2nd Qualifying Round,FT,556,Qarabag,783,FC Zurich,3,2
+897748,2022-07-19,2,UEFA Champions League,2nd Qualifying Round,FT,586,FK Zalgiris Vilnius,375,Malmo FF,1,0
+897746,2022-07-19,2,UEFA Champions League,2nd Qualifying Round,FT,709,Pyunik Yerevan,578,F91 Dudelange,0,1
+867215,2022-07-19,2,UEFA Champions League,2nd Qualifying Round,FT,397,FC Midtjylland,614,AEK Larnaca,1,1
+897752,2022-07-19,2,UEFA Champions League,2nd Qualifying Round,FT,566,Ludogorets,652,Shamrock Rovers,3,0
+897742,2022-07-19,2,UEFA Champions League,2nd Qualifying Round,FT,583,Linfield,327,Bodo/Glimt,1,0
+897754,2022-07-19,2,UEFA Champions League,2nd Qualifying Round,FT,620,Dinamo Zagreb,2265,Shkupi 1927,2,2
+897756,2022-07-20,2,UEFA Champions League,2nd Qualifying Round,FT,649,HJK Helsinki,567,Plzen,1,2
+867213,2022-07-20,2,UEFA Champions League,2nd Qualifying Round,FT,4195,Maccabi Haifa,553,Olympiakos Piraeus,1,1
+867217,2022-07-20,2,UEFA Champions League,2nd Qualifying Round,FT,572,Dynamo Kyiv,611,Fenerbahçe,0,0
+897740,2022-07-20,2,UEFA Champions League,2nd Qualifying Round,FT,651,Ferencvarosi TC,656,Slovan Bratislava,1,2
+897744,2022-07-20,2,UEFA Champions League,2nd Qualifying Round,FT,552,Maribor,568,Sheriff Tiraspol,0,0
+867216,2022-07-26,2,UEFA Champions League,2nd Qualifying Round,PEN,614,AEK Larnaca,397,FC Midtjylland,1,1
+897757,2022-07-26,2,UEFA Champions League,2nd Qualifying Round,FT,567,Plzen,649,HJK Helsinki,5,0
+897745,2022-07-26,2,UEFA Champions League,2nd Qualifying Round,FT,568,Sheriff Tiraspol,552,Maribor,1,0
+897747,2022-07-26,2,UEFA Champions League,2nd Qualifying Round,FT,578,F91 Dudelange,709,Pyunik Yerevan,1,4
+897753,2022-07-26,2,UEFA Champions League,2nd Qualifying Round,FT,652,Shamrock Rovers,566,Ludogorets,2,1
+897755,2022-07-26,2,UEFA Champions League,2nd Qualifying Round,FT,2265,Shkupi 1927,620,Dinamo Zagreb,0,1
+897743,2022-07-27,2,UEFA Champions League,2nd Qualifying Round,FT,327,Bodo/Glimt,583,Linfield,8,0
+897749,2022-07-27,2,UEFA Champions League,2nd Qualifying Round,FT,375,Malmo FF,586,FK Zalgiris Vilnius,0,2
+867218,2022-07-27,2,UEFA Champions League,2nd Qualifying Round,AET,611,Fenerbahçe,572,Dynamo Kyiv,1,2
+897751,2022-07-27,2,UEFA Champions League,2nd Qualifying Round,AET,783,FC Zurich,556,Qarabag,2,2
+897741,2022-07-27,2,UEFA Champions League,2nd Qualifying Round,FT,656,Slovan Bratislava,651,Ferencvarosi TC,1,4
+867214,2022-07-27,2,UEFA Champions League,2nd Qualifying Round,FT,553,Olympiakos Piraeus,4195,Maccabi Haifa,0,4
+923125,2022-08-02,2,UEFA Champions League,3rd Qualifying Round,FT,568,Sheriff Tiraspol,567,Plzen,1,2
+923123,2022-08-02,2,UEFA Champions League,3rd Qualifying Round,FT,566,Ludogorets,620,Dinamo Zagreb,1,2
+901884,2022-08-02,2,UEFA Champions League,3rd Qualifying Round,FT,91,Monaco,197,PSV Eindhoven,1,1
+901886,2022-08-02,2,UEFA Champions League,3rd Qualifying Round,FT,1393,Union St. Gilloise,257,Rangers,2,0
+923127,2022-08-02,2,UEFA Champions League,3rd Qualifying Round,FT,211,Benfica,397,FC Midtjylland,4,1
+924399,2022-08-03,2,UEFA Champions League,3rd Qualifying Round,FT,327,Bodo/Glimt,586,FK Zalgiris Vilnius,5,0
+924403,2022-08-03,2,UEFA Champions League,3rd Qualifying Round,FT,556,Qarabag,651,Ferencvarosi TC,1,1
+924401,2022-08-03,2,UEFA Champions League,3rd Qualifying Round,FT,4195,Maccabi Haifa,602,Apollon Limassol,4,0
+924405,2022-08-03,2,UEFA Champions League,3rd Qualifying Round,FT,572,Dynamo Kyiv,637,Sturm Graz,1,0
+923129,2022-08-03,2,UEFA Champions League,3rd Qualifying Round,FT,598,FK Crvena Zvezda,709,Pyunik Yerevan,5,0
+924400,2022-08-09,2,UEFA Champions League,3rd Qualifying Round,FT,586,FK Zalgiris Vilnius,327,Bodo/Glimt,1,1
+923126,2022-08-09,2,UEFA Champions League,3rd Qualifying Round,FT,567,Plzen,568,Sheriff Tiraspol,2,1
+924402,2022-08-09,2,UEFA Champions League,3rd Qualifying Round,FT,602,Apollon Limassol,4195,Maccabi Haifa,2,0
+923130,2022-08-09,2,UEFA Champions League,3rd Qualifying Round,FT,709,Pyunik Yerevan,598,FK Crvena Zvezda,0,2
+923128,2022-08-09,2,UEFA Champions League,3rd Qualifying Round,FT,397,FC Midtjylland,211,Benfica,1,3
+923124,2022-08-09,2,UEFA Champions League,3rd Qualifying Round,FT,620,Dinamo Zagreb,566,Ludogorets,4,2
+924404,2022-08-09,2,UEFA Champions League,3rd Qualifying Round,FT,651,Ferencvarosi TC,556,Qarabag,1,3
+901885,2022-08-09,2,UEFA Champions League,3rd Qualifying Round,AET,197,PSV Eindhoven,91,Monaco,3,2
+924406,2022-08-09,2,UEFA Champions League,3rd Qualifying Round,AET,637,Sturm Graz,572,Dynamo Kyiv,1,2
+901887,2022-08-09,2,UEFA Champions League,3rd Qualifying Round,FT,257,Rangers,1393,Union St. Gilloise,3,0
+933169,2022-08-16,2,UEFA Champions League,Play-offs,FT,257,Rangers,197,PSV Eindhoven,2,2
+933167,2022-08-16,2,UEFA Champions League,Play-offs,FT,327,Bodo/Glimt,620,Dinamo Zagreb,1,0
+927410,2022-08-16,2,UEFA Champions League,Play-offs,FT,400,FC Copenhagen,998,Trabzonspor,2,1
+933171,2022-08-17,2,UEFA Champions League,Play-offs,FT,556,Qarabag,567,Plzen,0,0
+933173,2022-08-17,2,UEFA Champions League,Play-offs,FT,572,Dynamo Kyiv,211,Benfica,0,2
+933175,2022-08-17,2,UEFA Champions League,Play-offs,FT,4195,Maccabi Haifa,598,FK Crvena Zvezda,3,2
+933174,2022-08-23,2,UEFA Champions League,Play-offs,FT,211,Benfica,572,Dynamo Kyiv,3,0
+933172,2022-08-23,2,UEFA Champions League,Play-offs,FT,567,Plzen,556,Qarabag,2,1
+933176,2022-08-23,2,UEFA Champions League,Play-offs,FT,598,FK Crvena Zvezda,4195,Maccabi Haifa,2,2
+933170,2022-08-24,2,UEFA Champions League,Play-offs,FT,197,PSV Eindhoven,257,Rangers,0,1
+933168,2022-08-24,2,UEFA Champions League,Play-offs,AET,620,Dinamo Zagreb,327,Bodo/Glimt,4,1
+927411,2022-08-24,2,UEFA Champions League,Play-offs,FT,998,Trabzonspor,400,FC Copenhagen,0,0
+946850,2022-09-06,2,UEFA Champions League,Group G - 1,FT,165,Borussia Dortmund,400,FC Copenhagen,3,0
+946849,2022-09-06,2,UEFA Champions League,Group E - 1,FT,620,Dinamo Zagreb,49,Chelsea,1,0
+946855,2022-09-06,2,UEFA Champions League,Group H - 1,FT,85,Paris Saint Germain,496,Juventus,2,1
+946853,2022-09-06,2,UEFA Champions League,Group F - 1,FT,173,RB Leipzig,550,Shakhtar Donetsk,1,4
+946856,2022-09-06,2,UEFA Champions League,Group H - 1,FT,211,Benfica,4195,Maccabi Haifa,2,0
+946852,2022-09-06,2,UEFA Champions League,Group F - 1,FT,247,Celtic,541,Real Madrid,0,3
+946854,2022-09-06,2,UEFA Champions League,Group G - 1,FT,536,Sevilla,50,Manchester City,0,4
+946851,2022-09-06,2,UEFA Champions League,Group E - 1,FT,571,Red Bull Salzburg,489,AC Milan,1,1
+946858,2022-09-07,2,UEFA Champions League,Group D - 1,FT,169,Eintracht Frankfurt,228,Sporting CP,0,3
+946857,2022-09-07,2,UEFA Champions League,Group A - 1,FT,194,Ajax,257,Rangers,4,0
+946864,2022-09-07,2,UEFA Champions League,Group D - 1,FT,47,Tottenham,81,Marseille,2,0
+946859,2022-09-07,2,UEFA Champions League,Group A - 1,FT,492,Napoli,40,Liverpool,4,1
+946863,2022-09-07,2,UEFA Champions League,Group C - 1,FT,505,Inter,157,Bayern Munich,0,2
+946862,2022-09-07,2,UEFA Champions League,Group C - 1,FT,529,Barcelona,567,Plzen,5,1
+946860,2022-09-07,2,UEFA Champions League,Group B - 1,FT,530,Atletico Madrid,212,FC Porto,2,1
+946861,2022-09-07,2,UEFA Champions League,Group B - 1,FT,569,Club Brugge KV,168,Bayer Leverkusen,1,0
+946866,2022-09-13,2,UEFA Champions League,Group D - 2,FT,228,Sporting CP,47,Tottenham,2,0
+946865,2022-09-13,2,UEFA Champions League,Group C - 2,FT,567,Plzen,505,Inter,0,2
+946867,2022-09-13,2,UEFA Champions League,Group A - 2,FT,40,Liverpool,194,Ajax,2,1
+946872,2022-09-13,2,UEFA Champions League,Group D - 2,FT,81,Marseille,169,Eintracht Frankfurt,0,1
+946871,2022-09-13,2,UEFA Champions League,Group C - 2,FT,157,Bayern Munich,529,Barcelona,2,0
+946870,2022-09-13,2,UEFA Champions League,Group B - 2,FT,168,Bayer Leverkusen,530,Atletico Madrid,2,0
+946869,2022-09-13,2,UEFA Champions League,Group B - 2,FT,212,FC Porto,569,Club Brugge KV,0,4
+946873,2022-09-14,2,UEFA Champions League,Group E - 2,FT,489,AC Milan,620,Dinamo Zagreb,3,1
+946874,2022-09-14,2,UEFA Champions League,Group F - 2,FT,550,Shakhtar Donetsk,247,Celtic,1,1
+946875,2022-09-14,2,UEFA Champions League,Group E - 2,FT,49,Chelsea,571,Red Bull Salzburg,1,1
+946877,2022-09-14,2,UEFA Champions League,Group G - 2,FT,50,Manchester City,165,Borussia Dortmund,2,1
+946868,2022-09-14,2,UEFA Champions League,Group A - 2,FT,257,Rangers,492,Napoli,0,3
+946878,2022-09-14,2,UEFA Champions League,Group G - 2,FT,400,FC Copenhagen,536,Sevilla,0,0
+946879,2022-09-14,2,UEFA Champions League,Group H - 2,FT,496,Juventus,211,Benfica,1,2
+946876,2022-09-14,2,UEFA Champions League,Group F - 2,FT,541,Real Madrid,173,RB Leipzig,2,0
+946880,2022-09-14,2,UEFA Champions League,Group H - 2,FT,4195,Maccabi Haifa,85,Paris Saint Germain,1,3
+946882,2022-10-04,2,UEFA Champions League,Group D - 3,FT,81,Marseille,228,Sporting CP,4,1
+946881,2022-10-04,2,UEFA Champions League,Group C - 3,FT,157,Bayern Munich,567,Plzen,5,0
+946883,2022-10-04,2,UEFA Champions League,Group A - 3,FT,40,Liverpool,257,Rangers,2,0
+946888,2022-10-04,2,UEFA Champions League,Group D - 3,FT,169,Eintracht Frankfurt,47,Tottenham,0,0
+946884,2022-10-04,2,UEFA Champions League,Group A - 3,FT,194,Ajax,492,Napoli,1,6
+946885,2022-10-04,2,UEFA Champions League,Group B - 3,FT,212,FC Porto,168,Bayer Leverkusen,2,0
+946887,2022-10-04,2,UEFA Champions League,Group C - 3,FT,505,Inter,529,Barcelona,1,0
+946886,2022-10-04,2,UEFA Champions League,Group B - 3,FT,569,Club Brugge KV,530,Atletico Madrid,2,0
+946890,2022-10-05,2,UEFA Champions League,Group F - 3,FT,173,RB Leipzig,247,Celtic,3,1
+946889,2022-10-05,2,UEFA Champions League,Group E - 3,FT,571,Red Bull Salzburg,620,Dinamo Zagreb,1,0
+946891,2022-10-05,2,UEFA Champions League,Group E - 3,FT,49,Chelsea,489,AC Milan,3,0
+946893,2022-10-05,2,UEFA Champions League,Group G - 3,FT,50,Manchester City,400,FC Copenhagen,5,0
+946896,2022-10-05,2,UEFA Champions League,Group H - 3,FT,211,Benfica,85,Paris Saint Germain,1,1
+946895,2022-10-05,2,UEFA Champions League,Group H - 3,FT,496,Juventus,4195,Maccabi Haifa,3,1
+946894,2022-10-05,2,UEFA Champions League,Group G - 3,FT,536,Sevilla,165,Borussia Dortmund,1,4
+946892,2022-10-05,2,UEFA Champions League,Group F - 3,FT,541,Real Madrid,550,Shakhtar Donetsk,2,1
+946897,2022-10-11,2,UEFA Champions League,Group G - 4,FT,400,FC Copenhagen,50,Manchester City,0,0
+946898,2022-10-11,2,UEFA Champions League,Group H - 4,FT,4195,Maccabi Haifa,496,Juventus,2,0
+946904,2022-10-11,2,UEFA Champions League,Group H - 4,FT,85,Paris Saint Germain,211,Benfica,1,1
+946903,2022-10-11,2,UEFA Champions League,Group G - 4,FT,165,Borussia Dortmund,536,Sevilla,1,1
+946902,2022-10-11,2,UEFA Champions League,Group F - 4,FT,247,Celtic,173,RB Leipzig,0,2
+946900,2022-10-11,2,UEFA Champions League,Group E - 4,FT,489,AC Milan,49,Chelsea,0,2
+946901,2022-10-11,2,UEFA Champions League,Group F - 4,FT,550,Shakhtar Donetsk,541,Real Madrid,1,1
+946899,2022-10-11,2,UEFA Champions League,Group E - 4,FT,620,Dinamo Zagreb,571,Red Bull Salzburg,1,1
+946905,2022-10-12,2,UEFA Champions League,Group A - 4,FT,492,Napoli,194,Ajax,4,2
+946906,2022-10-12,2,UEFA Champions League,Group B - 4,FT,530,Atletico Madrid,569,Club Brugge KV,0,0
+946911,2022-10-12,2,UEFA Champions League,Group D - 4,FT,47,Tottenham,169,Eintracht Frankfurt,3,2
+946908,2022-10-12,2,UEFA Champions League,Group B - 4,FT,168,Bayer Leverkusen,212,FC Porto,0,3
+946912,2022-10-12,2,UEFA Champions League,Group D - 4,FT,228,Sporting CP,81,Marseille,0,2
+946907,2022-10-12,2,UEFA Champions League,Group A - 4,FT,257,Rangers,40,Liverpool,1,7
+946909,2022-10-12,2,UEFA Champions League,Group C - 4,FT,529,Barcelona,505,Inter,3,3
+946910,2022-10-12,2,UEFA Champions League,Group C - 4,FT,567,Plzen,157,Bayern Munich,2,4
+946914,2022-10-25,2,UEFA Champions League,Group G - 5,FT,536,Sevilla,400,FC Copenhagen,3,0
+946913,2022-10-25,2,UEFA Champions League,Group E - 5,FT,571,Red Bull Salzburg,49,Chelsea,1,2
+946919,2022-10-25,2,UEFA Champions League,Group H - 5,FT,85,Paris Saint Germain,4195,Maccabi Haifa,7,2
+946918,2022-10-25,2,UEFA Champions League,Group G - 5,FT,165,Borussia Dortmund,50,Manchester City,0,0
+946917,2022-10-25,2,UEFA Champions League,Group F - 5,FT,173,RB Leipzig,541,Real Madrid,3,2
+946920,2022-10-25,2,UEFA Champions League,Group H - 5,FT,211,Benfica,496,Juventus,4,3
+946916,2022-10-25,2,UEFA Champions League,Group F - 5,FT,247,Celtic,550,Shakhtar Donetsk,1,1
+946915,2022-10-25,2,UEFA Champions League,Group E - 5,FT,620,Dinamo Zagreb,489,AC Milan,0,4
+946922,2022-10-26,2,UEFA Champions League,Group C - 5,FT,505,Inter,567,Plzen,4,0
+946921,2022-10-26,2,UEFA Champions League,Group B - 5,FT,569,Club Brugge KV,212,FC Porto,0,4
+946927,2022-10-26,2,UEFA Champions League,Group D - 5,FT,47,Tottenham,228,Sporting CP,1,1
+946928,2022-10-26,2,UEFA Champions League,Group D - 5,FT,169,Eintracht Frankfurt,81,Marseille,2,1
+946924,2022-10-26,2,UEFA Champions League,Group A - 5,FT,194,Ajax,40,Liverpool,0,3
+946923,2022-10-26,2,UEFA Champions League,Group A - 5,FT,492,Napoli,257,Rangers,3,0
+946926,2022-10-26,2,UEFA Champions League,Group C - 5,FT,529,Barcelona,157,Bayern Munich,0,3
+946925,2022-10-26,2,UEFA Champions League,Group B - 5,FT,530,Atletico Madrid,168,Bayer Leverkusen,2,2
+946930,2022-11-01,2,UEFA Champions League,Group B - 6,FT,168,Bayer Leverkusen,569,Club Brugge KV,0,0
+946929,2022-11-01,2,UEFA Champions League,Group B - 6,FT,212,FC Porto,530,Atletico Madrid,2,1
+946931,2022-11-01,2,UEFA Champions League,Group A - 6,FT,40,Liverpool,492,Napoli,2,0
+946936,2022-11-01,2,UEFA Champions League,Group D - 6,FT,81,Marseille,47,Tottenham,1,2
+946933,2022-11-01,2,UEFA Champions League,Group C - 6,FT,157,Bayern Munich,505,Inter,2,0
+946935,2022-11-01,2,UEFA Champions League,Group D - 6,FT,228,Sporting CP,169,Eintracht Frankfurt,1,2
+946932,2022-11-01,2,UEFA Champions League,Group A - 6,FT,257,Rangers,194,Ajax,1,3
+946934,2022-11-01,2,UEFA Champions League,Group C - 6,FT,567,Plzen,529,Barcelona,2,4
+946937,2022-11-02,2,UEFA Champions League,Group F - 6,FT,541,Real Madrid,247,Celtic,5,1
+946938,2022-11-02,2,UEFA Champions League,Group F - 6,FT,550,Shakhtar Donetsk,173,RB Leipzig,0,4
+946939,2022-11-02,2,UEFA Champions League,Group E - 6,FT,49,Chelsea,620,Dinamo Zagreb,2,1
+946941,2022-11-02,2,UEFA Champions League,Group G - 6,FT,50,Manchester City,536,Sevilla,3,1
+946942,2022-11-02,2,UEFA Champions League,Group G - 6,FT,400,FC Copenhagen,165,Borussia Dortmund,1,1
+946940,2022-11-02,2,UEFA Champions League,Group E - 6,FT,489,AC Milan,571,Red Bull Salzburg,4,0
+946943,2022-11-02,2,UEFA Champions League,Group H - 6,FT,496,Juventus,85,Paris Saint Germain,1,2
+946944,2022-11-02,2,UEFA Champions League,Group H - 6,FT,4195,Maccabi Haifa,211,Benfica,1,6
+971795,2023-02-14,2,UEFA Champions League,Round of 16,FT,85,Paris Saint Germain,157,Bayern Munich,0,1
+971793,2023-02-14,2,UEFA Champions League,Round of 16,FT,489,AC Milan,47,Tottenham,1,0
+971799,2023-02-15,2,UEFA Champions League,Round of 16,FT,165,Borussia Dortmund,49,Chelsea,1,0
+971797,2023-02-15,2,UEFA Champions League,Round of 16,FT,569,Club Brugge KV,211,Benfica,0,2
+971801,2023-02-21,2,UEFA Champions League,Round of 16,FT,40,Liverpool,541,Real Madrid,2,5
+971803,2023-02-21,2,UEFA Champions League,Round of 16,FT,169,Eintracht Frankfurt,492,Napoli,0,2
+971805,2023-02-22,2,UEFA Champions League,Round of 16,FT,173,RB Leipzig,50,Manchester City,1,1
+971807,2023-02-22,2,UEFA Champions League,Round of 16,FT,505,Inter,212,FC Porto,1,0
+971800,2023-03-07,2,UEFA Champions League,Round of 16,FT,49,Chelsea,165,Borussia Dortmund,2,0
+971798,2023-03-07,2,UEFA Champions League,Round of 16,FT,211,Benfica,569,Club Brugge KV,5,1
+971794,2023-03-08,2,UEFA Champions League,Round of 16,FT,47,Tottenham,489,AC Milan,0,0
+971796,2023-03-08,2,UEFA Champions League,Round of 16,FT,157,Bayern Munich,85,Paris Saint Germain,2,0
+971806,2023-03-14,2,UEFA Champions League,Round of 16,FT,50,Manchester City,173,RB Leipzig,7,0
+971808,2023-03-14,2,UEFA Champions League,Round of 16,FT,212,FC Porto,505,Inter,0,0
+971804,2023-03-15,2,UEFA Champions League,Round of 16,FT,492,Napoli,169,Eintracht Frankfurt,3,0
+971802,2023-03-15,2,UEFA Champions League,Round of 16,FT,541,Real Madrid,40,Liverpool,1,0
+1016057,2023-04-11,2,UEFA Champions League,Quarter-finals,FT,50,Manchester City,157,Bayern Munich,3,0
+1016055,2023-04-11,2,UEFA Champions League,Quarter-finals,FT,211,Benfica,505,Inter,0,2
+1016061,2023-04-12,2,UEFA Champions League,Quarter-finals,FT,489,AC Milan,492,Napoli,1,0
+1016059,2023-04-12,2,UEFA Champions League,Quarter-finals,FT,541,Real Madrid,49,Chelsea,2,0
+1016060,2023-04-18,2,UEFA Champions League,Quarter-finals,FT,49,Chelsea,541,Real Madrid,0,2
+1016062,2023-04-18,2,UEFA Champions League,Quarter-finals,FT,492,Napoli,489,AC Milan,1,1
+1016058,2023-04-19,2,UEFA Champions League,Quarter-finals,FT,157,Bayern Munich,50,Manchester City,1,1
+1016056,2023-04-19,2,UEFA Champions League,Quarter-finals,FT,505,Inter,211,Benfica,3,3
+1022981,2023-05-09,2,UEFA Champions League,Semi-finals,FT,541,Real Madrid,50,Manchester City,1,1
+1022983,2023-05-10,2,UEFA Champions League,Semi-finals,FT,489,AC Milan,505,Inter,0,2
+1022984,2023-05-16,2,UEFA Champions League,Semi-finals,FT,505,Inter,489,AC Milan,1,0
+1022982,2023-05-17,2,UEFA Champions League,Semi-finals,FT,50,Manchester City,541,Real Madrid,4,0
+1027909,2023-06-10,2,UEFA Champions League,Final,FT,50,Manchester City,505,Inter,1,0

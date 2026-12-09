@@ -1,0 +1,418 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1036939,2023-07-12,848,UEFA Europa Conference League,1st Qualifying Round,FT,578,F91 Dudelange,3843,St Patrick's Athl.,2,1
+1036941,2023-07-12,848,UEFA Europa Conference League,1st Qualifying Round,FT,678,B36 Torshavn,3528,Paide,0,0
+1036985,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,709,Pyunik Yerevan,2274,Trans Narva,2,0
+1036989,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,2259,FK Tobol Kostanay,1169,Honka,2,1
+1036968,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,3342,Inter Club d'Escaldes,580,Vikingur Gota,2,1
+1036951,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,3683,Ararat-Armenia,3327,Egnatia Rrogozhinë,1,1
+1036983,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,3554,Žilina,2273,FC Levadia Tallinn,2,1
+1036993,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,4196,Makedonija GjP,4160,Rīgas FS,0,1
+1036977,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,2080,Haka,697,Crusaders FC,2,2
+1036987,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,3874,Panevėžys,691,Milsami Orhei,2,2
+1036966,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,16135,Magpies,584,Dundalk,0,0
+1036955,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,582,Alashkert,3742,Arsenal Tivat,1,1
+1036948,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,615,NK Domzale,696,Balzan FC,1,4
+1036953,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,685,Torpedo Kutaisi,679,FK Sarajevo,2,2
+1036943,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,2264,Gzira United,5352,Glentoran,2,2
+1036937,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,3861,Hegelmann Litauen,2265,Shkupi 1927,0,5
+1036981,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,10124,Riga,278,Vikingur Reykjavik,2,0
+1036995,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,14393,Dukagjini,10125,Europa,2,1
+1036969,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,658,Progres Niederkorn,12772,Gjilani,2,2
+1036935,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,2191,Penybont,591,FC Santa Coloma,1,1
+1036991,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,2257,Dunajska Streda,3499,Dila,2,1
+1036973,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,272,KA Akureyri,357,GAP Connah S Quay FC,2,0
+1036975,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,609,Shkendija,2194,Haverfordwest County AFC,1,0
+1036949,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,660,FC Vaduz,387,Neman,1,2
+1036963,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,694,Tirana,705,Dinamo Batumi,1,1
+1036979,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,4133,HB Torshavn,670,Derry City,0,0
+1036957,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,654,Zeljeznicar Sarajevo,394,Dinamo Minsk,2,2
+1036945,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,673,Sutjeska,5298,Cosmos,1,0
+1036971,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,583,Linfield,3339,Vllaznia Shkodër,3,1
+1036959,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,2249,La Fiorita,4633,Zimbru,1,1
+1036961,2023-07-13,848,UEFA Europa Conference League,1st Qualifying Round,FT,552,Maribor,2277,Birkirkara,1,1
+1036947,2023-07-18,848,UEFA Europa Conference League,1st Qualifying Round,AET,696,Balzan FC,615,NK Domzale,1,3
+1036936,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,AET,591,FC Santa Coloma,2191,Penybont,2,0
+1036962,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,2277,Birkirkara,552,Maribor,1,2
+1036996,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,10125,Europa,14393,Dukagjini,2,3
+1036986,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,2274,Trans Narva,709,Pyunik Yerevan,0,3
+1036942,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,3528,Paide,678,B36 Torshavn,0,2
+1036994,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,4160,Rīgas FS,4196,Makedonija GjP,4,1
+1036988,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,691,Milsami Orhei,3874,Panevėžys,0,1
+1036990,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,1169,Honka,2259,FK Tobol Kostanay,0,0
+1036984,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,2273,FC Levadia Tallinn,3554,Žilina,1,2
+1036958,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,394,Dinamo Minsk,654,Zeljeznicar Sarajevo,1,2
+1036964,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,705,Dinamo Batumi,694,Tirana,1,2
+1036992,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,3499,Dila,2257,Dunajska Streda,2,0
+1036960,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,4633,Zimbru,2249,La Fiorita,1,0
+1036974,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,357,GAP Connah S Quay FC,272,KA Akureyri,0,2
+1036950,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,387,Neman,660,FC Vaduz,1,1
+1036967,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,580,Vikingur Gota,3342,Inter Club d'Escaldes,1,1
+1036952,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,PEN,3327,Egnatia Rrogozhinë,3683,Ararat-Armenia,4,4
+1036970,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,12772,Gjilani,658,Progres Niederkorn,0,2
+1036956,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,3742,Arsenal Tivat,582,Alashkert,1,6
+1036944,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,PEN,5352,Glentoran,2264,Gzira United,1,1
+1036982,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,278,Vikingur Reykjavik,10124,Riga,1,0
+1036965,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,584,Dundalk,16135,Magpies,3,1
+1036980,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,670,Derry City,4133,HB Torshavn,1,0
+1036976,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,PEN,2194,Haverfordwest County AFC,609,Shkendija,1,0
+1036972,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,3339,Vllaznia Shkodër,583,Linfield,1,0
+1036940,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,3843,St Patrick's Athl.,578,F91 Dudelange,2,3
+1036946,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,5298,Cosmos,673,Sutjeska,1,1
+1036954,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,PEN,679,FK Sarajevo,685,Torpedo Kutaisi,1,1
+1036978,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,697,Crusaders FC,2080,Haka,1,0
+1036938,2023-07-20,848,UEFA Europa Conference League,1st Qualifying Round,FT,2265,Shkupi 1927,3861,Hegelmann Litauen,0,0
+1074574,2023-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3345,Atlètic Club d'Escaldes,708,Partizani,0,1
+1081851,2023-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,354,The New Saints,11907,Swift Hesperange,1,1
+1081853,2023-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4626,Hamrun Spartans,2262,Dinamo Tbilisi,2,1
+1081855,2023-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,700,Tre Penne,4153,Valmiera / BSS,0,3
+1081857,2023-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,12733,Ballkani,5354,Larne,3,0
+1074576,2023-07-26,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4346,Struga,579,Buducnost Podgorica,1,0
+1081877,2023-07-26,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4160,Rīgas FS,13976,Sabah FA,0,2
+1081859,2023-07-26,848,UEFA Europa Conference League,2nd Qualifying Round,FT,397,Midtjylland,658,Progres Niederkorn,2,0
+1037569,2023-07-26,848,UEFA Europa Conference League,2nd Qualifying Round,FT,1426,CSKA 1948,559,FCSB,0,1
+1081908,2023-07-26,848,UEFA Europa Conference League,2nd Qualifying Round,FT,387,Neman,696,Balzan FC,2,0
+1081861,2023-07-26,848,UEFA Europa Conference League,2nd Qualifying Round,FT,611,Fenerbahçe,4633,Zimbru,5,0
+1081869,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,582,Alashkert,2392,Debreceni VSC,0,1
+1037565,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,692,Ordabasy,339,Legia Warszawa,2,2
+1081874,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3342,Inter Club d'Escaldes,249,Hibernian,2,1
+1081891,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3683,Ararat-Armenia,1123,Aris Thessalonikis,1,1
+1037573,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,327,Bodo/Glimt,3714,Bohemians 1905,3,0
+1037595,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,627,Qabala,3402,Omonia Nicosia,2,3
+1037559,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,364,Djurgardens IF,644,FC Luzern,1,2
+1081895,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,374,Kalmar FF,709,Pyunik Yerevan,1,2
+1037583,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,567,Plzen,14281,Drita,0,0
+1081899,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,651,Ferencvarosi TC,652,Shamrock Rovers,4,0
+1081887,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,685,Torpedo Kutaisi,4563,Aktobe,1,4
+1037587,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,853,CSKA Sofia,2585,Sepsi OSK Sfantu Gheorghe,0,2
+1037567,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2247,Apoel Nicosia,702,Vojvodina,2,1
+1081865,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2264,Gzira United,578,F91 Dudelange,2,0
+1037575,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4135,Auda,1120,Spartak Trnava,1,1
+1081897,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,5111,Kecskeméti TE,10124,Riga,2,1
+1081903,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,551,FC Basel 1893,2259,FK Tobol Kostanay,1,3
+1037589,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,604,Maccabi Tel Aviv,2271,Petrocub,3,0
+1037593,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,619,PAOK,657,Beitar Jerusalem,0,0
+1081905,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,684,FC Differdange 03,552,Maribor,1,1
+1081901,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,1121,Vorskla Poltava,3499,Dila,2,1
+1037563,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2246,CFR 1907 Cluj,3563,Adana Demirspor,1,1
+1074578,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2596,Farul Constanta,2276,FC Urartu,3,2
+1081871,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,272,KA Akureyri,584,Dundalk,3,1
+1037591,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,385,Torpedo Zhodino,614,AEK Larnaca,2,3
+1037579,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,415,Twente,363,Hammarby FF,1,0
+1081909,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,549,Beşiktaş,694,Tirana,3,1
+1081893,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,563,Hapoel Beer Sheva,3874,Panevėžys,1,0
+1037581,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,569,Club Brugge KV,406,Aarhus,3,0
+1037577,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,616,NK Osijek,2414,Zalaegerszegi TE,1,0
+1081911,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,631,Gent,3554,Žilina,5,1
+1081875,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,678,B36 Torshavn,2194,Haverfordwest County AFC,2,1
+1037561,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4360,Celje,224,Vitória SC,3,4
+1081864,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,14393,Dukagjini,561,HNK Rijeka,0,1
+1037571,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,347,Lech Poznan,3872,Kauno Žalgiris,3,1
+1037585,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,601,Austria Vienna,3364,Borac Banja Luka,1,0
+1081881,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,583,Linfield,348,Pogon Szczecin,2,5
+1081879,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,670,Derry City,1165,KuPS,2,1
+1081883,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,654,Zeljeznicar Sarajevo,2270,Neftchi Baku,2,2
+1081867,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,673,Sutjeska,591,FC Santa Coloma,2,0
+1081885,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,697,Crusaders FC,331,Rosenborg,2,2
+1081889,2023-07-27,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2265,Shkupi 1927,646,Levski Sofia,0,2
+1081856,2023-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4153,Valmiera / BSS,700,Tre Penne,7,0
+1081907,2023-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,696,Balzan FC,387,Neman,0,0
+1081862,2023-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4633,Zimbru,611,Fenerbahçe,0,4
+1081852,2023-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,11907,Swift Hesperange,354,The New Saints,3,2
+1074575,2023-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,708,Partizani,3345,Atlètic Club d'Escaldes,4,1
+1074577,2023-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,579,Buducnost Podgorica,4346,Struga,3,4
+1037592,2023-08-02,848,UEFA Europa Conference League,2nd Qualifying Round,FT,614,AEK Larnaca,385,Torpedo Zhodino,1,1
+1081866,2023-08-02,848,UEFA Europa Conference League,2nd Qualifying Round,FT,578,F91 Dudelange,2264,Gzira United,2,1
+1081904,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2259,FK Tobol Kostanay,551,FC Basel 1893,1,2
+1081868,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,AET,591,FC Santa Coloma,673,Sutjeska,3,0
+1081896,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,709,Pyunik Yerevan,374,Kalmar FF,2,1
+1037576,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,1120,Spartak Trnava,4135,Auda,4,1
+1081882,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,348,Pogon Szczecin,583,Linfield,3,2
+1081880,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,1165,KuPS,670,Derry City,3,3
+1081854,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2262,Dinamo Tbilisi,4626,Hamrun Spartans,0,1
+1074579,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2276,FC Urartu,2596,Farul Constanta,2,3
+1037572,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3872,Kauno Žalgiris,347,Lech Poznan,1,2
+1081894,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3874,Panevėžys,563,Hapoel Beer Sheva,1,1
+1081888,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4563,Aktobe,685,Torpedo Kutaisi,1,2
+1081878,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,13976,Sabah FA,4160,Rīgas FS,2,1
+1037578,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2414,Zalaegerszegi TE,616,NK Osijek,1,2
+1081886,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,AET,331,Rosenborg,697,Crusaders FC,3,2
+1081890,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,646,Levski Sofia,2265,Shkupi 1927,1,0
+1081884,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2270,Neftchi Baku,654,Zeljeznicar Sarajevo,2,0
+1037590,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2271,Petrocub,604,Maccabi Tel Aviv,0,2
+1037588,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2585,Sepsi OSK Sfantu Gheorghe,853,CSKA Sofia,4,0
+1037596,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3402,Omonia Nicosia,627,Qabala,4,1
+1081902,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3499,Dila,1121,Vorskla Poltava,3,1
+1081898,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,AET,10124,Riga,5111,Kecskeméti TE,3,1
+1037574,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3714,Bohemians 1905,327,Bodo/Glimt,2,4
+1037594,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,657,Beitar Jerusalem,619,PAOK,1,4
+1081860,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,AET,658,Progres Niederkorn,397,Midtjylland,2,1
+1037580,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,AET,363,Hammarby FF,415,Twente,1,1
+1037582,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,406,Aarhus,569,Club Brugge KV,1,0
+1081910,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,694,Tirana,549,Beşiktaş,0,2
+1037568,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,702,Vojvodina,2247,Apoel Nicosia,1,2
+1081912,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3554,Žilina,631,Gent,2,5
+1037564,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3563,Adana Demirspor,2246,CFR 1907 Cluj,2,1
+1037584,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,14281,Drita,567,Plzen,1,2
+1081873,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,249,Hibernian,3342,Inter Club d'Escaldes,6,1
+1081863,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,561,HNK Rijeka,14393,Dukagjini,6,1
+1081892,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,1123,Aris Thessalonikis,3683,Ararat-Armenia,1,0
+1081906,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,AET,552,Maribor,684,FC Differdange 03,4,3
+1037570,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,559,FCSB,1426,CSKA 1948,3,2
+1037586,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3364,Borac Banja Luka,601,Austria Vienna,1,2
+1081858,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,5354,Larne,12733,Ballkani,1,4
+1081872,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,584,Dundalk,272,KA Akureyri,2,2
+1037560,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,644,FC Luzern,364,Djurgardens IF,1,1
+1081876,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,AET,2194,Haverfordwest County AFC,678,B36 Torshavn,1,1
+1037566,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,339,Legia Warszawa,692,Ordabasy,3,2
+1081900,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,FT,652,Shamrock Rovers,651,Ferencvarosi TC,0,2
+1081870,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,PEN,2392,Debreceni VSC,582,Alashkert,1,2
+1037562,2023-08-03,848,UEFA Europa Conference League,2nd Qualifying Round,PEN,224,Vitória SC,4360,Celje,0,1
+1105037,2023-08-09,848,UEFA Europa Conference League,3rd Qualifying Round,FT,614,AEK Larnaca,604,Maccabi Tel Aviv,1,1
+1105061,2023-08-09,848,UEFA Europa Conference League,3rd Qualifying Round,FT,631,Gent,348,Pogon Szczecin,5,0
+1105081,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2259,FK Tobol Kostanay,670,Derry City,1,0
+1102879,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,4346,Struga,11907,Swift Hesperange,3,1
+1105077,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,327,Bodo/Glimt,709,Pyunik Yerevan,3,0
+1105039,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,13976,Sabah FA,573,FK Partizan,2,0
+1105083,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,331,Rosenborg,254,Heart Of Midlothian,2,1
+1105031,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,339,Legia Warszawa,601,Austria Vienna,1,2
+1105065,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,567,Plzen,2264,Gzira United,4,0
+1105045,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,591,FC Santa Coloma,201,AZ Alkmaar,0,1
+1105050,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2270,Neftchi Baku,549,Beşiktaş,1,3
+1105041,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2585,Sepsi OSK Sfantu Gheorghe,4563,Aktobe,1,1
+1105051,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3402,Omonia Nicosia,397,Midtjylland,1,0
+1105069,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3499,Dila,2247,Apoel Nicosia,0,2
+1102877,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,4153,Valmiera / BSS,708,Partizani,1,2
+1105033,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,563,Hapoel Beer Sheva,646,Levski Sofia,0,0
+1105071,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2596,Farul Constanta,687,Flora Tallinn,3,0
+1105075,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,4626,Hamrun Spartans,651,Ferencvarosi TC,1,6
+1094644,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,240,Arouca,319,Brann,2,1
+1105035,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,347,Lech Poznan,1120,Spartak Trnava,2,1
+1105055,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,415,Twente,10124,Riga,2,0
+1105067,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,569,Club Brugge KV,272,KA Akureyri,5,1
+1105057,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,611,Fenerbahçe,552,Maribor,3,1
+1105053,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,678,B36 Torshavn,561,HNK Rijeka,1,3
+1105059,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3563,Adana Demirspor,616,NK Osijek,5,1
+1105047,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,4360,Celje,387,Neman,1,0
+1105085,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,1123,Aris Thessalonikis,572,Dynamo Kyiv,1,0
+1105063,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,249,Hibernian,644,FC Luzern,3,1
+1105079,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,559,FCSB,398,FC Nordsjaelland,0,0
+1105073,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,12733,Ballkani,667,Lincoln Red Imps FC,2,0
+1105087,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,608,HNK Hajduk Split,619,PAOK,0,0
+1105043,2023-08-10,848,UEFA Europa Conference League,3rd Qualifying Round,FT,781,Rapid Vienna,2392,Debreceni VSC,0,0
+1105072,2023-08-16,848,UEFA Europa Conference League,3rd Qualifying Round,FT,687,Flora Tallinn,2596,Farul Constanta,0,2
+1105062,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,348,Pogon Szczecin,631,Gent,2,1
+1105074,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,667,Lincoln Red Imps FC,12733,Ballkani,1,3
+1105078,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,709,Pyunik Yerevan,327,Bodo/Glimt,0,3
+1105042,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,4563,Aktobe,2585,Sepsi OSK Sfantu Gheorghe,0,1
+1094645,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,319,Brann,240,Arouca,3,1
+1105080,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,398,FC Nordsjaelland,559,FCSB,2,0
+1105086,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,PEN,572,Dynamo Kyiv,1123,Aris Thessalonikis,2,1
+1105032,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,601,Austria Vienna,339,Legia Warszawa,3,5
+1105038,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,604,Maccabi Tel Aviv,614,AEK Larnaca,1,0
+1105034,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,646,Levski Sofia,563,Hapoel Beer Sheva,2,1
+1105076,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,651,Ferencvarosi TC,4626,Hamrun Spartans,2,1
+1105070,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2247,Apoel Nicosia,3499,Dila,1,0
+1105066,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2264,Gzira United,567,Plzen,0,2
+1105056,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,10124,Riga,415,Twente,0,3
+1105088,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,619,PAOK,608,HNK Hajduk Split,3,0
+1105052,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,397,Midtjylland,3402,Omonia Nicosia,5,1
+1105068,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,272,KA Akureyri,569,Club Brugge KV,1,5
+1105048,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,387,Neman,4360,Celje,1,4
+1105049,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,549,Beşiktaş,2270,Neftchi Baku,2,1
+1105060,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,616,NK Osijek,3563,Adana Demirspor,3,2
+1102878,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,708,Partizani,4153,Valmiera / BSS,1,0
+1105036,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,1120,Spartak Trnava,347,Lech Poznan,3,1
+1102880,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,11907,Swift Hesperange,4346,Struga,2,1
+1105058,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,552,Maribor,611,Fenerbahçe,0,3
+1105054,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,561,HNK Rijeka,678,B36 Torshavn,2,0
+1105046,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,201,AZ Alkmaar,591,FC Santa Coloma,2,0
+1105084,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,254,Heart Of Midlothian,331,Rosenborg,3,1
+1105064,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,644,FC Luzern,249,Hibernian,2,2
+1105082,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,PEN,670,Derry City,2259,FK Tobol Kostanay,1,0
+1105040,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,PEN,573,FK Partizan,13976,Sabah FA,2,0
+1105044,2023-08-17,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2392,Debreceni VSC,781,Rapid Vienna,0,5
+1119770,2023-08-23,848,UEFA Europa Conference League,Play-offs,FT,1120,Spartak Trnava,3623,Dnipro-1,1,1
+1119732,2023-08-23,848,UEFA Europa Conference League,Play-offs,FT,249,Hibernian,66,Aston Villa,0,5
+1119772,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,562,FC Astana,708,Partizani,1,0
+1119730,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,2259,FK Tobol Kostanay,567,Plzen,1,2
+1119778,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,4346,Struga,276,Breidablik,0,1
+1119774,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,586,FK Zalgiris Vilnius,651,Ferencvarosi TC,0,4
+1119736,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,398,FC Nordsjaelland,573,FK Partizan,5,0
+1119724,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,572,Dynamo Kyiv,549,Beşiktaş,2,3
+1119740,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,604,Maccabi Tel Aviv,4360,Celje,4,1
+1119722,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,611,Fenerbahçe,415,Twente,5,1
+1119742,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,646,Levski Sofia,169,Eintracht Frankfurt,1,1
+1119746,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,781,Rapid Vienna,502,Fiorentina,1,0
+1119728,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,2585,Sepsi OSK Sfantu Gheorghe,327,Bodo/Glimt,2,2
+1119776,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,2596,Farul Constanta,649,HJK Helsinki,2,1
+1119748,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,79,Lille,561,HNK Rijeka,2,1
+1119720,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,397,FC Midtjylland,339,Legia Warszawa,3,3
+1119744,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,631,Gent,2247,Apoel Nicosia,2,0
+1119780,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,742,Genk,3563,Adana Demirspor,2,1
+1119738,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,727,Osasuna,569,Club Brugge KV,1,2
+1119726,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,201,AZ Alkmaar,319,Brann,1,1
+1119734,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,254,Heart Of Midlothian,619,PAOK,1,2
+1119782,2023-08-24,848,UEFA Europa Conference League,Play-offs,FT,12733,Ballkani,388,Bate Borisov,4,1
+1119729,2023-08-31,848,UEFA Europa Conference League,Play-offs,AET,327,Bodo/Glimt,2585,Sepsi OSK Sfantu Gheorghe,3,2
+1119777,2023-08-31,848,UEFA Europa Conference League,Play-offs,FT,649,HJK Helsinki,2596,Farul Constanta,2,0
+1119779,2023-08-31,848,UEFA Europa Conference League,Play-offs,FT,276,Breidablik,4346,Struga,1,0
+1119727,2023-08-31,848,UEFA Europa Conference League,Play-offs,PEN,319,Brann,201,AZ Alkmaar,3,3
+1119723,2023-08-31,848,UEFA Europa Conference League,Play-offs,FT,415,Twente,611,Fenerbahçe,0,1
+1119731,2023-08-31,848,UEFA Europa Conference League,Play-offs,FT,567,Plzen,2259,FK Tobol Kostanay,3,0
+1119745,2023-08-31,848,UEFA Europa Conference League,Play-offs,FT,2247,Apoel Nicosia,631,Gent,1,2
+1119735,2023-08-31,848,UEFA Europa Conference League,Play-offs,FT,619,PAOK,254,Heart Of Midlothian,4,0
+1119783,2023-08-31,848,UEFA Europa Conference League,Play-offs,FT,388,Bate Borisov,12733,Ballkani,1,0
+1119747,2023-08-31,848,UEFA Europa Conference League,Play-offs,FT,502,Fiorentina,781,Rapid Vienna,2,0
+1119725,2023-08-31,848,UEFA Europa Conference League,Play-offs,FT,549,Beşiktaş,572,Dynamo Kyiv,1,0
+1119775,2023-08-31,848,UEFA Europa Conference League,Play-offs,FT,651,Ferencvarosi TC,586,FK Zalgiris Vilnius,3,0
+1119773,2023-08-31,848,UEFA Europa Conference League,Play-offs,FT,708,Partizani,562,FC Astana,1,1
+1119781,2023-08-31,848,UEFA Europa Conference League,Play-offs,PEN,3563,Adana Demirspor,742,Genk,1,0
+1119771,2023-08-31,848,UEFA Europa Conference League,Play-offs,AET,3623,Dnipro-1,1120,Spartak Trnava,1,2
+1119741,2023-08-31,848,UEFA Europa Conference League,Play-offs,FT,4360,Celje,604,Maccabi Tel Aviv,1,1
+1119749,2023-08-31,848,UEFA Europa Conference League,Play-offs,AET,561,HNK Rijeka,79,Lille,1,1
+1119743,2023-08-31,848,UEFA Europa Conference League,Play-offs,FT,169,Eintracht Frankfurt,646,Levski Sofia,2,0
+1119739,2023-08-31,848,UEFA Europa Conference League,Play-offs,FT,569,Club Brugge KV,727,Osasuna,2,2
+1119733,2023-08-31,848,UEFA Europa Conference League,Play-offs,FT,66,Aston Villa,249,Hibernian,3,0
+1119721,2023-08-31,848,UEFA Europa Conference League,Play-offs,PEN,339,Legia Warszawa,397,FC Midtjylland,1,1
+1119737,2023-08-31,848,UEFA Europa Conference League,Play-offs,FT,573,FK Partizan,398,FC Nordsjaelland,0,1
+1126240,2023-09-20,848,UEFA Europa Conference League,Group Stage - 1,FT,79,Lille,677,Olimpija Ljubljana,2,0
+1126245,2023-09-21,848,UEFA Europa Conference League,Group Stage - 1,FT,169,Eintracht Frankfurt,252,Aberdeen,2,1
+1126241,2023-09-21,848,UEFA Europa Conference League,Group Stage - 1,FT,339,Legia Warszawa,66,Aston Villa,3,2
+1126248,2023-09-21,848,UEFA Europa Conference League,Group Stage - 1,FT,566,Ludogorets,1120,Spartak Trnava,4,0
+1126242,2023-09-21,848,UEFA Europa Conference League,Group Stage - 1,FT,588,Zrinjski,201,AZ Alkmaar,4,3
+1126247,2023-09-21,848,UEFA Europa Conference League,Group Stage - 1,FT,611,Fenerbahçe,398,FC Nordsjaelland,3,1
+1126246,2023-09-21,848,UEFA Europa Conference League,Group Stage - 1,FT,649,HJK Helsinki,619,PAOK,2,3
+1126243,2023-09-21,848,UEFA Europa Conference League,Group Stage - 1,FT,651,Ferencvarosi TC,2656,Cukaricki,3,1
+1126244,2023-09-21,848,UEFA Europa Conference League,Group Stage - 1,FT,742,Genk,502,Fiorentina,2,2
+1126253,2023-09-21,848,UEFA Europa Conference League,Group Stage - 1,FT,567,Plzen,12733,Ballkani,1,0
+1126254,2023-09-21,848,UEFA Europa Conference League,Group Stage - 1,FT,569,Club Brugge KV,549,Beşiktaş,1,1
+1126251,2023-09-21,848,UEFA Europa Conference League,Group Stage - 1,FT,599,Zorya Luhansk,631,Gent,1,1
+1126250,2023-09-21,848,UEFA Europa Conference League,Group Stage - 1,FT,604,Maccabi Tel Aviv,276,Breidablik,3,2
+1126255,2023-09-21,848,UEFA Europa Conference League,Group Stage - 1,FT,606,FC Lugano,327,Bodo/Glimt,0,0
+1126252,2023-09-21,848,UEFA Europa Conference League,Group Stage - 1,FT,620,Dinamo Zagreb,562,FC Astana,5,1
+1126249,2023-09-21,848,UEFA Europa Conference League,Group Stage - 1,FT,656,Slovan Bratislava,701,KI Klaksvik,2,1
+1126256,2023-10-05,848,UEFA Europa Conference League,Group Stage - 2,FT,562,FC Astana,567,Plzen,1,2
+1126259,2023-10-05,848,UEFA Europa Conference League,Group Stage - 2,FT,276,Breidablik,599,Zorya Luhansk,0,1
+1126262,2023-10-05,848,UEFA Europa Conference League,Group Stage - 2,FT,327,Bodo/Glimt,569,Club Brugge KV,0,1
+1126263,2023-10-05,848,UEFA Europa Conference League,Group Stage - 2,FT,549,Beşiktaş,606,FC Lugano,2,3
+1126260,2023-10-05,848,UEFA Europa Conference League,Group Stage - 2,FT,631,Gent,604,Maccabi Tel Aviv,2,0
+1126257,2023-10-05,848,UEFA Europa Conference League,Group Stage - 2,FT,677,Olimpija Ljubljana,656,Slovan Bratislava,0,1
+1126258,2023-10-05,848,UEFA Europa Conference League,Group Stage - 2,FT,701,KI Klaksvik,79,Lille,0,0
+1126261,2023-10-05,848,UEFA Europa Conference League,Group Stage - 2,FT,12733,Ballkani,620,Dinamo Zagreb,2,0
+1126265,2023-10-05,848,UEFA Europa Conference League,Group Stage - 2,FT,66,Aston Villa,588,Zrinjski,1,0
+1126264,2023-10-05,848,UEFA Europa Conference League,Group Stage - 2,FT,201,AZ Alkmaar,339,Legia Warszawa,1,0
+1126269,2023-10-05,848,UEFA Europa Conference League,Group Stage - 2,FT,252,Aberdeen,649,HJK Helsinki,1,1
+1126270,2023-10-05,848,UEFA Europa Conference League,Group Stage - 2,FT,398,FC Nordsjaelland,566,Ludogorets,7,1
+1126266,2023-10-05,848,UEFA Europa Conference League,Group Stage - 2,FT,502,Fiorentina,651,Ferencvarosi TC,2,2
+1126268,2023-10-05,848,UEFA Europa Conference League,Group Stage - 2,FT,619,PAOK,169,Eintracht Frankfurt,2,1
+1126271,2023-10-05,848,UEFA Europa Conference League,Group Stage - 2,FT,1120,Spartak Trnava,611,Fenerbahçe,1,2
+1126267,2023-10-05,848,UEFA Europa Conference League,Group Stage - 2,FT,2656,Cukaricki,742,Genk,0,2
+1126272,2023-10-26,848,UEFA Europa Conference League,Group Stage - 3,FT,79,Lille,656,Slovan Bratislava,2,1
+1126278,2023-10-26,848,UEFA Europa Conference League,Group Stage - 3,FT,201,AZ Alkmaar,66,Aston Villa,1,4
+1126277,2023-10-26,848,UEFA Europa Conference League,Group Stage - 3,FT,606,FC Lugano,569,Club Brugge KV,1,3
+1126279,2023-10-26,848,UEFA Europa Conference League,Group Stage - 3,FT,611,Fenerbahçe,566,Ludogorets,3,1
+1126274,2023-10-26,848,UEFA Europa Conference League,Group Stage - 3,FT,631,Gent,276,Breidablik,5,0
+1126273,2023-10-26,848,UEFA Europa Conference League,Group Stage - 3,FT,701,KI Klaksvik,677,Olimpija Ljubljana,3,0
+1126276,2023-10-26,848,UEFA Europa Conference League,Group Stage - 3,FT,12733,Ballkani,562,FC Astana,1,2
+1126286,2023-10-26,848,UEFA Europa Conference League,Group Stage - 3,FT,169,Eintracht Frankfurt,649,HJK Helsinki,6,0
+1126285,2023-10-26,848,UEFA Europa Conference League,Group Stage - 3,FT,252,Aberdeen,619,PAOK,2,3
+1126281,2023-10-26,848,UEFA Europa Conference League,Group Stage - 3,FT,327,Bodo/Glimt,549,Beşiktaş,3,1
+1126284,2023-10-26,848,UEFA Europa Conference League,Group Stage - 3,FT,502,Fiorentina,2656,Cukaricki,6,0
+1126282,2023-10-26,848,UEFA Europa Conference League,Group Stage - 3,FT,588,Zrinjski,339,Legia Warszawa,1,2
+1126280,2023-10-26,848,UEFA Europa Conference League,Group Stage - 3,FT,620,Dinamo Zagreb,567,Plzen,0,1
+1126283,2023-10-26,848,UEFA Europa Conference League,Group Stage - 3,FT,742,Genk,651,Ferencvarosi TC,0,0
+1126287,2023-10-26,848,UEFA Europa Conference League,Group Stage - 3,FT,1120,Spartak Trnava,398,FC Nordsjaelland,0,2
+1126288,2023-11-09,848,UEFA Europa Conference League,Group Stage - 4,FT,562,FC Astana,12733,Ballkani,0,0
+1126291,2023-11-09,848,UEFA Europa Conference League,Group Stage - 4,FT,339,Legia Warszawa,588,Zrinjski,2,0
+1126296,2023-11-09,848,UEFA Europa Conference League,Group Stage - 4,FT,398,FC Nordsjaelland,1120,Spartak Trnava,1,1
+1126290,2023-11-09,848,UEFA Europa Conference League,Group Stage - 4,FT,549,Beşiktaş,327,Bodo/Glimt,1,2
+1126289,2023-11-09,848,UEFA Europa Conference League,Group Stage - 4,FT,567,Plzen,620,Dinamo Zagreb,1,0
+1126294,2023-11-09,848,UEFA Europa Conference League,Group Stage - 4,FT,619,PAOK,252,Aberdeen,2,2
+1126295,2023-11-09,848,UEFA Europa Conference League,Group Stage - 4,FT,649,HJK Helsinki,169,Eintracht Frankfurt,0,1
+1126293,2023-11-09,848,UEFA Europa Conference League,Group Stage - 4,FT,651,Ferencvarosi TC,742,Genk,1,1
+1126292,2023-11-09,848,UEFA Europa Conference League,Group Stage - 4,FT,2656,Cukaricki,502,Fiorentina,0,1
+1126302,2023-11-09,848,UEFA Europa Conference League,Group Stage - 4,FT,66,Aston Villa,201,AZ Alkmaar,2,1
+1126299,2023-11-09,848,UEFA Europa Conference League,Group Stage - 4,FT,276,Breidablik,631,Gent,2,3
+1126303,2023-11-09,848,UEFA Europa Conference League,Group Stage - 4,FT,566,Ludogorets,611,Fenerbahçe,2,0
+1126301,2023-11-09,848,UEFA Europa Conference League,Group Stage - 4,FT,569,Club Brugge KV,606,FC Lugano,2,0
+1126300,2023-11-09,848,UEFA Europa Conference League,Group Stage - 4,FT,599,Zorya Luhansk,604,Maccabi Tel Aviv,1,3
+1126297,2023-11-09,848,UEFA Europa Conference League,Group Stage - 4,FT,656,Slovan Bratislava,79,Lille,1,1
+1126298,2023-11-09,848,UEFA Europa Conference League,Group Stage - 4,FT,677,Olimpija Ljubljana,701,KI Klaksvik,2,0
+1126275,2023-11-25,848,UEFA Europa Conference League,Group Stage - 3,FT,604,Maccabi Tel Aviv,599,Zorya Luhansk,3,2
+1126313,2023-11-30,848,UEFA Europa Conference League,Group Stage - 5,FT,276,Breidablik,604,Maccabi Tel Aviv,1,2
+1126304,2023-11-30,848,UEFA Europa Conference League,Group Stage - 5,FT,562,FC Astana,620,Dinamo Zagreb,0,2
+1126311,2023-11-30,848,UEFA Europa Conference League,Group Stage - 5,FT,201,AZ Alkmaar,588,Zrinjski,1,0
+1126310,2023-11-30,848,UEFA Europa Conference League,Group Stage - 5,FT,327,Bodo/Glimt,606,FC Lugano,5,2
+1126309,2023-11-30,848,UEFA Europa Conference League,Group Stage - 5,FT,549,Beşiktaş,569,Club Brugge KV,0,5
+1126307,2023-11-30,848,UEFA Europa Conference League,Group Stage - 5,FT,631,Gent,599,Zorya Luhansk,4,1
+1126312,2023-11-30,848,UEFA Europa Conference League,Group Stage - 5,FT,649,HJK Helsinki,252,Aberdeen,2,2
+1126306,2023-11-30,848,UEFA Europa Conference League,Group Stage - 5,FT,677,Olimpija Ljubljana,79,Lille,0,2
+1126305,2023-11-30,848,UEFA Europa Conference League,Group Stage - 5,FT,701,KI Klaksvik,656,Slovan Bratislava,1,2
+1126308,2023-11-30,848,UEFA Europa Conference League,Group Stage - 5,FT,12733,Ballkani,567,Plzen,0,1
+1126314,2023-11-30,848,UEFA Europa Conference League,Group Stage - 5,FT,66,Aston Villa,339,Legia Warszawa,2,1
+1126317,2023-11-30,848,UEFA Europa Conference League,Group Stage - 5,FT,169,Eintracht Frankfurt,619,PAOK,1,2
+1126318,2023-11-30,848,UEFA Europa Conference League,Group Stage - 5,FT,398,FC Nordsjaelland,611,Fenerbahçe,6,1
+1126316,2023-11-30,848,UEFA Europa Conference League,Group Stage - 5,FT,502,Fiorentina,742,Genk,2,1
+1126319,2023-11-30,848,UEFA Europa Conference League,Group Stage - 5,FT,1120,Spartak Trnava,566,Ludogorets,1,2
+1126315,2023-11-30,848,UEFA Europa Conference League,Group Stage - 5,FT,2656,Cukaricki,651,Ferencvarosi TC,1,2
+1126325,2023-12-14,848,UEFA Europa Conference League,Group Stage - 6,FT,252,Aberdeen,169,Eintracht Frankfurt,2,0
+1126320,2023-12-14,848,UEFA Europa Conference League,Group Stage - 6,FT,339,Legia Warszawa,201,AZ Alkmaar,2,0
+1126326,2023-12-14,848,UEFA Europa Conference League,Group Stage - 6,FT,566,Ludogorets,398,FC Nordsjaelland,1,0
+1126321,2023-12-14,848,UEFA Europa Conference League,Group Stage - 6,FT,588,Zrinjski,66,Aston Villa,1,1
+1126327,2023-12-14,848,UEFA Europa Conference League,Group Stage - 6,FT,611,Fenerbahçe,1120,Spartak Trnava,4,0
+1126324,2023-12-14,848,UEFA Europa Conference League,Group Stage - 6,FT,619,PAOK,649,HJK Helsinki,4,2
+1126323,2023-12-14,848,UEFA Europa Conference League,Group Stage - 6,FT,651,Ferencvarosi TC,502,Fiorentina,1,1
+1126322,2023-12-14,848,UEFA Europa Conference League,Group Stage - 6,FT,742,Genk,2656,Cukaricki,2,0
+1126328,2023-12-14,848,UEFA Europa Conference League,Group Stage - 6,FT,79,Lille,701,KI Klaksvik,3,0
+1126332,2023-12-14,848,UEFA Europa Conference League,Group Stage - 6,FT,567,Plzen,562,FC Astana,3,0
+1126334,2023-12-14,848,UEFA Europa Conference League,Group Stage - 6,FT,569,Club Brugge KV,327,Bodo/Glimt,3,1
+1126331,2023-12-14,848,UEFA Europa Conference League,Group Stage - 6,FT,599,Zorya Luhansk,276,Breidablik,4,0
+1126330,2023-12-14,848,UEFA Europa Conference League,Group Stage - 6,FT,604,Maccabi Tel Aviv,631,Gent,3,1
+1126335,2023-12-14,848,UEFA Europa Conference League,Group Stage - 6,FT,606,FC Lugano,549,Beşiktaş,0,2
+1126333,2023-12-14,848,UEFA Europa Conference League,Group Stage - 6,FT,620,Dinamo Zagreb,12733,Ballkani,3,0
+1126329,2023-12-14,848,UEFA Europa Conference League,Group Stage - 6,FT,656,Slovan Bratislava,677,Olimpija Ljubljana,1,2
+1149532,2024-02-15,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,329,Molde,339,Legia Warszawa,3,2
+1149530,2024-02-15,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,553,Olympiakos Piraeus,651,Ferencvarosi TC,1,0
+1149526,2024-02-15,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,637,Sturm Graz,656,Slovan Bratislava,4,1
+1149528,2024-02-15,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,1393,Union St. Gilloise,169,Eintracht Frankfurt,2,2
+1149540,2024-02-15,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,194,Ajax,327,Bodo/Glimt,2,2
+1149538,2024-02-15,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,543,Real Betis,620,Dinamo Zagreb,0,1
+1149536,2024-02-15,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,2184,Servette FC,566,Ludogorets,0,0
+1149534,2024-02-15,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,4195,Maccabi Haifa,631,Gent,1,0
+1149535,2024-02-21,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,631,Gent,4195,Maccabi Haifa,1,1
+1149541,2024-02-22,848,UEFA Europa Conference League,Knockout Round Play-offs,AET,327,Bodo/Glimt,194,Ajax,1,2
+1149537,2024-02-22,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,566,Ludogorets,2184,Servette FC,0,1
+1149539,2024-02-22,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,620,Dinamo Zagreb,543,Real Betis,1,1
+1149529,2024-02-22,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,169,Eintracht Frankfurt,1393,Union St. Gilloise,1,2
+1149533,2024-02-22,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,339,Legia Warszawa,329,Molde,0,3
+1149531,2024-02-22,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,651,Ferencvarosi TC,553,Olympiakos Piraeus,0,1
+1149527,2024-02-22,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,656,Slovan Bratislava,637,Sturm Graz,0,1
+1175861,2024-03-07,848,UEFA Europa Conference League,Round of 16,FT,194,Ajax,66,Aston Villa,0,0
+1175863,2024-03-07,848,UEFA Europa Conference League,Round of 16,FT,329,Molde,569,Club Brugge KV,2,1
+1175867,2024-03-07,848,UEFA Europa Conference League,Round of 16,FT,553,Olympiakos Piraeus,604,Maccabi Tel Aviv,1,4
+1175865,2024-03-07,848,UEFA Europa Conference League,Round of 16,FT,637,Sturm Graz,79,Lille,0,3
+1175873,2024-03-07,848,UEFA Europa Conference League,Round of 16,FT,620,Dinamo Zagreb,619,PAOK,2,0
+1175871,2024-03-07,848,UEFA Europa Conference League,Round of 16,FT,1393,Union St. Gilloise,611,Fenerbahçe,0,3
+1175869,2024-03-07,848,UEFA Europa Conference League,Round of 16,FT,2184,Servette FC,567,Plzen,0,0
+1175875,2024-03-07,848,UEFA Europa Conference League,Round of 16,FT,4195,Maccabi Haifa,502,Fiorentina,3,4
+1175876,2024-03-14,848,UEFA Europa Conference League,Round of 16,FT,502,Fiorentina,4195,Maccabi Haifa,1,1
+1175870,2024-03-14,848,UEFA Europa Conference League,Round of 16,PEN,567,Plzen,2184,Servette FC,0,0
+1175872,2024-03-14,848,UEFA Europa Conference League,Round of 16,FT,611,Fenerbahçe,1393,Union St. Gilloise,0,1
+1175874,2024-03-14,848,UEFA Europa Conference League,Round of 16,FT,619,PAOK,620,Dinamo Zagreb,5,1
+1175862,2024-03-14,848,UEFA Europa Conference League,Round of 16,FT,66,Aston Villa,194,Ajax,4,0
+1175866,2024-03-14,848,UEFA Europa Conference League,Round of 16,FT,79,Lille,637,Sturm Graz,1,1
+1175864,2024-03-14,848,UEFA Europa Conference League,Round of 16,FT,569,Club Brugge KV,329,Molde,3,0
+1175868,2024-03-14,848,UEFA Europa Conference League,Round of 16,AET,604,Maccabi Tel Aviv,553,Olympiakos Piraeus,1,6
+1184818,2024-04-11,848,UEFA Europa Conference League,Quarter-finals,FT,553,Olympiakos Piraeus,611,Fenerbahçe,3,2
+1184816,2024-04-11,848,UEFA Europa Conference League,Quarter-finals,FT,567,Plzen,502,Fiorentina,0,0
+1184820,2024-04-11,848,UEFA Europa Conference League,Quarter-finals,FT,66,Aston Villa,79,Lille,2,1
+1184822,2024-04-11,848,UEFA Europa Conference League,Quarter-finals,FT,569,Club Brugge KV,619,PAOK,1,0
+1184821,2024-04-18,848,UEFA Europa Conference League,Quarter-finals,PEN,79,Lille,66,Aston Villa,2,1
+1184817,2024-04-18,848,UEFA Europa Conference League,Quarter-finals,AET,502,Fiorentina,567,Plzen,2,0
+1184819,2024-04-18,848,UEFA Europa Conference League,Quarter-finals,PEN,611,Fenerbahçe,553,Olympiakos Piraeus,1,0
+1184823,2024-04-18,848,UEFA Europa Conference League,Quarter-finals,FT,619,PAOK,569,Club Brugge KV,0,2
+1196787,2024-05-02,848,UEFA Europa Conference League,Semi-finals,FT,66,Aston Villa,553,Olympiakos Piraeus,2,4
+1196789,2024-05-02,848,UEFA Europa Conference League,Semi-finals,FT,502,Fiorentina,569,Club Brugge KV,3,2
+1196790,2024-05-08,848,UEFA Europa Conference League,Semi-finals,FT,569,Club Brugge KV,502,Fiorentina,1,1
+1196788,2024-05-09,848,UEFA Europa Conference League,Semi-finals,FT,553,Olympiakos Piraeus,66,Aston Villa,2,0
+1199596,2024-05-29,848,UEFA Europa Conference League,Final,AET,553,Olympiakos Piraeus,502,Fiorentina,1,0

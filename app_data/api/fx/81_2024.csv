@@ -1,0 +1,64 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1202373,2024-08-16,81,DFB Pokal,1st Round,PEN,784,Würzburger Kickers,167,1899 Hoffenheim,2,2
+1202388,2024-08-16,81,DFB Pokal,1st Round,AET,1316,Hallescher FC,186,FC St. Pauli,2,3
+1202381,2024-08-16,81,DFB Pokal,1st Round,AET,1319,SV Wehen,164,FSV Mainz 05,1,3
+1202384,2024-08-16,81,DFB Pokal,1st Round,FT,1652,SSV Ulm 1846,157,Bayern München,0,4
+1202369,2024-08-17,81,DFB Pokal,1st Round,FT,190,Erzgebirge Aue,163,Borussia Mönchengladbach,1,3
+1202361,2024-08-17,81,DFB Pokal,1st Round,FT,14524,Schott Mainz,178,SpVgg Greuther Fürth,0,2
+1202382,2024-08-17,81,DFB Pokal,1st Round,FT,184,FC Ingolstadt 04,745,1. FC Kaiserslautern,1,2
+1202389,2024-08-17,81,DFB Pokal,1st Round,FT,1324,VfL Osnabrück,160,SC Freiburg,0,4
+1202386,2024-08-17,81,DFB Pokal,1st Round,FT,1327,VfR Aalen,174,FC Schalke 04,0,2
+1202376,2024-08-17,81,DFB Pokal,1st Round,FT,1619,FC 08 Villingen,180,1. FC Heidenheim,0,4
+1202380,2024-08-17,81,DFB Pokal,1st Round,FT,1621,Rot-Weiß Essen,173,RB Leipzig,1,4
+1202360,2024-08-17,81,DFB Pokal,1st Round,FT,16118,Greifswalder FC,182,Union Berlin,0,1
+1202366,2024-08-17,81,DFB Pokal,1st Round,FT,188,Arminia Bielefeld,166,Hannover 96,2,0
+1202364,2024-08-17,81,DFB Pokal,1st Round,FT,4259,Alemannia Aachen,191,Holstein Kiel,2,3
+1202374,2024-08-17,81,DFB Pokal,1st Round,FT,12831,Phönix Lübeck,165,Borussia Dortmund,1,4
+1202377,2024-08-18,81,DFB Pokal,1st Round,PEN,1639,FC Saarbrücken,171,1. FC Nürnberg,1,1
+1202363,2024-08-18,81,DFB Pokal,1st Round,FT,4266,Viktoria Berlin,170,FC Augsburg,1,4
+1202367,2024-08-18,81,DFB Pokal,1st Round,FT,177,SSV Jahn Regensburg,176,VfL Bochum,1,0
+1202383,2024-08-18,81,DFB Pokal,1st Round,AET,189,SV Sandhausen,192,1. FC Köln,2,3
+1202387,2024-08-18,81,DFB Pokal,1st Round,FT,1321,Hansa Rostock,159,Hertha BSC,1,5
+1202371,2024-08-18,81,DFB Pokal,1st Round,FT,1630,Bremer SV,185,SC Paderborn 07,0,4
+1202375,2024-08-18,81,DFB Pokal,1st Round,FT,12742,Borussia Hildesheim,1660,SV Elversberg,0,7
+1202362,2024-08-18,81,DFB Pokal,1st Round,FT,12878,Teutonia Ottensen,181,SV Darmstadt 98,1,3
+1202365,2024-08-18,81,DFB Pokal,1st Round,FT,183,Dynamo Dresden,158,Fortuna Düsseldorf,2,0
+1202372,2024-08-18,81,DFB Pokal,1st Round,FT,1318,SV Meppen,175,Hamburger SV,1,7
+1202370,2024-08-18,81,DFB Pokal,1st Round,FT,1323,Sportfreunde Lotte,785,Karlsruher SC,0,5
+1202378,2024-08-19,81,DFB Pokal,1st Round,FT,1320,Energie Cottbus,162,Werder Bremen,1,3
+1202385,2024-08-19,81,DFB Pokal,1st Round,FT,1628,Kickers Offenbach,179,1. FC Magdeburg,2,1
+1202379,2024-08-19,81,DFB Pokal,1st Round,FT,1648,TuS Koblenz,161,VfL Wolfsburg,0,1
+1202368,2024-08-19,81,DFB Pokal,1st Round,FT,744,Eintracht Braunschweig,169,Eintracht Frankfurt,1,4
+1202390,2024-08-27,81,DFB Pokal,1st Round,FT,1313,Preußen Münster,172,VfB Stuttgart,0,5
+1202391,2024-08-28,81,DFB Pokal,1st Round,FT,1325,FC Carl Zeiss Jena,168,Bayer Leverkusen,0,1
+1299894,2024-10-29,81,DFB Pokal,2nd Round,FT,168,Bayer Leverkusen,1660,SV Elversberg,3,0
+1299890,2024-10-29,81,DFB Pokal,2nd Round,FT,170,FC Augsburg,174,FC Schalke 04,3,0
+1299896,2024-10-29,81,DFB Pokal,2nd Round,FT,173,RB Leipzig,186,FC St. Pauli,4,2
+1299884,2024-10-29,81,DFB Pokal,2nd Round,FT,1628,Kickers Offenbach,785,Karlsruher SC,0,2
+1299895,2024-10-29,81,DFB Pokal,2nd Round,AET,161,VfL Wolfsburg,165,Borussia Dortmund,1,0
+1299888,2024-10-29,81,DFB Pokal,2nd Round,FT,172,VfB Stuttgart,745,1. FC Kaiserslautern,2,1
+1299893,2024-10-29,81,DFB Pokal,2nd Round,FT,177,SSV Jahn Regensburg,178,SpVgg Greuther Fürth,1,0
+1299897,2024-10-29,81,DFB Pokal,2nd Round,FT,192,1. FC Köln,191,Holstein Kiel,3,0
+1299886,2024-10-30,81,DFB Pokal,2nd Round,FT,159,Hertha BSC,180,1. FC Heidenheim,2,1
+1299885,2024-10-30,81,DFB Pokal,2nd Round,FT,160,SC Freiburg,175,Hamburger SV,2,1
+1299889,2024-10-30,81,DFB Pokal,2nd Round,FT,169,Eintracht Frankfurt,163,Borussia Mönchengladbach,2,1
+1299892,2024-10-30,81,DFB Pokal,2nd Round,FT,185,SC Paderborn 07,162,Werder Bremen,0,1
+1299887,2024-10-30,81,DFB Pokal,2nd Round,FT,164,FSV Mainz 05,157,Bayern München,0,4
+1299891,2024-10-30,81,DFB Pokal,2nd Round,FT,167,1899 Hoffenheim,171,1. FC Nürnberg,2,1
+1299883,2024-10-30,81,DFB Pokal,2nd Round,AET,183,Dynamo Dresden,181,SV Darmstadt 98,2,3
+1299882,2024-10-30,81,DFB Pokal,2nd Round,FT,188,Arminia Bielefeld,182,Union Berlin,2,0
+1314879,2024-12-03,81,DFB Pokal,Round of 16,FT,177,SSV Jahn Regensburg,172,VfB Stuttgart,0,3
+1314874,2024-12-03,81,DFB Pokal,Round of 16,FT,188,Arminia Bielefeld,160,SC Freiburg,3,1
+1314875,2024-12-03,81,DFB Pokal,Round of 16,FT,157,Bayern München,168,Bayer Leverkusen,0,1
+1314876,2024-12-03,81,DFB Pokal,Round of 16,FT,162,Werder Bremen,181,SV Darmstadt 98,1,0
+1314881,2024-12-04,81,DFB Pokal,Round of 16,FT,161,VfL Wolfsburg,167,1899 Hoffenheim,3,0
+1314880,2024-12-04,81,DFB Pokal,Round of 16,AET,192,1. FC Köln,159,Hertha BSC,2,1
+1314877,2024-12-04,81,DFB Pokal,Round of 16,FT,173,RB Leipzig,169,Eintracht Frankfurt,3,0
+1314878,2024-12-04,81,DFB Pokal,Round of 16,PEN,785,Karlsruher SC,170,FC Augsburg,2,2
+1323399,2025-02-04,81,DFB Pokal,Quarter-finals,FT,172,VfB Stuttgart,170,FC Augsburg,1,0
+1323400,2025-02-05,81,DFB Pokal,Quarter-finals,AET,168,Bayer Leverkusen,192,1. FC Köln,3,2
+1323398,2025-02-25,81,DFB Pokal,Quarter-finals,FT,188,Arminia Bielefeld,162,Werder Bremen,2,1
+1323397,2025-02-26,81,DFB Pokal,Quarter-finals,FT,173,RB Leipzig,161,VfL Wolfsburg,1,0
+1357111,2025-04-01,81,DFB Pokal,Semi-finals,FT,188,Arminia Bielefeld,168,Bayer Leverkusen,2,1
+1357110,2025-04-02,81,DFB Pokal,Semi-finals,FT,172,VfB Stuttgart,173,RB Leipzig,3,1
+1367765,2025-05-24,81,DFB Pokal,Final,FT,188,Arminia Bielefeld,172,VfB Stuttgart,2,4

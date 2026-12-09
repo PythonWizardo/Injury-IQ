@@ -687,8 +687,8 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1635713,2026-11-24,2,UEFA Champions League,League Stage - 5,FT,173,RB Leipzig,116,Lens,3.0,1.0
 1635682,2026-11-25,2,UEFA Champions League,League Stage - 5,FT,79,Lille,157,Bayern München,2.0,1.0
 1635673,2026-11-25,2,UEFA Champions League,League Stage - 5,FT,505,Inter,172,VfB Stuttgart,2.0,0.0
-1635696,2026-12-08,2,UEFA Champions League,League Stage - 6,NS,33,Manchester United,173,RB Leipzig,,
-1635633,2026-12-08,2,UEFA Champions League,League Stage - 6,NS,157,Bayern München,560,Slavia Praha,,
+1635696,2026-12-08,2,UEFA Champions League,League Stage - 6,FT,33,Manchester United,173,RB Leipzig,1.0,1.0
+1635633,2026-12-08,2,UEFA Champions League,League Stage - 6,FT,157,Bayern München,560,Slavia Praha,3.0,5.0
 1635650,2026-12-09,2,UEFA Champions League,League Stage - 6,NS,165,Borussia Dortmund,505,Inter,,
 1635740,2026-12-09,2,UEFA Champions League,League Stage - 6,NS,172,VfB Stuttgart,79,Lille,,
 1635619,2027-01-19,2,UEFA Champions League,League Stage - 7,NS,66,Aston Villa,165,Borussia Dortmund,,

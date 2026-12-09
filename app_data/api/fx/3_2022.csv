@@ -1,0 +1,176 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+923170,2022-08-04,3,UEFA Europa League,3rd Qualifying Round,FT,614,AEK Larnaca,573,FK Partizan,2,1
+923193,2022-08-04,3,UEFA Europa League,3rd Qualifying Round,FT,375,Malmo FF,578,F91 Dudelange,3,0
+923199,2022-08-04,3,UEFA Europa League,3rd Qualifying Round,FT,611,Fenerbahçe,3719,Slovácko,3,0
+923168,2022-08-04,3,UEFA Europa League,3rd Qualifying Round,FT,552,Maribor,649,HJK Helsinki,0,2
+923195,2022-08-04,3,UEFA Europa League,3rd Qualifying Round,FT,583,Linfield,783,FC Zurich,0,2
+923197,2022-08-04,3,UEFA Europa League,3rd Qualifying Round,FT,553,Olympiakos Piraeus,656,Slovan Bratislava,1,1
+923166,2022-08-04,3,UEFA Europa League,3rd Qualifying Round,FT,652,Shamrock Rovers,2265,Shkupi 1927,3,1
+923167,2022-08-09,3,UEFA Europa League,3rd Qualifying Round,FT,2265,Shkupi 1927,652,Shamrock Rovers,1,2
+923169,2022-08-11,3,UEFA Europa League,3rd Qualifying Round,FT,649,HJK Helsinki,552,Maribor,1,0
+923196,2022-08-11,3,UEFA Europa League,3rd Qualifying Round,FT,783,FC Zurich,583,Linfield,3,0
+923200,2022-08-11,3,UEFA Europa League,3rd Qualifying Round,FT,3719,Slovácko,611,Fenerbahçe,1,1
+923194,2022-08-11,3,UEFA Europa League,3rd Qualifying Round,FT,578,F91 Dudelange,375,Malmo FF,2,2
+923198,2022-08-11,3,UEFA Europa League,3rd Qualifying Round,PEN,656,Slovan Bratislava,553,Olympiakos Piraeus,2,2
+923171,2022-08-11,3,UEFA Europa League,3rd Qualifying Round,FT,573,FK Partizan,614,AEK Larnaca,2,2
+933556,2022-08-18,3,UEFA Europa League,Play-offs,FT,649,HJK Helsinki,2073,Silkeborg,1,0
+933139,2022-08-18,3,UEFA Europa League,Play-offs,FT,651,Ferencvarosi TC,652,Shamrock Rovers,4,0
+933548,2022-08-18,3,UEFA Europa League,Play-offs,FT,375,Malmo FF,1002,Sivasspor,3,1
+933550,2022-08-18,3,UEFA Europa League,Play-offs,FT,602,Apollon Limassol,553,Olympiakos Piraeus,1,1
+933135,2022-08-18,3,UEFA Europa League,Play-offs,FT,709,Pyunik Yerevan,568,Sheriff Tiraspol,0,0
+933554,2022-08-18,3,UEFA Europa League,Play-offs,FT,783,FC Zurich,254,Heart Of Midlothian,2,1
+933137,2022-08-18,3,UEFA Europa League,Play-offs,FT,566,Ludogorets,586,FK Zalgiris Vilnius,1,0
+933552,2022-08-18,3,UEFA Europa League,Play-offs,FT,3623,Dnipro-1,614,AEK Larnaca,1,2
+927412,2022-08-18,3,UEFA Europa League,Play-offs,FT,631,Gent,3402,Omonia Nicosia,0,2
+933546,2022-08-18,3,UEFA Europa League,Play-offs,FT,601,Austria Vienna,611,Fenerbahçe,0,2
+933138,2022-08-25,3,UEFA Europa League,Play-offs,AET,586,FK Zalgiris Vilnius,566,Ludogorets,3,3
+933553,2022-08-25,3,UEFA Europa League,Play-offs,FT,614,AEK Larnaca,3623,Dnipro-1,3,0
+933557,2022-08-25,3,UEFA Europa League,Play-offs,FT,2073,Silkeborg,649,HJK Helsinki,1,1
+933136,2022-08-25,3,UEFA Europa League,Play-offs,PEN,568,Sheriff Tiraspol,709,Pyunik Yerevan,0,0
+933547,2022-08-25,3,UEFA Europa League,Play-offs,FT,611,Fenerbahçe,601,Austria Vienna,4,1
+933549,2022-08-25,3,UEFA Europa League,Play-offs,FT,1002,Sivasspor,375,Malmo FF,0,2
+927413,2022-08-25,3,UEFA Europa League,Play-offs,FT,3402,Omonia Nicosia,631,Gent,2,0
+933555,2022-08-25,3,UEFA Europa League,Play-offs,FT,254,Heart Of Midlothian,783,FC Zurich,0,1
+933551,2022-08-25,3,UEFA Europa League,Play-offs,PEN,553,Olympiakos Piraeus,602,Apollon Limassol,1,1
+933140,2022-08-25,3,UEFA Europa League,Play-offs,FT,652,Shamrock Rovers,651,Ferencvarosi TC,1,0
+946760,2022-09-08,3,UEFA Europa League,Group Stage - 1,FT,182,Union Berlin,1393,Union St. Gilloise,0,1
+946754,2022-09-08,3,UEFA Europa League,Group Stage - 1,FT,197,PSV Eindhoven,327,Bodo/Glimt,1,1
+946759,2022-09-08,3,UEFA Europa League,Group Stage - 1,FT,375,Malmo FF,217,SC Braga,0,2
+946757,2022-09-08,3,UEFA Europa League,Group Stage - 1,FT,566,Ludogorets,497,AS Roma,2,1
+946756,2022-09-08,3,UEFA Europa League,Group Stage - 1,FT,611,Fenerbahçe,572,Dynamo Kyiv,2,1
+946755,2022-09-08,3,UEFA Europa League,Group Stage - 1,FT,614,AEK Larnaca,94,Rennes,1,2
+946758,2022-09-08,3,UEFA Europa League,Group Stage - 1,FT,649,HJK Helsinki,543,Real Betis,0,2
+946753,2022-09-08,3,UEFA Europa League,Group Stage - 1,FT,783,FC Zurich,42,Arsenal,1,2
+946761,2022-09-08,3,UEFA Europa League,Group Stage - 1,FT,33,Manchester United,548,Real Sociedad,0,1
+946766,2022-09-08,3,UEFA Europa League,Group Stage - 1,FT,83,Nantes,553,Olympiakos Piraeus,2,1
+946765,2022-09-08,3,UEFA Europa League,Group Stage - 1,FT,160,SC Freiburg,556,Qarabag,2,1
+946763,2022-09-08,3,UEFA Europa League,Group Stage - 1,FT,487,Lazio,209,Feyenoord,4,2
+946767,2022-09-08,3,UEFA Europa League,Group Stage - 1,FT,598,FK Crvena Zvezda,91,Monaco,0,1
+946764,2022-09-08,3,UEFA Europa League,Group Stage - 1,FT,637,Sturm Graz,397,FC Midtjylland,1,0
+946768,2022-09-08,3,UEFA Europa League,Group Stage - 1,FT,651,Ferencvarosi TC,998,Trabzonspor,3,2
+946762,2022-09-08,3,UEFA Europa League,Group Stage - 1,FT,3402,Omonia Nicosia,568,Sheriff Tiraspol,0,3
+946776,2022-09-15,3,UEFA Europa League,Group Stage - 2,FT,91,Monaco,651,Ferencvarosi TC,0,1
+946772,2022-09-15,3,UEFA Europa League,Group Stage - 2,FT,209,Feyenoord,637,Sturm Graz,6,0
+946771,2022-09-15,3,UEFA Europa League,Group Stage - 2,FT,397,FC Midtjylland,487,Lazio,5,1
+946769,2022-09-15,3,UEFA Europa League,Group Stage - 2,FT,548,Real Sociedad,3402,Omonia Nicosia,2,1
+946773,2022-09-15,3,UEFA Europa League,Group Stage - 2,FT,553,Olympiakos Piraeus,160,SC Freiburg,0,3
+946774,2022-09-15,3,UEFA Europa League,Group Stage - 2,FT,556,Qarabag,83,Nantes,3,0
+946770,2022-09-15,3,UEFA Europa League,Group Stage - 2,FT,568,Sheriff Tiraspol,33,Manchester United,0,2
+946775,2022-09-15,3,UEFA Europa League,Group Stage - 2,FT,998,Trabzonspor,598,FK Crvena Zvezda,2,1
+946780,2022-09-15,3,UEFA Europa League,Group Stage - 2,FT,94,Rennes,611,Fenerbahçe,2,2
+946784,2022-09-15,3,UEFA Europa League,Group Stage - 2,FT,217,SC Braga,182,Union Berlin,1,0
+946778,2022-09-15,3,UEFA Europa League,Group Stage - 2,FT,327,Bodo/Glimt,783,FC Zurich,2,1
+946782,2022-09-15,3,UEFA Europa League,Group Stage - 2,FT,497,AS Roma,649,HJK Helsinki,3,0
+946781,2022-09-15,3,UEFA Europa League,Group Stage - 2,FT,543,Real Betis,566,Ludogorets,3,2
+946779,2022-09-15,3,UEFA Europa League,Group Stage - 2,FT,572,Dynamo Kyiv,614,AEK Larnaca,0,1
+946783,2022-09-15,3,UEFA Europa League,Group Stage - 2,FT,1393,Union St. Gilloise,375,Malmo FF,3,2
+946792,2022-10-06,3,UEFA Europa League,Group Stage - 3,FT,91,Monaco,998,Trabzonspor,3,1
+946787,2022-10-06,3,UEFA Europa League,Group Stage - 3,FT,375,Malmo FF,182,Union Berlin,0,1
+946788,2022-10-06,3,UEFA Europa League,Group Stage - 3,FT,568,Sheriff Tiraspol,548,Real Sociedad,0,2
+946791,2022-10-06,3,UEFA Europa League,Group Stage - 3,FT,598,FK Crvena Zvezda,651,Ferencvarosi TC,4,1
+946790,2022-10-06,3,UEFA Europa League,Group Stage - 3,FT,637,Sturm Graz,487,Lazio,0,0
+946786,2022-10-06,3,UEFA Europa League,Group Stage - 3,FT,649,HJK Helsinki,566,Ludogorets,1,1
+946785,2022-10-06,3,UEFA Europa League,Group Stage - 3,FT,783,FC Zurich,197,PSV Eindhoven,1,5
+946789,2022-10-06,3,UEFA Europa League,Group Stage - 3,FT,3402,Omonia Nicosia,33,Manchester United,2,3
+946793,2022-10-06,3,UEFA Europa League,Group Stage - 3,FT,42,Arsenal,327,Bodo/Glimt,3,0
+946794,2022-10-06,3,UEFA Europa League,Group Stage - 3,FT,94,Rennes,572,Dynamo Kyiv,2,1
+946799,2022-10-06,3,UEFA Europa League,Group Stage - 3,FT,160,SC Freiburg,83,Nantes,2,0
+946797,2022-10-06,3,UEFA Europa League,Group Stage - 3,FT,217,SC Braga,1393,Union St. Gilloise,1,2
+946798,2022-10-06,3,UEFA Europa League,Group Stage - 3,FT,397,FC Midtjylland,209,Feyenoord,2,2
+946796,2022-10-06,3,UEFA Europa League,Group Stage - 3,FT,497,AS Roma,543,Real Betis,1,2
+946800,2022-10-06,3,UEFA Europa League,Group Stage - 3,FT,553,Olympiakos Piraeus,556,Qarabag,0,3
+946795,2022-10-06,3,UEFA Europa League,Group Stage - 3,FT,611,Fenerbahçe,614,AEK Larnaca,2,0
+946807,2022-10-13,3,UEFA Europa League,Group Stage - 4,FT,83,Nantes,160,SC Freiburg,0,4
+946806,2022-10-13,3,UEFA Europa League,Group Stage - 4,FT,209,Feyenoord,397,FC Midtjylland,2,2
+946801,2022-10-13,3,UEFA Europa League,Group Stage - 4,FT,327,Bodo/Glimt,42,Arsenal,0,1
+946804,2022-10-13,3,UEFA Europa League,Group Stage - 4,FT,543,Real Betis,497,AS Roma,1,1
+946808,2022-10-13,3,UEFA Europa League,Group Stage - 4,FT,556,Qarabag,553,Olympiakos Piraeus,0,0
+946803,2022-10-13,3,UEFA Europa League,Group Stage - 4,FT,572,Dynamo Kyiv,94,Rennes,0,1
+946802,2022-10-13,3,UEFA Europa League,Group Stage - 4,FT,614,AEK Larnaca,611,Fenerbahçe,1,2
+946805,2022-10-13,3,UEFA Europa League,Group Stage - 4,FT,1393,Union St. Gilloise,217,SC Braga,3,3
+946812,2022-10-13,3,UEFA Europa League,Group Stage - 4,FT,33,Manchester United,3402,Omonia Nicosia,1,0
+946811,2022-10-13,3,UEFA Europa League,Group Stage - 4,FT,182,Union Berlin,375,Malmo FF,1,0
+946809,2022-10-13,3,UEFA Europa League,Group Stage - 4,FT,197,PSV Eindhoven,783,FC Zurich,5,0
+946814,2022-10-13,3,UEFA Europa League,Group Stage - 4,FT,487,Lazio,637,Sturm Graz,2,2
+946813,2022-10-13,3,UEFA Europa League,Group Stage - 4,FT,548,Real Sociedad,568,Sheriff Tiraspol,3,0
+946810,2022-10-13,3,UEFA Europa League,Group Stage - 4,FT,566,Ludogorets,649,HJK Helsinki,2,0
+946816,2022-10-13,3,UEFA Europa League,Group Stage - 4,FT,651,Ferencvarosi TC,598,FK Crvena Zvezda,2,1
+946815,2022-10-13,3,UEFA Europa League,Group Stage - 4,FT,998,Trabzonspor,91,Monaco,4,0
+946777,2022-10-20,3,UEFA Europa League,Group Stage - 2,FT,42,Arsenal,197,PSV Eindhoven,1,0
+946824,2022-10-27,3,UEFA Europa League,Group Stage - 5,FT,182,Union Berlin,217,SC Braga,1,0
+946818,2022-10-27,3,UEFA Europa League,Group Stage - 5,FT,197,PSV Eindhoven,42,Arsenal,2,0
+946823,2022-10-27,3,UEFA Europa League,Group Stage - 5,FT,375,Malmo FF,1393,Union St. Gilloise,0,2
+946819,2022-10-27,3,UEFA Europa League,Group Stage - 5,FT,487,Lazio,397,FC Midtjylland,2,1
+946822,2022-10-27,3,UEFA Europa League,Group Stage - 5,FT,566,Ludogorets,543,Real Betis,0,1
+946821,2022-10-27,3,UEFA Europa League,Group Stage - 5,FT,611,Fenerbahçe,94,Rennes,3,3
+946820,2022-10-27,3,UEFA Europa League,Group Stage - 5,FT,614,AEK Larnaca,572,Dynamo Kyiv,3,3
+946817,2022-10-27,3,UEFA Europa League,Group Stage - 5,FT,783,FC Zurich,327,Bodo/Glimt,2,1
+946825,2022-10-27,3,UEFA Europa League,Group Stage - 5,FT,33,Manchester United,568,Sheriff Tiraspol,3,0
+946830,2022-10-27,3,UEFA Europa League,Group Stage - 5,FT,83,Nantes,556,Qarabag,2,1
+946829,2022-10-27,3,UEFA Europa League,Group Stage - 5,FT,160,SC Freiburg,553,Olympiakos Piraeus,1,1
+946831,2022-10-27,3,UEFA Europa League,Group Stage - 5,FT,598,FK Crvena Zvezda,998,Trabzonspor,2,1
+946828,2022-10-27,3,UEFA Europa League,Group Stage - 5,FT,637,Sturm Graz,209,Feyenoord,1,0
+946827,2022-10-27,3,UEFA Europa League,Group Stage - 5,FT,649,HJK Helsinki,497,AS Roma,1,2
+946832,2022-10-27,3,UEFA Europa League,Group Stage - 5,FT,651,Ferencvarosi TC,91,Monaco,1,1
+946826,2022-10-27,3,UEFA Europa League,Group Stage - 5,FT,3402,Omonia Nicosia,548,Real Sociedad,0,2
+946840,2022-11-03,3,UEFA Europa League,Group Stage - 6,FT,91,Monaco,598,FK Crvena Zvezda,4,1
+946836,2022-11-03,3,UEFA Europa League,Group Stage - 6,FT,209,Feyenoord,487,Lazio,1,0
+946835,2022-11-03,3,UEFA Europa League,Group Stage - 6,FT,397,FC Midtjylland,637,Sturm Graz,2,0
+946833,2022-11-03,3,UEFA Europa League,Group Stage - 6,FT,548,Real Sociedad,33,Manchester United,0,1
+946837,2022-11-03,3,UEFA Europa League,Group Stage - 6,FT,553,Olympiakos Piraeus,83,Nantes,0,2
+946838,2022-11-03,3,UEFA Europa League,Group Stage - 6,FT,556,Qarabag,160,SC Freiburg,1,1
+946834,2022-11-03,3,UEFA Europa League,Group Stage - 6,FT,568,Sheriff Tiraspol,3402,Omonia Nicosia,1,0
+946839,2022-11-03,3,UEFA Europa League,Group Stage - 6,FT,998,Trabzonspor,651,Ferencvarosi TC,1,0
+946841,2022-11-03,3,UEFA Europa League,Group Stage - 6,FT,42,Arsenal,783,FC Zurich,1,0
+946844,2022-11-03,3,UEFA Europa League,Group Stage - 6,FT,94,Rennes,614,AEK Larnaca,1,1
+946848,2022-11-03,3,UEFA Europa League,Group Stage - 6,FT,217,SC Braga,375,Malmo FF,2,1
+946842,2022-11-03,3,UEFA Europa League,Group Stage - 6,FT,327,Bodo/Glimt,197,PSV Eindhoven,1,2
+946846,2022-11-03,3,UEFA Europa League,Group Stage - 6,FT,497,AS Roma,566,Ludogorets,3,1
+946845,2022-11-03,3,UEFA Europa League,Group Stage - 6,FT,543,Real Betis,649,HJK Helsinki,3,0
+946843,2022-11-03,3,UEFA Europa League,Group Stage - 6,FT,572,Dynamo Kyiv,611,Fenerbahçe,0,2
+946847,2022-11-03,3,UEFA Europa League,Group Stage - 6,FT,1393,Union St. Gilloise,182,Union Berlin,0,1
+971765,2023-02-16,3,UEFA Europa League,Knockout Round Play-offs,FT,194,Ajax,182,Union Berlin,0,0
+971761,2023-02-16,3,UEFA Europa League,Knockout Round Play-offs,FT,529,Barcelona,33,Manchester United,2,2
+971763,2023-02-16,3,UEFA Europa League,Knockout Round Play-offs,FT,550,Shakhtar Donetsk,94,Rennes,2,1
+971767,2023-02-16,3,UEFA Europa League,Knockout Round Play-offs,FT,571,Red Bull Salzburg,497,AS Roma,1,0
+971773,2023-02-16,3,UEFA Europa League,Knockout Round Play-offs,FT,168,Bayer Leverkusen,91,Monaco,2,3
+971771,2023-02-16,3,UEFA Europa League,Knockout Round Play-offs,FT,228,Sporting CP,397,FC Midtjylland,1,1
+971769,2023-02-16,3,UEFA Europa League,Knockout Round Play-offs,FT,496,Juventus,83,Nantes,1,1
+971775,2023-02-16,3,UEFA Europa League,Knockout Round Play-offs,FT,536,Sevilla,197,PSV Eindhoven,3,0
+971770,2023-02-23,3,UEFA Europa League,Knockout Round Play-offs,FT,83,Nantes,496,Juventus,0,3
+971774,2023-02-23,3,UEFA Europa League,Knockout Round Play-offs,PEN,91,Monaco,168,Bayer Leverkusen,2,3
+971776,2023-02-23,3,UEFA Europa League,Knockout Round Play-offs,FT,197,PSV Eindhoven,536,Sevilla,2,0
+971772,2023-02-23,3,UEFA Europa League,Knockout Round Play-offs,FT,397,FC Midtjylland,228,Sporting CP,0,4
+971762,2023-02-23,3,UEFA Europa League,Knockout Round Play-offs,FT,33,Manchester United,529,Barcelona,2,1
+971764,2023-02-23,3,UEFA Europa League,Knockout Round Play-offs,PEN,94,Rennes,550,Shakhtar Donetsk,2,1
+971766,2023-02-23,3,UEFA Europa League,Knockout Round Play-offs,FT,182,Union Berlin,194,Ajax,3,1
+971768,2023-02-23,3,UEFA Europa League,Knockout Round Play-offs,FT,497,AS Roma,571,Red Bull Salzburg,2,0
+1010824,2023-03-09,3,UEFA Europa League,Round of 16,FT,168,Bayer Leverkusen,651,Ferencvarosi TC,2,0
+1010822,2023-03-09,3,UEFA Europa League,Round of 16,FT,182,Union Berlin,1393,Union St. Gilloise,3,3
+1010826,2023-03-09,3,UEFA Europa League,Round of 16,FT,228,Sporting CP,42,Arsenal,2,2
+1010828,2023-03-09,3,UEFA Europa League,Round of 16,FT,497,AS Roma,548,Real Sociedad,2,0
+1010834,2023-03-09,3,UEFA Europa League,Round of 16,FT,33,Manchester United,543,Real Betis,4,1
+1010830,2023-03-09,3,UEFA Europa League,Round of 16,FT,496,Juventus,160,SC Freiburg,1,0
+1010832,2023-03-09,3,UEFA Europa League,Round of 16,FT,536,Sevilla,611,Fenerbahçe,2,0
+1010836,2023-03-09,3,UEFA Europa League,Round of 16,FT,550,Shakhtar Donetsk,209,Feyenoord,1,1
+1010831,2023-03-16,3,UEFA Europa League,Round of 16,FT,160,SC Freiburg,496,Juventus,0,2
+1010837,2023-03-16,3,UEFA Europa League,Round of 16,FT,209,Feyenoord,550,Shakhtar Donetsk,7,1
+1010835,2023-03-16,3,UEFA Europa League,Round of 16,FT,543,Real Betis,33,Manchester United,0,1
+1010833,2023-03-16,3,UEFA Europa League,Round of 16,FT,611,Fenerbahçe,536,Sevilla,1,0
+1010827,2023-03-16,3,UEFA Europa League,Round of 16,PEN,42,Arsenal,228,Sporting CP,1,1
+1010829,2023-03-16,3,UEFA Europa League,Round of 16,FT,548,Real Sociedad,497,AS Roma,0,0
+1010825,2023-03-16,3,UEFA Europa League,Round of 16,FT,651,Ferencvarosi TC,168,Bayer Leverkusen,0,2
+1010823,2023-03-16,3,UEFA Europa League,Round of 16,FT,1393,Union St. Gilloise,182,Union Berlin,3,0
+1016039,2023-04-13,3,UEFA Europa League,Quarter-finals,FT,209,Feyenoord,497,AS Roma,1,0
+1016041,2023-04-13,3,UEFA Europa League,Quarter-finals,FT,33,Manchester United,536,Sevilla,2,2
+1016045,2023-04-13,3,UEFA Europa League,Quarter-finals,FT,168,Bayer Leverkusen,1393,Union St. Gilloise,1,1
+1016043,2023-04-13,3,UEFA Europa League,Quarter-finals,FT,496,Juventus,228,Sporting CP,1,0
+1016044,2023-04-20,3,UEFA Europa League,Quarter-finals,FT,228,Sporting CP,496,Juventus,1,1
+1016040,2023-04-20,3,UEFA Europa League,Quarter-finals,AET,497,AS Roma,209,Feyenoord,4,1
+1016042,2023-04-20,3,UEFA Europa League,Quarter-finals,FT,536,Sevilla,33,Manchester United,3,0
+1016046,2023-04-20,3,UEFA Europa League,Quarter-finals,FT,1393,Union St. Gilloise,168,Bayer Leverkusen,1,4
+1022970,2023-05-11,3,UEFA Europa League,Semi-finals,FT,496,Juventus,536,Sevilla,1,1
+1022972,2023-05-11,3,UEFA Europa League,Semi-finals,FT,497,AS Roma,168,Bayer Leverkusen,1,0
+1022973,2023-05-18,3,UEFA Europa League,Semi-finals,FT,168,Bayer Leverkusen,497,AS Roma,0,0
+1022971,2023-05-18,3,UEFA Europa League,Semi-finals,AET,536,Sevilla,496,Juventus,2,1
+1027580,2023-05-31,3,UEFA Europa League,Final,PEN,536,Sevilla,497,AS Roma,1,1

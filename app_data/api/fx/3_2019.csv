@@ -1,0 +1,512 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+369129,2019-06-27,3,UEFA Europa League,Preliminary Round,FT,361,Barry Town,2266,Cliftonville FC,0,0
+369127,2019-06-27,3,UEFA Europa League,Preliminary Round,FT,658,Progres Niederkorn,353,Cardiff MET,1,0
+369131,2019-06-27,3,UEFA Europa League,Preliminary Round,FT,674,UE Sant Julia,10125,Europa,3,2
+369133,2019-06-27,3,UEFA Europa League,Preliminary Round,FT,701,KI Klaksvik,2260,Tre Fiori,5,1
+369139,2019-06-27,3,UEFA Europa League,Preliminary Round,FT,668,Ballymena United,682,NSI Runavik,2,0
+369135,2019-06-27,3,UEFA Europa League,Preliminary Round,FT,680,Prishtina,698,St Joseph S Fc,1,1
+369137,2019-06-27,3,UEFA Europa League,Preliminary Round,FT,2249,La Fiorita,2268,UE Engordany,0,1
+369136,2019-07-02,3,UEFA Europa League,Preliminary Round,FT,698,St Joseph S Fc,680,Prishtina,2,0
+369128,2019-07-04,3,UEFA Europa League,Preliminary Round,FT,353,Cardiff MET,658,Progres Niederkorn,2,1
+369138,2019-07-04,3,UEFA Europa League,Preliminary Round,FT,2268,UE Engordany,2249,La Fiorita,2,1
+369140,2019-07-04,3,UEFA Europa League,Preliminary Round,FT,682,NSI Runavik,668,Ballymena United,0,0
+369132,2019-07-04,3,UEFA Europa League,Preliminary Round,FT,10125,Europa,674,UE Sant Julia,4,0
+369134,2019-07-04,3,UEFA Europa League,Preliminary Round,FT,2260,Tre Fiori,701,KI Klaksvik,0,4
+369130,2019-07-04,3,UEFA Europa League,Preliminary Round,FT,2266,Cliftonville FC,361,Barry Town,4,0
+369033,2019-07-09,3,UEFA Europa League,1st Qualifying Round,FT,698,St Joseph S Fc,257,Rangers,0,4
+369035,2019-07-09,3,UEFA Europa League,1st Qualifying Round,FT,2264,Gzira United,608,HNK Hajduk Split,0,2
+369037,2019-07-09,3,UEFA Europa League,1st Qualifying Round,FT,853,CSKA Sofia,643,FK Mladost Podgorica,4,0
+369039,2019-07-10,3,UEFA Europa League,1st Qualifying Round,FT,2034,AS Jeunesse Esch,2259,FK Tobol Kostanay,0,0
+369041,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,709,Pyunik Yerevan,2265,Shkupi 1927,3,3
+369043,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,692,Ordabasy,685,Torpedo Kutaisi,1,0
+369045,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,707,FK Ventspils,3320,Teuta Durrës,3,0
+369047,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,582,Alashkert,4196,Makedonija GjP,3,1
+369049,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,614,AEK Larnaca,2271,Petrocub,1,0
+369051,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,2256,Laci,563,Hapoel Beer Sheva,1,1
+369053,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,2274,Trans Narva,579,Buducnost Podgorica,0,2
+369059,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,687,Flora Tallinn,2254,Radnicki NIS,2,0
+369057,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,1165,KuPS,382,FC Vitebsk,2,0
+369055,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,4199,Səbail,632,CS Universitatea Craiova,2,3
+369061,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,638,FK Trakai,701,KI Klaksvik,1,1
+369065,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,696,Balzan FC,615,NK Domzale,3,4
+369063,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,3549,Ružomberok,646,Levski Sofia,0,2
+369091,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,319,Brann,652,Shamrock Rovers,2,2
+369093,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,329,Molde,271,KR Reykjavik,7,1
+369089,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,375,Malmo FF,668,Ballymena United,7,0
+369085,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,392,Shakhter Soligorsk,3884,Hibernians,1,0
+369067,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,407,Brondby,1164,Inter Turku,4,1
+369069,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,661,FK Liepaja,394,Dinamo Minsk,1,1
+369081,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,697,Crusaders FC,678,B36 Torshavn,2,0
+369077,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,2262,Dinamo Tbilisi,2268,UE Engordany,6,0
+369083,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,2392,Debreceni VSC,577,FK Kukesi,3,0
+369087,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,3359,Radnik Bijeljina,1120,Spartak Trnava,2,0
+369071,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,3872,Kauno Žalgiris,602,Apollon Limassol,0,2
+369073,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,4194,Akademija Pandev,588,Zrinjski,0,3
+369079,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,4195,Maccabi Haifa,4197,Mura,2,0
+369075,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,4198,Speranţa Nisporeni,2270,Neftchi Baku,0,3
+369095,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,626,Fola Esch,704,Chikhura Sachkhere,1,2
+369099,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,357,GAP Connah S Quay FC,250,Kilmarnock,1,2
+369097,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,677,Olimpija Ljubljana,4160,Rīgas FS,2,3
+369103,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,559,FCSB,691,Milsami Orhei,2,0
+369107,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,676,Zeta,610,Fehérvár FC,1,5
+369105,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,2257,Dunajska Streda,350,Cracovia Krakow,1,1
+369101,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,2656,Cukaricki,2276,FC Urartu,3,0
+369109,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,10125,Europa,339,Legia Warszawa,0,0
+369111,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,252,Aberdeen,1167,Rops,2,1
+369115,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,653,Cork City,658,Progres Niederkorn,0,2
+369113,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,2266,Cliftonville FC,328,Haugesund,0,1
+369117,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,3843,St Patrick's Athl.,378,IFK Norrkoping,0,2
+369121,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,576,Budapest Honved,586,FK Zalgiris Vilnius,3,1
+369119,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,642,Siroki Brijeg,664,Kairat Almaty,1,2
+369123,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,275,Stjarnan,2273,FC Levadia Tallinn,2,1
+369125,2019-07-11,3,UEFA Europa League,1st Qualifying Round,FT,276,Breidablik,660,FC Vaduz,0,0
+369102,2019-07-16,3,UEFA Europa League,1st Qualifying Round,FT,2276,FC Urartu,2656,Cukaricki,0,5
+369062,2019-07-16,3,UEFA Europa League,1st Qualifying Round,FT,701,KI Klaksvik,638,FK Trakai,0,0
+369038,2019-07-16,3,UEFA Europa League,1st Qualifying Round,FT,643,FK Mladost Podgorica,853,CSKA Sofia,0,0
+369096,2019-07-17,3,UEFA Europa League,1st Qualifying Round,FT,704,Chikhura Sachkhere,626,Fola Esch,2,1
+369040,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,2259,FK Tobol Kostanay,2034,AS Jeunesse Esch,1,1
+369120,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,664,Kairat Almaty,642,Siroki Brijeg,2,1
+369048,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,4196,Makedonija GjP,582,Alashkert,0,3
+369046,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,3320,Teuta Durrës,707,FK Ventspils,1,0
+369068,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,1164,Inter Turku,407,Brondby,2,0
+369056,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,632,CS Universitatea Craiova,4199,Səbail,3,2
+369112,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,1167,Rops,252,Aberdeen,1,2
+369124,2019-07-18,3,UEFA Europa League,1st Qualifying Round,AET,2273,FC Levadia Tallinn,275,Stjarnan,3,2
+369098,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,4160,Rīgas FS,677,Olimpija Ljubljana,0,2
+369070,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,394,Dinamo Minsk,661,FK Liepaja,1,2
+369064,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,646,Levski Sofia,3549,Ružomberok,2,0
+369114,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,328,Haugesund,2266,Cliftonville FC,5,1
+369106,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,350,Cracovia Krakow,2257,Dunajska Streda,2,2
+369122,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,586,FK Zalgiris Vilnius,576,Budapest Honved,1,1
+369074,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,588,Zrinjski,4194,Akademija Pandev,3,0
+369072,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,602,Apollon Limassol,3872,Kauno Žalgiris,4,0
+369126,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,660,FC Vaduz,276,Breidablik,2,1
+369044,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,685,Torpedo Kutaisi,692,Ordabasy,0,2
+369104,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,691,Milsami Orhei,559,FCSB,1,2
+369076,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,2270,Neftchi Baku,4198,Speranţa Nisporeni,6,0
+369050,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,2271,Petrocub,614,AEK Larnaca,0,1
+369052,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,563,Hapoel Beer Sheva,2256,Laci,1,0
+369116,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,658,Progres Niederkorn,653,Cork City,1,2
+369078,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,2268,UE Engordany,2262,Dinamo Tbilisi,0,1
+369118,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,378,IFK Norrkoping,3843,St Patrick's Athl.,2,1
+369084,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,577,FK Kukesi,2392,Debreceni VSC,1,1
+369036,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,608,HNK Hajduk Split,2264,Gzira United,1,3
+369108,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,610,Fehérvár FC,676,Zeta,0,0
+369082,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,678,B36 Torshavn,697,Crusaders FC,2,3
+369086,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,3884,Hibernians,392,Shakhter Soligorsk,0,1
+369080,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,4197,Mura,4195,Maccabi Haifa,2,3
+369058,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,382,FC Vitebsk,1165,KuPS,1,1
+369042,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,2265,Shkupi 1927,709,Pyunik Yerevan,1,2
+369100,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,250,Kilmarnock,357,GAP Connah S Quay FC,0,2
+369034,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,257,Rangers,698,St Joseph S Fc,6,0
+369054,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,579,Buducnost Podgorica,2274,Trans Narva,4,1
+369066,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,615,NK Domzale,696,Balzan FC,1,0
+369090,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,668,Ballymena United,375,Malmo FF,0,4
+369088,2019-07-18,3,UEFA Europa League,1st Qualifying Round,PEN,1120,Spartak Trnava,3359,Radnik Bijeljina,2,0
+369060,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,2254,Radnicki NIS,687,Flora Tallinn,2,2
+369094,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,271,KR Reykjavik,329,Molde,0,0
+369110,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,339,Legia Warszawa,10125,Europa,3,0
+369092,2019-07-18,3,UEFA Europa League,1st Qualifying Round,FT,652,Shamrock Rovers,319,Brann,2,1
+368941,2019-07-23,3,UEFA Europa League,2nd Qualifying Round,FT,3683,Ararat-Armenia,667,Lincoln Red Imps FC,2,0
+368943,2019-07-23,3,UEFA Europa League,2nd Qualifying Round,FT,4133,HB Torshavn,583,Linfield,2,2
+368945,2019-07-23,3,UEFA Europa League,2nd Qualifying Round,FT,609,Shkendija,578,F91 Dudelange,1,2
+368947,2019-07-23,3,UEFA Europa League,2nd Qualifying Round,FT,591,FC Santa Coloma,562,FC Astana,0,0
+368949,2019-07-23,3,UEFA Europa League,2nd Qualifying Round,FT,700,Tre Penne,612,Suduva Marijampole,0,5
+368951,2019-07-24,3,UEFA Europa League,2nd Qualifying Round,FT,656,Slovan Bratislava,4132,Feronikeli,2,1
+368953,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,709,Pyunik Yerevan,1122,FK Jablonec,2,1
+368955,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,707,FK Ventspils,2264,Gzira United,4,0
+368957,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,627,Qabala,2262,Dinamo Tbilisi,0,2
+368959,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,614,AEK Larnaca,646,Levski Sofia,3,0
+368961,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,708,Partizani,568,Sheriff Tiraspol,0,1
+368963,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,207,Utrecht,588,Zrinjski,1,1
+368965,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,704,Chikhura Sachkhere,252,Aberdeen,1,1
+368967,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,576,Budapest Honved,632,CS Universitatea Craiova,0,0
+368981,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,328,Haugesund,637,Sturm Graz,2,0
+368969,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,329,Molde,2656,Cukaricki,0,0
+368975,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,343,Lechia Gdansk,407,Brondby,2,1
+368977,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,392,Shakhter Soligorsk,403,Esbjerg,2,0
+368985,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,582,Alashkert,559,FCSB,0,3
+368971,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,640,Mlada Boleslav,692,Ordabasy,1,1
+368983,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,687,Flora Tallinn,169,Eintracht Frankfurt,1,2
+368979,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,999,Yeni Malatyaspor,677,Olimpija Ljubljana,2,2
+368973,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,1077,Arsenal Tula,2270,Neftchi Baku,0,1
+368993,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,357,GAP Connah S Quay FC,573,FK Partizan,0,1
+368987,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,563,Hapoel Beer Sheva,664,Kairat Almaty,2,0
+368989,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,853,CSKA Sofia,616,NK Osijek,1,0
+368991,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,858,Lokomotiv Plovdiv,1120,Spartak Trnava,2,0
+368995,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,349,Piast Gliwice,10124,Riga,3,2
+368997,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,378,IFK Norrkoping,661,FK Liepaja,2,0
+368999,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,610,Fehérvár FC,660,FC Vaduz,1,0
+369001,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,644,FC Luzern,701,KI Klaksvik,1,0
+369005,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,201,AZ Alkmaar,367,BK Hacken,0,0
+369003,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,631,Gent,570,Viitorul Constanta,6,3
+369009,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,1123,Aris Thessalonikis,3396,AEL,0,0
+369011,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,2034,AS Jeunesse Esch,224,Vitória SC,0,1
+369007,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,2257,Dunajska Streda,952,Atromitos Athinon,1,2
+369021,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,39,Wolves,697,Crusaders FC,2,0
+369017,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,95,Strasbourg,4195,Maccabi Haifa,3,1
+369019,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,257,Rangers,658,Progres Niederkorn,2,0
+369013,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,579,Buducnost Podgorica,599,Zorya Luhansk,1,3
+369015,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,615,NK Domzale,375,Malmo FF,2,2
+369029,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,274,Valur Reykjavik,566,Ludogorets,1,1
+369023,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,339,Legia Warszawa,1165,KuPS,1,0
+369025,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,503,Torino,2392,Debreceni VSC,3,0
+369031,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,540,Espanyol,275,Stjarnan,4,0
+369027,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,652,Shamrock Rovers,602,Apollon Limassol,2,1
+368950,2019-07-30,3,UEFA Europa League,2nd Qualifying Round,FT,612,Suduva Marijampole,700,Tre Penne,5,0
+368942,2019-07-30,3,UEFA Europa League,2nd Qualifying Round,FT,667,Lincoln Red Imps FC,3683,Ararat-Armenia,1,2
+368946,2019-07-30,3,UEFA Europa League,2nd Qualifying Round,FT,578,F91 Dudelange,609,Shkendija,1,1
+368952,2019-07-30,3,UEFA Europa League,2nd Qualifying Round,FT,4132,Feronikeli,656,Slovan Bratislava,0,2
+368970,2019-07-31,3,UEFA Europa League,2nd Qualifying Round,FT,2656,Cukaricki,329,Molde,1,3
+368948,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,562,FC Astana,591,FC Santa Coloma,4,1
+368972,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,692,Ordabasy,640,Mlada Boleslav,2,3
+368988,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,664,Kairat Almaty,563,Hapoel Beer Sheva,1,1
+369004,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,570,Viitorul Constanta,631,Gent,2,1
+369014,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,599,Zorya Luhansk,579,Buducnost Podgorica,1,0
+369024,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,1165,KuPS,339,Legia Warszawa,0,0
+368968,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,PEN,632,CS Universitatea Craiova,576,Budapest Honved,0,0
+369006,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,367,BK Hacken,201,AZ Alkmaar,0,3
+368960,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,646,Levski Sofia,614,AEK Larnaca,0,4
+369026,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,2392,Debreceni VSC,503,Torino,1,4
+368996,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,10124,Riga,349,Piast Gliwice,2,1
+369016,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,375,Malmo FF,615,NK Domzale,3,2
+368962,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,568,Sheriff Tiraspol,708,Partizani,1,1
+368964,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,AET,588,Zrinjski,207,Utrecht,2,1
+369028,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,AET,602,Apollon Limassol,652,Shamrock Rovers,3,1
+369000,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,AET,660,FC Vaduz,610,Fehérvár FC,2,0
+368998,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,661,FK Liepaja,378,IFK Norrkoping,0,1
+369002,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,701,KI Klaksvik,644,FC Luzern,0,1
+369008,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,952,Atromitos Athinon,2257,Dunajska Streda,3,2
+368954,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,1122,FK Jablonec,709,Pyunik Yerevan,0,0
+368958,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,2262,Dinamo Tbilisi,627,Qabala,3,0
+368974,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,2270,Neftchi Baku,1077,Arsenal Tula,3,0
+369010,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,3396,AEL,1123,Aris Thessalonikis,0,1
+369018,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,4195,Maccabi Haifa,95,Strasbourg,2,1
+368976,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,AET,407,Brondby,343,Lechia Gdansk,4,1
+369030,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,566,Ludogorets,274,Valur Reykjavik,4,0
+369020,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,658,Progres Niederkorn,257,Rangers,0,0
+368978,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,403,Esbjerg,392,Shakhter Soligorsk,0,0
+368980,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,677,Olimpija Ljubljana,999,Yeni Malatyaspor,0,1
+368956,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,2264,Gzira United,707,FK Ventspils,2,2
+368984,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,169,Eintracht Frankfurt,687,Flora Tallinn,2,1
+368986,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,559,FCSB,582,Alashkert,2,3
+368982,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,637,Sturm Graz,328,Haugesund,2,1
+368966,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,252,Aberdeen,704,Chikhura Sachkhere,5,0
+368944,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,583,Linfield,4133,HB Torshavn,1,0
+368990,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,PEN,616,NK Osijek,853,CSKA Sofia,1,0
+368992,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,1120,Spartak Trnava,858,Lokomotiv Plovdiv,3,1
+369012,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,224,Vitória SC,2034,AS Jeunesse Esch,4,0
+368994,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,573,FK Partizan,357,GAP Connah S Quay FC,3,0
+369022,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,697,Crusaders FC,39,Wolves,1,4
+369032,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,275,Stjarnan,540,Espanyol,1,3
+368869,2019-08-06,3,UEFA Europa League,3rd Qualifying Round,FT,3683,Ararat-Armenia,3502,FC Iberia 1999,1,2
+368871,2019-08-06,3,UEFA Europa League,3rd Qualifying Round,FT,10124,Riga,649,HJK Helsinki,1,1
+368873,2019-08-06,3,UEFA Europa League,3rd Qualifying Round,FT,673,Sutjeska,583,Linfield,1,2
+368875,2019-08-07,3,UEFA Europa League,3rd Qualifying Round,FT,656,Slovan Bratislava,584,Dundalk,1,0
+368877,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,562,FC Astana,659,Valletta FC,5,1
+368879,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,614,AEK Larnaca,631,Gent,1,1
+368881,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,628,Sparta Praha,998,Trabzonspor,2,2
+368883,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,709,Pyunik Yerevan,39,Wolves,0,4
+368885,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,632,CS Universitatea Craiova,575,AEK Athens FC,0,2
+368887,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,407,Brondby,217,SC Braga,2,4
+368889,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,707,FK Ventspils,224,Vitória SC,0,3
+368899,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,328,Haugesund,197,PSV Eindhoven,0,1
+368901,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,329,Molde,1123,Aris Thessalonikis,3,0
+368895,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,375,Malmo FF,588,Zrinjski,3,0
+368893,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,568,Sheriff Tiraspol,377,AIK Stockholm,1,2
+368891,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,1012,FC Thun,558,Spartak Moscow,2,3
+368903,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,2252,FC Mariupol,201,AZ Alkmaar,0,0
+368897,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,2270,Neftchi Baku,4508,Bnei Yehuda,2,2
+368905,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,209,Feyenoord,2262,Dinamo Tbilisi,4,0
+368911,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,566,Ludogorets,354,The New Saints,5,0
+368907,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,604,Maccabi Tel Aviv,612,Suduva Marijampole,1,2
+368913,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,740,Antwerp,567,Plzen,1,0
+368909,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,853,CSKA Sofia,599,Zorya Luhansk,1,1
+368915,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,858,Lokomotiv Plovdiv,95,Strasbourg,0,1
+368917,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,679,FK Sarajevo,388,Bate Borisov,1,2
+368921,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,378,IFK Norrkoping,563,Hapoel Beer Sheva,1,1
+368923,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,397,FC Midtjylland,257,Rangers,2,4
+368925,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,561,HNK Rijeka,252,Aberdeen,2,0
+368919,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,578,F91 Dudelange,662,Kalju Nomme,3,1
+368929,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,559,FCSB,640,Mlada Boleslav,0,0
+368927,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,601,Austria Vienna,602,Apollon Limassol,1,2
+368931,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,660,FC Vaduz,169,Eintracht Frankfurt,0,5
+368933,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,339,Legia Warszawa,952,Atromitos Athinon,0,0
+368935,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,503,Torino,392,Shakhter Soligorsk,5,0
+368937,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,573,FK Partizan,999,Yeni Malatyaspor,3,1
+368939,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,644,FC Luzern,540,Espanyol,0,3
+368920,2019-08-13,3,UEFA Europa League,3rd Qualifying Round,FT,662,Kalju Nomme,578,F91 Dudelange,0,1
+368874,2019-08-13,3,UEFA Europa League,3rd Qualifying Round,FT,583,Linfield,673,Sutjeska,3,2
+368876,2019-08-13,3,UEFA Europa League,3rd Qualifying Round,FT,584,Dundalk,656,Slovan Bratislava,1,3
+368890,2019-08-14,3,UEFA Europa League,3rd Qualifying Round,FT,224,Vitória SC,707,FK Ventspils,6,0
+368934,2019-08-14,3,UEFA Europa League,3rd Qualifying Round,FT,952,Atromitos Athinon,339,Legia Warszawa,0,2
+368870,2019-08-14,3,UEFA Europa League,3rd Qualifying Round,FT,3502,FC Iberia 1999,3683,Ararat-Armenia,0,2
+368872,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,649,HJK Helsinki,10124,Riga,2,2
+368906,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,2262,Dinamo Tbilisi,209,Feyenoord,1,1
+368892,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,558,Spartak Moscow,1012,FC Thun,2,1
+368894,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,377,AIK Stockholm,568,Sheriff Tiraspol,1,1
+368918,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,388,Bate Borisov,679,FK Sarajevo,0,0
+368936,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,392,Shakhter Soligorsk,503,Torino,1,1
+368896,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,588,Zrinjski,375,Malmo FF,1,0
+368910,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,599,Zorya Luhansk,853,CSKA Sofia,1,0
+368928,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,602,Apollon Limassol,601,Austria Vienna,3,1
+368908,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,612,Suduva Marijampole,604,Maccabi Tel Aviv,2,1
+368930,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,640,Mlada Boleslav,559,FCSB,0,1
+368938,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,999,Yeni Malatyaspor,573,FK Partizan,1,0
+368898,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,4508,Bnei Yehuda,2270,Neftchi Baku,2,1
+368912,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,354,The New Saints,566,Ludogorets,0,4
+368922,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,563,Hapoel Beer Sheva,378,IFK Norrkoping,3,1
+368882,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,998,Trabzonspor,628,Sparta Praha,2,1
+368914,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,AET,567,Plzen,740,Antwerp,2,1
+368886,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,575,AEK Athens FC,632,CS Universitatea Craiova,1,1
+368878,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,659,Valletta FC,562,FC Astana,0,4
+368916,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,95,Strasbourg,858,Lokomotiv Plovdiv,1,0
+368932,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,169,Eintracht Frankfurt,660,FC Vaduz,1,0
+368900,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,197,PSV Eindhoven,328,Haugesund,0,0
+368904,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,201,AZ Alkmaar,2252,FC Mariupol,4,0
+368880,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,631,Gent,614,AEK Larnaca,3,0
+368902,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,AET,1123,Aris Thessalonikis,329,Molde,3,1
+368884,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,39,Wolves,709,Pyunik Yerevan,4,0
+368888,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,217,SC Braga,407,Brondby,3,1
+368926,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,252,Aberdeen,561,HNK Rijeka,0,2
+368924,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,257,Rangers,397,FC Midtjylland,3,1
+368940,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,540,Espanyol,644,FC Luzern,3,0
+368827,2019-08-22,3,UEFA Europa League,Play-offs,FT,562,FC Astana,388,Bate Borisov,3,0
+368829,2019-08-22,3,UEFA Europa League,Play-offs,FT,3683,Ararat-Armenia,578,F91 Dudelange,2,1
+368831,2019-08-22,3,UEFA Europa League,Play-offs,FT,375,Malmo FF,4508,Bnei Yehuda,3,0
+368833,2019-08-22,3,UEFA Europa League,Play-offs,FT,612,Suduva Marijampole,651,Ferencvarosi TC,0,0
+368835,2019-08-22,3,UEFA Europa League,Play-offs,FT,209,Feyenoord,563,Hapoel Beer Sheva,3,0
+368837,2019-08-22,3,UEFA Europa League,Play-offs,FT,566,Ludogorets,552,Maribor,0,0
+368839,2019-08-22,3,UEFA Europa League,Play-offs,FT,400,FC Copenhagen,10124,Riga,3,1
+368843,2019-08-22,3,UEFA Europa League,Play-offs,FT,339,Legia Warszawa,257,Rangers,0,0
+368841,2019-08-22,3,UEFA Europa League,Play-offs,FT,575,AEK Athens FC,998,Trabzonspor,1,3
+368851,2019-08-22,3,UEFA Europa League,Play-offs,FT,95,Strasbourg,169,Eintracht Frankfurt,1,0
+368845,2019-08-22,3,UEFA Europa League,Play-offs,FT,197,PSV Eindhoven,602,Apollon Limassol,3,0
+368847,2019-08-22,3,UEFA Europa League,Play-offs,FT,201,AZ Alkmaar,740,Antwerp,1,1
+368853,2019-08-22,3,UEFA Europa League,Play-offs,FT,559,FCSB,224,Vitória SC,0,0
+368849,2019-08-22,3,UEFA Europa League,Play-offs,FT,631,Gent,561,HNK Rijeka,2,1
+368859,2019-08-22,3,UEFA Europa League,Play-offs,FT,217,SC Braga,558,Spartak Moscow,1,0
+368857,2019-08-22,3,UEFA Europa League,Play-offs,FT,247,Celtic,377,AIK Stockholm,2,0
+368855,2019-08-22,3,UEFA Europa League,Play-offs,FT,583,Linfield,556,Qarabag,3,2
+368867,2019-08-22,3,UEFA Europa League,Play-offs,FT,503,Torino,39,Wolves,2,3
+368863,2019-08-22,3,UEFA Europa League,Play-offs,FT,540,Espanyol,599,Zorya Luhansk,3,1
+368865,2019-08-22,3,UEFA Europa League,Play-offs,FT,573,FK Partizan,329,Molde,2,1
+368861,2019-08-22,3,UEFA Europa League,Play-offs,FT,656,Slovan Bratislava,619,PAOK,1,0
+368856,2019-08-29,3,UEFA Europa League,Play-offs,FT,556,Qarabag,583,Linfield,2,1
+368840,2019-08-29,3,UEFA Europa League,Play-offs,FT,10124,Riga,400,FC Copenhagen,1,0
+368866,2019-08-29,3,UEFA Europa League,Play-offs,FT,329,Molde,573,FK Partizan,1,1
+368858,2019-08-29,3,UEFA Europa League,Play-offs,FT,377,AIK Stockholm,247,Celtic,1,4
+368828,2019-08-29,3,UEFA Europa League,Play-offs,FT,388,Bate Borisov,562,FC Astana,2,0
+368864,2019-08-29,3,UEFA Europa League,Play-offs,FT,599,Zorya Luhansk,540,Espanyol,2,2
+368846,2019-08-29,3,UEFA Europa League,Play-offs,FT,602,Apollon Limassol,197,PSV Eindhoven,0,4
+368862,2019-08-29,3,UEFA Europa League,Play-offs,FT,619,PAOK,656,Slovan Bratislava,3,2
+368832,2019-08-29,3,UEFA Europa League,Play-offs,FT,4508,Bnei Yehuda,375,Malmo FF,0,1
+368860,2019-08-29,3,UEFA Europa League,Play-offs,FT,558,Spartak Moscow,217,SC Braga,1,2
+368836,2019-08-29,3,UEFA Europa League,Play-offs,FT,563,Hapoel Beer Sheva,209,Feyenoord,0,3
+368848,2019-08-29,3,UEFA Europa League,Play-offs,AET,740,Antwerp,201,AZ Alkmaar,1,4
+368842,2019-08-29,3,UEFA Europa League,Play-offs,FT,998,Trabzonspor,575,AEK Athens FC,0,2
+368850,2019-08-29,3,UEFA Europa League,Play-offs,FT,561,HNK Rijeka,631,Gent,1,1
+368830,2019-08-29,3,UEFA Europa League,Play-offs,PEN,578,F91 Dudelange,3683,Ararat-Armenia,2,1
+368834,2019-08-29,3,UEFA Europa League,Play-offs,FT,651,Ferencvarosi TC,612,Suduva Marijampole,4,2
+368838,2019-08-29,3,UEFA Europa League,Play-offs,FT,552,Maribor,566,Ludogorets,2,2
+368852,2019-08-29,3,UEFA Europa League,Play-offs,FT,169,Eintracht Frankfurt,95,Strasbourg,3,0
+368868,2019-08-29,3,UEFA Europa League,Play-offs,FT,39,Wolves,503,Torino,2,1
+368844,2019-08-29,3,UEFA Europa League,Play-offs,FT,257,Rangers,339,Legia Warszawa,1,0
+368854,2019-08-29,3,UEFA Europa League,Play-offs,FT,224,Vitória SC,559,FCSB,1,0
+368691,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,94,Rennes,247,Celtic,1,1
+368693,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,169,Eintracht Frankfurt,42,Arsenal,0,3
+368689,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,197,PSV Eindhoven,228,Sporting CP,3,2
+368686,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,400,FC Copenhagen,606,FC Lugano,1,0
+368688,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,546,Getafe,998,Trabzonspor,1,0
+368687,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,551,FC Basel 1893,621,Krasnodar,5,0
+368684,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,556,Qarabag,536,Sevilla,0,3
+368685,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,572,Dynamo Kyiv,375,Malmo FF,1,0
+368694,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,733,Standard Liege,224,Vitória SC,2,0
+368690,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,1026,Lask Linz,331,Rosenborg,1,0
+368692,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,2246,CFR 1907 Cluj,487,Lazio,2,1
+368683,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,2247,Apoel Nicosia,578,F91 Dudelange,3,4
+368701,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,33,Manchester United,562,FC Astana,1,0
+368699,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,39,Wolves,217,SC Braga,0,1
+368695,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,161,VfL Wolfsburg,3619,Oleksandria,3,1
+368698,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,163,Borussia Monchengladbach,1025,Wolfsberger AC,0,4
+368703,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,212,FC Porto,565,BSC Young Boys,2,1
+368704,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,257,Rangers,209,Feyenoord,1,0
+368697,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,497,AS Roma,564,Başakşehir,4,0
+368706,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,540,Espanyol,651,Ferencvarosi TC,1,1
+368705,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,566,Ludogorets,555,CSKA Moscow,5,1
+368702,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,573,FK Partizan,201,AZ Alkmaar,2,2
+368696,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,631,Gent,1063,Saint Etienne,3,2
+368700,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,656,Slovan Bratislava,549,Beşiktaş,4,2
+368707,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,562,FC Astana,573,FK Partizan,1,2
+368718,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,201,AZ Alkmaar,33,Manchester United,0,0
+368709,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,209,Feyenoord,212,FC Porto,2,0
+368717,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,217,SC Braga,656,Slovan Bratislava,2,2
+368716,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,549,Beşiktaş,39,Wolves,0,1
+368712,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,555,CSKA Moscow,540,Espanyol,0,2
+368714,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,564,Başakşehir,163,Borussia Monchengladbach,1,1
+368708,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,565,BSC Young Boys,257,Rangers,2,1
+368713,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,651,Ferencvarosi TC,566,Ludogorets,0,3
+368715,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,1025,Wolfsberger AC,497,AS Roma,1,1
+368710,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,1063,Saint Etienne,161,VfL Wolfsburg,1,1
+368711,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,3619,Oleksandria,631,Gent,1,1
+368722,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,42,Arsenal,733,Standard Liege,4,0
+368721,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,224,Vitória SC,169,Eintracht Frankfurt,0,1
+368729,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,228,Sporting CP,1026,Lask Linz,2,1
+368720,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,247,Celtic,2246,CFR 1907 Cluj,2,0
+368730,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,331,Rosenborg,197,PSV Eindhoven,1,4
+368725,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,375,Malmo FF,400,FC Copenhagen,1,1
+368719,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,487,Lazio,94,Rennes,2,1
+368723,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,536,Sevilla,2247,Apoel Nicosia,1,0
+368724,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,578,F91 Dudelange,556,Qarabag,1,4
+368726,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,606,FC Lugano,572,Dynamo Kyiv,0,0
+368727,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,621,Krasnodar,546,Getafe,1,2
+368728,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,998,Trabzonspor,551,FC Basel 1893,2,2
+368743,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,201,AZ Alkmaar,562,FC Astana,6,0
+368732,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,212,FC Porto,257,Rangers,1,1
+368738,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,497,AS Roma,163,Borussia Monchengladbach,1,1
+368740,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,549,Beşiktaş,217,SC Braga,1,2
+368736,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,555,CSKA Moscow,651,Ferencvarosi TC,0,1
+368731,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,556,Qarabag,2247,Apoel Nicosia,2,2
+368739,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,564,Başakşehir,1025,Wolfsberger AC,1,0
+368733,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,565,BSC Young Boys,209,Feyenoord,2,0
+368737,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,566,Ludogorets,540,Espanyol,0,1
+368742,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,573,FK Partizan,33,Manchester United,0,1
+368734,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,631,Gent,161,VfL Wolfsburg,2,2
+368741,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,656,Slovan Bratislava,39,Wolves,1,2
+368735,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,1063,Saint Etienne,3619,Oleksandria,1,1
+368746,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,42,Arsenal,224,Vitória SC,3,2
+368745,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,94,Rennes,2246,CFR 1907 Cluj,0,1
+368747,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,169,Eintracht Frankfurt,733,Standard Liege,2,1
+368754,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,197,PSV Eindhoven,1026,Lask Linz,0,0
+368753,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,228,Sporting CP,331,Rosenborg,1,0
+368744,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,247,Celtic,487,Lazio,2,1
+368750,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,375,Malmo FF,606,FC Lugano,2,1
+368748,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,536,Sevilla,578,F91 Dudelange,3,0
+368751,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,546,Getafe,551,FC Basel 1893,0,1
+368749,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,572,Dynamo Kyiv,400,FC Copenhagen,1,1
+368752,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,998,Trabzonspor,621,Krasnodar,0,2
+368755,2019-11-06,3,UEFA Europa League,Group Stage - 4,FT,224,Vitória SC,42,Arsenal,1,1
+368756,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,562,FC Astana,201,AZ Alkmaar,0,5
+368766,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,331,Rosenborg,228,Sporting CP,0,2
+368762,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,400,FC Copenhagen,572,Dynamo Kyiv,1,1
+368757,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,487,Lazio,247,Celtic,1,2
+368764,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,551,FC Basel 1893,546,Getafe,2,1
+368761,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,578,F91 Dudelange,536,Sevilla,2,5
+368763,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,606,FC Lugano,375,Malmo FF,0,0
+368765,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,621,Krasnodar,998,Trabzonspor,3,1
+368759,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,733,Standard Liege,169,Eintracht Frankfurt,2,1
+368767,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,1026,Lask Linz,197,PSV Eindhoven,4,1
+368758,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,2246,CFR 1907 Cluj,94,Rennes,1,0
+368760,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,2247,Apoel Nicosia,556,Qarabag,2,1
+368778,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,33,Manchester United,573,FK Partizan,3,0
+368777,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,39,Wolves,656,Slovan Bratislava,1,0
+368770,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,161,VfL Wolfsburg,631,Gent,1,3
+368774,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,163,Borussia Monchengladbach,497,AS Roma,2,1
+368768,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,209,Feyenoord,565,BSC Young Boys,1,1
+368776,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,217,SC Braga,549,Beşiktaş,3,1
+368769,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,257,Rangers,212,FC Porto,2,0
+368772,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,540,Espanyol,566,Ludogorets,6,0
+368773,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,651,Ferencvarosi TC,555,CSKA Moscow,0,0
+368775,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,1025,Wolfsberger AC,564,Başakşehir,0,3
+368771,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,3619,Oleksandria,1063,Saint Etienne,2,2
+368781,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,562,FC Astana,33,Manchester United,2,1
+368779,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,621,Krasnodar,551,FC Basel 1893,1,0
+368780,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,998,Trabzonspor,546,Getafe,0,1
+368792,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,201,AZ Alkmaar,573,FK Partizan,2,2
+368783,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,209,Feyenoord,257,Rangers,2,2
+368791,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,217,SC Braga,39,Wolves,3,3
+368790,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,549,Beşiktaş,656,Slovan Bratislava,2,1
+368786,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,555,CSKA Moscow,566,Ludogorets,1,1
+368788,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,564,Başakşehir,497,AS Roma,0,3
+368782,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,565,BSC Young Boys,212,FC Porto,1,2
+368787,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,651,Ferencvarosi TC,540,Espanyol,2,2
+368789,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,1025,Wolfsberger AC,163,Borussia Monchengladbach,0,1
+368784,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,1063,Saint Etienne,631,Gent,0,0
+368785,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,3619,Oleksandria,161,VfL Wolfsburg,0,1
+368796,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,42,Arsenal,169,Eintracht Frankfurt,1,2
+368795,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,224,Vitória SC,733,Standard Liege,1,1
+368801,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,228,Sporting CP,197,PSV Eindhoven,4,0
+368794,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,247,Celtic,94,Rennes,3,1
+368802,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,331,Rosenborg,1026,Lask Linz,1,2
+368799,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,375,Malmo FF,572,Dynamo Kyiv,4,3
+368793,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,487,Lazio,2246,CFR 1907 Cluj,1,0
+368797,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,536,Sevilla,556,Qarabag,2,0
+368798,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,578,F91 Dudelange,2247,Apoel Nicosia,0,2
+368800,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,606,FC Lugano,400,FC Copenhagen,0,1
+368803,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,94,Rennes,487,Lazio,2,0
+368805,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,169,Eintracht Frankfurt,224,Vitória SC,2,3
+368813,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,197,PSV Eindhoven,331,Rosenborg,1,1
+368810,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,400,FC Copenhagen,375,Malmo FF,0,1
+368812,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,546,Getafe,621,Krasnodar,3,0
+368811,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,551,FC Basel 1893,998,Trabzonspor,2,0
+368808,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,556,Qarabag,578,F91 Dudelange,1,1
+368809,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,572,Dynamo Kyiv,606,FC Lugano,1,1
+368806,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,733,Standard Liege,42,Arsenal,2,2
+368814,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,1026,Lask Linz,228,Sporting CP,3,0
+368804,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,2246,CFR 1907 Cluj,247,Celtic,2,0
+368807,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,2247,Apoel Nicosia,536,Sevilla,1,0
+368825,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,33,Manchester United,201,AZ Alkmaar,4,0
+368823,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,39,Wolves,549,Beşiktaş,4,0
+368817,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,161,VfL Wolfsburg,1063,Saint Etienne,1,0
+368822,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,163,Borussia Monchengladbach,564,Başakşehir,1,2
+368815,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,212,FC Porto,209,Feyenoord,3,2
+368816,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,257,Rangers,565,BSC Young Boys,1,1
+368821,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,497,AS Roma,1025,Wolfsberger AC,2,2
+368820,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,540,Espanyol,555,CSKA Moscow,0,1
+368819,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,566,Ludogorets,651,Ferencvarosi TC,1,1
+368826,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,573,FK Partizan,562,FC Astana,4,1
+368818,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,631,Gent,3619,Oleksandria,2,1
+368824,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,656,Slovan Bratislava,217,SC Braga,2,4
+368665,2020-02-20,3,UEFA Europa League,16th Finals,FT,169,Eintracht Frankfurt,571,Red Bull Salzburg,4,1
+368651,2020-02-20,3,UEFA Europa League,16th Finals,FT,228,Sporting CP,564,Başakşehir,3,1
+368655,2020-02-20,3,UEFA Europa League,16th Finals,FT,400,FC Copenhagen,247,Celtic,1,1
+368653,2020-02-20,3,UEFA Europa League,16th Finals,FT,546,Getafe,194,Ajax,2,0
+368663,2020-02-20,3,UEFA Europa League,16th Finals,FT,550,Shakhtar Donetsk,211,Benfica,2,1
+368661,2020-02-20,3,UEFA Europa League,16th Finals,FT,566,Ludogorets,505,Inter,0,2
+368659,2020-02-20,3,UEFA Europa League,16th Finals,FT,569,Club Brugge KV,33,Manchester United,1,1
+368657,2020-02-20,3,UEFA Europa League,16th Finals,FT,2246,CFR 1907 Cluj,536,Sevilla,1,1
+368669,2020-02-20,3,UEFA Europa League,16th Finals,FT,39,Wolves,540,Espanyol,4,0
+368677,2020-02-20,3,UEFA Europa League,16th Finals,FT,161,VfL Wolfsburg,375,Malmo FF,2,1
+368671,2020-02-20,3,UEFA Europa League,16th Finals,FT,168,Bayer Leverkusen,212,FC Porto,2,1
+368675,2020-02-20,3,UEFA Europa League,16th Finals,FT,201,AZ Alkmaar,1026,Lask Linz,1,1
+368667,2020-02-20,3,UEFA Europa League,16th Finals,FT,257,Rangers,217,SC Braga,3,2
+368679,2020-02-20,3,UEFA Europa League,16th Finals,FT,497,AS Roma,631,Gent,1,0
+368681,2020-02-20,3,UEFA Europa League,16th Finals,FT,553,Olympiakos Piraeus,42,Arsenal,0,1
+368673,2020-02-20,3,UEFA Europa League,16th Finals,FT,2247,Apoel Nicosia,551,FC Basel 1893,0,3
+368668,2020-02-26,3,UEFA Europa League,16th Finals,FT,217,SC Braga,257,Rangers,0,1
+368672,2020-02-27,3,UEFA Europa League,16th Finals,FT,212,FC Porto,168,Bayer Leverkusen,1,3
+368678,2020-02-27,3,UEFA Europa League,16th Finals,FT,375,Malmo FF,161,VfL Wolfsburg,0,3
+368670,2020-02-27,3,UEFA Europa League,16th Finals,FT,540,Espanyol,39,Wolves,3,2
+368674,2020-02-27,3,UEFA Europa League,16th Finals,FT,551,FC Basel 1893,2247,Apoel Nicosia,1,0
+368652,2020-02-27,3,UEFA Europa League,16th Finals,AET,564,Başakşehir,228,Sporting CP,4,1
+368680,2020-02-27,3,UEFA Europa League,16th Finals,FT,631,Gent,497,AS Roma,1,1
+368676,2020-02-27,3,UEFA Europa League,16th Finals,FT,1026,Lask Linz,201,AZ Alkmaar,2,0
+368660,2020-02-27,3,UEFA Europa League,16th Finals,FT,33,Manchester United,569,Club Brugge KV,5,0
+368682,2020-02-27,3,UEFA Europa League,16th Finals,AET,42,Arsenal,553,Olympiakos Piraeus,1,2
+368654,2020-02-27,3,UEFA Europa League,16th Finals,FT,194,Ajax,546,Getafe,2,1
+368664,2020-02-27,3,UEFA Europa League,16th Finals,FT,211,Benfica,550,Shakhtar Donetsk,3,3
+368656,2020-02-27,3,UEFA Europa League,16th Finals,FT,247,Celtic,400,FC Copenhagen,1,3
+368662,2020-02-27,3,UEFA Europa League,16th Finals,FT,505,Inter,566,Ludogorets,2,1
+368658,2020-02-27,3,UEFA Europa League,16th Finals,FT,536,Sevilla,2246,CFR 1907 Cluj,0,0
+368666,2020-02-28,3,UEFA Europa League,16th Finals,FT,571,Red Bull Salzburg,169,Eintracht Frankfurt,2,2
+368639,2020-03-12,3,UEFA Europa League,8th Finals,FT,169,Eintracht Frankfurt,551,FC Basel 1893,0,3
+368635,2020-03-12,3,UEFA Europa League,8th Finals,FT,564,Başakşehir,400,FC Copenhagen,1,0
+368641,2020-03-12,3,UEFA Europa League,8th Finals,FT,1026,Lask Linz,33,Manchester United,0,5
+368647,2020-03-12,3,UEFA Europa League,8th Finals,FT,161,VfL Wolfsburg,550,Shakhtar Donetsk,1,2
+368645,2020-03-12,3,UEFA Europa League,8th Finals,FT,257,Rangers,168,Bayer Leverkusen,1,3
+368643,2020-03-12,3,UEFA Europa League,8th Finals,FT,553,Olympiakos Piraeus,39,Wolves,1,1
+574711,2020-08-05,3,UEFA Europa League,8th Finals,FT,400,FC Copenhagen,564,Başakşehir,3,0
+574713,2020-08-05,3,UEFA Europa League,8th Finals,FT,550,Shakhtar Donetsk,161,VfL Wolfsburg,3,0
+574712,2020-08-05,3,UEFA Europa League,8th Finals,FT,33,Manchester United,1026,Lask Linz,2,1
+574714,2020-08-05,3,UEFA Europa League,8th Finals,FT,505,Inter,546,Getafe,2,0
+368646,2020-08-06,3,UEFA Europa League,8th Finals,FT,168,Bayer Leverkusen,257,Rangers,1,0
+574027,2020-08-06,3,UEFA Europa League,8th Finals,FT,536,Sevilla,497,AS Roma,2,0
+368644,2020-08-06,3,UEFA Europa League,8th Finals,FT,39,Wolves,553,Olympiakos Piraeus,1,0
+368640,2020-08-06,3,UEFA Europa League,8th Finals,FT,551,FC Basel 1893,169,Eintracht Frankfurt,1,0
+584106,2020-08-10,3,UEFA Europa League,Quarter-finals,AET,33,Manchester United,400,FC Copenhagen,1,0
+584107,2020-08-10,3,UEFA Europa League,Quarter-finals,FT,505,Inter,168,Bayer Leverkusen,2,1
+584109,2020-08-11,3,UEFA Europa League,Quarter-finals,FT,39,Wolves,536,Sevilla,0,1
+584108,2020-08-11,3,UEFA Europa League,Quarter-finals,FT,550,Shakhtar Donetsk,551,FC Basel 1893,4,1
+588589,2020-08-16,3,UEFA Europa League,Semi-finals,FT,536,Sevilla,33,Manchester United,2,1
+588590,2020-08-17,3,UEFA Europa League,Semi-finals,FT,505,Inter,550,Shakhtar Donetsk,5,0
+590075,2020-08-21,3,UEFA Europa League,Final,FT,536,Sevilla,505,Inter,3,2

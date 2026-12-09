@@ -1,0 +1,309 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+872862,2022-07-15,79,2. Bundesliga,Regular Season - 1,FT,745,FC Kaiserslautern,166,Hannover 96,2,1
+872868,2022-07-16,79,2. Bundesliga,Regular Season - 1,FT,177,Jahn Regensburg,181,SV Darmstadt 98,2,0
+872863,2022-07-16,79,2. Bundesliga,Regular Season - 1,FT,178,SpVgg Greuther Furth,191,Holstein Kiel,2,2
+872864,2022-07-16,79,2. Bundesliga,Regular Season - 1,FT,186,FC St. Pauli,171,FC Nurnberg,3,2
+872867,2022-07-16,79,2. Bundesliga,Regular Season - 1,FT,189,SV Sandhausen,188,Arminia Bielefeld,2,1
+872869,2022-07-16,79,2. Bundesliga,Regular Season - 1,FT,179,FC Magdeburg,158,Fortuna Dusseldorf,1,2
+872865,2022-07-17,79,2. Bundesliga,Regular Season - 1,FT,185,SC Paderborn 07,785,Karlsruher SC,5,0
+872870,2022-07-17,79,2. Bundesliga,Regular Season - 1,FT,744,Eintracht Braunschweig,175,Hamburger SV,0,2
+872866,2022-07-17,79,2. Bundesliga,Regular Season - 1,FT,1321,Hansa Rostock,180,FC Heidenheim,0,1
+872877,2022-07-22,79,2. Bundesliga,Regular Season - 2,FT,158,Fortuna Dusseldorf,185,SC Paderborn 07,2,1
+872873,2022-07-22,79,2. Bundesliga,Regular Season - 2,FT,181,SV Darmstadt 98,189,SV Sandhausen,2,1
+872875,2022-07-23,79,2. Bundesliga,Regular Season - 2,FT,171,FC Nurnberg,178,SpVgg Greuther Furth,2,0
+872874,2022-07-23,79,2. Bundesliga,Regular Season - 2,FT,180,FC Heidenheim,744,Eintracht Braunschweig,3,0
+872876,2022-07-23,79,2. Bundesliga,Regular Season - 2,FT,191,Holstein Kiel,745,FC Kaiserslautern,2,2
+872878,2022-07-23,79,2. Bundesliga,Regular Season - 2,FT,166,Hannover 96,186,FC St. Pauli,2,2
+872872,2022-07-24,79,2. Bundesliga,Regular Season - 2,FT,175,Hamburger SV,1321,Hansa Rostock,0,1
+872871,2022-07-24,79,2. Bundesliga,Regular Season - 2,FT,188,Arminia Bielefeld,177,Jahn Regensburg,0,3
+872879,2022-07-24,79,2. Bundesliga,Regular Season - 2,FT,785,Karlsruher SC,179,FC Magdeburg,2,3
+872880,2022-08-05,79,2. Bundesliga,Regular Season - 3,FT,178,SpVgg Greuther Furth,785,Karlsruher SC,1,1
+872884,2022-08-05,79,2. Bundesliga,Regular Season - 3,FT,189,SV Sandhausen,158,Fortuna Dusseldorf,1,0
+872881,2022-08-06,79,2. Bundesliga,Regular Season - 3,FT,175,Hamburger SV,180,FC Heidenheim,1,0
+872885,2022-08-06,79,2. Bundesliga,Regular Season - 3,FT,177,Jahn Regensburg,171,FC Nurnberg,0,0
+872882,2022-08-06,79,2. Bundesliga,Regular Season - 3,FT,185,SC Paderborn 07,166,Hannover 96,4,2
+872883,2022-08-06,79,2. Bundesliga,Regular Season - 3,FT,1321,Hansa Rostock,188,Arminia Bielefeld,2,1
+872886,2022-08-07,79,2. Bundesliga,Regular Season - 3,FT,179,FC Magdeburg,191,Holstein Kiel,1,2
+872887,2022-08-07,79,2. Bundesliga,Regular Season - 3,FT,744,Eintracht Braunschweig,181,SV Darmstadt 98,0,1
+872888,2022-08-07,79,2. Bundesliga,Regular Season - 3,FT,745,FC Kaiserslautern,186,FC St. Pauli,2,1
+872892,2022-08-12,79,2. Bundesliga,Regular Season - 4,FT,171,FC Nurnberg,180,FC Heidenheim,0,3
+872897,2022-08-12,79,2. Bundesliga,Regular Season - 4,FT,745,FC Kaiserslautern,185,SC Paderborn 07,0,1
+872889,2022-08-13,79,2. Bundesliga,Regular Season - 4,FT,188,Arminia Bielefeld,175,Hamburger SV,0,2
+872893,2022-08-13,79,2. Bundesliga,Regular Season - 4,FT,191,Holstein Kiel,744,Eintracht Braunschweig,3,0
+872896,2022-08-13,79,2. Bundesliga,Regular Season - 4,FT,785,Karlsruher SC,189,SV Sandhausen,3,2
+872890,2022-08-13,79,2. Bundesliga,Regular Season - 4,FT,181,SV Darmstadt 98,1321,Hansa Rostock,4,0
+872894,2022-08-14,79,2. Bundesliga,Regular Season - 4,FT,158,Fortuna Dusseldorf,178,SpVgg Greuther Furth,2,2
+872895,2022-08-14,79,2. Bundesliga,Regular Season - 4,FT,166,Hannover 96,177,Jahn Regensburg,1,0
+872891,2022-08-14,79,2. Bundesliga,Regular Season - 4,FT,186,FC St. Pauli,179,FC Magdeburg,3,0
+872899,2022-08-19,79,2. Bundesliga,Regular Season - 5,FT,175,Hamburger SV,181,SV Darmstadt 98,1,2
+872905,2022-08-19,79,2. Bundesliga,Regular Season - 5,FT,179,FC Magdeburg,166,Hannover 96,0,4
+872904,2022-08-20,79,2. Bundesliga,Regular Season - 5,FT,177,Jahn Regensburg,785,Karlsruher SC,0,6
+872901,2022-08-20,79,2. Bundesliga,Regular Season - 5,FT,185,SC Paderborn 07,191,Holstein Kiel,7,2
+872903,2022-08-20,79,2. Bundesliga,Regular Season - 5,FT,189,SV Sandhausen,171,FC Nurnberg,1,2
+872906,2022-08-20,79,2. Bundesliga,Regular Season - 5,FT,744,Eintracht Braunschweig,158,Fortuna Dusseldorf,2,2
+872898,2022-08-21,79,2. Bundesliga,Regular Season - 5,FT,178,SpVgg Greuther Furth,745,FC Kaiserslautern,1,3
+872900,2022-08-21,79,2. Bundesliga,Regular Season - 5,FT,180,FC Heidenheim,188,Arminia Bielefeld,1,1
+872902,2022-08-21,79,2. Bundesliga,Regular Season - 5,FT,1321,Hansa Rostock,186,FC St. Pauli,2,0
+872912,2022-08-26,79,2. Bundesliga,Regular Season - 6,FT,158,Fortuna Dusseldorf,177,Jahn Regensburg,4,0
+872907,2022-08-26,79,2. Bundesliga,Regular Season - 6,FT,188,Arminia Bielefeld,744,Eintracht Braunschweig,4,1
+872908,2022-08-27,79,2. Bundesliga,Regular Season - 6,FT,181,SV Darmstadt 98,180,FC Heidenheim,2,2
+872909,2022-08-27,79,2. Bundesliga,Regular Season - 6,FT,186,FC St. Pauli,185,SC Paderborn 07,2,2
+872914,2022-08-27,79,2. Bundesliga,Regular Season - 6,FT,785,Karlsruher SC,1321,Hansa Rostock,2,0
+872910,2022-08-27,79,2. Bundesliga,Regular Season - 6,FT,171,FC Nurnberg,175,Hamburger SV,0,2
+872913,2022-08-28,79,2. Bundesliga,Regular Season - 6,FT,166,Hannover 96,178,SpVgg Greuther Furth,2,1
+872911,2022-08-28,79,2. Bundesliga,Regular Season - 6,FT,191,Holstein Kiel,189,SV Sandhausen,1,0
+872915,2022-08-28,79,2. Bundesliga,Regular Season - 6,FT,745,FC Kaiserslautern,179,FC Magdeburg,4,4
+872919,2022-09-02,79,2. Bundesliga,Regular Season - 7,FT,180,FC Heidenheim,158,Fortuna Dusseldorf,2,1
+872924,2022-09-02,79,2. Bundesliga,Regular Season - 7,FT,744,Eintracht Braunschweig,171,FC Nurnberg,4,2
+872923,2022-09-03,79,2. Bundesliga,Regular Season - 7,FT,177,Jahn Regensburg,191,Holstein Kiel,0,0
+872916,2022-09-03,79,2. Bundesliga,Regular Season - 7,FT,178,SpVgg Greuther Furth,186,FC St. Pauli,2,2
+872920,2022-09-03,79,2. Bundesliga,Regular Season - 7,FT,185,SC Paderborn 07,179,FC Magdeburg,1,0
+872917,2022-09-03,79,2. Bundesliga,Regular Season - 7,FT,175,Hamburger SV,785,Karlsruher SC,1,0
+872918,2022-09-04,79,2. Bundesliga,Regular Season - 7,FT,181,SV Darmstadt 98,188,Arminia Bielefeld,1,1
+872922,2022-09-04,79,2. Bundesliga,Regular Season - 7,FT,189,SV Sandhausen,745,FC Kaiserslautern,0,0
+872921,2022-09-04,79,2. Bundesliga,Regular Season - 7,FT,1321,Hansa Rostock,166,Hannover 96,0,1
+872927,2022-09-09,79,2. Bundesliga,Regular Season - 8,FT,171,FC Nurnberg,188,Arminia Bielefeld,1,0
+872928,2022-09-09,79,2. Bundesliga,Regular Season - 8,FT,191,Holstein Kiel,175,Hamburger SV,2,3
+872930,2022-09-10,79,2. Bundesliga,Regular Season - 8,FT,166,Hannover 96,744,Eintracht Braunschweig,1,1
+872926,2022-09-10,79,2. Bundesliga,Regular Season - 8,FT,185,SC Paderborn 07,177,Jahn Regensburg,3,0
+872931,2022-09-10,79,2. Bundesliga,Regular Season - 8,FT,785,Karlsruher SC,180,FC Heidenheim,0,0
+872929,2022-09-10,79,2. Bundesliga,Regular Season - 8,FT,158,Fortuna Dusseldorf,1321,Hansa Rostock,3,1
+872932,2022-09-11,79,2. Bundesliga,Regular Season - 8,FT,179,FC Magdeburg,178,SpVgg Greuther Furth,2,1
+872925,2022-09-11,79,2. Bundesliga,Regular Season - 8,FT,186,FC St. Pauli,189,SV Sandhausen,1,1
+872933,2022-09-11,79,2. Bundesliga,Regular Season - 8,FT,745,FC Kaiserslautern,181,SV Darmstadt 98,3,3
+872940,2022-09-16,79,2. Bundesliga,Regular Season - 9,FT,189,SV Sandhausen,166,Hannover 96,2,3
+872942,2022-09-16,79,2. Bundesliga,Regular Season - 9,FT,744,Eintracht Braunschweig,785,Karlsruher SC,2,1
+872937,2022-09-17,79,2. Bundesliga,Regular Season - 9,FT,181,SV Darmstadt 98,171,FC Nurnberg,2,0
+872934,2022-09-17,79,2. Bundesliga,Regular Season - 9,FT,188,Arminia Bielefeld,191,Holstein Kiel,4,2
+872939,2022-09-17,79,2. Bundesliga,Regular Season - 9,FT,1321,Hansa Rostock,179,FC Magdeburg,3,1
+872936,2022-09-17,79,2. Bundesliga,Regular Season - 9,FT,175,Hamburger SV,158,Fortuna Dusseldorf,2,0
+872941,2022-09-18,79,2. Bundesliga,Regular Season - 9,FT,177,Jahn Regensburg,186,FC St. Pauli,2,0
+872935,2022-09-18,79,2. Bundesliga,Regular Season - 9,FT,178,SpVgg Greuther Furth,185,SC Paderborn 07,2,1
+872938,2022-09-18,79,2. Bundesliga,Regular Season - 9,FT,180,FC Heidenheim,745,FC Kaiserslautern,2,2
+872948,2022-09-30,79,2. Bundesliga,Regular Season - 10,FT,166,Hannover 96,175,Hamburger SV,1,2
+872945,2022-09-30,79,2. Bundesliga,Regular Season - 10,FT,185,SC Paderborn 07,181,SV Darmstadt 98,1,2
+872947,2022-10-01,79,2. Bundesliga,Regular Season - 10,FT,158,Fortuna Dusseldorf,188,Arminia Bielefeld,4,1
+872943,2022-10-01,79,2. Bundesliga,Regular Season - 10,FT,178,SpVgg Greuther Furth,189,SV Sandhausen,1,1
+872946,2022-10-01,79,2. Bundesliga,Regular Season - 10,FT,191,Holstein Kiel,1321,Hansa Rostock,1,1
+872944,2022-10-01,79,2. Bundesliga,Regular Season - 10,FT,186,FC St. Pauli,180,FC Heidenheim,0,0
+872950,2022-10-02,79,2. Bundesliga,Regular Season - 10,FT,179,FC Magdeburg,177,Jahn Regensburg,1,0
+872951,2022-10-02,79,2. Bundesliga,Regular Season - 10,FT,745,FC Kaiserslautern,744,Eintracht Braunschweig,1,1
+872949,2022-10-02,79,2. Bundesliga,Regular Season - 10,FT,785,Karlsruher SC,171,FC Nurnberg,3,0
+872959,2022-10-07,79,2. Bundesliga,Regular Season - 11,FT,177,Jahn Regensburg,178,SpVgg Greuther Furth,2,2
+872952,2022-10-07,79,2. Bundesliga,Regular Season - 11,FT,188,Arminia Bielefeld,785,Karlsruher SC,1,2
+872954,2022-10-08,79,2. Bundesliga,Regular Season - 11,FT,181,SV Darmstadt 98,158,Fortuna Dusseldorf,1,0
+872960,2022-10-08,79,2. Bundesliga,Regular Season - 11,FT,744,Eintracht Braunschweig,186,FC St. Pauli,2,1
+872957,2022-10-08,79,2. Bundesliga,Regular Season - 11,FT,1321,Hansa Rostock,185,SC Paderborn 07,0,3
+872953,2022-10-08,79,2. Bundesliga,Regular Season - 11,FT,175,Hamburger SV,745,FC Kaiserslautern,1,1
+872956,2022-10-09,79,2. Bundesliga,Regular Season - 11,FT,171,FC Nurnberg,191,Holstein Kiel,2,3
+872955,2022-10-09,79,2. Bundesliga,Regular Season - 11,FT,180,FC Heidenheim,166,Hannover 96,2,1
+872958,2022-10-09,79,2. Bundesliga,Regular Season - 11,FT,189,SV Sandhausen,179,FC Magdeburg,1,0
+872961,2022-10-14,79,2. Bundesliga,Regular Season - 12,FT,178,SpVgg Greuther Furth,1321,Hansa Rostock,2,2
+872962,2022-10-14,79,2. Bundesliga,Regular Season - 12,FT,186,FC St. Pauli,175,Hamburger SV,3,0
+872965,2022-10-15,79,2. Bundesliga,Regular Season - 12,FT,158,Fortuna Dusseldorf,171,FC Nurnberg,0,1
+872968,2022-10-15,79,2. Bundesliga,Regular Season - 12,FT,179,FC Magdeburg,744,Eintracht Braunschweig,0,2
+872967,2022-10-15,79,2. Bundesliga,Regular Season - 12,FT,785,Karlsruher SC,181,SV Darmstadt 98,1,2
+872966,2022-10-15,79,2. Bundesliga,Regular Season - 12,FT,166,Hannover 96,188,Arminia Bielefeld,2,0
+872963,2022-10-16,79,2. Bundesliga,Regular Season - 12,FT,185,SC Paderborn 07,189,SV Sandhausen,3,0
+872964,2022-10-16,79,2. Bundesliga,Regular Season - 12,FT,191,Holstein Kiel,180,FC Heidenheim,3,1
+872969,2022-10-16,79,2. Bundesliga,Regular Season - 12,FT,745,FC Kaiserslautern,177,Jahn Regensburg,0,3
+872972,2022-10-21,79,2. Bundesliga,Regular Season - 13,FT,181,SV Darmstadt 98,191,Holstein Kiel,1,1
+872976,2022-10-21,79,2. Bundesliga,Regular Season - 13,FT,1321,Hansa Rostock,745,FC Kaiserslautern,0,2
+872974,2022-10-22,79,2. Bundesliga,Regular Season - 13,FT,171,FC Nurnberg,166,Hannover 96,0,0
+872977,2022-10-22,79,2. Bundesliga,Regular Season - 13,FT,177,Jahn Regensburg,189,SV Sandhausen,2,1
+872978,2022-10-22,79,2. Bundesliga,Regular Season - 13,FT,744,Eintracht Braunschweig,185,SC Paderborn 07,0,0
+872970,2022-10-22,79,2. Bundesliga,Regular Season - 13,FT,188,Arminia Bielefeld,186,FC St. Pauli,2,0
+872971,2022-10-23,79,2. Bundesliga,Regular Season - 13,FT,175,Hamburger SV,179,FC Magdeburg,2,3
+872973,2022-10-23,79,2. Bundesliga,Regular Season - 13,FT,180,FC Heidenheim,178,SpVgg Greuther Furth,3,1
+872975,2022-10-23,79,2. Bundesliga,Regular Season - 13,FT,785,Karlsruher SC,158,Fortuna Dusseldorf,0,2
+872979,2022-10-28,79,2. Bundesliga,Regular Season - 14,FT,178,SpVgg Greuther Furth,188,Arminia Bielefeld,1,0
+872986,2022-10-28,79,2. Bundesliga,Regular Season - 14,FT,179,FC Magdeburg,180,FC Heidenheim,1,1
+872985,2022-10-29,79,2. Bundesliga,Regular Season - 14,FT,177,Jahn Regensburg,1321,Hansa Rostock,0,3
+872982,2022-10-29,79,2. Bundesliga,Regular Season - 14,FT,191,Holstein Kiel,158,Fortuna Dusseldorf,1,2
+872987,2022-10-29,79,2. Bundesliga,Regular Season - 14,FT,745,FC Kaiserslautern,171,FC Nurnberg,0,0
+872980,2022-10-29,79,2. Bundesliga,Regular Season - 14,FT,186,FC St. Pauli,181,SV Darmstadt 98,1,1
+872983,2022-10-30,79,2. Bundesliga,Regular Season - 14,FT,166,Hannover 96,785,Karlsruher SC,1,0
+872981,2022-10-30,79,2. Bundesliga,Regular Season - 14,FT,185,SC Paderborn 07,175,Hamburger SV,2,3
+872984,2022-10-30,79,2. Bundesliga,Regular Season - 14,FT,189,SV Sandhausen,744,Eintracht Braunschweig,2,2
+872990,2022-11-04,79,2. Bundesliga,Regular Season - 15,FT,181,SV Darmstadt 98,166,Hannover 96,1,0
+872995,2022-11-04,79,2. Bundesliga,Regular Season - 15,FT,1321,Hansa Rostock,189,SV Sandhausen,0,1
+872993,2022-11-05,79,2. Bundesliga,Regular Season - 15,FT,158,Fortuna Dusseldorf,186,FC St. Pauli,1,0
+872991,2022-11-05,79,2. Bundesliga,Regular Season - 15,FT,180,FC Heidenheim,185,SC Paderborn 07,3,0
+872994,2022-11-05,79,2. Bundesliga,Regular Season - 15,FT,785,Karlsruher SC,191,Holstein Kiel,1,4
+872988,2022-11-05,79,2. Bundesliga,Regular Season - 15,FT,188,Arminia Bielefeld,745,FC Kaiserslautern,2,3
+872992,2022-11-06,79,2. Bundesliga,Regular Season - 15,FT,171,FC Nurnberg,179,FC Magdeburg,1,2
+872989,2022-11-06,79,2. Bundesliga,Regular Season - 15,FT,175,Hamburger SV,177,Jahn Regensburg,3,1
+872996,2022-11-06,79,2. Bundesliga,Regular Season - 15,FT,744,Eintracht Braunschweig,178,SpVgg Greuther Furth,0,1
+873000,2022-11-08,79,2. Bundesliga,Regular Season - 16,FT,166,Hannover 96,158,Fortuna Dusseldorf,2,0
+872999,2022-11-08,79,2. Bundesliga,Regular Season - 16,FT,185,SC Paderborn 07,188,Arminia Bielefeld,0,2
+872998,2022-11-08,79,2. Bundesliga,Regular Season - 16,FT,186,FC St. Pauli,191,Holstein Kiel,0,0
+873005,2022-11-08,79,2. Bundesliga,Regular Season - 16,FT,745,FC Kaiserslautern,785,Karlsruher SC,2,0
+873003,2022-11-09,79,2. Bundesliga,Regular Season - 16,FT,177,Jahn Regensburg,744,Eintracht Braunschweig,1,1
+872997,2022-11-09,79,2. Bundesliga,Regular Season - 16,FT,178,SpVgg Greuther Furth,175,Hamburger SV,1,0
+873002,2022-11-09,79,2. Bundesliga,Regular Season - 16,FT,189,SV Sandhausen,180,FC Heidenheim,3,4
+873001,2022-11-09,79,2. Bundesliga,Regular Season - 16,FT,1321,Hansa Rostock,171,FC Nurnberg,1,1
+873004,2022-11-10,79,2. Bundesliga,Regular Season - 16,FT,179,FC Magdeburg,181,SV Darmstadt 98,0,1
+873012,2022-11-11,79,2. Bundesliga,Regular Season - 17,FT,158,Fortuna Dusseldorf,745,FC Kaiserslautern,1,2
+873011,2022-11-11,79,2. Bundesliga,Regular Season - 17,FT,191,Holstein Kiel,166,Hannover 96,1,1
+873007,2022-11-12,79,2. Bundesliga,Regular Season - 17,FT,175,Hamburger SV,189,SV Sandhausen,4,2
+873009,2022-11-12,79,2. Bundesliga,Regular Season - 17,FT,180,FC Heidenheim,177,Jahn Regensburg,5,4
+873013,2022-11-12,79,2. Bundesliga,Regular Season - 17,FT,785,Karlsruher SC,186,FC St. Pauli,4,4
+873014,2022-11-12,79,2. Bundesliga,Regular Season - 17,FT,744,Eintracht Braunschweig,1321,Hansa Rostock,0,1
+873010,2022-11-13,79,2. Bundesliga,Regular Season - 17,FT,171,FC Nurnberg,185,SC Paderborn 07,2,1
+873008,2022-11-13,79,2. Bundesliga,Regular Season - 17,FT,181,SV Darmstadt 98,178,SpVgg Greuther Furth,1,1
+873006,2022-11-13,79,2. Bundesliga,Regular Season - 17,FT,188,Arminia Bielefeld,179,FC Magdeburg,3,1
+873021,2023-01-27,79,2. Bundesliga,Regular Season - 18,FT,158,Fortuna Dusseldorf,179,FC Magdeburg,3,2
+873023,2023-01-27,79,2. Bundesliga,Regular Season - 18,FT,785,Karlsruher SC,185,SC Paderborn 07,0,1
+873018,2023-01-28,79,2. Bundesliga,Regular Season - 18,FT,180,FC Heidenheim,1321,Hansa Rostock,2,0
+873017,2023-01-28,79,2. Bundesliga,Regular Season - 18,FT,181,SV Darmstadt 98,177,Jahn Regensburg,2,0
+873020,2023-01-28,79,2. Bundesliga,Regular Season - 18,FT,191,Holstein Kiel,178,SpVgg Greuther Furth,2,1
+873022,2023-01-28,79,2. Bundesliga,Regular Season - 18,FT,166,Hannover 96,745,FC Kaiserslautern,1,3
+873019,2023-01-29,79,2. Bundesliga,Regular Season - 18,FT,171,FC Nurnberg,186,FC St. Pauli,0,1
+873016,2023-01-29,79,2. Bundesliga,Regular Season - 18,FT,175,Hamburger SV,744,Eintracht Braunschweig,4,2
+873015,2023-01-29,79,2. Bundesliga,Regular Season - 18,FT,188,Arminia Bielefeld,189,SV Sandhausen,1,2
+873026,2023-02-03,79,2. Bundesliga,Regular Season - 19,FT,185,SC Paderborn 07,158,Fortuna Dusseldorf,4,1
+873028,2023-02-03,79,2. Bundesliga,Regular Season - 19,FT,189,SV Sandhausen,181,SV Darmstadt 98,0,4
+873029,2023-02-04,79,2. Bundesliga,Regular Season - 19,FT,177,Jahn Regensburg,188,Arminia Bielefeld,1,3
+873031,2023-02-04,79,2. Bundesliga,Regular Season - 19,FT,744,Eintracht Braunschweig,180,FC Heidenheim,2,0
+873032,2023-02-04,79,2. Bundesliga,Regular Season - 19,FT,745,FC Kaiserslautern,191,Holstein Kiel,2,1
+873024,2023-02-04,79,2. Bundesliga,Regular Season - 19,FT,178,SpVgg Greuther Furth,171,FC Nurnberg,1,0
+873030,2023-02-05,79,2. Bundesliga,Regular Season - 19,FT,179,FC Magdeburg,785,Karlsruher SC,1,1
+873025,2023-02-05,79,2. Bundesliga,Regular Season - 19,FT,186,FC St. Pauli,166,Hannover 96,2,0
+873027,2023-02-05,79,2. Bundesliga,Regular Season - 19,FT,1321,Hansa Rostock,175,Hamburger SV,0,2
+873033,2023-02-10,79,2. Bundesliga,Regular Season - 20,FT,188,Arminia Bielefeld,1321,Hansa Rostock,0,1
+873041,2023-02-10,79,2. Bundesliga,Regular Season - 20,FT,785,Karlsruher SC,178,SpVgg Greuther Furth,2,1
+873040,2023-02-11,79,2. Bundesliga,Regular Season - 20,FT,166,Hannover 96,185,SC Paderborn 07,3,4
+873037,2023-02-11,79,2. Bundesliga,Regular Season - 20,FT,171,FC Nurnberg,177,Jahn Regensburg,1,0
+873038,2023-02-11,79,2. Bundesliga,Regular Season - 20,FT,191,Holstein Kiel,179,FC Magdeburg,2,3
+873036,2023-02-11,79,2. Bundesliga,Regular Season - 20,FT,180,FC Heidenheim,175,Hamburger SV,3,3
+873039,2023-02-12,79,2. Bundesliga,Regular Season - 20,FT,158,Fortuna Dusseldorf,189,SV Sandhausen,2,0
+873034,2023-02-12,79,2. Bundesliga,Regular Season - 20,FT,181,SV Darmstadt 98,744,Eintracht Braunschweig,2,1
+873035,2023-02-12,79,2. Bundesliga,Regular Season - 20,FT,186,FC St. Pauli,745,FC Kaiserslautern,1,0
+873045,2023-02-17,79,2. Bundesliga,Regular Season - 21,FT,185,SC Paderborn 07,745,FC Kaiserslautern,1,0
+873050,2023-02-17,79,2. Bundesliga,Regular Season - 21,FT,744,Eintracht Braunschweig,191,Holstein Kiel,2,3
+873048,2023-02-18,79,2. Bundesliga,Regular Season - 21,FT,177,Jahn Regensburg,166,Hannover 96,1,1
+873042,2023-02-18,79,2. Bundesliga,Regular Season - 21,FT,178,SpVgg Greuther Furth,158,Fortuna Dusseldorf,2,1
+873049,2023-02-18,79,2. Bundesliga,Regular Season - 21,FT,179,FC Magdeburg,186,FC St. Pauli,1,2
+873046,2023-02-18,79,2. Bundesliga,Regular Season - 21,FT,1321,Hansa Rostock,181,SV Darmstadt 98,0,1
+873043,2023-02-19,79,2. Bundesliga,Regular Season - 21,FT,175,Hamburger SV,188,Arminia Bielefeld,2,1
+873044,2023-02-19,79,2. Bundesliga,Regular Season - 21,FT,180,FC Heidenheim,171,FC Nurnberg,5,0
+873047,2023-02-19,79,2. Bundesliga,Regular Season - 21,FT,189,SV Sandhausen,785,Karlsruher SC,0,3
+873056,2023-02-24,79,2. Bundesliga,Regular Season - 22,FT,158,Fortuna Dusseldorf,744,Eintracht Braunschweig,3,1
+873058,2023-02-24,79,2. Bundesliga,Regular Season - 22,FT,785,Karlsruher SC,177,Jahn Regensburg,1,0
+873054,2023-02-25,79,2. Bundesliga,Regular Season - 22,FT,171,FC Nurnberg,189,SV Sandhausen,1,0
+873055,2023-02-25,79,2. Bundesliga,Regular Season - 22,FT,191,Holstein Kiel,185,SC Paderborn 07,1,1
+873059,2023-02-25,79,2. Bundesliga,Regular Season - 22,FT,745,FC Kaiserslautern,178,SpVgg Greuther Furth,3,1
+873052,2023-02-25,79,2. Bundesliga,Regular Season - 22,FT,181,SV Darmstadt 98,175,Hamburger SV,1,1
+873057,2023-02-26,79,2. Bundesliga,Regular Season - 22,FT,166,Hannover 96,179,FC Magdeburg,1,2
+873053,2023-02-26,79,2. Bundesliga,Regular Season - 22,FT,186,FC St. Pauli,1321,Hansa Rostock,1,0
+873051,2023-02-26,79,2. Bundesliga,Regular Season - 22,FT,188,Arminia Bielefeld,180,FC Heidenheim,0,1
+873067,2023-03-03,79,2. Bundesliga,Regular Season - 23,FT,179,FC Magdeburg,745,FC Kaiserslautern,2,0
+873063,2023-03-03,79,2. Bundesliga,Regular Season - 23,FT,185,SC Paderborn 07,186,FC St. Pauli,1,2
+873061,2023-03-04,79,2. Bundesliga,Regular Season - 23,FT,175,Hamburger SV,171,FC Nurnberg,3,0
+873066,2023-03-04,79,2. Bundesliga,Regular Season - 23,FT,177,Jahn Regensburg,158,Fortuna Dusseldorf,0,1
+873065,2023-03-04,79,2. Bundesliga,Regular Season - 23,FT,189,SV Sandhausen,191,Holstein Kiel,1,1
+873062,2023-03-04,79,2. Bundesliga,Regular Season - 23,FT,180,FC Heidenheim,181,SV Darmstadt 98,1,0
+873060,2023-03-05,79,2. Bundesliga,Regular Season - 23,FT,178,SpVgg Greuther Furth,166,Hannover 96,1,1
+873068,2023-03-05,79,2. Bundesliga,Regular Season - 23,FT,744,Eintracht Braunschweig,188,Arminia Bielefeld,3,3
+873064,2023-03-05,79,2. Bundesliga,Regular Season - 23,FT,1321,Hansa Rostock,785,Karlsruher SC,0,2
+873071,2023-03-10,79,2. Bundesliga,Regular Season - 24,FT,171,FC Nurnberg,744,Eintracht Braunschweig,2,0
+873077,2023-03-10,79,2. Bundesliga,Regular Season - 24,FT,745,FC Kaiserslautern,189,SV Sandhausen,2,2
+873076,2023-03-11,79,2. Bundesliga,Regular Season - 24,FT,179,FC Magdeburg,185,SC Paderborn 07,0,0
+873070,2023-03-11,79,2. Bundesliga,Regular Season - 24,FT,186,FC St. Pauli,178,SpVgg Greuther Furth,2,1
+873069,2023-03-11,79,2. Bundesliga,Regular Season - 24,FT,188,Arminia Bielefeld,181,SV Darmstadt 98,3,1
+873073,2023-03-11,79,2. Bundesliga,Regular Season - 24,FT,158,Fortuna Dusseldorf,180,FC Heidenheim,1,1
+873074,2023-03-12,79,2. Bundesliga,Regular Season - 24,FT,166,Hannover 96,1321,Hansa Rostock,1,1
+873072,2023-03-12,79,2. Bundesliga,Regular Season - 24,FT,191,Holstein Kiel,177,Jahn Regensburg,1,2
+873075,2023-03-12,79,2. Bundesliga,Regular Season - 24,FT,785,Karlsruher SC,175,Hamburger SV,4,2
+873082,2023-03-17,79,2. Bundesliga,Regular Season - 25,FT,180,FC Heidenheim,785,Karlsruher SC,5,2
+873078,2023-03-17,79,2. Bundesliga,Regular Season - 25,FT,188,Arminia Bielefeld,171,FC Nurnberg,2,2
+873080,2023-03-18,79,2. Bundesliga,Regular Season - 25,FT,175,Hamburger SV,191,Holstein Kiel,0,0
+873085,2023-03-18,79,2. Bundesliga,Regular Season - 25,FT,177,Jahn Regensburg,185,SC Paderborn 07,1,0
+873079,2023-03-18,79,2. Bundesliga,Regular Season - 25,FT,178,SpVgg Greuther Furth,179,FC Magdeburg,3,0
+873081,2023-03-18,79,2. Bundesliga,Regular Season - 25,FT,181,SV Darmstadt 98,745,FC Kaiserslautern,2,0
+873084,2023-03-19,79,2. Bundesliga,Regular Season - 25,FT,189,SV Sandhausen,186,FC St. Pauli,0,5
+873086,2023-03-19,79,2. Bundesliga,Regular Season - 25,FT,744,Eintracht Braunschweig,166,Hannover 96,1,0
+873083,2023-03-19,79,2. Bundesliga,Regular Season - 25,FT,1321,Hansa Rostock,158,Fortuna Dusseldorf,2,5
+873091,2023-03-31,79,2. Bundesliga,Regular Season - 26,FT,158,Fortuna Dusseldorf,175,Hamburger SV,2,2
+873089,2023-03-31,79,2. Bundesliga,Regular Season - 26,FT,171,FC Nurnberg,181,SV Darmstadt 98,0,1
+873092,2023-04-01,79,2. Bundesliga,Regular Season - 26,FT,166,Hannover 96,189,SV Sandhausen,3,1
+873087,2023-04-01,79,2. Bundesliga,Regular Season - 26,FT,186,FC St. Pauli,177,Jahn Regensburg,1,0
+873093,2023-04-01,79,2. Bundesliga,Regular Season - 26,FT,785,Karlsruher SC,744,Eintracht Braunschweig,1,1
+873095,2023-04-01,79,2. Bundesliga,Regular Season - 26,FT,745,FC Kaiserslautern,180,FC Heidenheim,2,2
+873094,2023-04-02,79,2. Bundesliga,Regular Season - 26,FT,179,FC Magdeburg,1321,Hansa Rostock,3,0
+873088,2023-04-02,79,2. Bundesliga,Regular Season - 26,FT,185,SC Paderborn 07,178,SpVgg Greuther Furth,3,2
+873090,2023-04-02,79,2. Bundesliga,Regular Season - 26,FT,191,Holstein Kiel,188,Arminia Bielefeld,2,3
+873100,2023-04-08,79,2. Bundesliga,Regular Season - 27,FT,171,FC Nurnberg,785,Karlsruher SC,1,1
+873097,2023-04-08,79,2. Bundesliga,Regular Season - 27,FT,175,Hamburger SV,166,Hannover 96,6,1
+873104,2023-04-08,79,2. Bundesliga,Regular Season - 27,FT,744,Eintracht Braunschweig,745,FC Kaiserslautern,1,0
+873099,2023-04-08,79,2. Bundesliga,Regular Season - 27,FT,180,FC Heidenheim,186,FC St. Pauli,0,1
+873103,2023-04-09,79,2. Bundesliga,Regular Season - 27,FT,177,Jahn Regensburg,179,FC Magdeburg,2,2
+873098,2023-04-09,79,2. Bundesliga,Regular Season - 27,FT,181,SV Darmstadt 98,185,SC Paderborn 07,2,1
+873096,2023-04-09,79,2. Bundesliga,Regular Season - 27,FT,188,Arminia Bielefeld,158,Fortuna Dusseldorf,2,2
+873102,2023-04-09,79,2. Bundesliga,Regular Season - 27,FT,189,SV Sandhausen,178,SpVgg Greuther Furth,0,2
+873101,2023-04-09,79,2. Bundesliga,Regular Season - 27,FT,1321,Hansa Rostock,191,Holstein Kiel,2,3
+873110,2023-04-14,79,2. Bundesliga,Regular Season - 28,FT,166,Hannover 96,180,FC Heidenheim,0,3
+873105,2023-04-14,79,2. Bundesliga,Regular Season - 28,FT,178,SpVgg Greuther Furth,177,Jahn Regensburg,2,1
+873112,2023-04-15,79,2. Bundesliga,Regular Season - 28,FT,179,FC Magdeburg,189,SV Sandhausen,1,2
+873107,2023-04-15,79,2. Bundesliga,Regular Season - 28,FT,185,SC Paderborn 07,1321,Hansa Rostock,3,0
+873108,2023-04-15,79,2. Bundesliga,Regular Season - 28,FT,191,Holstein Kiel,171,FC Nurnberg,2,1
+873113,2023-04-15,79,2. Bundesliga,Regular Season - 28,FT,745,FC Kaiserslautern,175,Hamburger SV,2,0
+873109,2023-04-16,79,2. Bundesliga,Regular Season - 28,FT,158,Fortuna Dusseldorf,181,SV Darmstadt 98,1,0
+873106,2023-04-16,79,2. Bundesliga,Regular Season - 28,FT,186,FC St. Pauli,744,Eintracht Braunschweig,1,2
+873111,2023-04-16,79,2. Bundesliga,Regular Season - 28,FT,785,Karlsruher SC,188,Arminia Bielefeld,4,2
+873115,2023-04-21,79,2. Bundesliga,Regular Season - 29,FT,175,Hamburger SV,186,FC St. Pauli,4,3
+873116,2023-04-21,79,2. Bundesliga,Regular Season - 29,FT,181,SV Darmstadt 98,785,Karlsruher SC,2,1
+873118,2023-04-22,79,2. Bundesliga,Regular Season - 29,FT,171,FC Nurnberg,158,Fortuna Dusseldorf,2,0
+873114,2023-04-22,79,2. Bundesliga,Regular Season - 29,FT,188,Arminia Bielefeld,166,Hannover 96,1,3
+873119,2023-04-22,79,2. Bundesliga,Regular Season - 29,FT,1321,Hansa Rostock,178,SpVgg Greuther Furth,2,0
+873122,2023-04-22,79,2. Bundesliga,Regular Season - 29,FT,744,Eintracht Braunschweig,179,FC Magdeburg,1,2
+873121,2023-04-23,79,2. Bundesliga,Regular Season - 29,FT,177,Jahn Regensburg,745,FC Kaiserslautern,0,0
+873117,2023-04-23,79,2. Bundesliga,Regular Season - 29,FT,180,FC Heidenheim,191,Holstein Kiel,3,0
+873120,2023-04-23,79,2. Bundesliga,Regular Season - 29,FT,189,SV Sandhausen,185,SC Paderborn 07,2,2
+873123,2023-04-28,79,2. Bundesliga,Regular Season - 30,FT,178,SpVgg Greuther Furth,180,FC Heidenheim,0,2
+873125,2023-04-28,79,2. Bundesliga,Regular Season - 30,FT,185,SC Paderborn 07,744,Eintracht Braunschweig,5,1
+873130,2023-04-29,79,2. Bundesliga,Regular Season - 30,FT,179,FC Magdeburg,175,Hamburger SV,3,2
+873124,2023-04-29,79,2. Bundesliga,Regular Season - 30,FT,186,FC St. Pauli,188,Arminia Bielefeld,2,1
+873131,2023-04-29,79,2. Bundesliga,Regular Season - 30,FT,745,FC Kaiserslautern,1321,Hansa Rostock,0,1
+873128,2023-04-29,79,2. Bundesliga,Regular Season - 30,FT,166,Hannover 96,171,FC Nurnberg,3,0
+873127,2023-04-30,79,2. Bundesliga,Regular Season - 30,FT,158,Fortuna Dusseldorf,785,Karlsruher SC,3,2
+873129,2023-04-30,79,2. Bundesliga,Regular Season - 30,FT,189,SV Sandhausen,177,Jahn Regensburg,2,1
+873126,2023-04-30,79,2. Bundesliga,Regular Season - 30,FT,191,Holstein Kiel,181,SV Darmstadt 98,0,3
+873133,2023-05-05,79,2. Bundesliga,Regular Season - 31,FT,175,Hamburger SV,185,SC Paderborn 07,2,2
+873132,2023-05-05,79,2. Bundesliga,Regular Season - 31,FT,188,Arminia Bielefeld,178,SpVgg Greuther Furth,1,1
+873137,2023-05-06,79,2. Bundesliga,Regular Season - 31,FT,158,Fortuna Dusseldorf,191,Holstein Kiel,3,0
+873138,2023-05-06,79,2. Bundesliga,Regular Season - 31,FT,785,Karlsruher SC,166,Hannover 96,2,1
+873139,2023-05-06,79,2. Bundesliga,Regular Season - 31,FT,1321,Hansa Rostock,177,Jahn Regensburg,2,0
+873134,2023-05-06,79,2. Bundesliga,Regular Season - 31,FT,181,SV Darmstadt 98,186,FC St. Pauli,0,3
+873136,2023-05-07,79,2. Bundesliga,Regular Season - 31,FT,171,FC Nurnberg,745,FC Kaiserslautern,3,3
+873135,2023-05-07,79,2. Bundesliga,Regular Season - 31,FT,180,FC Heidenheim,179,FC Magdeburg,0,0
+873140,2023-05-07,79,2. Bundesliga,Regular Season - 31,FT,744,Eintracht Braunschweig,189,SV Sandhausen,2,1
+873148,2023-05-12,79,2. Bundesliga,Regular Season - 32,FT,179,FC Magdeburg,171,FC Nurnberg,2,2
+873146,2023-05-12,79,2. Bundesliga,Regular Season - 32,FT,189,SV Sandhausen,1321,Hansa Rostock,1,2
+873141,2023-05-13,79,2. Bundesliga,Regular Season - 32,FT,178,SpVgg Greuther Furth,744,Eintracht Braunschweig,2,2
+873144,2023-05-13,79,2. Bundesliga,Regular Season - 32,FT,191,Holstein Kiel,785,Karlsruher SC,2,1
+873149,2023-05-13,79,2. Bundesliga,Regular Season - 32,FT,745,FC Kaiserslautern,188,Arminia Bielefeld,1,2
+873142,2023-05-13,79,2. Bundesliga,Regular Season - 32,FT,186,FC St. Pauli,158,Fortuna Dusseldorf,0,0
+873145,2023-05-14,79,2. Bundesliga,Regular Season - 32,FT,166,Hannover 96,181,SV Darmstadt 98,2,1
+873147,2023-05-14,79,2. Bundesliga,Regular Season - 32,FT,177,Jahn Regensburg,175,Hamburger SV,1,5
+873143,2023-05-14,79,2. Bundesliga,Regular Season - 32,FT,185,SC Paderborn 07,180,FC Heidenheim,3,2
+873152,2023-05-19,79,2. Bundesliga,Regular Season - 33,FT,181,SV Darmstadt 98,179,FC Magdeburg,1,0
+873155,2023-05-19,79,2. Bundesliga,Regular Season - 33,FT,191,Holstein Kiel,186,FC St. Pauli,3,4
+873153,2023-05-20,79,2. Bundesliga,Regular Season - 33,FT,180,FC Heidenheim,189,SV Sandhausen,1,0
+873150,2023-05-20,79,2. Bundesliga,Regular Season - 33,FT,188,Arminia Bielefeld,185,SC Paderborn 07,2,2
+873158,2023-05-20,79,2. Bundesliga,Regular Season - 33,FT,744,Eintracht Braunschweig,177,Jahn Regensburg,1,2
+873151,2023-05-20,79,2. Bundesliga,Regular Season - 33,FT,175,Hamburger SV,178,SpVgg Greuther Furth,2,1
+873156,2023-05-21,79,2. Bundesliga,Regular Season - 33,FT,158,Fortuna Dusseldorf,166,Hannover 96,3,3
+873154,2023-05-21,79,2. Bundesliga,Regular Season - 33,FT,171,FC Nurnberg,1321,Hansa Rostock,0,0
+873157,2023-05-21,79,2. Bundesliga,Regular Season - 33,FT,785,Karlsruher SC,745,FC Kaiserslautern,2,0
+873162,2023-05-28,79,2. Bundesliga,Regular Season - 34,FT,166,Hannover 96,191,Holstein Kiel,1,5
+873165,2023-05-28,79,2. Bundesliga,Regular Season - 34,FT,177,Jahn Regensburg,180,FC Heidenheim,2,3
+873159,2023-05-28,79,2. Bundesliga,Regular Season - 34,FT,178,SpVgg Greuther Furth,181,SV Darmstadt 98,4,0
+873166,2023-05-28,79,2. Bundesliga,Regular Season - 34,FT,179,FC Magdeburg,188,Arminia Bielefeld,4,0
+873161,2023-05-28,79,2. Bundesliga,Regular Season - 34,FT,185,SC Paderborn 07,171,FC Nurnberg,0,1
+873160,2023-05-28,79,2. Bundesliga,Regular Season - 34,FT,186,FC St. Pauli,785,Karlsruher SC,1,1
+873164,2023-05-28,79,2. Bundesliga,Regular Season - 34,FT,189,SV Sandhausen,175,Hamburger SV,0,1
+873167,2023-05-28,79,2. Bundesliga,Regular Season - 34,FT,745,FC Kaiserslautern,158,Fortuna Dusseldorf,0,3
+873163,2023-05-28,79,2. Bundesliga,Regular Season - 34,FT,1321,Hansa Rostock,744,Eintracht Braunschweig,2,1
+1029216,2023-06-02,79,2. Bundesliga,Relegation Round,FT,1319,SV Wehen,188,Arminia Bielefeld,4,0
+1029217,2023-06-06,79,2. Bundesliga,Relegation Round,FT,188,Arminia Bielefeld,1319,SV Wehen,1,2

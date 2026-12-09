@@ -295,8 +295,8 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-12-06,Bundesliga,12,Borussia Dortmund,Borussia Dortmund,FC Schalke 04,False,True,1.0,0.0,2026
 2026-12-06,Bundesliga,12,SV 07 Elversberg,SV 07 Elversberg,VfB Stuttgart,True,True,5.0,2.0,2026
 2026-12-06,Bundesliga,12,VfB Stuttgart,VfB Stuttgart,SV 07 Elversberg,False,True,2.0,5.0,2026
-2026-12-08,Champions League,6,FC Bayern München,Bayern Munich,Slavia Prag,True,False,,,2026
-2026-12-08,Champions League,6,RB Leipzig,RB Leipzig,Manchester United FC,False,False,,,2026
+2026-12-08,Champions League,6,FC Bayern München,Bayern Munich,Slavia Prag,True,True,3.0,5.0,2026
+2026-12-08,Champions League,6,RB Leipzig,RB Leipzig,Manchester United FC,False,True,1.0,1.0,2026
 2026-12-09,Champions League,6,Borussia Dortmund,Borussia Dortmund,Inter Mailand,True,False,,,2026
 2026-12-09,Champions League,6,VfB Stuttgart,VfB Stuttgart,Lille OSC,True,False,,,2026
 2026-12-10,Conference League,5,SC Freiburg,SC Freiburg,Panathinaikos FC,True,False,,,2026

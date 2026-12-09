@@ -1,0 +1,64 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1378938,2025-08-15,81,DFB Pokal,1st Round,FT,1317,SG Sonnenhof Grossaspach,168,Bayer Leverkusen,0,4
+1378954,2025-08-15,81,DFB Pokal,1st Round,FT,1639,FC Saarbrücken,179,1. FC Magdeburg,1,3
+1378937,2025-08-15,81,DFB Pokal,1st Round,FT,14485,FC Gutersloh,182,Union Berlin,0,5
+1378931,2025-08-15,81,DFB Pokal,1st Round,FT,188,Arminia Bielefeld,162,Werder Bremen,1,0
+1378933,2025-08-16,81,DFB Pokal,1st Round,AET,1636,BFC Dynamo,176,VfL Bochum,1,3
+1378949,2025-08-16,81,DFB Pokal,1st Round,AET,9365,Pirmasens,175,Hamburger SV,1,2
+1378955,2025-08-16,81,DFB Pokal,1st Round,FT,189,SV Sandhausen,173,RB Leipzig,2,4
+1378940,2025-08-16,81,DFB Pokal,1st Round,FT,1321,Hansa Rostock,167,1899 Hoffenheim,0,4
+1378948,2025-08-16,81,DFB Pokal,1st Round,PEN,1631,Eintracht Norderstedt,186,FC St. Pauli,0,0
+1378942,2025-08-16,81,DFB Pokal,1st Round,PEN,9330,Illertissen,171,1. FC Nürnberg,3,3
+1378932,2025-08-16,81,DFB Pokal,1st Round,FT,9359,Bahlinger SC,180,1. FC Heidenheim,0,5
+1378941,2025-08-16,81,DFB Pokal,1st Round,FT,12783,Hemelingen,161,VfL Wolfsburg,0,9
+1378934,2025-08-16,81,DFB Pokal,1st Round,FT,1320,Energie Cottbus,166,Hannover 96,1,0
+1378945,2025-08-16,81,DFB Pokal,1st Round,FT,1323,Sportfreunde Lotte,160,SC Freiburg,0,2
+1378946,2025-08-16,81,DFB Pokal,1st Round,FT,1625,VfB Lübeck,181,SV Darmstadt 98,1,2
+1378958,2025-08-17,81,DFB Pokal,1st Round,FT,1620,FC Viktoria Köln,185,SC Paderborn 07,1,3
+1378966,2025-08-17,81,DFB Pokal,1st Round,FT,12767,FV Engers 07,169,Eintracht Frankfurt,0,5
+1378951,2025-08-17,81,DFB Pokal,1st Round,FT,177,SSV Jahn Regensburg,192,1. FC Köln,1,2
+1378935,2025-08-17,81,DFB Pokal,1st Round,FT,4260,Atlas Delmenhorst,163,Borussia Mönchengladbach,2,3
+1378944,2025-08-17,81,DFB Pokal,1st Round,AET,9355,Lokomotive Leipzig,174,FC Schalke 04,0,1
+1378947,2025-08-17,81,DFB Pokal,1st Round,FT,9358,ZFC Meuselwitz,785,Karlsruher SC,0,5
+1378943,2025-08-17,81,DFB Pokal,1st Round,FT,14629,BW Lohne,178,SpVgg Greuther Fürth,0,2
+1378952,2025-08-17,81,DFB Pokal,1st Round,FT,14754,RSV Eintracht,745,1. FC Kaiserslautern,0,7
+1378939,2025-08-17,81,DFB Pokal,1st Round,FT,1316,Hallescher FC,170,FC Augsburg,0,2
+1378936,2025-08-17,81,DFB Pokal,1st Round,FT,1634,FC 08 Homburg,191,Holstein Kiel,0,2
+1378965,2025-08-17,81,DFB Pokal,1st Round,FT,1652,SSV Ulm 1846,1660,SV Elversberg,0,1
+1378957,2025-08-18,81,DFB Pokal,1st Round,FT,183,Dynamo Dresden,164,FSV Mainz 05,0,1
+1378950,2025-08-18,81,DFB Pokal,1st Round,PEN,1313,Preußen Münster,159,Hertha BSC,0,0
+1378956,2025-08-18,81,DFB Pokal,1st Round,FT,1635,FC Schweinfurt 05,158,Fortuna Düsseldorf,2,4
+1378953,2025-08-18,81,DFB Pokal,1st Round,FT,1621,Rot-Weiß Essen,165,Borussia Dortmund,0,1
+1378959,2025-08-26,81,DFB Pokal,1st Round,PEN,744,Eintracht Braunschweig,172,VfB Stuttgart,3,3
+1378960,2025-08-27,81,DFB Pokal,1st Round,FT,1319,SV Wehen,157,Bayern München,2,3
+1463462,2025-10-28,81,DFB Pokal,2nd Round,FT,159,Hertha BSC,1660,SV Elversberg,3,0
+1463460,2025-10-28,81,DFB Pokal,2nd Round,FT,161,VfL Wolfsburg,191,Holstein Kiel,0,1
+1463459,2025-10-28,81,DFB Pokal,2nd Round,PEN,169,Eintracht Frankfurt,165,Borussia Dortmund,1,1
+1463461,2025-10-28,81,DFB Pokal,2nd Round,FT,180,1. FC Heidenheim,175,Hamburger SV,0,1
+1463464,2025-10-28,81,DFB Pokal,2nd Round,FT,163,Borussia Mönchengladbach,785,Karlsruher SC,3,1
+1463465,2025-10-28,81,DFB Pokal,2nd Round,FT,170,FC Augsburg,176,VfL Bochum,0,1
+1463466,2025-10-28,81,DFB Pokal,2nd Round,PEN,186,FC St. Pauli,167,1899 Hoffenheim,1,1
+1463463,2025-10-28,81,DFB Pokal,2nd Round,FT,1320,Energie Cottbus,173,RB Leipzig,1,4
+1463469,2025-10-29,81,DFB Pokal,2nd Round,FT,164,FSV Mainz 05,172,VfB Stuttgart,0,2
+1463468,2025-10-29,81,DFB Pokal,2nd Round,FT,178,SpVgg Greuther Fürth,745,1. FC Kaiserslautern,0,1
+1463470,2025-10-29,81,DFB Pokal,2nd Round,AET,185,SC Paderborn 07,168,Bayer Leverkusen,2,4
+1463467,2025-10-29,81,DFB Pokal,2nd Round,FT,9330,Illertissen,179,1. FC Magdeburg,0,3
+1463471,2025-10-29,81,DFB Pokal,2nd Round,FT,158,Fortuna Düsseldorf,160,SC Freiburg,1,3
+1463472,2025-10-29,81,DFB Pokal,2nd Round,FT,181,SV Darmstadt 98,174,FC Schalke 04,4,0
+1463473,2025-10-29,81,DFB Pokal,2nd Round,AET,182,Union Berlin,188,Arminia Bielefeld,2,1
+1463474,2025-10-29,81,DFB Pokal,2nd Round,FT,192,1. FC Köln,157,Bayern München,1,4
+1485261,2025-12-02,81,DFB Pokal,Round of 16,FT,159,Hertha BSC,745,1. FC Kaiserslautern,6,1
+1485256,2025-12-02,81,DFB Pokal,Round of 16,FT,163,Borussia Mönchengladbach,186,FC St. Pauli,1,2
+1485258,2025-12-02,81,DFB Pokal,Round of 16,FT,165,Borussia Dortmund,168,Bayer Leverkusen,0,1
+1485262,2025-12-02,81,DFB Pokal,Round of 16,FT,173,RB Leipzig,179,1. FC Magdeburg,3,1
+1485259,2025-12-03,81,DFB Pokal,Round of 16,FT,160,SC Freiburg,181,SV Darmstadt 98,2,0
+1485257,2025-12-03,81,DFB Pokal,Round of 16,FT,176,VfL Bochum,172,VfB Stuttgart,0,2
+1485260,2025-12-03,81,DFB Pokal,Round of 16,PEN,175,Hamburger SV,191,Holstein Kiel,0,0
+1485263,2025-12-03,81,DFB Pokal,Round of 16,FT,182,Union Berlin,157,Bayern München,2,3
+1489462,2026-02-03,81,DFB Pokal,Quarter-finals,FT,168,Bayer Leverkusen,186,FC St. Pauli,3,0
+1489465,2026-02-04,81,DFB Pokal,Quarter-finals,FT,191,Holstein Kiel,172,VfB Stuttgart,0,3
+1489464,2026-02-10,81,DFB Pokal,Quarter-finals,PEN,159,Hertha BSC,160,SC Freiburg,0,0
+1489463,2026-02-11,81,DFB Pokal,Quarter-finals,FT,157,Bayern München,173,RB Leipzig,2,0
+1526336,2026-04-22,81,DFB Pokal,Semi-finals,FT,168,Bayer Leverkusen,157,Bayern München,0,2
+1526337,2026-04-23,81,DFB Pokal,Semi-finals,AET,172,VfB Stuttgart,160,SC Freiburg,2,1
+1542721,2026-05-23,81,DFB Pokal,Final,FT,157,Bayern München,172,VfB Stuttgart,3,0

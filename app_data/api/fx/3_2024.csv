@@ -1,0 +1,270 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1208484,2024-07-11,3,UEFA Europa League,1st Qualifying Round,FT,372,IF Elfsborg,3403,Pafos,3,0
+1208488,2024-07-11,3,UEFA Europa League,1st Qualifying Round,FT,568,Sheriff Tiraspol,648,Zira,0,1
+1208486,2024-07-11,3,UEFA Europa League,1st Qualifying Round,FT,2390,Paks,20034,Corvinul Hunedoara,0,4
+1208492,2024-07-11,3,UEFA Europa League,1st Qualifying Round,FT,3549,Ružomberok,2259,FK Tobol Kostanay,5,2
+1208482,2024-07-11,3,UEFA Europa League,1st Qualifying Round,FT,634,Botev Plovdiv,552,Maribor,2,1
+1208490,2024-07-11,3,UEFA Europa League,1st Qualifying Round,FT,338,Wisla Krakow,14395,Llapi,2,0
+1208491,2024-07-18,3,UEFA Europa League,1st Qualifying Round,FT,14395,Llapi,338,Wisla Krakow,1,2
+1208493,2024-07-18,3,UEFA Europa League,1st Qualifying Round,FT,2259,FK Tobol Kostanay,3549,Ružomberok,1,0
+1208489,2024-07-18,3,UEFA Europa League,1st Qualifying Round,PEN,648,Zira,568,Sheriff Tiraspol,1,2
+1208485,2024-07-18,3,UEFA Europa League,1st Qualifying Round,FT,3403,Pafos,372,IF Elfsborg,2,5
+1208487,2024-07-18,3,UEFA Europa League,1st Qualifying Round,FT,20034,Corvinul Hunedoara,2390,Paks,0,2
+1208483,2024-07-18,3,UEFA Europa League,1st Qualifying Round,FT,552,Maribor,634,Botev Plovdiv,2,2
+1251000,2024-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,338,Wisla Krakow,781,Rapid Vienna,1,2
+1250996,2024-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,3549,Ružomberok,998,Trabzonspor,0,2
+1209243,2024-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,329,Molde,2073,Silkeborg,3,1
+1250994,2024-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,568,Sheriff Tiraspol,372,IF Elfsborg,0,1
+1250998,2024-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,20034,Corvinul Hunedoara,561,HNK Rijeka,0,0
+1251002,2024-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,617,Panathinaikos,634,Botev Plovdiv,2,1
+1209239,2024-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,194,Ajax,702,Vojvodina,1,0
+1209241,2024-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,250,Kilmarnock,741,Cercle Brugge,1,1
+1209245,2024-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,217,SC Braga,4495,Maccabi Petah Tikva,2,0
+1250995,2024-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,372,IF Elfsborg,568,Sheriff Tiraspol,2,0
+1209244,2024-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,2073,Silkeborg,329,Molde,3,2
+1250997,2024-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,998,Trabzonspor,3549,Ružomberok,1,0
+1209246,2024-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,4495,Maccabi Petah Tikva,217,SC Braga,0,5
+1250999,2024-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,561,HNK Rijeka,20034,Corvinul Hunedoara,1,0
+1251003,2024-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,634,Botev Plovdiv,617,Panathinaikos,0,4
+1209240,2024-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,702,Vojvodina,194,Ajax,1,3
+1209242,2024-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,741,Cercle Brugge,250,Kilmarnock,1,0
+1251001,2024-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,781,Rapid Vienna,338,Wisla Krakow,6,1
+1274773,2024-08-06,3,UEFA Europa League,3rd Qualifying Round,FT,3874,Panevėžys,604,Maccabi Tel Aviv,1,2
+1273694,2024-08-06,3,UEFA Europa League,3rd Qualifying Round,FT,2271,Petrocub,354,The New Saints,1,0
+1274779,2024-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,329,Molde,741,Cercle Brugge,3,0
+1274785,2024-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,701,KI Klaksvik,3364,Borac Banja Luka,2,1
+1274777,2024-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,998,Trabzonspor,781,Rapid Vienna,0,1
+1274775,2024-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,561,HNK Rijeka,372,IF Elfsborg,1,1
+1274789,2024-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,573,FK Partizan,606,FC Lugano,0,1
+1274781,2024-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,617,Panathinaikos,194,Ajax,0,1
+1274787,2024-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,703,UE Santa Coloma,4160,Rīgas FS,0,2
+1253321,2024-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,6489,Kryvbas KR,567,Plzen,1,2
+1273692,2024-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,4360,Celje,652,Shamrock Rovers,1,0
+1274791,2024-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,394,Dinamo Minsk,667,Lincoln Red Imps FC,2,0
+1274783,2024-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,217,SC Braga,2184,Servette FC,0,0
+1273695,2024-08-13,3,UEFA Europa League,3rd Qualifying Round,FT,354,The New Saints,2271,Petrocub,0,0
+1274788,2024-08-14,3,UEFA Europa League,3rd Qualifying Round,FT,4160,Rīgas FS,703,UE Santa Coloma,7,0
+1274792,2024-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,667,Lincoln Red Imps FC,394,Dinamo Minsk,2,1
+1274778,2024-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,781,Rapid Vienna,998,Trabzonspor,2,0
+1274776,2024-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,372,IF Elfsborg,561,HNK Rijeka,2,0
+1253322,2024-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,567,Plzen,6489,Kryvbas KR,1,0
+1274780,2024-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,741,Cercle Brugge,329,Molde,1,0
+1274782,2024-08-15,3,UEFA Europa League,3rd Qualifying Round,PEN,194,Ajax,617,Panathinaikos,0,1
+1274774,2024-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,604,Maccabi Tel Aviv,3874,Panevėžys,3,0
+1274790,2024-08-15,3,UEFA Europa League,3rd Qualifying Round,AET,606,FC Lugano,573,FK Partizan,2,2
+1274784,2024-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,2184,Servette FC,217,SC Braga,1,2
+1273693,2024-08-15,3,UEFA Europa League,3rd Qualifying Round,AET,652,Shamrock Rovers,4360,Celje,3,1
+1274786,2024-08-15,3,UEFA Europa League,3rd Qualifying Round,AET,3364,Borac Banja Luka,701,KI Klaksvik,3,1
+1287610,2024-08-22,3,UEFA Europa League,Play-offs,FT,329,Molde,372,IF Elfsborg,0,1
+1287614,2024-08-22,3,UEFA Europa League,Play-offs,FT,567,Plzen,254,Heart Of Midlothian,1,0
+1286917,2024-08-22,3,UEFA Europa League,Play-offs,FT,1026,Lask Linz,559,FCSB,1,1
+1286919,2024-08-22,3,UEFA Europa League,Play-offs,FT,4160,Rīgas FS,2247,Apoel Nicosia,2,1
+1287618,2024-08-22,3,UEFA Europa League,Play-offs,FT,619,PAOK,652,Shamrock Rovers,4,0
+1286915,2024-08-22,3,UEFA Europa League,Play-offs,FT,566,Ludogorets,2271,Petrocub,4,0
+1287608,2024-08-22,3,UEFA Europa League,Play-offs,FT,604,Maccabi Tel Aviv,2646,TSC Backa Topola,3,0
+1287606,2024-08-22,3,UEFA Europa League,Play-offs,FT,606,FC Lugano,549,Beşiktaş,3,3
+1287616,2024-08-22,3,UEFA Europa League,Play-offs,FT,336,Jagiellonia,194,Ajax,1,4
+1287604,2024-08-22,3,UEFA Europa League,Play-offs,FT,394,Dinamo Minsk,554,Anderlecht,0,1
+1287620,2024-08-22,3,UEFA Europa League,Play-offs,FT,651,Ferencvarosi TC,3364,Borac Banja Luka,0,0
+1287612,2024-08-22,3,UEFA Europa League,Play-offs,FT,217,SC Braga,781,Rapid Vienna,2,1
+1287611,2024-08-29,3,UEFA Europa League,Play-offs,PEN,372,IF Elfsborg,329,Molde,0,1
+1286920,2024-08-29,3,UEFA Europa League,Play-offs,PEN,2247,Apoel Nicosia,4160,Rīgas FS,2,1
+1286916,2024-08-29,3,UEFA Europa League,Play-offs,FT,2271,Petrocub,566,Ludogorets,1,2
+1287617,2024-08-29,3,UEFA Europa League,Play-offs,FT,194,Ajax,336,Jagiellonia,3,0
+1287607,2024-08-29,3,UEFA Europa League,Play-offs,FT,549,Beşiktaş,606,FC Lugano,5,1
+1287605,2024-08-29,3,UEFA Europa League,Play-offs,FT,554,Anderlecht,394,Dinamo Minsk,1,0
+1286918,2024-08-29,3,UEFA Europa League,Play-offs,FT,559,FCSB,1026,Lask Linz,1,0
+1287615,2024-08-29,3,UEFA Europa League,Play-offs,FT,254,Heart Of Midlothian,567,Plzen,0,1
+1287619,2024-08-29,3,UEFA Europa League,Play-offs,FT,652,Shamrock Rovers,619,PAOK,0,2
+1287613,2024-08-29,3,UEFA Europa League,Play-offs,FT,781,Rapid Vienna,217,SC Braga,2,2
+1287609,2024-08-29,3,UEFA Europa League,Play-offs,FT,2646,TSC Backa Topola,604,Maccabi Tel Aviv,1,5
+1287621,2024-08-29,3,UEFA Europa League,Play-offs,PEN,3364,Borac Banja Luka,651,Ferencvarosi TC,1,1
+1299128,2024-09-25,3,UEFA Europa League,League Stage - 1,FT,201,AZ Alkmaar,372,IF Elfsborg,3,2
+1299129,2024-09-25,3,UEFA Europa League,League Stage - 1,FT,327,Bodo/Glimt,212,FC Porto,3,2
+1299134,2024-09-25,3,UEFA Europa League,League Stage - 1,FT,33,Manchester United,415,Twente,1,1
+1299135,2024-09-25,3,UEFA Europa League,League Stage - 1,FT,84,Nice,548,Real Sociedad,1,1
+1299131,2024-09-25,3,UEFA Europa League,League Stage - 1,FT,397,FC Midtjylland,167,1899 Hoffenheim,1,1
+1299136,2024-09-25,3,UEFA Europa League,League Stage - 1,FT,554,Anderlecht,651,Ferencvarosi TC,2,1
+1299133,2024-09-25,3,UEFA Europa League,League Stage - 1,FT,566,Ludogorets,560,Slavia Praha,0,2
+1299130,2024-09-25,3,UEFA Europa League,League Stage - 1,FT,572,Dynamo Kyiv,487,Lazio,0,3
+1299132,2024-09-25,3,UEFA Europa League,League Stage - 1,FT,645,Galatasaray,619,PAOK,3,1
+1299138,2024-09-26,3,UEFA Europa League,League Stage - 1,FT,375,Malmo FF,257,Rangers,0,2
+1299137,2024-09-26,3,UEFA Europa League,League Stage - 1,FT,611,Fenerbahçe,1393,Union St. Gilloise,2,1
+1299145,2024-09-26,3,UEFA Europa League,League Stage - 1,FT,47,Tottenham,556,Qarabag,3,0
+1299142,2024-09-26,3,UEFA Europa League,League Stage - 1,FT,80,Lyon,553,Olympiakos Piraeus,2,0
+1299140,2024-09-26,3,UEFA Europa League,League Stage - 1,FT,169,Eintracht Frankfurt,567,Plzen,3,3
+1299139,2024-09-26,3,UEFA Europa League,League Stage - 1,FT,194,Ajax,549,Beşiktaş,4,0
+1299144,2024-09-26,3,UEFA Europa League,League Stage - 1,FT,217,SC Braga,604,Maccabi Tel Aviv,2,1
+1299143,2024-09-26,3,UEFA Europa League,League Stage - 1,FT,497,AS Roma,531,Athletic Club,1,1
+1299141,2024-09-26,3,UEFA Europa League,League Stage - 1,FT,559,FCSB,4160,Rīgas FS,4,1
+1299154,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,167,1899 Hoffenheim,572,Dynamo Kyiv,2,0
+1299147,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,487,Lazio,84,Nice,4,1
+1299151,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,548,Real Sociedad,554,Anderlecht,1,2
+1299149,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,553,Olympiakos Piraeus,217,SC Braga,3,0
+1299150,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,556,Qarabag,375,Malmo FF,1,2
+1299153,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,560,Slavia Praha,194,Ajax,1,1
+1299148,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,604,Maccabi Tel Aviv,397,FC Midtjylland,0,2
+1299146,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,651,Ferencvarosi TC,47,Tottenham,1,2
+1299152,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,4160,Rīgas FS,645,Galatasaray,2,2
+1299158,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,212,FC Porto,33,Manchester United,3,3
+1299161,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,257,Rangers,80,Lyon,1,4
+1299157,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,372,IF Elfsborg,497,AS Roma,1,0
+1299159,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,415,Twente,611,Fenerbahçe,1,1
+1299155,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,531,Athletic Club,201,AZ Alkmaar,2,0
+1299156,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,549,Beşiktaş,169,Eintracht Frankfurt,1,3
+1299163,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,567,Plzen,566,Ludogorets,0,0
+1299160,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,619,PAOK,559,FCSB,0,1
+1299162,2024-10-03,3,UEFA Europa League,League Stage - 2,FT,1393,Union St. Gilloise,327,Bodo/Glimt,0,0
+1299165,2024-10-23,3,UEFA Europa League,League Stage - 3,FT,217,SC Braga,327,Bodo/Glimt,1,2
+1299164,2024-10-23,3,UEFA Europa League,League Stage - 3,FT,645,Galatasaray,372,IF Elfsborg,4,3
+1299166,2024-10-24,3,UEFA Europa League,League Stage - 3,FT,169,Eintracht Frankfurt,4160,Rīgas FS,1,0
+1299167,2024-10-24,3,UEFA Europa League,League Stage - 3,FT,397,FC Midtjylland,1393,Union St. Gilloise,1,0
+1299172,2024-10-24,3,UEFA Europa League,League Stage - 3,FT,497,AS Roma,572,Dynamo Kyiv,1,0
+1299171,2024-10-24,3,UEFA Europa League,League Stage - 3,FT,556,Qarabag,194,Ajax,0,3
+1299169,2024-10-24,3,UEFA Europa League,League Stage - 3,FT,604,Maccabi Tel Aviv,548,Real Sociedad,1,2
+1299170,2024-10-24,3,UEFA Europa League,League Stage - 3,FT,619,PAOK,567,Plzen,2,2
+1299168,2024-10-24,3,UEFA Europa League,League Stage - 3,FT,651,Ferencvarosi TC,84,Nice,1,0
+1299181,2024-10-24,3,UEFA Europa League,League Stage - 3,FT,47,Tottenham,201,AZ Alkmaar,1,0
+1299177,2024-10-24,3,UEFA Europa League,League Stage - 3,FT,80,Lyon,549,Beşiktaş,0,1
+1299174,2024-10-24,3,UEFA Europa League,League Stage - 3,FT,212,FC Porto,167,1899 Hoffenheim,2,0
+1299179,2024-10-24,3,UEFA Europa League,League Stage - 3,FT,257,Rangers,559,FCSB,4,0
+1299178,2024-10-24,3,UEFA Europa League,League Stage - 3,FT,375,Malmo FF,553,Olympiakos Piraeus,0,1
+1299175,2024-10-24,3,UEFA Europa League,League Stage - 3,FT,415,Twente,487,Lazio,0,2
+1299173,2024-10-24,3,UEFA Europa League,League Stage - 3,FT,531,Athletic Club,560,Slavia Praha,1,0
+1299180,2024-10-24,3,UEFA Europa League,League Stage - 3,FT,554,Anderlecht,566,Ludogorets,2,0
+1299176,2024-10-24,3,UEFA Europa League,League Stage - 3,FT,611,Fenerbahçe,33,Manchester United,1,1
+1299182,2024-11-06,3,UEFA Europa League,League Stage - 4,FT,549,Beşiktaş,375,Malmo FF,2,1
+1299189,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,84,Nice,415,Twente,2,2
+1299184,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,169,Eintracht Frankfurt,560,Slavia Praha,1,0
+1299183,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,327,Bodo/Glimt,556,Qarabag,1,2
+1299185,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,372,IF Elfsborg,217,SC Braga,1,1
+1299190,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,553,Olympiakos Piraeus,257,Rangers,1,1
+1299186,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,559,FCSB,397,FC Midtjylland,2,0
+1299188,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,566,Ludogorets,531,Athletic Club,1,2
+1299187,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,645,Galatasaray,47,Tottenham,3,2
+1299191,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,1393,Union St. Gilloise,497,AS Roma,1,1
+1299196,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,33,Manchester United,619,PAOK,2,0
+1299198,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,167,1899 Hoffenheim,80,Lyon,2,2
+1299192,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,194,Ajax,604,Maccabi Tel Aviv,5,0
+1299193,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,201,AZ Alkmaar,611,Fenerbahçe,3,1
+1299195,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,487,Lazio,212,FC Porto,2,1
+1299199,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,567,Plzen,548,Real Sociedad,2,1
+1299194,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,572,Dynamo Kyiv,651,Ferencvarosi TC,0,4
+1299197,2024-11-07,3,UEFA Europa League,League Stage - 4,FT,4160,Rīgas FS,554,Anderlecht,1,1
+1299201,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,201,AZ Alkmaar,645,Galatasaray,1,1
+1299204,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,487,Lazio,566,Ludogorets,0,0
+1299200,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,531,Athletic Club,372,IF Elfsborg,3,0
+1299202,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,549,Beşiktaş,604,Maccabi Tel Aviv,1,3
+1299207,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,554,Anderlecht,212,FC Porto,2,2
+1299205,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,556,Qarabag,80,Lyon,1,4
+1299203,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,572,Dynamo Kyiv,567,Plzen,1,2
+1299206,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,4160,Rīgas FS,619,PAOK,0,2
+1299212,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,33,Manchester United,327,Bodo/Glimt,3,2
+1299217,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,47,Tottenham,497,AS Roma,2,2
+1299213,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,84,Nice,257,Rangers,1,4
+1299216,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,217,SC Braga,167,1899 Hoffenheim,3,0
+1299208,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,397,FC Midtjylland,169,Eintracht Frankfurt,1,2
+1299209,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,415,Twente,1393,Union St. Gilloise,0,1
+1299214,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,548,Real Sociedad,194,Ajax,2,0
+1299210,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,559,FCSB,553,Olympiakos Piraeus,0,0
+1299215,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,560,Slavia Praha,611,Fenerbahçe,1,2
+1299211,2024-11-28,3,UEFA Europa League,League Stage - 5,FT,651,Ferencvarosi TC,375,Malmo FF,4,1
+1299218,2024-12-11,3,UEFA Europa League,League Stage - 6,FT,611,Fenerbahçe,531,Athletic Club,0,2
+1299224,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,167,1899 Hoffenheim,559,FCSB,0,0
+1299220,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,375,Malmo FF,645,Galatasaray,2,2
+1299223,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,497,AS Roma,217,SC Braga,3,0
+1299221,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,553,Olympiakos Piraeus,415,Twente,0,0
+1299219,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,566,Ludogorets,201,AZ Alkmaar,2,2
+1299226,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,567,Plzen,33,Manchester United,1,2
+1299222,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,619,PAOK,651,Ferencvarosi TC,5,0
+1299225,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,1393,Union St. Gilloise,84,Nice,2,1
+1299231,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,80,Lyon,169,Eintracht Frankfurt,3,2
+1299227,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,194,Ajax,487,Lazio,1,3
+1299230,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,212,FC Porto,397,FC Midtjylland,2,0
+1299233,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,257,Rangers,47,Tottenham,1,1
+1299228,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,327,Bodo/Glimt,549,Beşiktaş,2,1
+1299229,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,372,IF Elfsborg,556,Qarabag,1,0
+1299234,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,548,Real Sociedad,572,Dynamo Kyiv,3,0
+1299235,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,560,Slavia Praha,554,Anderlecht,1,2
+1299232,2024-12-12,3,UEFA Europa League,League Stage - 6,FT,604,Maccabi Tel Aviv,4160,Rīgas FS,2,1
+1299236,2025-01-21,3,UEFA Europa League,League Stage - 7,FT,645,Galatasaray,572,Dynamo Kyiv,3,3
+1299237,2025-01-22,3,UEFA Europa League,League Stage - 7,FT,549,Beşiktaş,531,Athletic Club,4,1
+1299244,2025-01-23,3,UEFA Europa League,League Stage - 7,FT,167,1899 Hoffenheim,47,Tottenham,2,3
+1299238,2025-01-23,3,UEFA Europa League,League Stage - 7,FT,201,AZ Alkmaar,497,AS Roma,1,0
+1299240,2025-01-23,3,UEFA Europa League,League Stage - 7,FT,212,FC Porto,553,Olympiakos Piraeus,0,1
+1299239,2025-01-23,3,UEFA Europa League,League Stage - 7,FT,327,Bodo/Glimt,604,Maccabi Tel Aviv,3,1
+1299242,2025-01-23,3,UEFA Europa League,League Stage - 7,FT,375,Malmo FF,415,Twente,2,3
+1299243,2025-01-23,3,UEFA Europa League,League Stage - 7,FT,556,Qarabag,559,FCSB,2,3
+1299245,2025-01-23,3,UEFA Europa League,League Stage - 7,FT,567,Plzen,554,Anderlecht,2,0
+1299241,2025-01-23,3,UEFA Europa League,League Stage - 7,FT,611,Fenerbahçe,80,Lyon,0,0
+1299250,2025-01-23,3,UEFA Europa League,League Stage - 7,FT,33,Manchester United,257,Rangers,2,1
+1299246,2025-01-23,3,UEFA Europa League,League Stage - 7,FT,169,Eintracht Frankfurt,651,Ferencvarosi TC,2,0
+1299247,2025-01-23,3,UEFA Europa League,League Stage - 7,FT,372,IF Elfsborg,84,Nice,1,0
+1299248,2025-01-23,3,UEFA Europa League,League Stage - 7,FT,487,Lazio,548,Real Sociedad,3,1
+1299249,2025-01-23,3,UEFA Europa League,League Stage - 7,FT,566,Ludogorets,397,FC Midtjylland,0,2
+1299251,2025-01-23,3,UEFA Europa League,League Stage - 7,FT,619,PAOK,560,Slavia Praha,2,0
+1299253,2025-01-23,3,UEFA Europa League,League Stage - 7,FT,1393,Union St. Gilloise,217,SC Braga,2,1
+1299252,2025-01-23,3,UEFA Europa League,League Stage - 7,FT,4160,Rīgas FS,194,Ajax,1,0
+1299271,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,47,Tottenham,372,IF Elfsborg,3,0
+1299261,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,80,Lyon,566,Ludogorets,1,1
+1299263,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,84,Nice,327,Bodo/Glimt,1,1
+1299254,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,194,Ajax,645,Galatasaray,2,1
+1299270,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,217,SC Braga,487,Lazio,1,0
+1299265,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,257,Rangers,1393,Union St. Gilloise,2,1
+1299257,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,397,FC Midtjylland,611,Fenerbahçe,2,2
+1299258,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,415,Twente,549,Beşiktaş,1,0
+1299267,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,497,AS Roma,169,Eintracht Frankfurt,2,0
+1299255,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,531,Athletic Club,567,Plzen,3,1
+1299266,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,548,Real Sociedad,619,PAOK,2,0
+1299264,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,553,Olympiakos Piraeus,556,Qarabag,3,0
+1299268,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,554,Anderlecht,167,1899 Hoffenheim,3,4
+1299259,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,559,FCSB,33,Manchester United,0,2
+1299269,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,560,Slavia Praha,375,Malmo FF,2,2
+1299256,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,572,Dynamo Kyiv,4160,Rīgas FS,1,0
+1299262,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,604,Maccabi Tel Aviv,212,FC Porto,0,1
+1299260,2025-01-30,3,UEFA Europa League,League Stage - 8,FT,651,Ferencvarosi TC,201,AZ Alkmaar,4,3
+1345755,2025-02-13,3,UEFA Europa League,Knockout Round Play-offs,FT,397,FC Midtjylland,548,Real Sociedad,1,2
+1345759,2025-02-13,3,UEFA Europa League,Knockout Round Play-offs,FT,611,Fenerbahçe,554,Anderlecht,3,0
+1345753,2025-02-13,3,UEFA Europa League,Knockout Round Play-offs,FT,651,Ferencvarosi TC,567,Plzen,1,0
+1345757,2025-02-13,3,UEFA Europa League,Knockout Round Play-offs,FT,1393,Union St. Gilloise,194,Ajax,0,2
+1345763,2025-02-13,3,UEFA Europa League,Knockout Round Play-offs,FT,201,AZ Alkmaar,645,Galatasaray,4,1
+1345761,2025-02-13,3,UEFA Europa League,Knockout Round Play-offs,FT,212,FC Porto,497,AS Roma,1,1
+1345767,2025-02-13,3,UEFA Europa League,Knockout Round Play-offs,FT,415,Twente,327,Bodo/Glimt,2,1
+1345765,2025-02-13,3,UEFA Europa League,Knockout Round Play-offs,FT,619,PAOK,559,FCSB,1,2
+1345768,2025-02-20,3,UEFA Europa League,Knockout Round Play-offs,AET,327,Bodo/Glimt,415,Twente,5,2
+1345762,2025-02-20,3,UEFA Europa League,Knockout Round Play-offs,FT,497,AS Roma,212,FC Porto,3,2
+1345766,2025-02-20,3,UEFA Europa League,Knockout Round Play-offs,FT,559,FCSB,619,PAOK,2,0
+1345764,2025-02-20,3,UEFA Europa League,Knockout Round Play-offs,FT,645,Galatasaray,201,AZ Alkmaar,2,2
+1345758,2025-02-20,3,UEFA Europa League,Knockout Round Play-offs,AET,194,Ajax,1393,Union St. Gilloise,1,2
+1345756,2025-02-20,3,UEFA Europa League,Knockout Round Play-offs,FT,548,Real Sociedad,397,FC Midtjylland,5,2
+1345760,2025-02-20,3,UEFA Europa League,Knockout Round Play-offs,FT,554,Anderlecht,611,Fenerbahçe,2,2
+1345754,2025-02-20,3,UEFA Europa League,Knockout Round Play-offs,FT,567,Plzen,651,Ferencvarosi TC,3,0
+1353186,2025-03-06,3,UEFA Europa League,Round of 16,FT,201,AZ Alkmaar,47,Tottenham,1,0
+1353192,2025-03-06,3,UEFA Europa League,Round of 16,FT,548,Real Sociedad,33,Manchester United,1,1
+1353190,2025-03-06,3,UEFA Europa League,Round of 16,FT,559,FCSB,80,Lyon,1,3
+1353188,2025-03-06,3,UEFA Europa League,Round of 16,FT,611,Fenerbahçe,257,Rangers,1,3
+1353198,2025-03-06,3,UEFA Europa League,Round of 16,FT,194,Ajax,169,Eintracht Frankfurt,1,2
+1353196,2025-03-06,3,UEFA Europa League,Round of 16,FT,327,Bodo/Glimt,553,Olympiakos Piraeus,3,0
+1353200,2025-03-06,3,UEFA Europa League,Round of 16,FT,497,AS Roma,531,Athletic Club,2,1
+1353194,2025-03-06,3,UEFA Europa League,Round of 16,FT,567,Plzen,487,Lazio,1,2
+1353199,2025-03-13,3,UEFA Europa League,Round of 16,FT,169,Eintracht Frankfurt,194,Ajax,4,1
+1353195,2025-03-13,3,UEFA Europa League,Round of 16,FT,487,Lazio,567,Plzen,1,1
+1353201,2025-03-13,3,UEFA Europa League,Round of 16,FT,531,Athletic Club,497,AS Roma,3,1
+1353197,2025-03-13,3,UEFA Europa League,Round of 16,FT,553,Olympiakos Piraeus,327,Bodo/Glimt,2,1
+1353193,2025-03-13,3,UEFA Europa League,Round of 16,FT,33,Manchester United,548,Real Sociedad,4,1
+1353187,2025-03-13,3,UEFA Europa League,Round of 16,FT,47,Tottenham,201,AZ Alkmaar,3,1
+1353191,2025-03-13,3,UEFA Europa League,Round of 16,FT,80,Lyon,559,FCSB,4,0
+1353189,2025-03-13,3,UEFA Europa League,Round of 16,PEN,257,Rangers,611,Fenerbahçe,0,2
+1361276,2025-04-10,3,UEFA Europa League,Quarter-finals,FT,327,Bodo/Glimt,487,Lazio,2,0
+1361278,2025-04-10,3,UEFA Europa League,Quarter-finals,FT,47,Tottenham,169,Eintracht Frankfurt,1,1
+1361282,2025-04-10,3,UEFA Europa League,Quarter-finals,FT,80,Lyon,33,Manchester United,2,2
+1361280,2025-04-10,3,UEFA Europa League,Quarter-finals,FT,257,Rangers,531,Athletic Club,0,0
+1361283,2025-04-17,3,UEFA Europa League,Quarter-finals,AET,33,Manchester United,80,Lyon,5,4
+1361279,2025-04-17,3,UEFA Europa League,Quarter-finals,FT,169,Eintracht Frankfurt,47,Tottenham,0,1
+1361277,2025-04-17,3,UEFA Europa League,Quarter-finals,PEN,487,Lazio,327,Bodo/Glimt,3,1
+1361281,2025-04-17,3,UEFA Europa League,Quarter-finals,FT,531,Athletic Club,257,Rangers,2,0
+1371990,2025-05-01,3,UEFA Europa League,Semi-finals,FT,47,Tottenham,327,Bodo/Glimt,3,1
+1371992,2025-05-01,3,UEFA Europa League,Semi-finals,FT,531,Athletic Club,33,Manchester United,0,3
+1371993,2025-05-08,3,UEFA Europa League,Semi-finals,FT,33,Manchester United,531,Athletic Club,4,1
+1371991,2025-05-08,3,UEFA Europa League,Semi-finals,FT,327,Bodo/Glimt,47,Tottenham,0,2
+1374897,2025-05-21,3,UEFA Europa League,Final,FT,47,Tottenham,33,Manchester United,1,0

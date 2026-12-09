@@ -1,0 +1,309 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1388614,2025-08-01,79,2. Bundesliga,Regular Season - 1,FT,174,FC Schalke 04,159,Hertha BSC,2,1
+1388617,2025-08-02,79,2. Bundesliga,Regular Season - 1,FT,181,SV Darmstadt 98,176,VfL Bochum,4,1
+1388615,2025-08-02,79,2. Bundesliga,Regular Season - 1,FT,185,SC Paderborn 07,191,Holstein Kiel,2,1
+1388621,2025-08-02,79,2. Bundesliga,Regular Season - 1,FT,785,Karlsruher SC,1313,Preußen Münster,3,2
+1388618,2025-08-02,79,2. Bundesliga,Regular Season - 1,FT,1660,SV Elversberg,171,1. FC Nürnberg,1,0
+1388616,2025-08-02,79,2. Bundesliga,Regular Season - 1,FT,188,Arminia Bielefeld,158,Fortuna Düsseldorf,5,1
+1388620,2025-08-03,79,2. Bundesliga,Regular Season - 1,FT,166,Hannover 96,745,1. FC Kaiserslautern,1,0
+1388619,2025-08-03,79,2. Bundesliga,Regular Season - 1,FT,178,SpVgg Greuther Fürth,183,Dynamo Dresden,3,2
+1388622,2025-08-03,79,2. Bundesliga,Regular Season - 1,FT,179,1. FC Magdeburg,744,Eintracht Braunschweig,0,1
+1388628,2025-08-08,79,2. Bundesliga,Regular Season - 2,FT,171,1. FC Nürnberg,181,SV Darmstadt 98,0,1
+1388629,2025-08-08,79,2. Bundesliga,Regular Season - 2,FT,1313,Preußen Münster,185,SC Paderborn 07,1,1
+1388625,2025-08-09,79,2. Bundesliga,Regular Season - 2,FT,158,Fortuna Düsseldorf,166,Hannover 96,0,2
+1388630,2025-08-09,79,2. Bundesliga,Regular Season - 2,FT,183,Dynamo Dresden,179,1. FC Magdeburg,1,2
+1388624,2025-08-09,79,2. Bundesliga,Regular Season - 2,FT,744,Eintracht Braunschweig,178,SpVgg Greuther Fürth,3,2
+1388627,2025-08-09,79,2. Bundesliga,Regular Season - 2,FT,745,1. FC Kaiserslautern,174,FC Schalke 04,1,0
+1388626,2025-08-10,79,2. Bundesliga,Regular Season - 2,FT,159,Hertha BSC,785,Karlsruher SC,0,0
+1388623,2025-08-10,79,2. Bundesliga,Regular Season - 2,FT,176,VfL Bochum,1660,SV Elversberg,2,0
+1388631,2025-08-10,79,2. Bundesliga,Regular Season - 2,FT,191,Holstein Kiel,188,Arminia Bielefeld,0,2
+1388638,2025-08-22,79,2. Bundesliga,Regular Season - 3,FT,1313,Preußen Münster,171,1. FC Nürnberg,2,1
+1388634,2025-08-22,79,2. Bundesliga,Regular Season - 3,FT,1660,SV Elversberg,745,1. FC Kaiserslautern,2,1
+1388635,2025-08-23,79,2. Bundesliga,Regular Season - 3,FT,166,Hannover 96,179,1. FC Magdeburg,3,1
+1388637,2025-08-23,79,2. Bundesliga,Regular Season - 3,FT,185,SC Paderborn 07,158,Fortuna Düsseldorf,1,2
+1388636,2025-08-23,79,2. Bundesliga,Regular Season - 3,FT,785,Karlsruher SC,744,Eintracht Braunschweig,2,0
+1388639,2025-08-23,79,2. Bundesliga,Regular Season - 3,FT,174,FC Schalke 04,176,VfL Bochum,2,1
+1388640,2025-08-24,79,2. Bundesliga,Regular Season - 3,FT,178,SpVgg Greuther Fürth,191,Holstein Kiel,0,2
+1388633,2025-08-24,79,2. Bundesliga,Regular Season - 3,FT,181,SV Darmstadt 98,159,Hertha BSC,0,0
+1388632,2025-08-24,79,2. Bundesliga,Regular Season - 3,FT,188,Arminia Bielefeld,183,Dynamo Dresden,1,2
+1388644,2025-08-29,79,2. Bundesliga,Regular Season - 4,FT,159,Hertha BSC,1660,SV Elversberg,0,2
+1388647,2025-08-29,79,2. Bundesliga,Regular Season - 4,FT,171,1. FC Nürnberg,185,SC Paderborn 07,0,0
+1388641,2025-08-30,79,2. Bundesliga,Regular Season - 4,FT,176,VfL Bochum,1313,Preußen Münster,1,2
+1388649,2025-08-30,79,2. Bundesliga,Regular Season - 4,FT,191,Holstein Kiel,166,Hannover 96,1,2
+1388642,2025-08-30,79,2. Bundesliga,Regular Season - 4,FT,744,Eintracht Braunschweig,188,Arminia Bielefeld,1,1
+1388643,2025-08-30,79,2. Bundesliga,Regular Season - 4,FT,158,Fortuna Düsseldorf,785,Karlsruher SC,0,0
+1388646,2025-08-31,79,2. Bundesliga,Regular Season - 4,FT,179,1. FC Magdeburg,178,SpVgg Greuther Fürth,4,5
+1388648,2025-08-31,79,2. Bundesliga,Regular Season - 4,FT,183,Dynamo Dresden,174,FC Schalke 04,0,1
+1388645,2025-08-31,79,2. Bundesliga,Regular Season - 4,FT,745,1. FC Kaiserslautern,181,SV Darmstadt 98,3,1
+1388656,2025-09-12,79,2. Bundesliga,Regular Season - 5,FT,185,SC Paderborn 07,176,VfL Bochum,1,0
+1388650,2025-09-12,79,2. Bundesliga,Regular Season - 5,FT,188,Arminia Bielefeld,179,1. FC Magdeburg,2,0
+1388658,2025-09-13,79,2. Bundesliga,Regular Season - 5,FT,174,FC Schalke 04,191,Holstein Kiel,0,1
+1388651,2025-09-13,79,2. Bundesliga,Regular Season - 5,FT,181,SV Darmstadt 98,744,Eintracht Braunschweig,2,1
+1388655,2025-09-13,79,2. Bundesliga,Regular Season - 5,FT,785,Karlsruher SC,171,1. FC Nürnberg,2,1
+1388654,2025-09-13,79,2. Bundesliga,Regular Season - 5,FT,166,Hannover 96,159,Hertha BSC,0,3
+1388653,2025-09-14,79,2. Bundesliga,Regular Season - 5,FT,178,SpVgg Greuther Fürth,745,1. FC Kaiserslautern,0,3
+1388657,2025-09-14,79,2. Bundesliga,Regular Season - 5,FT,1313,Preußen Münster,158,Fortuna Düsseldorf,1,2
+1388652,2025-09-14,79,2. Bundesliga,Regular Season - 5,FT,1660,SV Elversberg,183,Dynamo Dresden,2,2
+1388659,2025-09-19,79,2. Bundesliga,Regular Season - 6,FT,188,Arminia Bielefeld,178,SpVgg Greuther Fürth,1,3
+1388663,2025-09-19,79,2. Bundesliga,Regular Season - 6,FT,745,1. FC Kaiserslautern,1313,Preußen Münster,4,1
+1388662,2025-09-20,79,2. Bundesliga,Regular Season - 6,FT,159,Hertha BSC,185,SC Paderborn 07,0,2
+1388664,2025-09-20,79,2. Bundesliga,Regular Season - 6,FT,179,1. FC Magdeburg,174,FC Schalke 04,0,2
+1388660,2025-09-20,79,2. Bundesliga,Regular Season - 6,FT,744,Eintracht Braunschweig,1660,SV Elversberg,1,4
+1388665,2025-09-20,79,2. Bundesliga,Regular Season - 6,FT,171,1. FC Nürnberg,176,VfL Bochum,2,1
+1388661,2025-09-21,79,2. Bundesliga,Regular Season - 6,FT,158,Fortuna Düsseldorf,181,SV Darmstadt 98,0,3
+1388666,2025-09-21,79,2. Bundesliga,Regular Season - 6,FT,183,Dynamo Dresden,166,Hannover 96,2,2
+1388667,2025-09-21,79,2. Bundesliga,Regular Season - 6,FT,191,Holstein Kiel,785,Karlsruher SC,3,0
+1388676,2025-09-26,79,2. Bundesliga,Regular Season - 7,FT,174,FC Schalke 04,178,SpVgg Greuther Fürth,1,0
+1388669,2025-09-26,79,2. Bundesliga,Regular Season - 7,FT,181,SV Darmstadt 98,183,Dynamo Dresden,2,0
+1388674,2025-09-27,79,2. Bundesliga,Regular Season - 7,FT,185,SC Paderborn 07,745,1. FC Kaiserslautern,2,0
+1388672,2025-09-27,79,2. Bundesliga,Regular Season - 7,FT,785,Karlsruher SC,179,1. FC Magdeburg,1,0
+1388670,2025-09-27,79,2. Bundesliga,Regular Season - 7,FT,1660,SV Elversberg,191,Holstein Kiel,1,0
+1388668,2025-09-27,79,2. Bundesliga,Regular Season - 7,FT,176,VfL Bochum,158,Fortuna Düsseldorf,0,1
+1388671,2025-09-28,79,2. Bundesliga,Regular Season - 7,FT,166,Hannover 96,188,Arminia Bielefeld,3,1
+1388673,2025-09-28,79,2. Bundesliga,Regular Season - 7,FT,171,1. FC Nürnberg,159,Hertha BSC,0,3
+1388675,2025-09-28,79,2. Bundesliga,Regular Season - 7,FT,1313,Preußen Münster,744,Eintracht Braunschweig,3,1
+1388679,2025-10-03,79,2. Bundesliga,Regular Season - 8,FT,158,Fortuna Düsseldorf,171,1. FC Nürnberg,2,3
+1388678,2025-10-03,79,2. Bundesliga,Regular Season - 8,FT,744,Eintracht Braunschweig,185,SC Paderborn 07,1,2
+1388681,2025-10-04,79,2. Bundesliga,Regular Season - 8,FT,159,Hertha BSC,1313,Preußen Münster,2,1
+1388682,2025-10-04,79,2. Bundesliga,Regular Season - 8,FT,191,Holstein Kiel,181,SV Darmstadt 98,1,1
+1388683,2025-10-04,79,2. Bundesliga,Regular Season - 8,FT,745,1. FC Kaiserslautern,176,VfL Bochum,3,2
+1388685,2025-10-04,79,2. Bundesliga,Regular Season - 8,FT,183,Dynamo Dresden,785,Karlsruher SC,3,3
+1388680,2025-10-05,79,2. Bundesliga,Regular Season - 8,FT,178,SpVgg Greuther Fürth,166,Hannover 96,2,2
+1388684,2025-10-05,79,2. Bundesliga,Regular Season - 8,FT,179,1. FC Magdeburg,1660,SV Elversberg,0,4
+1388677,2025-10-05,79,2. Bundesliga,Regular Season - 8,FT,188,Arminia Bielefeld,174,FC Schalke 04,1,2
+1388688,2025-10-17,79,2. Bundesliga,Regular Season - 9,FT,158,Fortuna Düsseldorf,744,Eintracht Braunschweig,1,2
+1388690,2025-10-17,79,2. Bundesliga,Regular Season - 9,FT,166,Hannover 96,174,FC Schalke 04,0,3
+1388693,2025-10-18,79,2. Bundesliga,Regular Season - 9,FT,185,SC Paderborn 07,188,Arminia Bielefeld,4,3
+1388691,2025-10-18,79,2. Bundesliga,Regular Season - 9,FT,785,Karlsruher SC,745,1. FC Kaiserslautern,2,3
+1388694,2025-10-18,79,2. Bundesliga,Regular Season - 9,FT,1313,Preußen Münster,183,Dynamo Dresden,2,2
+1388686,2025-10-18,79,2. Bundesliga,Regular Season - 9,FT,176,VfL Bochum,159,Hertha BSC,3,2
+1388692,2025-10-19,79,2. Bundesliga,Regular Season - 9,FT,171,1. FC Nürnberg,191,Holstein Kiel,1,1
+1388687,2025-10-19,79,2. Bundesliga,Regular Season - 9,FT,181,SV Darmstadt 98,179,1. FC Magdeburg,0,0
+1388689,2025-10-19,79,2. Bundesliga,Regular Season - 9,FT,1660,SV Elversberg,178,SpVgg Greuther Fürth,6,0
+1388702,2025-10-24,79,2. Bundesliga,Regular Season - 10,FT,174,FC Schalke 04,181,SV Darmstadt 98,1,0
+1388697,2025-10-24,79,2. Bundesliga,Regular Season - 10,FT,178,SpVgg Greuther Fürth,785,Karlsruher SC,1,4
+1388703,2025-10-25,79,2. Bundesliga,Regular Season - 10,FT,183,Dynamo Dresden,185,SC Paderborn 07,1,2
+1388695,2025-10-25,79,2. Bundesliga,Regular Season - 10,FT,188,Arminia Bielefeld,1660,SV Elversberg,2,0
+1388699,2025-10-25,79,2. Bundesliga,Regular Season - 10,FT,191,Holstein Kiel,176,VfL Bochum,1,1
+1388698,2025-10-25,79,2. Bundesliga,Regular Season - 10,FT,159,Hertha BSC,158,Fortuna Düsseldorf,1,0
+1388701,2025-10-26,79,2. Bundesliga,Regular Season - 10,FT,179,1. FC Magdeburg,1313,Preußen Münster,2,0
+1388696,2025-10-26,79,2. Bundesliga,Regular Season - 10,FT,744,Eintracht Braunschweig,166,Hannover 96,0,3
+1388700,2025-10-26,79,2. Bundesliga,Regular Season - 10,FT,745,1. FC Kaiserslautern,171,1. FC Nürnberg,1,1
+1388712,2025-10-31,79,2. Bundesliga,Regular Season - 11,FT,1313,Preußen Münster,191,Holstein Kiel,2,1
+1388707,2025-10-31,79,2. Bundesliga,Regular Season - 11,FT,1660,SV Elversberg,166,Hannover 96,2,2
+1388708,2025-11-01,79,2. Bundesliga,Regular Season - 11,FT,159,Hertha BSC,183,Dynamo Dresden,2,0
+1388710,2025-11-01,79,2. Bundesliga,Regular Season - 11,FT,171,1. FC Nürnberg,744,Eintracht Braunschweig,2,1
+1388709,2025-11-01,79,2. Bundesliga,Regular Season - 11,FT,785,Karlsruher SC,174,FC Schalke 04,2,1
+1388705,2025-11-01,79,2. Bundesliga,Regular Season - 11,FT,181,SV Darmstadt 98,188,Arminia Bielefeld,2,2
+1388706,2025-11-02,79,2. Bundesliga,Regular Season - 11,FT,158,Fortuna Düsseldorf,745,1. FC Kaiserslautern,1,1
+1388704,2025-11-02,79,2. Bundesliga,Regular Season - 11,FT,176,VfL Bochum,179,1. FC Magdeburg,2,0
+1388711,2025-11-02,79,2. Bundesliga,Regular Season - 11,FT,185,SC Paderborn 07,178,SpVgg Greuther Fürth,2,1
+1388715,2025-11-07,79,2. Bundesliga,Regular Season - 12,FT,178,SpVgg Greuther Fürth,1313,Preußen Münster,1,0
+1388721,2025-11-07,79,2. Bundesliga,Regular Season - 12,FT,183,Dynamo Dresden,171,1. FC Nürnberg,1,2
+1388716,2025-11-08,79,2. Bundesliga,Regular Season - 12,FT,166,Hannover 96,181,SV Darmstadt 98,2,3
+1388720,2025-11-08,79,2. Bundesliga,Regular Season - 12,FT,174,FC Schalke 04,1660,SV Elversberg,1,0
+1388713,2025-11-08,79,2. Bundesliga,Regular Season - 12,FT,188,Arminia Bielefeld,785,Karlsruher SC,4,0
+1388718,2025-11-08,79,2. Bundesliga,Regular Season - 12,FT,745,1. FC Kaiserslautern,159,Hertha BSC,0,1
+1388719,2025-11-09,79,2. Bundesliga,Regular Season - 12,FT,179,1. FC Magdeburg,185,SC Paderborn 07,0,1
+1388717,2025-11-09,79,2. Bundesliga,Regular Season - 12,FT,191,Holstein Kiel,158,Fortuna Düsseldorf,1,0
+1388714,2025-11-09,79,2. Bundesliga,Regular Season - 12,FT,744,Eintracht Braunschweig,176,VfL Bochum,0,2
+1388725,2025-11-21,79,2. Bundesliga,Regular Season - 13,FT,159,Hertha BSC,744,Eintracht Braunschweig,1,0
+1388722,2025-11-21,79,2. Bundesliga,Regular Season - 13,FT,176,VfL Bochum,183,Dynamo Dresden,1,2
+1388724,2025-11-22,79,2. Bundesliga,Regular Season - 13,FT,158,Fortuna Düsseldorf,179,1. FC Magdeburg,2,1
+1388729,2025-11-22,79,2. Bundesliga,Regular Season - 13,FT,185,SC Paderborn 07,166,Hannover 96,0,2
+1388730,2025-11-22,79,2. Bundesliga,Regular Season - 13,FT,1313,Preußen Münster,174,FC Schalke 04,0,0
+1388723,2025-11-22,79,2. Bundesliga,Regular Season - 13,FT,181,SV Darmstadt 98,178,SpVgg Greuther Fürth,4,2
+1388728,2025-11-23,79,2. Bundesliga,Regular Season - 13,FT,171,1. FC Nürnberg,188,Arminia Bielefeld,2,0
+1388726,2025-11-23,79,2. Bundesliga,Regular Season - 13,FT,745,1. FC Kaiserslautern,191,Holstein Kiel,4,1
+1388727,2025-11-23,79,2. Bundesliga,Regular Season - 13,FT,785,Karlsruher SC,1660,SV Elversberg,2,3
+1388735,2025-11-28,79,2. Bundesliga,Regular Season - 14,FT,166,Hannover 96,785,Karlsruher SC,3,0
+1388738,2025-11-28,79,2. Bundesliga,Regular Season - 14,FT,174,FC Schalke 04,185,SC Paderborn 07,2,1
+1388734,2025-11-29,79,2. Bundesliga,Regular Season - 14,FT,178,SpVgg Greuther Fürth,176,VfL Bochum,0,3
+1388736,2025-11-29,79,2. Bundesliga,Regular Season - 14,FT,191,Holstein Kiel,159,Hertha BSC,0,1
+1388732,2025-11-29,79,2. Bundesliga,Regular Season - 14,FT,744,Eintracht Braunschweig,745,1. FC Kaiserslautern,2,0
+1388737,2025-11-29,79,2. Bundesliga,Regular Season - 14,FT,179,1. FC Magdeburg,171,1. FC Nürnberg,3,0
+1388739,2025-11-30,79,2. Bundesliga,Regular Season - 14,FT,183,Dynamo Dresden,158,Fortuna Düsseldorf,2,1
+1388731,2025-11-30,79,2. Bundesliga,Regular Season - 14,FT,188,Arminia Bielefeld,1313,Preußen Münster,1,2
+1388733,2025-11-30,79,2. Bundesliga,Regular Season - 14,FT,1660,SV Elversberg,181,SV Darmstadt 98,0,0
+1388743,2025-12-05,79,2. Bundesliga,Regular Season - 15,FT,158,Fortuna Düsseldorf,174,FC Schalke 04,0,2
+1388748,2025-12-05,79,2. Bundesliga,Regular Season - 15,FT,1313,Preußen Münster,166,Hannover 96,2,2
+1388740,2025-12-06,79,2. Bundesliga,Regular Season - 15,FT,176,VfL Bochum,188,Arminia Bielefeld,1,0
+1388747,2025-12-06,79,2. Bundesliga,Regular Season - 15,FT,185,SC Paderborn 07,1660,SV Elversberg,1,2
+1388745,2025-12-06,79,2. Bundesliga,Regular Season - 15,FT,745,1. FC Kaiserslautern,183,Dynamo Dresden,3,1
+1388742,2025-12-06,79,2. Bundesliga,Regular Season - 15,FT,181,SV Darmstadt 98,785,Karlsruher SC,3,2
+1388744,2025-12-07,79,2. Bundesliga,Regular Season - 15,FT,159,Hertha BSC,179,1. FC Magdeburg,0,2
+1388746,2025-12-07,79,2. Bundesliga,Regular Season - 15,FT,171,1. FC Nürnberg,178,SpVgg Greuther Fürth,2,2
+1388741,2025-12-07,79,2. Bundesliga,Regular Season - 15,FT,744,Eintracht Braunschweig,191,Holstein Kiel,1,1
+1388752,2025-12-12,79,2. Bundesliga,Regular Season - 16,FT,178,SpVgg Greuther Fürth,159,Hertha BSC,3,3
+1388757,2025-12-12,79,2. Bundesliga,Regular Season - 16,FT,183,Dynamo Dresden,744,Eintracht Braunschweig,2,3
+1388755,2025-12-13,79,2. Bundesliga,Regular Season - 16,FT,179,1. FC Magdeburg,191,Holstein Kiel,3,3
+1388749,2025-12-13,79,2. Bundesliga,Regular Season - 16,FT,188,Arminia Bielefeld,745,1. FC Kaiserslautern,0,0
+1388754,2025-12-13,79,2. Bundesliga,Regular Season - 16,FT,785,Karlsruher SC,185,SC Paderborn 07,0,4
+1388753,2025-12-13,79,2. Bundesliga,Regular Season - 16,FT,166,Hannover 96,176,VfL Bochum,0,0
+1388756,2025-12-14,79,2. Bundesliga,Regular Season - 16,FT,174,FC Schalke 04,171,1. FC Nürnberg,1,0
+1388750,2025-12-14,79,2. Bundesliga,Regular Season - 16,FT,181,SV Darmstadt 98,1313,Preußen Münster,1,0
+1388751,2025-12-14,79,2. Bundesliga,Regular Season - 16,FT,1660,SV Elversberg,158,Fortuna Düsseldorf,1,0
+1388761,2025-12-19,79,2. Bundesliga,Regular Season - 17,FT,159,Hertha BSC,188,Arminia Bielefeld,1,1
+1388765,2025-12-19,79,2. Bundesliga,Regular Season - 17,FT,185,SC Paderborn 07,181,SV Darmstadt 98,2,2
+1388760,2025-12-20,79,2. Bundesliga,Regular Season - 17,FT,158,Fortuna Düsseldorf,178,SpVgg Greuther Fürth,2,1
+1388758,2025-12-20,79,2. Bundesliga,Regular Season - 17,FT,176,VfL Bochum,785,Karlsruher SC,2,2
+1388763,2025-12-20,79,2. Bundesliga,Regular Season - 17,FT,745,1. FC Kaiserslautern,179,1. FC Magdeburg,2,3
+1388762,2025-12-20,79,2. Bundesliga,Regular Season - 17,FT,191,Holstein Kiel,183,Dynamo Dresden,2,1
+1388764,2025-12-21,79,2. Bundesliga,Regular Season - 17,FT,171,1. FC Nürnberg,166,Hannover 96,2,1
+1388759,2025-12-21,79,2. Bundesliga,Regular Season - 17,FT,744,Eintracht Braunschweig,174,FC Schalke 04,2,1
+1388766,2025-12-21,79,2. Bundesliga,Regular Season - 17,FT,1313,Preußen Münster,1660,SV Elversberg,1,1
+1388769,2026-01-16,79,2. Bundesliga,Regular Season - 18,FT,158,Fortuna Düsseldorf,188,Arminia Bielefeld,1,0
+1388768,2026-01-16,79,2. Bundesliga,Regular Season - 18,FT,744,Eintracht Braunschweig,179,1. FC Magdeburg,0,3
+1388773,2026-01-17,79,2. Bundesliga,Regular Season - 18,FT,171,1. FC Nürnberg,1660,SV Elversberg,3,2
+1388775,2026-01-17,79,2. Bundesliga,Regular Season - 18,FT,183,Dynamo Dresden,178,SpVgg Greuther Fürth,2,0
+1388774,2026-01-17,79,2. Bundesliga,Regular Season - 18,FT,1313,Preußen Münster,785,Karlsruher SC,0,2
+1388770,2026-01-17,79,2. Bundesliga,Regular Season - 18,FT,159,Hertha BSC,174,FC Schalke 04,0,0
+1388767,2026-01-18,79,2. Bundesliga,Regular Season - 18,FT,176,VfL Bochum,181,SV Darmstadt 98,3,3
+1388771,2026-01-18,79,2. Bundesliga,Regular Season - 18,FT,191,Holstein Kiel,185,SC Paderborn 07,2,0
+1388772,2026-01-18,79,2. Bundesliga,Regular Season - 18,FT,745,1. FC Kaiserslautern,166,Hannover 96,3,1
+1388777,2026-01-23,79,2. Bundesliga,Regular Season - 19,FT,181,SV Darmstadt 98,171,1. FC Nürnberg,2,0
+1388776,2026-01-23,79,2. Bundesliga,Regular Season - 19,FT,188,Arminia Bielefeld,191,Holstein Kiel,2,2
+1388780,2026-01-24,79,2. Bundesliga,Regular Season - 19,FT,166,Hannover 96,158,Fortuna Düsseldorf,2,1
+1388779,2026-01-24,79,2. Bundesliga,Regular Season - 19,FT,178,SpVgg Greuther Fürth,744,Eintracht Braunschweig,0,0
+1388781,2026-01-24,79,2. Bundesliga,Regular Season - 19,FT,785,Karlsruher SC,159,Hertha BSC,2,2
+1388782,2026-01-24,79,2. Bundesliga,Regular Season - 19,FT,179,1. FC Magdeburg,183,Dynamo Dresden,1,2
+1388784,2026-01-25,79,2. Bundesliga,Regular Season - 19,FT,174,FC Schalke 04,745,1. FC Kaiserslautern,2,2
+1388783,2026-01-25,79,2. Bundesliga,Regular Season - 19,FT,185,SC Paderborn 07,1313,Preußen Münster,2,1
+1388778,2026-01-25,79,2. Bundesliga,Regular Season - 19,FT,1660,SV Elversberg,176,VfL Bochum,1,1
+1388792,2026-01-30,79,2. Bundesliga,Regular Season - 20,FT,171,1. FC Nürnberg,1313,Preußen Münster,1,1
+1388791,2026-01-30,79,2. Bundesliga,Regular Season - 20,FT,179,1. FC Magdeburg,166,Hannover 96,1,2
+1388785,2026-01-31,79,2. Bundesliga,Regular Season - 20,FT,176,VfL Bochum,174,FC Schalke 04,2,0
+1388789,2026-01-31,79,2. Bundesliga,Regular Season - 20,FT,191,Holstein Kiel,178,SpVgg Greuther Fürth,1,2
+1388786,2026-01-31,79,2. Bundesliga,Regular Season - 20,FT,744,Eintracht Braunschweig,785,Karlsruher SC,1,0
+1388790,2026-01-31,79,2. Bundesliga,Regular Season - 20,FT,745,1. FC Kaiserslautern,1660,SV Elversberg,1,3
+1388787,2026-02-01,79,2. Bundesliga,Regular Season - 20,FT,158,Fortuna Düsseldorf,185,SC Paderborn 07,2,1
+1388788,2026-02-01,79,2. Bundesliga,Regular Season - 20,FT,159,Hertha BSC,181,SV Darmstadt 98,2,2
+1388793,2026-02-01,79,2. Bundesliga,Regular Season - 20,FT,183,Dynamo Dresden,188,Arminia Bielefeld,1,1
+1388797,2026-02-06,79,2. Bundesliga,Regular Season - 21,FT,178,SpVgg Greuther Fürth,179,1. FC Magdeburg,4,5
+1388801,2026-02-06,79,2. Bundesliga,Regular Season - 21,FT,1313,Preußen Münster,176,VfL Bochum,1,1
+1388802,2026-02-07,79,2. Bundesliga,Regular Season - 21,FT,174,FC Schalke 04,183,Dynamo Dresden,2,2
+1388800,2026-02-07,79,2. Bundesliga,Regular Season - 21,FT,185,SC Paderborn 07,171,1. FC Nürnberg,2,1
+1388796,2026-02-07,79,2. Bundesliga,Regular Season - 21,FT,1660,SV Elversberg,159,Hertha BSC,0,3
+1388795,2026-02-07,79,2. Bundesliga,Regular Season - 21,FT,181,SV Darmstadt 98,745,1. FC Kaiserslautern,4,0
+1388798,2026-02-08,79,2. Bundesliga,Regular Season - 21,FT,166,Hannover 96,191,Holstein Kiel,3,1
+1388794,2026-02-08,79,2. Bundesliga,Regular Season - 21,FT,188,Arminia Bielefeld,744,Eintracht Braunschweig,3,2
+1388799,2026-02-08,79,2. Bundesliga,Regular Season - 21,FT,785,Karlsruher SC,158,Fortuna Düsseldorf,1,1
+1388805,2026-02-13,79,2. Bundesliga,Regular Season - 22,FT,158,Fortuna Düsseldorf,1313,Preußen Münster,0,0
+1388810,2026-02-13,79,2. Bundesliga,Regular Season - 22,FT,171,1. FC Nürnberg,785,Karlsruher SC,5,1
+1388806,2026-02-14,79,2. Bundesliga,Regular Season - 22,FT,159,Hertha BSC,166,Hannover 96,2,3
+1388804,2026-02-14,79,2. Bundesliga,Regular Season - 22,FT,744,Eintracht Braunschweig,181,SV Darmstadt 98,2,2
+1388808,2026-02-14,79,2. Bundesliga,Regular Season - 22,FT,745,1. FC Kaiserslautern,178,SpVgg Greuther Fürth,1,0
+1388811,2026-02-14,79,2. Bundesliga,Regular Season - 22,FT,183,Dynamo Dresden,1660,SV Elversberg,1,2
+1388803,2026-02-15,79,2. Bundesliga,Regular Season - 22,FT,176,VfL Bochum,185,SC Paderborn 07,0,0
+1388809,2026-02-15,79,2. Bundesliga,Regular Season - 22,FT,179,1. FC Magdeburg,188,Arminia Bielefeld,0,2
+1388807,2026-02-15,79,2. Bundesliga,Regular Season - 22,FT,191,Holstein Kiel,174,FC Schalke 04,1,2
+1388812,2026-02-20,79,2. Bundesliga,Regular Season - 23,FT,176,VfL Bochum,171,1. FC Nürnberg,1,1
+1388815,2026-02-20,79,2. Bundesliga,Regular Season - 23,FT,178,SpVgg Greuther Fürth,188,Arminia Bielefeld,2,1
+1388813,2026-02-21,79,2. Bundesliga,Regular Season - 23,FT,181,SV Darmstadt 98,158,Fortuna Düsseldorf,2,1
+1388817,2026-02-21,79,2. Bundesliga,Regular Season - 23,FT,785,Karlsruher SC,191,Holstein Kiel,3,1
+1388814,2026-02-21,79,2. Bundesliga,Regular Season - 23,FT,1660,SV Elversberg,744,Eintracht Braunschweig,3,1
+1388820,2026-02-21,79,2. Bundesliga,Regular Season - 23,FT,174,FC Schalke 04,179,1. FC Magdeburg,5,3
+1388816,2026-02-22,79,2. Bundesliga,Regular Season - 23,FT,166,Hannover 96,183,Dynamo Dresden,0,0
+1388818,2026-02-22,79,2. Bundesliga,Regular Season - 23,FT,185,SC Paderborn 07,159,Hertha BSC,5,2
+1388819,2026-02-22,79,2. Bundesliga,Regular Season - 23,FT,1313,Preußen Münster,745,1. FC Kaiserslautern,2,3
+1388823,2026-02-27,79,2. Bundesliga,Regular Season - 24,FT,158,Fortuna Düsseldorf,176,VfL Bochum,2,1
+1388829,2026-02-27,79,2. Bundesliga,Regular Season - 24,FT,183,Dynamo Dresden,181,SV Darmstadt 98,3,1
+1388821,2026-02-28,79,2. Bundesliga,Regular Season - 24,FT,188,Arminia Bielefeld,166,Hannover 96,0,1
+1388826,2026-02-28,79,2. Bundesliga,Regular Season - 24,FT,191,Holstein Kiel,1660,SV Elversberg,1,1
+1388827,2026-02-28,79,2. Bundesliga,Regular Season - 24,FT,745,1. FC Kaiserslautern,185,SC Paderborn 07,1,2
+1388824,2026-02-28,79,2. Bundesliga,Regular Season - 24,FT,178,SpVgg Greuther Fürth,174,FC Schalke 04,1,1
+1388825,2026-03-01,79,2. Bundesliga,Regular Season - 24,FT,159,Hertha BSC,171,1. FC Nürnberg,2,1
+1388828,2026-03-01,79,2. Bundesliga,Regular Season - 24,FT,179,1. FC Magdeburg,785,Karlsruher SC,1,3
+1388822,2026-03-01,79,2. Bundesliga,Regular Season - 24,FT,744,Eintracht Braunschweig,1313,Preußen Münster,1,2
+1388838,2026-03-06,79,2. Bundesliga,Regular Season - 25,FT,174,FC Schalke 04,188,Arminia Bielefeld,1,0
+1388832,2026-03-06,79,2. Bundesliga,Regular Season - 25,FT,1660,SV Elversberg,179,1. FC Magdeburg,1,0
+1388835,2026-03-07,79,2. Bundesliga,Regular Season - 25,FT,171,1. FC Nürnberg,158,Fortuna Düsseldorf,0,1
+1388831,2026-03-07,79,2. Bundesliga,Regular Season - 25,FT,181,SV Darmstadt 98,191,Holstein Kiel,2,0
+1388836,2026-03-07,79,2. Bundesliga,Regular Season - 25,FT,185,SC Paderborn 07,744,Eintracht Braunschweig,1,1
+1388830,2026-03-07,79,2. Bundesliga,Regular Season - 25,FT,176,VfL Bochum,745,1. FC Kaiserslautern,3,2
+1388833,2026-03-08,79,2. Bundesliga,Regular Season - 25,FT,166,Hannover 96,178,SpVgg Greuther Fürth,1,2
+1388834,2026-03-08,79,2. Bundesliga,Regular Season - 25,FT,785,Karlsruher SC,183,Dynamo Dresden,3,3
+1388837,2026-03-08,79,2. Bundesliga,Regular Season - 25,FT,1313,Preußen Münster,159,Hertha BSC,1,2
+1388841,2026-03-13,79,2. Bundesliga,Regular Season - 26,FT,178,SpVgg Greuther Fürth,1660,SV Elversberg,2,0
+1388845,2026-03-13,79,2. Bundesliga,Regular Season - 26,FT,179,1. FC Magdeburg,181,SV Darmstadt 98,1,1
+1388839,2026-03-14,79,2. Bundesliga,Regular Season - 26,FT,188,Arminia Bielefeld,185,SC Paderborn 07,2,2
+1388843,2026-03-14,79,2. Bundesliga,Regular Season - 26,FT,191,Holstein Kiel,171,1. FC Nürnberg,2,3
+1388840,2026-03-14,79,2. Bundesliga,Regular Season - 26,FT,744,Eintracht Braunschweig,158,Fortuna Düsseldorf,1,0
+1388842,2026-03-14,79,2. Bundesliga,Regular Season - 26,FT,159,Hertha BSC,176,VfL Bochum,1,1
+1388846,2026-03-15,79,2. Bundesliga,Regular Season - 26,FT,174,FC Schalke 04,166,Hannover 96,2,2
+1388847,2026-03-15,79,2. Bundesliga,Regular Season - 26,FT,183,Dynamo Dresden,1313,Preußen Münster,6,0
+1388844,2026-03-15,79,2. Bundesliga,Regular Season - 26,FT,745,1. FC Kaiserslautern,785,Karlsruher SC,3,0
+1388852,2026-03-20,79,2. Bundesliga,Regular Season - 27,FT,166,Hannover 96,744,Eintracht Braunschweig,1,0
+1388853,2026-03-20,79,2. Bundesliga,Regular Season - 27,FT,785,Karlsruher SC,178,SpVgg Greuther Fürth,3,1
+1388854,2026-03-21,79,2. Bundesliga,Regular Season - 27,FT,171,1. FC Nürnberg,745,1. FC Kaiserslautern,3,0
+1388855,2026-03-21,79,2. Bundesliga,Regular Season - 27,FT,185,SC Paderborn 07,183,Dynamo Dresden,2,1
+1388851,2026-03-21,79,2. Bundesliga,Regular Season - 27,FT,1660,SV Elversberg,188,Arminia Bielefeld,3,1
+1388849,2026-03-21,79,2. Bundesliga,Regular Season - 27,FT,181,SV Darmstadt 98,174,FC Schalke 04,1,1
+1388850,2026-03-22,79,2. Bundesliga,Regular Season - 27,FT,158,Fortuna Düsseldorf,159,Hertha BSC,2,5
+1388848,2026-03-22,79,2. Bundesliga,Regular Season - 27,FT,176,VfL Bochum,191,Holstein Kiel,2,3
+1388856,2026-03-22,79,2. Bundesliga,Regular Season - 27,FT,1313,Preußen Münster,179,1. FC Magdeburg,1,3
+1388863,2026-04-04,79,2. Bundesliga,Regular Season - 28,FT,179,1. FC Magdeburg,176,VfL Bochum,4,1
+1388857,2026-04-04,79,2. Bundesliga,Regular Season - 28,FT,188,Arminia Bielefeld,181,SV Darmstadt 98,2,1
+1388862,2026-04-04,79,2. Bundesliga,Regular Season - 28,FT,745,1. FC Kaiserslautern,158,Fortuna Düsseldorf,3,0
+1388865,2026-04-04,79,2. Bundesliga,Regular Season - 28,FT,183,Dynamo Dresden,159,Hertha BSC,0,1
+1388860,2026-04-05,79,2. Bundesliga,Regular Season - 28,FT,166,Hannover 96,1660,SV Elversberg,1,1
+1388864,2026-04-05,79,2. Bundesliga,Regular Season - 28,FT,174,FC Schalke 04,785,Karlsruher SC,1,0
+1388859,2026-04-05,79,2. Bundesliga,Regular Season - 28,FT,178,SpVgg Greuther Fürth,185,SC Paderborn 07,0,2
+1388861,2026-04-05,79,2. Bundesliga,Regular Season - 28,FT,191,Holstein Kiel,1313,Preußen Münster,0,0
+1388858,2026-04-05,79,2. Bundesliga,Regular Season - 28,FT,744,Eintracht Braunschweig,171,1. FC Nürnberg,1,1
+1388868,2026-04-10,79,2. Bundesliga,Regular Season - 29,FT,158,Fortuna Düsseldorf,191,Holstein Kiel,1,2
+1388871,2026-04-10,79,2. Bundesliga,Regular Season - 29,FT,785,Karlsruher SC,188,Arminia Bielefeld,4,1
+1388870,2026-04-11,79,2. Bundesliga,Regular Season - 29,FT,159,Hertha BSC,745,1. FC Kaiserslautern,0,1
+1388872,2026-04-11,79,2. Bundesliga,Regular Season - 29,FT,171,1. FC Nürnberg,183,Dynamo Dresden,0,2
+1388874,2026-04-11,79,2. Bundesliga,Regular Season - 29,FT,1313,Preußen Münster,178,SpVgg Greuther Fürth,0,0
+1388867,2026-04-11,79,2. Bundesliga,Regular Season - 29,FT,181,SV Darmstadt 98,166,Hannover 96,0,2
+1388866,2026-04-12,79,2. Bundesliga,Regular Season - 29,FT,176,VfL Bochum,744,Eintracht Braunschweig,4,1
+1388873,2026-04-12,79,2. Bundesliga,Regular Season - 29,FT,185,SC Paderborn 07,179,1. FC Magdeburg,4,3
+1388869,2026-04-12,79,2. Bundesliga,Regular Season - 29,FT,1660,SV Elversberg,174,FC Schalke 04,1,2
+1388880,2026-04-17,79,2. Bundesliga,Regular Season - 30,FT,191,Holstein Kiel,745,1. FC Kaiserslautern,3,0
+1388877,2026-04-17,79,2. Bundesliga,Regular Season - 30,FT,1660,SV Elversberg,785,Karlsruher SC,3,0
+1388881,2026-04-18,79,2. Bundesliga,Regular Season - 30,FT,179,1. FC Magdeburg,158,Fortuna Düsseldorf,2,0
+1388883,2026-04-18,79,2. Bundesliga,Regular Season - 30,FT,183,Dynamo Dresden,176,VfL Bochum,2,0
+1388875,2026-04-18,79,2. Bundesliga,Regular Season - 30,FT,188,Arminia Bielefeld,171,1. FC Nürnberg,1,1
+1388879,2026-04-18,79,2. Bundesliga,Regular Season - 30,FT,166,Hannover 96,185,SC Paderborn 07,1,1
+1388882,2026-04-19,79,2. Bundesliga,Regular Season - 30,FT,174,FC Schalke 04,1313,Preußen Münster,4,1
+1388878,2026-04-19,79,2. Bundesliga,Regular Season - 30,FT,178,SpVgg Greuther Fürth,181,SV Darmstadt 98,3,2
+1388876,2026-04-19,79,2. Bundesliga,Regular Season - 30,FT,744,Eintracht Braunschweig,159,Hertha BSC,1,1
+1388886,2026-04-24,79,2. Bundesliga,Regular Season - 31,FT,158,Fortuna Düsseldorf,183,Dynamo Dresden,3,1
+1388888,2026-04-24,79,2. Bundesliga,Regular Season - 31,FT,745,1. FC Kaiserslautern,744,Eintracht Braunschweig,0,2
+1388887,2026-04-25,79,2. Bundesliga,Regular Season - 31,FT,159,Hertha BSC,191,Holstein Kiel,0,1
+1388889,2026-04-25,79,2. Bundesliga,Regular Season - 31,FT,785,Karlsruher SC,166,Hannover 96,1,3
+1388892,2026-04-25,79,2. Bundesliga,Regular Season - 31,FT,1313,Preußen Münster,188,Arminia Bielefeld,2,3
+1388885,2026-04-25,79,2. Bundesliga,Regular Season - 31,FT,181,SV Darmstadt 98,1660,SV Elversberg,3,3
+1388890,2026-04-26,79,2. Bundesliga,Regular Season - 31,FT,171,1. FC Nürnberg,179,1. FC Magdeburg,1,0
+1388884,2026-04-26,79,2. Bundesliga,Regular Season - 31,FT,176,VfL Bochum,178,SpVgg Greuther Fürth,2,1
+1388891,2026-04-26,79,2. Bundesliga,Regular Season - 31,FT,185,SC Paderborn 07,174,FC Schalke 04,2,3
+1388901,2026-05-02,79,2. Bundesliga,Regular Season - 32,FT,183,Dynamo Dresden,745,1. FC Kaiserslautern,1,0
+1388893,2026-05-02,79,2. Bundesliga,Regular Season - 32,FT,188,Arminia Bielefeld,176,VfL Bochum,1,1
+1388897,2026-05-02,79,2. Bundesliga,Regular Season - 32,FT,191,Holstein Kiel,744,Eintracht Braunschweig,2,0
+1388900,2026-05-02,79,2. Bundesliga,Regular Season - 32,FT,174,FC Schalke 04,158,Fortuna Düsseldorf,1,0
+1388896,2026-05-03,79,2. Bundesliga,Regular Season - 32,FT,166,Hannover 96,1313,Preußen Münster,3,3
+1388895,2026-05-03,79,2. Bundesliga,Regular Season - 32,FT,178,SpVgg Greuther Fürth,171,1. FC Nürnberg,1,1
+1388899,2026-05-03,79,2. Bundesliga,Regular Season - 32,FT,179,1. FC Magdeburg,159,Hertha BSC,1,0
+1388898,2026-05-03,79,2. Bundesliga,Regular Season - 32,FT,785,Karlsruher SC,181,SV Darmstadt 98,2,1
+1388894,2026-05-03,79,2. Bundesliga,Regular Season - 32,FT,1660,SV Elversberg,185,SC Paderborn 07,5,1
+1388909,2026-05-08,79,2. Bundesliga,Regular Season - 33,FT,185,SC Paderborn 07,785,Karlsruher SC,2,2
+1388907,2026-05-08,79,2. Bundesliga,Regular Season - 33,FT,745,1. FC Kaiserslautern,188,Arminia Bielefeld,2,0
+1388902,2026-05-09,79,2. Bundesliga,Regular Season - 33,FT,176,VfL Bochum,166,Hannover 96,1,1
+1388906,2026-05-09,79,2. Bundesliga,Regular Season - 33,FT,191,Holstein Kiel,179,1. FC Magdeburg,1,3
+1388903,2026-05-09,79,2. Bundesliga,Regular Season - 33,FT,744,Eintracht Braunschweig,183,Dynamo Dresden,2,1
+1388908,2026-05-09,79,2. Bundesliga,Regular Season - 33,FT,171,1. FC Nürnberg,174,FC Schalke 04,3,0
+1388904,2026-05-10,79,2. Bundesliga,Regular Season - 33,FT,158,Fortuna Düsseldorf,1660,SV Elversberg,3,1
+1388905,2026-05-10,79,2. Bundesliga,Regular Season - 33,FT,159,Hertha BSC,178,SpVgg Greuther Fürth,2,1
+1388910,2026-05-10,79,2. Bundesliga,Regular Season - 33,FT,1313,Preußen Münster,181,SV Darmstadt 98,1,1
+1388915,2026-05-17,79,2. Bundesliga,Regular Season - 34,FT,166,Hannover 96,171,1. FC Nürnberg,3,3
+1388918,2026-05-17,79,2. Bundesliga,Regular Season - 34,FT,174,FC Schalke 04,744,Eintracht Braunschweig,1,0
+1388914,2026-05-17,79,2. Bundesliga,Regular Season - 34,FT,178,SpVgg Greuther Fürth,158,Fortuna Düsseldorf,3,0
+1388917,2026-05-17,79,2. Bundesliga,Regular Season - 34,FT,179,1. FC Magdeburg,745,1. FC Kaiserslautern,0,1
+1388912,2026-05-17,79,2. Bundesliga,Regular Season - 34,FT,181,SV Darmstadt 98,185,SC Paderborn 07,0,2
+1388919,2026-05-17,79,2. Bundesliga,Regular Season - 34,FT,183,Dynamo Dresden,191,Holstein Kiel,2,1
+1388911,2026-05-17,79,2. Bundesliga,Regular Season - 34,FT,188,Arminia Bielefeld,159,Hertha BSC,6,1
+1388916,2026-05-17,79,2. Bundesliga,Regular Season - 34,FT,785,Karlsruher SC,176,VfL Bochum,1,2
+1388913,2026-05-17,79,2. Bundesliga,Regular Season - 34,FT,1660,SV Elversberg,1313,Preußen Münster,3,0
+1545405,2026-05-22,79,2. Bundesliga,Final,FT,1621,Rot-Weiß Essen,178,SpVgg Greuther Fürth,1,0
+1545406,2026-05-26,79,2. Bundesliga,Final,FT,178,SpVgg Greuther Fürth,1621,Rot-Weiß Essen,2,0

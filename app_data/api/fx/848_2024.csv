@@ -1,0 +1,410 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1208446,2024-07-10,848,UEFA Europa Conference League,1st Qualifying Round,FT,3381,Velež,3342,Inter Club d'Escaldes,1,1
+1208468,2024-07-10,848,UEFA Europa Conference League,1st Qualifying Round,FT,4135,Auda,678,B36 Torshavn,2,0
+1208443,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,661,FK Liepaja,580,Vikingur Gota,1,1
+1208452,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,3870,Šiauliai,2273,FC Levadia Tallinn,0,2
+1208438,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,4563,Aktobe,679,FK Sarajevo,0,1
+1208462,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,15576,Malisheva,579,Buducnost Podgorica,1,0
+1208474,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,3684,FC Noah,609,Shkendija,2,0
+1208440,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,4359,Bravo,357,GAP Connah S Quay FC,0,1
+1208460,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,16135,Magpies,670,Derry City,2,0
+1208464,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,3345,Atlètic Club d'Escaldes,578,F91 Dudelange,0,1
+1208456,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,3529,Tallinna Kalev,2276,FC Urartu,1,2
+1208450,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,385,Torpedo Zhodino,691,Milsami Orhei,2,4
+1208480,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,650,VPS,586,FK Zalgiris Vilnius,1,2
+1208470,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,685,Torpedo Kutaisi,694,Tirana,1,1
+1208444,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,2036,UNA Strassen,1165,KuPS,0,0
+1208448,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,4625,Floriana,700,Tre Penne,3,1
+1208434,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,356,Caernarfon Town,697,Crusaders FC,2,0
+1208432,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,352,Bala Town,3528,Paide,1,2
+1208467,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,708,Partizani,14507,Marsaxlokk,1,1
+1208476,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,4348,Tikveš,276,Breidablik,3,2
+1208455,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,2249,La Fiorita,391,FC Isloch Minsk R.,0,1
+1208478,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,3740,Mornar,2262,Dinamo Tbilisi,2,1
+1208472,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,3854,Shelbourne,698,St Joseph S Fc,2,1
+1208458,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,274,Valur Reykjavik,3339,Vllaznia Shkodër,2,2
+1208436,2024-07-11,848,UEFA Europa Conference League,1st Qualifying Round,FT,275,Stjarnan,583,Linfield,2,0
+1208469,2024-07-17,848,UEFA Europa Conference League,1st Qualifying Round,FT,678,B36 Torshavn,4135,Auda,0,1
+1208435,2024-07-17,848,UEFA Europa Conference League,1st Qualifying Round,PEN,697,Crusaders FC,356,Caernarfon Town,3,1
+1208445,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,1165,KuPS,2036,UNA Strassen,5,0
+1208457,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,2276,FC Urartu,3529,Tallinna Kalev,2,0
+1208481,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,586,FK Zalgiris Vilnius,650,VPS,1,0
+1208451,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,691,Milsami Orhei,385,Torpedo Zhodino,0,0
+1208473,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,698,St Joseph S Fc,3854,Shelbourne,1,1
+1208453,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,2273,FC Levadia Tallinn,3870,Šiauliai,0,0
+1208447,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,3342,Inter Club d'Escaldes,3381,Velež,5,1
+1208433,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,AET,3528,Paide,352,Bala Town,1,1
+1208465,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,578,F91 Dudelange,3345,Atlètic Club d'Escaldes,2,0
+1208479,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,2262,Dinamo Tbilisi,3740,Mornar,1,1
+1208466,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,14507,Marsaxlokk,708,Partizani,1,2
+1208441,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,357,GAP Connah S Quay FC,4359,Bravo,0,2
+1208454,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,PEN,391,FC Isloch Minsk R.,2249,La Fiorita,0,1
+1208442,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,580,Vikingur Gota,661,FK Liepaja,2,0
+1208475,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,609,Shkendija,3684,FC Noah,1,2
+1208471,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,694,Tirana,685,Torpedo Kutaisi,0,1
+1208459,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,3339,Vllaznia Shkodër,274,Valur Reykjavik,0,4
+1208437,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,583,Linfield,275,Stjarnan,3,2
+1208461,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,AET,670,Derry City,16135,Magpies,2,1
+1208449,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,700,Tre Penne,4625,Floriana,1,1
+1208463,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,579,Buducnost Podgorica,15576,Malisheva,3,0
+1208439,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,PEN,679,FK Sarajevo,4563,Aktobe,2,3
+1208477,2024-07-18,848,UEFA Europa Conference League,1st Qualifying Round,FT,276,Breidablik,4348,Tikveš,3,1
+1251920,2024-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,12733,Ballkani,4626,Hamrun Spartans,0,0
+1251922,2024-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,684,FC Differdange 03,692,Ordabasy,1,0
+1251924,2024-07-23,848,UEFA Europa Conference League,2nd Qualifying Round,FT,5308,Virtus,687,Flora Tallinn,0,0
+1251926,2024-07-24,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4346,Struga,709,Pyunik Yerevan,2,1
+1209267,2024-07-24,848,UEFA Europa Conference League,2nd Qualifying Round,FT,10124,Riga,337,Slask Wroclaw,1,0
+1251928,2024-07-24,848,UEFA Europa Conference League,2nd Qualifying Round,FT,705,Dinamo Batumi,3745,Dečić,0,2
+1250954,2024-07-24,848,UEFA Europa Conference League,2nd Qualifying Round,FT,575,AEK Athens FC,3342,Inter Club d'Escaldes,4,3
+1250496,2024-07-24,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2266,Cliftonville FC,4135,Auda,1,2
+1250984,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,1165,KuPS,325,Tromso,0,1
+1251932,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,586,FK Zalgiris Vilnius,3403,Pafos,2,1
+1209269,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,640,Mlada Boleslav,18878,TransINVEST Vilnius,2,0
+1250982,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,691,Milsami Orhei,562,FC Astana,1,1
+1209255,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,1163,Ilves,601,Austria Vienna,2,1
+1250980,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3502,FC Iberia 1999,708,Partizani,2,0
+1250976,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3684,FC Noah,4628,Sliema Wanderers,7,0
+1209253,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,5503,Sumqayıt,610,Fehérvár FC,1,2
+1250969,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,16135,Magpies,400,FC Copenhagen,0,3
+1209249,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,410,GO Ahead Eagles,319,Brann,0,0
+1251930,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,648,Zira,2257,Dunajska Streda,4,0
+1250960,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3402,Omonia Nicosia,685,Torpedo Kutaisi,3,1
+1209273,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4633,Zimbru,3683,Ararat-Armenia,0,3
+1209261,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,364,Djurgardens IF,658,Progres Niederkorn,3,0
+1251934,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,407,Brondby,14395,Llapi,6,0
+1209263,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,563,Hapoel Beer Sheva,851,Cherno More Varna,0,0
+1250956,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,578,F91 Dudelange,367,BK Hacken,2,6
+1209251,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,677,Olimpija Ljubljana,6496,Polessya,2,0
+1250992,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,783,FC Zurich,3854,Shelbourne,3,0
+1209259,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3623,Dnipro-1,2391,Puskas Academy,0,3
+1250990,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3713,Baník Ostrava,2276,FC Urartu,5,1
+1250988,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4625,Floriana,224,Vitória SC,0,1
+1209247,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4195,Maccabi Haifa,13976,Sabah FA,0,3
+1250966,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,1426,CSKA 1948,579,Buducnost Podgorica,1,0
+1209271,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2246,CFR 1907 Cluj,387,Neman,0,0
+1250970,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,564,Başakşehir,2249,La Fiorita,6,1
+1250964,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,616,NK Osijek,2273,FC Levadia Tallinn,5,1
+1250972,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,631,Gent,580,Vikingur Gota,4,1
+1251938,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,1011,FC ST. Gallen,2259,FK Tobol Kostanay,4,1
+1251936,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2390,Paks,614,AEK Larnaca,3,0
+1250978,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2644,Radnicki 1923,3740,Mornar,1,0
+1251942,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,552,Maribor,632,Universitatea Craiova,2,0
+1250986,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,274,Valur Reykjavik,251,ST Mirren,0,0
+1251944,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,278,Vikingur Reykjavik,3327,Egnatia Rrogozhinë,0,1
+1250493,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,339,Legia Warszawa,356,Caernarfon Town,6,0
+1209257,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3843,St Patrick's Athl.,660,FC Vaduz,3,1
+1251940,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,275,Stjarnan,3528,Paide,2,1
+1250974,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,588,Zrinjski,4359,Bravo,0,1
+1209265,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,608,HNK Hajduk Split,4133,HB Torshavn,2,0
+1250958,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,679,FK Sarajevo,1120,Spartak Trnava,0,0
+1250962,2024-07-25,848,UEFA Europa Conference League,2nd Qualifying Round,FT,276,Breidablik,14281,Drita,1,2
+1250963,2024-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,14281,Drita,276,Breidablik,1,0
+1251925,2024-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,AET,687,Flora Tallinn,5308,Virtus,5,2
+1251927,2024-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,709,Pyunik Yerevan,4346,Struga,3,1
+1251921,2024-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4626,Hamrun Spartans,12733,Ballkani,0,2
+1251929,2024-07-30,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3745,Dečić,705,Dinamo Batumi,0,0
+1250495,2024-07-31,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4135,Auda,2266,Cliftonville FC,2,0
+1250957,2024-07-31,848,UEFA Europa Conference League,2nd Qualifying Round,FT,367,BK Hacken,578,F91 Dudelange,6,1
+1209254,2024-07-31,848,UEFA Europa Conference League,2nd Qualifying Round,FT,610,Fehérvár FC,5503,Sumqayıt,0,0
+1209256,2024-07-31,848,UEFA Europa Conference League,2nd Qualifying Round,PEN,601,Austria Vienna,1163,Ilves,4,3
+1250959,2024-07-31,848,UEFA Europa Conference League,2nd Qualifying Round,FT,1120,Spartak Trnava,679,FK Sarajevo,3,0
+1250979,2024-07-31,848,UEFA Europa Conference League,2nd Qualifying Round,PEN,3740,Mornar,2644,Radnicki 1923,2,1
+1250983,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,562,FC Astana,691,Milsami Orhei,1,0
+1251923,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,PEN,692,Ordabasy,684,FC Differdange 03,4,3
+1250991,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2276,FC Urartu,3713,Baník Ostrava,0,2
+1209274,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3683,Ararat-Armenia,4633,Zimbru,3,1
+1250975,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4359,Bravo,588,Zrinjski,1,3
+1251935,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,14395,Llapi,407,Brondby,2,2
+1251937,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,614,AEK Larnaca,2390,Paks,0,2
+1251939,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2259,FK Tobol Kostanay,1011,FC ST. Gallen,0,1
+1250965,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2273,FC Levadia Tallinn,616,NK Osijek,0,1
+1251933,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,AET,3403,Pafos,586,FK Zalgiris Vilnius,3,0
+1209252,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,6496,Polessya,677,Olimpija Ljubljana,1,2
+1209248,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,PEN,13976,Sabah FA,4195,Maccabi Haifa,3,6
+1209270,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,18878,TransINVEST Vilnius,640,Mlada Boleslav,0,1
+1250955,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3342,Inter Club d'Escaldes,575,AEK Athens FC,0,4
+1251941,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3528,Paide,275,Stjarnan,4,0
+1209250,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,319,Brann,410,GO Ahead Eagles,2,1
+1250985,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,325,Tromso,1165,KuPS,1,0
+1250494,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,356,Caernarfon Town,339,Legia Warszawa,0,5
+1250968,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,400,FC Copenhagen,16135,Magpies,5,1
+1251943,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,632,Universitatea Craiova,552,Maribor,3,2
+1209262,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,658,Progres Niederkorn,364,Djurgardens IF,1,0
+1250961,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,685,Torpedo Kutaisi,3402,Omonia Nicosia,1,2
+1250977,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4628,Sliema Wanderers,3684,FC Noah,0,0
+1209258,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,660,FC Vaduz,3843,St Patrick's Athl.,2,2
+1209264,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,851,Cherno More Varna,563,Hapoel Beer Sheva,1,2
+1209272,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,387,Neman,2246,CFR 1907 Cluj,0,5
+1250973,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,580,Vikingur Gota,631,Gent,0,3
+1250981,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,708,Partizani,3502,FC Iberia 1999,0,0
+1251945,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3327,Egnatia Rrogozhinë,278,Vikingur Reykjavik,0,2
+1209268,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,337,Slask Wroclaw,10124,Riga,3,1
+1251931,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2257,Dunajska Streda,648,Zira,1,2
+1250987,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,251,ST Mirren,274,Valur Reykjavik,4,1
+1250971,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2249,La Fiorita,564,Başakşehir,0,4
+1250993,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,3854,Shelbourne,783,FC Zurich,0,0
+1250967,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,AET,579,Buducnost Podgorica,1426,CSKA 1948,1,1
+1209260,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,2391,Puskas Academy,3623,Dnipro-1,3,0
+1209266,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,4133,HB Torshavn,608,HNK Hajduk Split,0,0
+1250989,2024-08-01,848,UEFA Europa Conference League,2nd Qualifying Round,FT,224,Vitória SC,4625,Floriana,4,0
+1274823,2024-08-06,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3684,FC Noah,575,AEK Athens FC,3,1
+1274803,2024-08-07,848,UEFA Europa Conference League,3rd Qualifying Round,FT,367,BK Hacken,3528,Paide,6,1
+1274793,2024-08-07,848,UEFA Europa Conference League,3rd Qualifying Round,FT,400,FC Copenhagen,3713,Baník Ostrava,1,0
+1274801,2024-08-07,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2390,Paks,3740,Mornar,3,0
+1274835,2024-08-07,848,UEFA Europa Conference League,3rd Qualifying Round,FT,1011,FC ST. Gallen,337,Slask Wroclaw,2,0
+1274845,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,692,Ordabasy,709,Pyunik Yerevan,0,1
+1274797,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3683,Ararat-Armenia,2391,Puskas Academy,0,1
+1273690,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,4135,Auda,14281,Drita,1,0
+1274795,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,640,Mlada Boleslav,563,Hapoel Beer Sheva,1,1
+1271725,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,649,HJK Helsinki,3745,Dečić,1,0
+1274817,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,1163,Ilves,364,Djurgardens IF,1,1
+1274825,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3502,FC Iberia 1999,564,Başakşehir,0,1
+1274831,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2073,Silkeborg,631,Gent,2,2
+1274821,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3549,Ružomberok,608,HNK Hajduk Split,0,0
+1274827,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,407,Brondby,339,Legia Warszawa,2,3
+1274841,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,677,Olimpija Ljubljana,568,Sheriff Tiraspol,3,0
+1274799,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,783,FC Zurich,224,Vitória SC,0,3
+1274839,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3402,Omonia Nicosia,610,Fehérvár FC,1,0
+1274815,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,1426,CSKA 1948,3403,Pafos,2,1
+1274807,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,250,Kilmarnock,325,Tromso,2,2
+1274833,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,616,NK Osijek,648,Zira,1,1
+1274837,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,634,Botev Plovdiv,588,Zrinjski,2,1
+1274829,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,4495,Maccabi Petah Tikva,2246,CFR 1907 Cluj,0,1
+1271723,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,12733,Ballkani,5354,Larne,0,1
+1274819,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,20034,Corvinul Hunedoara,562,FC Astana,1,2
+1274843,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,278,Vikingur Reykjavik,687,Flora Tallinn,1,1
+1274805,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,552,Maribor,702,Vojvodina,2,1
+1274809,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,1120,Spartak Trnava,338,Wisla Krakow,3,1
+1274813,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,251,ST Mirren,319,Brann,1,1
+1274811,2024-08-08,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3843,St Patrick's Athl.,13976,Sabah FA,1,0
+1274804,2024-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3528,Paide,367,BK Hacken,1,1
+1274802,2024-08-13,848,UEFA Europa Conference League,3rd Qualifying Round,FT,3740,Mornar,2390,Paks,2,2
+1274820,2024-08-14,848,UEFA Europa Conference League,3rd Qualifying Round,FT,562,FC Astana,20034,Corvinul Hunedoara,6,1
+1274840,2024-08-14,848,UEFA Europa Conference League,3rd Qualifying Round,FT,610,Fehérvár FC,3402,Omonia Nicosia,0,2
+1274828,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,339,Legia Warszawa,407,Brondby,1,1
+1274844,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,687,Flora Tallinn,278,Vikingur Reykjavik,1,2
+1274846,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,709,Pyunik Yerevan,692,Ordabasy,1,0
+1274812,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,13976,Sabah FA,3843,St Patrick's Athl.,0,1
+1274834,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,PEN,648,Zira,616,NK Osijek,2,2
+1274814,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,319,Brann,251,ST Mirren,3,1
+1274808,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,325,Tromso,250,Kilmarnock,0,1
+1274818,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,364,Djurgardens IF,1163,Ilves,3,1
+1274796,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,563,Hapoel Beer Sheva,640,Mlada Boleslav,2,4
+1274842,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,568,Sheriff Tiraspol,677,Olimpija Ljubljana,0,1
+1274830,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2246,CFR 1907 Cluj,4495,Maccabi Petah Tikva,1,0
+1274816,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,AET,3403,Pafos,1426,CSKA 1948,4,0
+1274794,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,PEN,3713,Baník Ostrava,400,FC Copenhagen,1,0
+1274824,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,575,AEK Athens FC,3684,FC Noah,1,0
+1274826,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,564,Başakşehir,3502,FC Iberia 1999,2,0
+1274838,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,588,Zrinjski,634,Botev Plovdiv,2,0
+1274806,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,PEN,702,Vojvodina,552,Maribor,1,0
+1273691,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,AET,14281,Drita,4135,Auda,3,1
+1274836,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,337,Slask Wroclaw,1011,FC ST. Gallen,3,2
+1274810,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,PEN,338,Wisla Krakow,1120,Spartak Trnava,3,1
+1274832,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,AET,631,Gent,2073,Silkeborg,3,2
+1274822,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,608,HNK Hajduk Split,3549,Ružomberok,0,1
+1274798,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,2391,Puskas Academy,3683,Ararat-Armenia,3,3
+1271726,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,PEN,3745,Dečić,649,HJK Helsinki,2,1
+1271724,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,PEN,5354,Larne,12733,Ballkani,0,1
+1274800,2024-08-15,848,UEFA Europa Conference League,3rd Qualifying Round,FT,224,Vitória SC,783,FC Zurich,2,0
+1287592,2024-08-20,848,UEFA Europa Conference League,Play-offs,FT,3684,FC Noah,3549,Ružomberok,3,0
+1287560,2024-08-21,848,UEFA Europa Conference League,Play-offs,FT,224,Vitória SC,588,Zrinjski,3,0
+1287572,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,339,Legia Warszawa,14281,Drita,2,0
+1287574,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,640,Mlada Boleslav,2390,Paks,2,2
+1287598,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,709,Pyunik Yerevan,4360,Celje,1,0
+1287594,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,3874,Panevėžys,354,The New Saints,0,3
+1287566,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,319,Brann,562,FC Astana,2,0
+1287562,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,364,Djurgardens IF,552,Maribor,1,0
+1286260,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,367,BK Hacken,180,1. FC Heidenheim,1,2
+1287580,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,400,FC Copenhagen,250,Kilmarnock,2,0
+1287558,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,3402,Omonia Nicosia,648,Zira,6,0
+1287586,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,2246,CFR 1907 Cluj,3403,Pafos,1,0
+1287596,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,278,Vikingur Reykjavik,703,UE Santa Coloma,5,0
+1287582,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,502,Fiorentina,2391,Puskas Academy,3,3
+1287576,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,561,HNK Rijeka,677,Olimpija Ljubljana,1,1
+1287590,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,6489,Kryvbas KR,543,Real Betis,0,2
+1287588,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,573,FK Partizan,631,Gent,0,1
+1287568,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,338,Wisla Krakow,741,Cercle Brugge,1,6
+1287602,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,701,KI Klaksvik,649,HJK Helsinki,2,2
+1287578,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,3843,St Patrick's Athl.,564,Başakşehir,0,0
+1287584,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,49,Chelsea,2184,Servette FC,2,0
+1287570,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,116,Lens,617,Panathinaikos,2,1
+1287600,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,667,Lincoln Red Imps FC,5354,Larne,2,1
+1287564,2024-08-22,848,UEFA Europa Conference League,Play-offs,FT,1011,FC ST. Gallen,998,Trabzonspor,0,0
+1287579,2024-08-28,848,UEFA Europa Conference League,Play-offs,FT,564,Başakşehir,3843,St Patrick's Athl.,2,0
+1287589,2024-08-28,848,UEFA Europa Conference League,Play-offs,FT,631,Gent,573,FK Partizan,1,0
+1287567,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,562,FC Astana,319,Brann,3,0
+1287559,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,648,Zira,3402,Omonia Nicosia,1,0
+1287603,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,649,HJK Helsinki,701,KI Klaksvik,2,1
+1287593,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,3549,Ružomberok,3684,FC Noah,3,1
+1287577,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,677,Olimpija Ljubljana,561,HNK Rijeka,5,0
+1287565,2024-08-29,848,UEFA Europa Conference League,Play-offs,PEN,998,Trabzonspor,1011,FC ST. Gallen,1,1
+1287575,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,2390,Paks,640,Mlada Boleslav,0,3
+1287587,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,3403,Pafos,2246,CFR 1907 Cluj,3,0
+1287595,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,354,The New Saints,3874,Panevėžys,0,0
+1287581,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,250,Kilmarnock,400,FC Copenhagen,1,1
+1287561,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,588,Zrinjski,224,Vitória SC,0,4
+1287571,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,617,Panathinaikos,116,Lens,2,0
+1287597,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,703,UE Santa Coloma,278,Vikingur Reykjavik,0,0
+1287569,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,741,Cercle Brugge,338,Wisla Krakow,1,4
+1287573,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,14281,Drita,339,Legia Warszawa,0,1
+1287563,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,552,Maribor,364,Djurgardens IF,0,1
+1287599,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,4360,Celje,709,Pyunik Yerevan,4,1
+1286261,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,180,1. FC Heidenheim,367,BK Hacken,3,2
+1287585,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,2184,Servette FC,49,Chelsea,2,1
+1287591,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,543,Real Betis,6489,Kryvbas KR,3,0
+1287583,2024-08-29,848,UEFA Europa Conference League,Play-offs,PEN,2391,Puskas Academy,502,Fiorentina,1,1
+1287601,2024-08-29,848,UEFA Europa Conference League,Play-offs,FT,5354,Larne,667,Lincoln Red Imps FC,3,1
+1299294,2024-10-02,848,UEFA Europa Conference League,League Stage - 1,FT,224,Vitória SC,4360,Celje,3,1
+1299293,2024-10-02,848,UEFA Europa Conference League,League Stage - 1,FT,564,Başakşehir,781,Rapid Vienna,1,2
+1299295,2024-10-03,848,UEFA Europa Conference League,League Stage - 1,FT,180,1. FC Heidenheim,677,Olimpija Ljubljana,2,1
+1299301,2024-10-03,848,UEFA Europa Conference League,League Stage - 1,FT,329,Molde,5354,Larne,3,0
+1299300,2024-10-03,848,UEFA Europa Conference League,League Stage - 1,FT,339,Legia Warszawa,543,Real Betis,1,0
+1299298,2024-10-03,848,UEFA Europa Conference League,League Stage - 1,FT,394,Dinamo Minsk,254,Heart Of Midlothian,1,2
+1299297,2024-10-03,848,UEFA Europa Conference League,League Stage - 1,FT,562,FC Astana,2646,TSC Backa Topola,1,0
+1299296,2024-10-03,848,UEFA Europa Conference League,League Stage - 1,FT,741,Cercle Brugge,1011,FC ST. Gallen,6,2
+1299302,2024-10-03,848,UEFA Europa Conference League,League Stage - 1,FT,3402,Omonia Nicosia,278,Vikingur Reykjavik,4,0
+1299299,2024-10-03,848,UEFA Europa Conference League,League Stage - 1,FT,3684,FC Noah,640,Mlada Boleslav,2,0
+1299304,2024-10-03,848,UEFA Europa Conference League,League Stage - 1,FT,49,Chelsea,631,Gent,4,2
+1299305,2024-10-03,848,UEFA Europa Conference League,League Stage - 1,FT,400,FC Copenhagen,336,Jagiellonia,1,2
+1299303,2024-10-03,848,UEFA Europa Conference League,League Stage - 1,FT,502,Fiorentina,354,The New Saints,2,0
+1299306,2024-10-03,848,UEFA Europa Conference League,League Stage - 1,FT,606,FC Lugano,649,HJK Helsinki,3,0
+1299310,2024-10-03,848,UEFA Europa Conference League,League Stage - 1,FT,652,Shamrock Rovers,2247,Apoel Nicosia,1,1
+1299309,2024-10-03,848,UEFA Europa Conference League,League Stage - 1,FT,1026,Lask Linz,364,Djurgardens IF,2,2
+1299307,2024-10-03,848,UEFA Europa Conference League,League Stage - 1,FT,2271,Petrocub,3403,Pafos,1,4
+1299308,2024-10-03,848,UEFA Europa Conference League,League Stage - 1,FT,3364,Borac Banja Luka,617,Panathinaikos,1,1
+1299328,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,278,Vikingur Reykjavik,741,Cercle Brugge,3,1
+1299314,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,254,Heart Of Midlothian,3402,Omonia Nicosia,2,0
+1299315,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,336,Jagiellonia,2271,Petrocub,2,0
+1299312,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,364,Djurgardens IF,224,Vitória SC,1,2
+1299319,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,617,Panathinaikos,49,Chelsea,1,4
+1299316,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,631,Gent,329,Molde,2,1
+1299320,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,781,Rapid Vienna,3684,FC Noah,1,0
+1299313,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,1011,FC ST. Gallen,502,Fiorentina,2,4
+1299311,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,2247,Apoel Nicosia,3364,Borac Banja Luka,0,1
+1299318,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,4360,Celje,564,Başakşehir,5,1
+1299317,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,5354,Larne,652,Shamrock Rovers,1,4
+1299327,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,354,The New Saints,562,FC Astana,2,0
+1299326,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,543,Real Betis,400,FC Copenhagen,1,1
+1299321,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,640,Mlada Boleslav,606,FC Lugano,0,1
+1299323,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,649,HJK Helsinki,394,Dinamo Minsk,1,0
+1299324,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,677,Olimpija Ljubljana,1026,Lask Linz,2,0
+1299322,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,2646,TSC Backa Topola,339,Legia Warszawa,0,3
+1299325,2024-10-24,848,UEFA Europa Conference League,League Stage - 2,FT,3403,Pafos,180,1. FC Heidenheim,0,1
+1299336,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,278,Vikingur Reykjavik,3364,Borac Banja Luka,2,0
+1299333,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,339,Legia Warszawa,394,Dinamo Minsk,4,0
+1299332,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,631,Gent,3402,Omonia Nicosia,1,0
+1299331,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,649,HJK Helsinki,677,Olimpija Ljubljana,0,2
+1299335,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,652,Shamrock Rovers,354,The New Saints,2,1
+1299329,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,2271,Petrocub,781,Rapid Vienna,0,3
+1299330,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,2646,TSC Backa Topola,606,FC Lugano,4,1
+1299334,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,3403,Pafos,562,FC Astana,1,0
+1299338,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,49,Chelsea,3684,FC Noah,8,0
+1299346,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,224,Vitória SC,640,Mlada Boleslav,2,1
+1299341,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,254,Heart Of Midlothian,180,1. FC Heidenheim,0,2
+1299342,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,336,Jagiellonia,329,Molde,3,0
+1299339,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,364,Djurgardens IF,617,Panathinaikos,2,1
+1299340,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,400,FC Copenhagen,564,Başakşehir,2,2
+1299345,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,543,Real Betis,4360,Celje,2,1
+1299344,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,1026,Lask Linz,741,Cercle Brugge,0,0
+1299337,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,2247,Apoel Nicosia,502,Fiorentina,2,1
+1299343,2024-11-07,848,UEFA Europa Conference League,League Stage - 3,FT,5354,Larne,1011,FC ST. Gallen,1,2
+1299347,2024-11-27,848,UEFA Europa Conference League,League Stage - 4,FT,564,Başakşehir,2271,Petrocub,1,1
+1299348,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,562,FC Astana,224,Vitória SC,1,1
+1299349,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,180,1. FC Heidenheim,49,Chelsea,0,2
+1299355,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,329,Molde,2247,Apoel Nicosia,0,1
+1299358,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,354,The New Saints,364,Djurgardens IF,0,1
+1299351,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,394,Dinamo Minsk,400,FC Copenhagen,1,2
+1299357,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,617,Panathinaikos,649,HJK Helsinki,1,0
+1299350,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,741,Cercle Brugge,254,Heart Of Midlothian,2,0
+1299353,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,1011,FC ST. Gallen,2646,TSC Backa Topola,2,2
+1299354,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,3364,Borac Banja Luka,1026,Lask Linz,2,1
+1299352,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,3684,FC Noah,278,Vikingur Reykjavik,0,0
+1299356,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,4360,Celje,336,Jagiellonia,3,3
+1299359,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,502,Fiorentina,3403,Pafos,3,2
+1299360,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,606,FC Lugano,631,Gent,2,0
+1299361,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,640,Mlada Boleslav,543,Real Betis,2,1
+1299362,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,677,Olimpija Ljubljana,5354,Larne,1,0
+1299364,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,781,Rapid Vienna,652,Shamrock Rovers,1,1
+1299363,2024-11-28,848,UEFA Europa Conference League,League Stage - 4,FT,3402,Omonia Nicosia,339,Legia Warszawa,0,3
+1299382,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,278,Vikingur Reykjavik,364,Djurgardens IF,1,2
+1299365,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,562,FC Astana,49,Chelsea,1,3
+1299373,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,339,Legia Warszawa,606,FC Lugano,1,2
+1299368,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,394,Dinamo Minsk,5354,Larne,2,0
+1299367,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,400,FC Copenhagen,254,Heart Of Midlothian,2,0
+1299366,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,502,Fiorentina,1026,Lask Linz,7,0
+1299372,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,564,Başakşehir,180,1. FC Heidenheim,3,1
+1299371,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,649,HJK Helsinki,329,Molde,2,2
+1299374,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,677,Olimpija Ljubljana,741,Cercle Brugge,1,4
+1299370,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,2271,Petrocub,543,Real Betis,0,1
+1299369,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,3684,FC Noah,2247,Apoel Nicosia,1,3
+1299381,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,354,The New Saints,617,Panathinaikos,0,2
+1299377,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,631,Gent,2646,TSC Backa Topola,3,0
+1299376,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,640,Mlada Boleslav,336,Jagiellonia,1,0
+1299380,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,652,Shamrock Rovers,3364,Borac Banja Luka,3,0
+1299375,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,1011,FC ST. Gallen,224,Vitória SC,1,4
+1299378,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,3402,Omonia Nicosia,781,Rapid Vienna,3,1
+1299379,2024-12-12,848,UEFA Europa Conference League,League Stage - 5,FT,3403,Pafos,4360,Celje,2,0
+1299386,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,49,Chelsea,652,Shamrock Rovers,5,1
+1299383,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,180,1. FC Heidenheim,1011,FC ST. Gallen,1,1
+1299400,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,224,Vitória SC,502,Fiorentina,1,1
+1299391,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,254,Heart Of Midlothian,2271,Petrocub,2,2
+1299395,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,329,Molde,640,Mlada Boleslav,4,3
+1299392,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,336,Jagiellonia,677,Olimpija Ljubljana,0,0
+1299387,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,364,Djurgardens IF,339,Legia Warszawa,3,1
+1299398,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,543,Real Betis,649,HJK Helsinki,1,0
+1299388,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,606,FC Lugano,3403,Pafos,2,2
+1299397,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,617,Panathinaikos,394,Dinamo Minsk,4,0
+1299385,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,741,Cercle Brugge,564,Başakşehir,1,1
+1299399,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,781,Rapid Vienna,400,FC Copenhagen,3,0
+1299394,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,1026,Lask Linz,278,Vikingur Reykjavik,1,1
+1299384,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,2247,Apoel Nicosia,562,FC Astana,1,1
+1299390,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,2646,TSC Backa Topola,3684,FC Noah,4,3
+1299389,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,3364,Borac Banja Luka,3402,Omonia Nicosia,0,0
+1299396,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,4360,Celje,354,The New Saints,3,2
+1299393,2024-12-19,848,UEFA Europa Conference League,League Stage - 6,FT,5354,Larne,631,Gent,1,0
+1325908,2025-02-13,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,278,Vikingur Reykjavik,617,Panathinaikos,2,1
+1325910,2025-02-13,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,329,Molde,652,Shamrock Rovers,0,1
+1325906,2025-02-13,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,2646,TSC Backa Topola,336,Jagiellonia,1,3
+1325900,2025-02-13,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,4360,Celje,2247,Apoel Nicosia,2,2
+1325902,2025-02-13,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,400,FC Copenhagen,180,1. FC Heidenheim,1,2
+1325898,2025-02-13,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,631,Gent,543,Real Betis,0,3
+1325912,2025-02-13,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,3364,Borac Banja Luka,677,Olimpija Ljubljana,1,0
+1325904,2025-02-13,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,3402,Omonia Nicosia,3403,Pafos,1,1
+1325903,2025-02-20,848,UEFA Europa Conference League,Knockout Round Play-offs,AET,180,1. FC Heidenheim,400,FC Copenhagen,1,3
+1325899,2025-02-20,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,543,Real Betis,631,Gent,0,1
+1325913,2025-02-20,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,677,Olimpija Ljubljana,3364,Borac Banja Luka,0,0
+1325905,2025-02-20,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,3403,Pafos,3402,Omonia Nicosia,2,1
+1325907,2025-02-20,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,336,Jagiellonia,2646,TSC Backa Topola,3,1
+1325909,2025-02-20,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,617,Panathinaikos,278,Vikingur Reykjavik,2,0
+1325911,2025-02-20,848,UEFA Europa Conference League,Knockout Round Play-offs,PEN,652,Shamrock Rovers,329,Molde,0,1
+1325901,2025-02-20,848,UEFA Europa Conference League,Knockout Round Play-offs,FT,2247,Apoel Nicosia,4360,Celje,0,2
+1353206,2025-03-06,848,UEFA Europa Conference League,Round of 16,FT,329,Molde,339,Legia Warszawa,3,2
+1353208,2025-03-06,848,UEFA Europa Conference League,Round of 16,FT,400,FC Copenhagen,49,Chelsea,1,2
+1353202,2025-03-06,848,UEFA Europa Conference League,Round of 16,FT,543,Real Betis,224,Vitória SC,2,2
+1353204,2025-03-06,848,UEFA Europa Conference League,Round of 16,FT,617,Panathinaikos,502,Fiorentina,3,2
+1353210,2025-03-06,848,UEFA Europa Conference League,Round of 16,FT,336,Jagiellonia,741,Cercle Brugge,3,0
+1353214,2025-03-06,848,UEFA Europa Conference League,Round of 16,FT,3364,Borac Banja Luka,781,Rapid Vienna,1,1
+1353216,2025-03-06,848,UEFA Europa Conference League,Round of 16,FT,3403,Pafos,364,Djurgardens IF,1,0
+1353212,2025-03-06,848,UEFA Europa Conference League,Round of 16,FT,4360,Celje,606,FC Lugano,1,0
+1353217,2025-03-13,848,UEFA Europa Conference League,Round of 16,FT,364,Djurgardens IF,3403,Pafos,3,0
+1353213,2025-03-13,848,UEFA Europa Conference League,Round of 16,PEN,606,FC Lugano,4360,Celje,5,4
+1353211,2025-03-13,848,UEFA Europa Conference League,Round of 16,FT,741,Cercle Brugge,336,Jagiellonia,2,0
+1353215,2025-03-13,848,UEFA Europa Conference League,Round of 16,AET,781,Rapid Vienna,3364,Borac Banja Luka,2,1
+1353209,2025-03-13,848,UEFA Europa Conference League,Round of 16,FT,49,Chelsea,400,FC Copenhagen,1,0
+1353203,2025-03-13,848,UEFA Europa Conference League,Round of 16,FT,224,Vitória SC,543,Real Betis,0,4
+1353207,2025-03-13,848,UEFA Europa Conference League,Round of 16,AET,339,Legia Warszawa,329,Molde,2,0
+1353205,2025-03-13,848,UEFA Europa Conference League,Round of 16,FT,502,Fiorentina,617,Panathinaikos,3,1
+1361288,2025-04-10,848,UEFA Europa Conference League,Quarter-finals,FT,339,Legia Warszawa,49,Chelsea,0,3
+1361290,2025-04-10,848,UEFA Europa Conference League,Quarter-finals,FT,364,Djurgardens IF,781,Rapid Vienna,0,1
+1361284,2025-04-10,848,UEFA Europa Conference League,Quarter-finals,FT,543,Real Betis,336,Jagiellonia,2,0
+1361286,2025-04-10,848,UEFA Europa Conference League,Quarter-finals,FT,4360,Celje,502,Fiorentina,1,2
+1361285,2025-04-17,848,UEFA Europa Conference League,Quarter-finals,FT,336,Jagiellonia,543,Real Betis,1,1
+1361287,2025-04-17,848,UEFA Europa Conference League,Quarter-finals,FT,502,Fiorentina,4360,Celje,2,2
+1361289,2025-04-17,848,UEFA Europa Conference League,Quarter-finals,FT,49,Chelsea,339,Legia Warszawa,1,2
+1361291,2025-04-17,848,UEFA Europa Conference League,Quarter-finals,AET,781,Rapid Vienna,364,Djurgardens IF,1,4
+1371998,2025-05-01,848,UEFA Europa Conference League,Semi-finals,FT,364,Djurgardens IF,49,Chelsea,1,4
+1371996,2025-05-01,848,UEFA Europa Conference League,Semi-finals,FT,543,Real Betis,502,Fiorentina,2,1
+1371999,2025-05-08,848,UEFA Europa Conference League,Semi-finals,FT,49,Chelsea,364,Djurgardens IF,1,0
+1371997,2025-05-08,848,UEFA Europa Conference League,Semi-finals,AET,502,Fiorentina,543,Real Betis,2,2
+1374899,2025-05-28,848,UEFA Europa Conference League,Final,FT,543,Real Betis,49,Chelsea,1,4

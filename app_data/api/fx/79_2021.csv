@@ -1,0 +1,309 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+719043,2021-07-23,79,2. Bundesliga,Regular Season - 1,FT,174,FC Schalke 04,175,Hamburger SV,1,3
+719046,2021-07-24,79,2. Bundesliga,Regular Season - 1,FT,180,FC Heidenheim,185,SC Paderborn 07,0,0
+719045,2021-07-24,79,2. Bundesliga,Regular Season - 1,FT,181,SV Darmstadt 98,177,Jahn Regensburg,0,2
+719050,2021-07-24,79,2. Bundesliga,Regular Season - 1,FT,183,Dynamo Dresden,184,FC Ingolstadt 04,3,0
+719051,2021-07-24,79,2. Bundesliga,Regular Season - 1,FT,1321,Hansa Rostock,785,Karlsruher SC,1,3
+719044,2021-07-24,79,2. Bundesliga,Regular Season - 1,FT,162,Werder Bremen,166,Hannover 96,1,1
+719048,2021-07-25,79,2. Bundesliga,Regular Season - 1,FT,171,FC Nurnberg,190,Erzgebirge AUE,0,0
+719047,2021-07-25,79,2. Bundesliga,Regular Season - 1,FT,186,FC St. Pauli,191,Holstein Kiel,3,0
+719049,2021-07-25,79,2. Bundesliga,Regular Season - 1,FT,189,SV Sandhausen,158,Fortuna Dusseldorf,0,2
+719056,2021-07-30,79,2. Bundesliga,Regular Season - 2,FT,185,SC Paderborn 07,171,FC Nurnberg,2,2
+719055,2021-07-30,79,2. Bundesliga,Regular Season - 2,FT,785,Karlsruher SC,181,SV Darmstadt 98,3,0
+719058,2021-07-31,79,2. Bundesliga,Regular Season - 2,FT,166,Hannover 96,1321,Hansa Rostock,0,3
+719059,2021-07-31,79,2. Bundesliga,Regular Season - 2,FT,177,Jahn Regensburg,189,SV Sandhausen,3,0
+719060,2021-07-31,79,2. Bundesliga,Regular Season - 2,FT,184,FC Ingolstadt 04,180,FC Heidenheim,1,2
+719054,2021-07-31,79,2. Bundesliga,Regular Season - 2,FT,158,Fortuna Dusseldorf,162,Werder Bremen,2,3
+719053,2021-08-01,79,2. Bundesliga,Regular Season - 2,FT,175,Hamburger SV,183,Dynamo Dresden,1,1
+719057,2021-08-01,79,2. Bundesliga,Regular Season - 2,FT,190,Erzgebirge AUE,186,FC St. Pauli,0,0
+719052,2021-08-01,79,2. Bundesliga,Regular Season - 2,FT,191,Holstein Kiel,174,FC Schalke 04,0,3
+719062,2021-08-13,79,2. Bundesliga,Regular Season - 3,FT,174,FC Schalke 04,190,Erzgebirge AUE,1,1
+719066,2021-08-13,79,2. Bundesliga,Regular Season - 3,FT,186,FC St. Pauli,175,Hamburger SV,3,2
+719067,2021-08-14,79,2. Bundesliga,Regular Season - 3,FT,171,FC Nurnberg,158,Fortuna Dusseldorf,2,0
+719068,2021-08-14,79,2. Bundesliga,Regular Season - 3,FT,189,SV Sandhausen,785,Karlsruher SC,0,0
+719063,2021-08-14,79,2. Bundesliga,Regular Season - 3,FT,191,Holstein Kiel,177,Jahn Regensburg,0,3
+719069,2021-08-14,79,2. Bundesliga,Regular Season - 3,FT,183,Dynamo Dresden,166,Hannover 96,2,0
+719061,2021-08-15,79,2. Bundesliga,Regular Season - 3,FT,162,Werder Bremen,185,SC Paderborn 07,1,4
+719065,2021-08-15,79,2. Bundesliga,Regular Season - 3,FT,180,FC Heidenheim,1321,Hansa Rostock,1,1
+719064,2021-08-15,79,2. Bundesliga,Regular Season - 3,FT,181,SV Darmstadt 98,184,FC Ingolstadt 04,6,1
+719071,2021-08-20,79,2. Bundesliga,Regular Season - 4,FT,158,Fortuna Dusseldorf,191,Holstein Kiel,2,2
+719075,2021-08-20,79,2. Bundesliga,Regular Season - 4,FT,166,Hannover 96,180,FC Heidenheim,1,0
+719076,2021-08-21,79,2. Bundesliga,Regular Season - 4,FT,177,Jahn Regensburg,174,FC Schalke 04,4,1
+719073,2021-08-21,79,2. Bundesliga,Regular Season - 4,FT,185,SC Paderborn 07,186,FC St. Pauli,3,1
+719072,2021-08-21,79,2. Bundesliga,Regular Season - 4,FT,785,Karlsruher SC,162,Werder Bremen,0,0
+719077,2021-08-21,79,2. Bundesliga,Regular Season - 4,FT,1321,Hansa Rostock,183,Dynamo Dresden,1,3
+719070,2021-08-22,79,2. Bundesliga,Regular Season - 4,FT,175,Hamburger SV,181,SV Darmstadt 98,2,2
+719078,2021-08-22,79,2. Bundesliga,Regular Season - 4,FT,184,FC Ingolstadt 04,171,FC Nurnberg,0,0
+719074,2021-08-22,79,2. Bundesliga,Regular Season - 4,FT,190,Erzgebirge AUE,189,SV Sandhausen,1,3
+719085,2021-08-27,79,2. Bundesliga,Regular Season - 5,FT,171,FC Nurnberg,785,Karlsruher SC,2,1
+719086,2021-08-27,79,2. Bundesliga,Regular Season - 5,FT,189,SV Sandhausen,184,FC Ingolstadt 04,0,2
+719083,2021-08-28,79,2. Bundesliga,Regular Season - 5,FT,180,FC Heidenheim,175,Hamburger SV,0,0
+719082,2021-08-28,79,2. Bundesliga,Regular Season - 5,FT,181,SV Darmstadt 98,166,Hannover 96,4,0
+719081,2021-08-28,79,2. Bundesliga,Regular Season - 5,FT,191,Holstein Kiel,190,Erzgebirge AUE,3,0
+719080,2021-08-28,79,2. Bundesliga,Regular Season - 5,FT,174,FC Schalke 04,158,Fortuna Dusseldorf,3,1
+719079,2021-08-29,79,2. Bundesliga,Regular Season - 5,FT,162,Werder Bremen,1321,Hansa Rostock,3,0
+719087,2021-08-29,79,2. Bundesliga,Regular Season - 5,FT,183,Dynamo Dresden,185,SC Paderborn 07,0,3
+719084,2021-08-29,79,2. Bundesliga,Regular Season - 5,FT,186,FC St. Pauli,177,Jahn Regensburg,2,0
+719093,2021-09-11,79,2. Bundesliga,Regular Season - 6,FT,166,Hannover 96,186,FC St. Pauli,1,0
+719096,2021-09-11,79,2. Bundesliga,Regular Season - 6,FT,184,FC Ingolstadt 04,162,Werder Bremen,0,3
+719089,2021-09-11,79,2. Bundesliga,Regular Season - 6,FT,785,Karlsruher SC,191,Holstein Kiel,2,2
+719088,2021-09-11,79,2. Bundesliga,Regular Season - 6,FT,175,Hamburger SV,189,SV Sandhausen,2,1
+719094,2021-09-12,79,2. Bundesliga,Regular Season - 6,FT,177,Jahn Regensburg,171,FC Nurnberg,2,2
+719090,2021-09-12,79,2. Bundesliga,Regular Season - 6,FT,180,FC Heidenheim,183,Dynamo Dresden,2,1
+719091,2021-09-12,79,2. Bundesliga,Regular Season - 6,FT,185,SC Paderborn 07,174,FC Schalke 04,0,1
+719092,2021-09-12,79,2. Bundesliga,Regular Season - 6,FT,190,Erzgebirge AUE,158,Fortuna Dusseldorf,0,1
+719095,2021-09-12,79,2. Bundesliga,Regular Season - 6,FT,1321,Hansa Rostock,181,SV Darmstadt 98,2,1
+719103,2021-09-17,79,2. Bundesliga,Regular Season - 7,FT,171,FC Nurnberg,1321,Hansa Rostock,1,0
+719098,2021-09-17,79,2. Bundesliga,Regular Season - 7,FT,174,FC Schalke 04,785,Karlsruher SC,1,2
+719100,2021-09-18,79,2. Bundesliga,Regular Season - 7,FT,158,Fortuna Dusseldorf,177,Jahn Regensburg,1,1
+719105,2021-09-18,79,2. Bundesliga,Regular Season - 7,FT,189,SV Sandhausen,180,FC Heidenheim,1,3
+719099,2021-09-18,79,2. Bundesliga,Regular Season - 7,FT,191,Holstein Kiel,166,Hannover 96,0,3
+719097,2021-09-18,79,2. Bundesliga,Regular Season - 7,FT,162,Werder Bremen,175,Hamburger SV,0,2
+719101,2021-09-19,79,2. Bundesliga,Regular Season - 7,FT,181,SV Darmstadt 98,183,Dynamo Dresden,1,0
+719102,2021-09-19,79,2. Bundesliga,Regular Season - 7,FT,186,FC St. Pauli,184,FC Ingolstadt 04,4,1
+719104,2021-09-19,79,2. Bundesliga,Regular Season - 7,FT,190,Erzgebirge AUE,185,SC Paderborn 07,1,4
+719111,2021-09-24,79,2. Bundesliga,Regular Season - 8,FT,177,Jahn Regensburg,190,Erzgebirge AUE,3,2
+719108,2021-09-24,79,2. Bundesliga,Regular Season - 8,FT,180,FC Heidenheim,181,SV Darmstadt 98,2,1
+719114,2021-09-25,79,2. Bundesliga,Regular Season - 8,FT,184,FC Ingolstadt 04,158,Fortuna Dusseldorf,1,2
+719109,2021-09-25,79,2. Bundesliga,Regular Season - 8,FT,185,SC Paderborn 07,191,Holstein Kiel,1,2
+719107,2021-09-25,79,2. Bundesliga,Regular Season - 8,FT,785,Karlsruher SC,186,FC St. Pauli,1,3
+719113,2021-09-25,79,2. Bundesliga,Regular Season - 8,FT,1321,Hansa Rostock,174,FC Schalke 04,0,2
+719110,2021-09-26,79,2. Bundesliga,Regular Season - 8,FT,166,Hannover 96,189,SV Sandhausen,1,2
+719106,2021-09-26,79,2. Bundesliga,Regular Season - 8,FT,175,Hamburger SV,171,FC Nurnberg,2,2
+719112,2021-09-26,79,2. Bundesliga,Regular Season - 8,FT,183,Dynamo Dresden,162,Werder Bremen,3,0
+719115,2021-10-01,79,2. Bundesliga,Regular Season - 9,FT,162,Werder Bremen,180,FC Heidenheim,3,0
+719121,2021-10-01,79,2. Bundesliga,Regular Season - 9,FT,190,Erzgebirge AUE,175,Hamburger SV,1,1
+719118,2021-10-02,79,2. Bundesliga,Regular Season - 9,FT,158,Fortuna Dusseldorf,185,SC Paderborn 07,2,3
+719122,2021-10-02,79,2. Bundesliga,Regular Season - 9,FT,177,Jahn Regensburg,785,Karlsruher SC,2,2
+719117,2021-10-02,79,2. Bundesliga,Regular Season - 9,FT,191,Holstein Kiel,1321,Hansa Rostock,0,2
+719120,2021-10-02,79,2. Bundesliga,Regular Season - 9,FT,171,FC Nurnberg,166,Hannover 96,0,0
+719116,2021-10-03,79,2. Bundesliga,Regular Season - 9,FT,174,FC Schalke 04,184,FC Ingolstadt 04,3,0
+719119,2021-10-03,79,2. Bundesliga,Regular Season - 9,FT,186,FC St. Pauli,183,Dynamo Dresden,3,0
+719123,2021-10-03,79,2. Bundesliga,Regular Season - 9,FT,189,SV Sandhausen,181,SV Darmstadt 98,1,6
+719129,2021-10-15,79,2. Bundesliga,Regular Season - 10,FT,166,Hannover 96,174,FC Schalke 04,0,1
+719128,2021-10-15,79,2. Bundesliga,Regular Season - 10,FT,185,SC Paderborn 07,177,Jahn Regensburg,1,1
+719127,2021-10-16,79,2. Bundesliga,Regular Season - 10,FT,180,FC Heidenheim,186,FC St. Pauli,2,4
+719132,2021-10-16,79,2. Bundesliga,Regular Season - 10,FT,184,FC Ingolstadt 04,191,Holstein Kiel,1,1
+719125,2021-10-16,79,2. Bundesliga,Regular Season - 10,FT,785,Karlsruher SC,190,Erzgebirge AUE,2,1
+719124,2021-10-16,79,2. Bundesliga,Regular Season - 10,FT,175,Hamburger SV,158,Fortuna Dusseldorf,1,1
+719126,2021-10-17,79,2. Bundesliga,Regular Season - 10,FT,181,SV Darmstadt 98,162,Werder Bremen,3,0
+719130,2021-10-17,79,2. Bundesliga,Regular Season - 10,FT,183,Dynamo Dresden,171,FC Nurnberg,0,1
+719131,2021-10-17,79,2. Bundesliga,Regular Season - 10,FT,1321,Hansa Rostock,189,SV Sandhausen,1,1
+719136,2021-10-22,79,2. Bundesliga,Regular Season - 11,FT,185,SC Paderborn 07,175,Hamburger SV,1,2
+719139,2021-10-22,79,2. Bundesliga,Regular Season - 11,FT,190,Erzgebirge AUE,184,FC Ingolstadt 04,1,0
+719135,2021-10-23,79,2. Bundesliga,Regular Season - 11,FT,158,Fortuna Dusseldorf,785,Karlsruher SC,3,1
+719138,2021-10-23,79,2. Bundesliga,Regular Season - 11,FT,171,FC Nurnberg,180,FC Heidenheim,4,0
+719134,2021-10-23,79,2. Bundesliga,Regular Season - 11,FT,191,Holstein Kiel,181,SV Darmstadt 98,1,1
+719133,2021-10-23,79,2. Bundesliga,Regular Season - 11,FT,174,FC Schalke 04,183,Dynamo Dresden,3,0
+719140,2021-10-24,79,2. Bundesliga,Regular Season - 11,FT,177,Jahn Regensburg,166,Hannover 96,3,1
+719137,2021-10-24,79,2. Bundesliga,Regular Season - 11,FT,186,FC St. Pauli,1321,Hansa Rostock,4,0
+719141,2021-10-24,79,2. Bundesliga,Regular Season - 11,FT,189,SV Sandhausen,162,Werder Bremen,2,2
+719146,2021-10-29,79,2. Bundesliga,Regular Season - 12,FT,180,FC Heidenheim,174,FC Schalke 04,1,0
+719145,2021-10-29,79,2. Bundesliga,Regular Season - 12,FT,181,SV Darmstadt 98,171,FC Nurnberg,2,0
+719142,2021-10-30,79,2. Bundesliga,Regular Season - 12,FT,162,Werder Bremen,186,FC St. Pauli,1,1
+719147,2021-10-30,79,2. Bundesliga,Regular Season - 12,FT,166,Hannover 96,190,Erzgebirge AUE,1,1
+719148,2021-10-30,79,2. Bundesliga,Regular Season - 12,FT,183,Dynamo Dresden,189,SV Sandhausen,0,1
+719143,2021-10-30,79,2. Bundesliga,Regular Season - 12,FT,175,Hamburger SV,191,Holstein Kiel,1,1
+719150,2021-10-31,79,2. Bundesliga,Regular Season - 12,FT,184,FC Ingolstadt 04,177,Jahn Regensburg,0,3
+719144,2021-10-31,79,2. Bundesliga,Regular Season - 12,FT,785,Karlsruher SC,185,SC Paderborn 07,2,4
+719149,2021-10-31,79,2. Bundesliga,Regular Season - 12,FT,1321,Hansa Rostock,158,Fortuna Dusseldorf,2,1
+719157,2021-11-05,79,2. Bundesliga,Regular Season - 13,FT,171,FC Nurnberg,162,Werder Bremen,1,2
+719152,2021-11-05,79,2. Bundesliga,Regular Season - 13,FT,191,Holstein Kiel,183,Dynamo Dresden,2,1
+719153,2021-11-06,79,2. Bundesliga,Regular Season - 13,FT,158,Fortuna Dusseldorf,166,Hannover 96,1,1
+719159,2021-11-06,79,2. Bundesliga,Regular Season - 13,FT,177,Jahn Regensburg,1321,Hansa Rostock,2,3
+719155,2021-11-06,79,2. Bundesliga,Regular Season - 13,FT,185,SC Paderborn 07,184,FC Ingolstadt 04,2,1
+719154,2021-11-06,79,2. Bundesliga,Regular Season - 13,FT,785,Karlsruher SC,175,Hamburger SV,1,1
+719151,2021-11-07,79,2. Bundesliga,Regular Season - 13,FT,174,FC Schalke 04,181,SV Darmstadt 98,2,4
+719158,2021-11-07,79,2. Bundesliga,Regular Season - 13,FT,190,Erzgebirge AUE,180,FC Heidenheim,2,0
+719164,2021-11-19,79,2. Bundesliga,Regular Season - 14,FT,166,Hannover 96,185,SC Paderborn 07,0,0
+719165,2021-11-19,79,2. Bundesliga,Regular Season - 14,FT,189,SV Sandhausen,171,FC Nurnberg,1,2
+719161,2021-11-20,79,2. Bundesliga,Regular Season - 14,FT,175,Hamburger SV,177,Jahn Regensburg,4,1
+719162,2021-11-20,79,2. Bundesliga,Regular Season - 14,FT,181,SV Darmstadt 98,186,FC St. Pauli,4,0
+719167,2021-11-20,79,2. Bundesliga,Regular Season - 14,FT,1321,Hansa Rostock,190,Erzgebirge AUE,1,2
+719160,2021-11-20,79,2. Bundesliga,Regular Season - 14,FT,162,Werder Bremen,174,FC Schalke 04,1,1
+719163,2021-11-21,79,2. Bundesliga,Regular Season - 14,FT,180,FC Heidenheim,191,Holstein Kiel,2,1
+719166,2021-11-21,79,2. Bundesliga,Regular Season - 14,FT,183,Dynamo Dresden,158,Fortuna Dusseldorf,1,0
+719168,2021-11-21,79,2. Bundesliga,Regular Season - 14,FT,184,FC Ingolstadt 04,785,Karlsruher SC,1,1
+719156,2021-11-24,79,2. Bundesliga,Regular Season - 13,FT,186,FC St. Pauli,189,SV Sandhausen,3,1
+719172,2021-11-26,79,2. Bundesliga,Regular Season - 15,FT,158,Fortuna Dusseldorf,180,FC Heidenheim,0,1
+719177,2021-11-26,79,2. Bundesliga,Regular Season - 15,FT,177,Jahn Regensburg,183,Dynamo Dresden,3,1
+719169,2021-11-27,79,2. Bundesliga,Regular Season - 15,FT,174,FC Schalke 04,189,SV Sandhausen,5,2
+719176,2021-11-27,79,2. Bundesliga,Regular Season - 15,FT,190,Erzgebirge AUE,181,SV Darmstadt 98,1,2
+719173,2021-11-27,79,2. Bundesliga,Regular Season - 15,FT,785,Karlsruher SC,166,Hannover 96,4,0
+719170,2021-11-27,79,2. Bundesliga,Regular Season - 15,FT,191,Holstein Kiel,162,Werder Bremen,2,1
+719175,2021-11-28,79,2. Bundesliga,Regular Season - 15,FT,171,FC Nurnberg,186,FC St. Pauli,2,3
+719171,2021-11-28,79,2. Bundesliga,Regular Season - 15,FT,175,Hamburger SV,184,FC Ingolstadt 04,3,0
+719174,2021-11-28,79,2. Bundesliga,Regular Season - 15,FT,185,SC Paderborn 07,1321,Hansa Rostock,1,1
+719178,2021-12-03,79,2. Bundesliga,Regular Season - 16,FT,162,Werder Bremen,190,Erzgebirge AUE,4,0
+719179,2021-12-03,79,2. Bundesliga,Regular Season - 16,FT,181,SV Darmstadt 98,158,Fortuna Dusseldorf,1,3
+719182,2021-12-04,79,2. Bundesliga,Regular Season - 16,FT,171,FC Nurnberg,191,Holstein Kiel,2,1
+719184,2021-12-04,79,2. Bundesliga,Regular Season - 16,FT,189,SV Sandhausen,185,SC Paderborn 07,1,1
+719186,2021-12-04,79,2. Bundesliga,Regular Season - 16,FT,1321,Hansa Rostock,184,FC Ingolstadt 04,1,1
+719181,2021-12-04,79,2. Bundesliga,Regular Season - 16,FT,186,FC St. Pauli,174,FC Schalke 04,2,1
+719183,2021-12-05,79,2. Bundesliga,Regular Season - 16,FT,166,Hannover 96,175,Hamburger SV,1,0
+719180,2021-12-05,79,2. Bundesliga,Regular Season - 16,FT,180,FC Heidenheim,177,Jahn Regensburg,3,0
+719185,2021-12-05,79,2. Bundesliga,Regular Season - 16,FT,183,Dynamo Dresden,785,Karlsruher SC,3,1
+719187,2021-12-10,79,2. Bundesliga,Regular Season - 17,FT,174,FC Schalke 04,171,FC Nurnberg,4,1
+719194,2021-12-10,79,2. Bundesliga,Regular Season - 17,FT,177,Jahn Regensburg,162,Werder Bremen,2,3
+719195,2021-12-11,79,2. Bundesliga,Regular Season - 17,FT,184,FC Ingolstadt 04,166,Hannover 96,1,2
+719192,2021-12-11,79,2. Bundesliga,Regular Season - 17,FT,185,SC Paderborn 07,181,SV Darmstadt 98,0,1
+719188,2021-12-11,79,2. Bundesliga,Regular Season - 17,FT,191,Holstein Kiel,189,SV Sandhausen,2,2
+719190,2021-12-11,79,2. Bundesliga,Regular Season - 17,FT,158,Fortuna Dusseldorf,186,FC St. Pauli,1,1
+719189,2021-12-12,79,2. Bundesliga,Regular Season - 17,FT,175,Hamburger SV,1321,Hansa Rostock,3,0
+719193,2021-12-12,79,2. Bundesliga,Regular Season - 17,FT,190,Erzgebirge AUE,183,Dynamo Dresden,0,1
+719191,2021-12-12,79,2. Bundesliga,Regular Season - 17,FT,785,Karlsruher SC,180,FC Heidenheim,3,2
+719198,2021-12-17,79,2. Bundesliga,Regular Season - 18,FT,158,Fortuna Dusseldorf,189,SV Sandhausen,0,1
+719196,2021-12-17,79,2. Bundesliga,Regular Season - 18,FT,191,Holstein Kiel,186,FC St. Pauli,3,0
+719204,2021-12-18,79,2. Bundesliga,Regular Season - 18,FT,184,FC Ingolstadt 04,183,Dynamo Dresden,3,0
+719200,2021-12-18,79,2. Bundesliga,Regular Season - 18,FT,185,SC Paderborn 07,180,FC Heidenheim,1,2
+719201,2021-12-18,79,2. Bundesliga,Regular Season - 18,FT,190,Erzgebirge AUE,171,FC Nurnberg,1,3
+719197,2021-12-18,79,2. Bundesliga,Regular Season - 18,FT,175,Hamburger SV,174,FC Schalke 04,1,1
+719202,2021-12-19,79,2. Bundesliga,Regular Season - 18,FT,166,Hannover 96,162,Werder Bremen,1,4
+719203,2021-12-19,79,2. Bundesliga,Regular Season - 18,FT,177,Jahn Regensburg,181,SV Darmstadt 98,0,2
+719199,2021-12-19,79,2. Bundesliga,Regular Season - 18,FT,785,Karlsruher SC,1321,Hansa Rostock,2,2
+719212,2022-01-14,79,2. Bundesliga,Regular Season - 19,FT,183,Dynamo Dresden,175,Hamburger SV,1,1
+719213,2022-01-14,79,2. Bundesliga,Regular Season - 19,FT,1321,Hansa Rostock,166,Hannover 96,0,1
+719205,2022-01-15,79,2. Bundesliga,Regular Season - 19,FT,162,Werder Bremen,158,Fortuna Dusseldorf,3,0
+719210,2022-01-15,79,2. Bundesliga,Regular Season - 19,FT,171,FC Nurnberg,185,SC Paderborn 07,1,2
+719209,2022-01-15,79,2. Bundesliga,Regular Season - 19,FT,186,FC St. Pauli,190,Erzgebirge AUE,2,2
+719207,2022-01-15,79,2. Bundesliga,Regular Season - 19,FT,181,SV Darmstadt 98,785,Karlsruher SC,2,2
+719206,2022-01-16,79,2. Bundesliga,Regular Season - 19,FT,174,FC Schalke 04,191,Holstein Kiel,1,1
+719208,2022-01-16,79,2. Bundesliga,Regular Season - 19,FT,180,FC Heidenheim,184,FC Ingolstadt 04,2,1
+719211,2022-01-16,79,2. Bundesliga,Regular Season - 19,FT,189,SV Sandhausen,177,Jahn Regensburg,0,3
+719215,2022-01-21,79,2. Bundesliga,Regular Season - 20,FT,158,Fortuna Dusseldorf,171,FC Nurnberg,0,1
+719214,2022-01-21,79,2. Bundesliga,Regular Season - 20,FT,175,Hamburger SV,186,FC St. Pauli,2,1
+719222,2022-01-22,79,2. Bundesliga,Regular Season - 20,FT,184,FC Ingolstadt 04,181,SV Darmstadt 98,0,2
+719217,2022-01-22,79,2. Bundesliga,Regular Season - 20,FT,185,SC Paderborn 07,162,Werder Bremen,3,4
+719221,2022-01-22,79,2. Bundesliga,Regular Season - 20,FT,1321,Hansa Rostock,180,FC Heidenheim,0,0
+719218,2022-01-22,79,2. Bundesliga,Regular Season - 20,FT,190,Erzgebirge AUE,174,FC Schalke 04,0,5
+719219,2022-01-23,79,2. Bundesliga,Regular Season - 20,FT,166,Hannover 96,183,Dynamo Dresden,0,0
+719220,2022-01-23,79,2. Bundesliga,Regular Season - 20,FT,177,Jahn Regensburg,191,Holstein Kiel,1,2
+719229,2022-02-04,79,2. Bundesliga,Regular Season - 21,FT,171,FC Nurnberg,184,FC Ingolstadt 04,0,5
+719227,2022-02-04,79,2. Bundesliga,Regular Season - 21,FT,180,FC Heidenheim,166,Hannover 96,3,1
+719223,2022-02-05,79,2. Bundesliga,Regular Season - 21,FT,162,Werder Bremen,785,Karlsruher SC,2,1
+719224,2022-02-05,79,2. Bundesliga,Regular Season - 21,FT,174,FC Schalke 04,177,Jahn Regensburg,2,1
+719230,2022-02-05,79,2. Bundesliga,Regular Season - 21,FT,189,SV Sandhausen,190,Erzgebirge AUE,2,0
+719228,2022-02-05,79,2. Bundesliga,Regular Season - 21,FT,186,FC St. Pauli,185,SC Paderborn 07,2,2
+719226,2022-02-06,79,2. Bundesliga,Regular Season - 21,FT,181,SV Darmstadt 98,175,Hamburger SV,0,5
+719231,2022-02-06,79,2. Bundesliga,Regular Season - 21,FT,183,Dynamo Dresden,1321,Hansa Rostock,1,4
+719225,2022-02-06,79,2. Bundesliga,Regular Season - 21,FT,191,Holstein Kiel,158,Fortuna Dusseldorf,1,0
+719216,2022-02-08,79,2. Bundesliga,Regular Season - 20,FT,785,Karlsruher SC,189,SV Sandhausen,0,2
+719236,2022-02-11,79,2. Bundesliga,Regular Season - 22,FT,190,Erzgebirge AUE,191,Holstein Kiel,2,3
+719239,2022-02-11,79,2. Bundesliga,Regular Season - 22,FT,1321,Hansa Rostock,162,Werder Bremen,1,2
+719232,2022-02-12,79,2. Bundesliga,Regular Season - 22,FT,175,Hamburger SV,180,FC Heidenheim,2,0
+719235,2022-02-12,79,2. Bundesliga,Regular Season - 22,FT,185,SC Paderborn 07,183,Dynamo Dresden,0,0
+719234,2022-02-12,79,2. Bundesliga,Regular Season - 22,FT,785,Karlsruher SC,171,FC Nurnberg,4,1
+719238,2022-02-12,79,2. Bundesliga,Regular Season - 22,FT,177,Jahn Regensburg,186,FC St. Pauli,2,3
+719233,2022-02-13,79,2. Bundesliga,Regular Season - 22,FT,158,Fortuna Dusseldorf,174,FC Schalke 04,2,1
+719237,2022-02-13,79,2. Bundesliga,Regular Season - 22,FT,166,Hannover 96,181,SV Darmstadt 98,2,2
+719240,2022-02-13,79,2. Bundesliga,Regular Season - 22,FT,184,FC Ingolstadt 04,189,SV Sandhausen,0,0
+719242,2022-02-18,79,2. Bundesliga,Regular Season - 23,FT,174,FC Schalke 04,185,SC Paderborn 07,2,0
+719249,2022-02-18,79,2. Bundesliga,Regular Season - 23,FT,183,Dynamo Dresden,180,FC Heidenheim,1,1
+719241,2022-02-19,79,2. Bundesliga,Regular Season - 23,FT,162,Werder Bremen,184,FC Ingolstadt 04,1,1
+719248,2022-02-19,79,2. Bundesliga,Regular Season - 23,FT,189,SV Sandhausen,175,Hamburger SV,1,1
+719243,2022-02-19,79,2. Bundesliga,Regular Season - 23,FT,191,Holstein Kiel,785,Karlsruher SC,0,2
+719247,2022-02-19,79,2. Bundesliga,Regular Season - 23,FT,171,FC Nurnberg,177,Jahn Regensburg,2,0
+719244,2022-02-20,79,2. Bundesliga,Regular Season - 23,FT,158,Fortuna Dusseldorf,190,Erzgebirge AUE,3,1
+719245,2022-02-20,79,2. Bundesliga,Regular Season - 23,FT,181,SV Darmstadt 98,1321,Hansa Rostock,1,1
+719246,2022-02-20,79,2. Bundesliga,Regular Season - 23,FT,186,FC St. Pauli,166,Hannover 96,0,3
+719254,2022-02-25,79,2. Bundesliga,Regular Season - 24,FT,166,Hannover 96,191,Holstein Kiel,2,0
+719253,2022-02-25,79,2. Bundesliga,Regular Season - 24,FT,185,SC Paderborn 07,190,Erzgebirge AUE,3,3
+719258,2022-02-26,79,2. Bundesliga,Regular Season - 24,FT,184,FC Ingolstadt 04,186,FC St. Pauli,1,3
+719251,2022-02-26,79,2. Bundesliga,Regular Season - 24,FT,785,Karlsruher SC,174,FC Schalke 04,1,1
+719257,2022-02-26,79,2. Bundesliga,Regular Season - 24,FT,1321,Hansa Rostock,171,FC Nurnberg,0,2
+719256,2022-02-26,79,2. Bundesliga,Regular Season - 24,FT,183,Dynamo Dresden,181,SV Darmstadt 98,0,1
+719250,2022-02-27,79,2. Bundesliga,Regular Season - 24,FT,175,Hamburger SV,162,Werder Bremen,2,3
+719255,2022-02-27,79,2. Bundesliga,Regular Season - 24,FT,177,Jahn Regensburg,158,Fortuna Dusseldorf,0,0
+719252,2022-02-27,79,2. Bundesliga,Regular Season - 24,FT,180,FC Heidenheim,189,SV Sandhausen,1,1
+719263,2022-03-04,79,2. Bundesliga,Regular Season - 25,FT,181,SV Darmstadt 98,180,FC Heidenheim,3,2
+719261,2022-03-04,79,2. Bundesliga,Regular Season - 25,FT,191,Holstein Kiel,185,SC Paderborn 07,3,4
+719260,2022-03-05,79,2. Bundesliga,Regular Season - 25,FT,174,FC Schalke 04,1321,Hansa Rostock,3,4
+719264,2022-03-05,79,2. Bundesliga,Regular Season - 25,FT,186,FC St. Pauli,785,Karlsruher SC,3,1
+719267,2022-03-05,79,2. Bundesliga,Regular Season - 25,FT,189,SV Sandhausen,166,Hannover 96,3,1
+719265,2022-03-05,79,2. Bundesliga,Regular Season - 25,FT,171,FC Nurnberg,175,Hamburger SV,2,1
+719262,2022-03-06,79,2. Bundesliga,Regular Season - 25,FT,158,Fortuna Dusseldorf,184,FC Ingolstadt 04,3,0
+719259,2022-03-06,79,2. Bundesliga,Regular Season - 25,FT,162,Werder Bremen,183,Dynamo Dresden,2,1
+719266,2022-03-06,79,2. Bundesliga,Regular Season - 25,FT,190,Erzgebirge AUE,177,Jahn Regensburg,1,0
+719270,2022-03-11,79,2. Bundesliga,Regular Season - 26,FT,181,SV Darmstadt 98,189,SV Sandhausen,1,1
+719275,2022-03-11,79,2. Bundesliga,Regular Season - 26,FT,1321,Hansa Rostock,191,Holstein Kiel,3,2
+719274,2022-03-12,79,2. Bundesliga,Regular Season - 26,FT,183,Dynamo Dresden,186,FC St. Pauli,1,1
+719272,2022-03-12,79,2. Bundesliga,Regular Season - 26,FT,185,SC Paderborn 07,158,Fortuna Dusseldorf,1,1
+719271,2022-03-12,79,2. Bundesliga,Regular Season - 26,FT,180,FC Heidenheim,162,Werder Bremen,2,1
+719273,2022-03-13,79,2. Bundesliga,Regular Season - 26,FT,166,Hannover 96,171,FC Nurnberg,0,3
+719276,2022-03-13,79,2. Bundesliga,Regular Season - 26,FT,184,FC Ingolstadt 04,174,FC Schalke 04,0,3
+719269,2022-03-13,79,2. Bundesliga,Regular Season - 26,FT,785,Karlsruher SC,177,Jahn Regensburg,1,1
+719281,2022-03-18,79,2. Bundesliga,Regular Season - 27,FT,186,FC St. Pauli,180,FC Heidenheim,1,0
+719283,2022-03-18,79,2. Bundesliga,Regular Season - 27,FT,190,Erzgebirge AUE,785,Karlsruher SC,0,3
+719280,2022-03-19,79,2. Bundesliga,Regular Season - 27,FT,158,Fortuna Dusseldorf,175,Hamburger SV,1,1
+719278,2022-03-19,79,2. Bundesliga,Regular Season - 27,FT,174,FC Schalke 04,166,Hannover 96,2,1
+719285,2022-03-19,79,2. Bundesliga,Regular Season - 27,FT,189,SV Sandhausen,1321,Hansa Rostock,0,1
+719277,2022-03-19,79,2. Bundesliga,Regular Season - 27,FT,162,Werder Bremen,181,SV Darmstadt 98,1,0
+719282,2022-03-20,79,2. Bundesliga,Regular Season - 27,FT,171,FC Nurnberg,183,Dynamo Dresden,1,1
+719284,2022-03-20,79,2. Bundesliga,Regular Season - 27,FT,177,Jahn Regensburg,185,SC Paderborn 07,1,0
+719279,2022-03-20,79,2. Bundesliga,Regular Season - 27,FT,191,Holstein Kiel,184,FC Ingolstadt 04,1,0
+719292,2022-04-01,79,2. Bundesliga,Regular Season - 28,FT,183,Dynamo Dresden,174,FC Schalke 04,1,2
+719294,2022-04-01,79,2. Bundesliga,Regular Season - 28,FT,184,FC Ingolstadt 04,190,Erzgebirge AUE,3,2
+719291,2022-04-02,79,2. Bundesliga,Regular Season - 28,FT,166,Hannover 96,177,Jahn Regensburg,1,1
+719287,2022-04-02,79,2. Bundesliga,Regular Season - 28,FT,175,Hamburger SV,185,SC Paderborn 07,1,2
+719289,2022-04-02,79,2. Bundesliga,Regular Season - 28,FT,181,SV Darmstadt 98,191,Holstein Kiel,3,1
+719293,2022-04-02,79,2. Bundesliga,Regular Season - 28,FT,1321,Hansa Rostock,186,FC St. Pauli,1,0
+719286,2022-04-03,79,2. Bundesliga,Regular Season - 28,FT,162,Werder Bremen,189,SV Sandhausen,1,1
+719290,2022-04-03,79,2. Bundesliga,Regular Season - 28,FT,180,FC Heidenheim,171,FC Nurnberg,3,1
+719288,2022-04-03,79,2. Bundesliga,Regular Season - 28,FT,785,Karlsruher SC,158,Fortuna Dusseldorf,2,2
+719268,2022-04-05,79,2. Bundesliga,Regular Season - 26,FT,175,Hamburger SV,190,Erzgebirge AUE,4,0
+719297,2022-04-08,79,2. Bundesliga,Regular Season - 29,FT,158,Fortuna Dusseldorf,1321,Hansa Rostock,3,0
+719302,2022-04-08,79,2. Bundesliga,Regular Season - 29,FT,177,Jahn Regensburg,184,FC Ingolstadt 04,1,1
+719295,2022-04-09,79,2. Bundesliga,Regular Season - 29,FT,174,FC Schalke 04,180,FC Heidenheim,3,0
+719299,2022-04-09,79,2. Bundesliga,Regular Season - 29,FT,186,FC St. Pauli,162,Werder Bremen,1,1
+719301,2022-04-09,79,2. Bundesliga,Regular Season - 29,FT,190,Erzgebirge AUE,166,Hannover 96,1,3
+719300,2022-04-09,79,2. Bundesliga,Regular Season - 29,FT,171,FC Nurnberg,181,SV Darmstadt 98,3,1
+719298,2022-04-10,79,2. Bundesliga,Regular Season - 29,FT,185,SC Paderborn 07,785,Karlsruher SC,2,2
+719303,2022-04-10,79,2. Bundesliga,Regular Season - 29,FT,189,SV Sandhausen,183,Dynamo Dresden,2,1
+719296,2022-04-10,79,2. Bundesliga,Regular Season - 29,FT,191,Holstein Kiel,175,Hamburger SV,1,0
+719308,2022-04-16,79,2. Bundesliga,Regular Season - 30,FT,166,Hannover 96,158,Fortuna Dusseldorf,0,0
+719310,2022-04-16,79,2. Bundesliga,Regular Season - 30,FT,183,Dynamo Dresden,191,Holstein Kiel,0,0
+719309,2022-04-16,79,2. Bundesliga,Regular Season - 30,FT,189,SV Sandhausen,186,FC St. Pauli,1,1
+719305,2022-04-16,79,2. Bundesliga,Regular Season - 30,FT,175,Hamburger SV,785,Karlsruher SC,3,0
+719304,2022-04-17,79,2. Bundesliga,Regular Season - 30,FT,162,Werder Bremen,171,FC Nurnberg,1,1
+719307,2022-04-17,79,2. Bundesliga,Regular Season - 30,FT,180,FC Heidenheim,190,Erzgebirge AUE,0,2
+719306,2022-04-17,79,2. Bundesliga,Regular Season - 30,FT,181,SV Darmstadt 98,174,FC Schalke 04,2,5
+719312,2022-04-17,79,2. Bundesliga,Regular Season - 30,FT,184,FC Ingolstadt 04,185,SC Paderborn 07,0,1
+719311,2022-04-17,79,2. Bundesliga,Regular Season - 30,FT,1321,Hansa Rostock,177,Jahn Regensburg,1,1
+719315,2022-04-22,79,2. Bundesliga,Regular Season - 31,FT,158,Fortuna Dusseldorf,183,Dynamo Dresden,2,2
+719316,2022-04-22,79,2. Bundesliga,Regular Season - 31,FT,785,Karlsruher SC,184,FC Ingolstadt 04,2,2
+719313,2022-04-23,79,2. Bundesliga,Regular Season - 31,FT,174,FC Schalke 04,162,Werder Bremen,1,4
+719321,2022-04-23,79,2. Bundesliga,Regular Season - 31,FT,177,Jahn Regensburg,175,Hamburger SV,2,4
+719314,2022-04-23,79,2. Bundesliga,Regular Season - 31,FT,191,Holstein Kiel,180,FC Heidenheim,1,1
+719318,2022-04-23,79,2. Bundesliga,Regular Season - 31,FT,186,FC St. Pauli,181,SV Darmstadt 98,1,2
+719319,2022-04-24,79,2. Bundesliga,Regular Season - 31,FT,171,FC Nurnberg,189,SV Sandhausen,2,4
+719317,2022-04-24,79,2. Bundesliga,Regular Season - 31,FT,185,SC Paderborn 07,166,Hannover 96,3,0
+719320,2022-04-24,79,2. Bundesliga,Regular Season - 31,FT,190,Erzgebirge AUE,1321,Hansa Rostock,2,2
+719322,2022-04-29,79,2. Bundesliga,Regular Season - 32,FT,162,Werder Bremen,191,Holstein Kiel,2,3
+719326,2022-04-29,79,2. Bundesliga,Regular Season - 32,FT,166,Hannover 96,785,Karlsruher SC,2,0
+719324,2022-04-29,79,2. Bundesliga,Regular Season - 32,FT,180,FC Heidenheim,158,Fortuna Dusseldorf,1,3
+719325,2022-04-29,79,2. Bundesliga,Regular Season - 32,FT,186,FC St. Pauli,171,FC Nurnberg,1,1
+719327,2022-04-29,79,2. Bundesliga,Regular Season - 32,FT,189,SV Sandhausen,174,FC Schalke 04,1,2
+719328,2022-04-30,79,2. Bundesliga,Regular Season - 32,FT,183,Dynamo Dresden,177,Jahn Regensburg,1,1
+719330,2022-04-30,79,2. Bundesliga,Regular Season - 32,FT,184,FC Ingolstadt 04,175,Hamburger SV,0,4
+719329,2022-04-30,79,2. Bundesliga,Regular Season - 32,FT,1321,Hansa Rostock,185,SC Paderborn 07,0,0
+719323,2022-04-30,79,2. Bundesliga,Regular Season - 32,FT,181,SV Darmstadt 98,190,Erzgebirge AUE,6,0
+719334,2022-05-06,79,2. Bundesliga,Regular Season - 33,FT,158,Fortuna Dusseldorf,181,SV Darmstadt 98,2,1
+719336,2022-05-06,79,2. Bundesliga,Regular Season - 33,FT,185,SC Paderborn 07,189,SV Sandhausen,2,0
+719333,2022-05-07,79,2. Bundesliga,Regular Season - 33,FT,175,Hamburger SV,166,Hannover 96,2,1
+719338,2022-05-07,79,2. Bundesliga,Regular Season - 33,FT,177,Jahn Regensburg,180,FC Heidenheim,0,2
+719339,2022-05-07,79,2. Bundesliga,Regular Season - 33,FT,184,FC Ingolstadt 04,1321,Hansa Rostock,0,0
+719331,2022-05-07,79,2. Bundesliga,Regular Season - 33,FT,174,FC Schalke 04,186,FC St. Pauli,3,2
+719337,2022-05-08,79,2. Bundesliga,Regular Season - 33,FT,190,Erzgebirge AUE,162,Werder Bremen,0,3
+719332,2022-05-08,79,2. Bundesliga,Regular Season - 33,FT,191,Holstein Kiel,171,FC Nurnberg,3,0
+719335,2022-05-08,79,2. Bundesliga,Regular Season - 33,FT,785,Karlsruher SC,183,Dynamo Dresden,2,2
+719340,2022-05-15,79,2. Bundesliga,Regular Season - 34,FT,162,Werder Bremen,177,Jahn Regensburg,2,0
+719345,2022-05-15,79,2. Bundesliga,Regular Season - 34,FT,166,Hannover 96,184,FC Ingolstadt 04,3,2
+719344,2022-05-15,79,2. Bundesliga,Regular Season - 34,FT,171,FC Nurnberg,174,FC Schalke 04,1,2
+719342,2022-05-15,79,2. Bundesliga,Regular Season - 34,FT,180,FC Heidenheim,785,Karlsruher SC,2,0
+719341,2022-05-15,79,2. Bundesliga,Regular Season - 34,FT,181,SV Darmstadt 98,185,SC Paderborn 07,3,0
+719347,2022-05-15,79,2. Bundesliga,Regular Season - 34,FT,183,Dynamo Dresden,190,Erzgebirge AUE,0,1
+719343,2022-05-15,79,2. Bundesliga,Regular Season - 34,FT,186,FC St. Pauli,158,Fortuna Dusseldorf,2,0
+719346,2022-05-15,79,2. Bundesliga,Regular Season - 34,FT,189,SV Sandhausen,191,Holstein Kiel,3,1
+719348,2022-05-15,79,2. Bundesliga,Regular Season - 34,FT,1321,Hansa Rostock,175,Hamburger SV,2,3
+862224,2022-05-20,79,2. Bundesliga,Relegation Round,FT,745,FC Kaiserslautern,183,Dynamo Dresden,0,0
+862225,2022-05-24,79,2. Bundesliga,Relegation Round,FT,183,Dynamo Dresden,745,FC Kaiserslautern,0,2

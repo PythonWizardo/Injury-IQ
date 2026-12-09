@@ -1,0 +1,64 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+864324,2022-07-29,81,DFB Pokal,1st Round,FT,183,Dynamo Dresden,172,VfB Stuttgart,0,1
+864320,2022-07-29,81,DFB Pokal,1st Round,FT,12799,Kaan-Marienborn,171,FC Nurnberg,0,2
+864322,2022-07-29,81,DFB Pokal,1st Round,FT,12820,Neustrelitz,785,Karlsruher SC,0,8
+864334,2022-07-29,81,DFB Pokal,1st Round,FT,786,TSV 1860 Munich,165,Borussia Dortmund,0,3
+864325,2022-07-30,81,DFB Pokal,1st Round,FT,4266,Viktoria Berlin,176,Vfl Bochum,0,3
+864340,2022-07-30,81,DFB Pokal,1st Round,FT,12862,Straelen,186,FC St. Pauli,3,4
+864317,2022-07-30,81,DFB Pokal,1st Round,PEN,177,Jahn Regensburg,192,1. FC Köln,2,2
+864319,2022-07-30,81,DFB Pokal,1st Round,FT,1625,VfB Lubeck,1321,Hansa Rostock,1,0
+864327,2022-07-30,81,DFB Pokal,1st Round,FT,1660,SV Elversberg,168,Bayer Leverkusen,4,3
+864341,2022-07-30,81,DFB Pokal,1st Round,AET,9325,Bayreuth,175,Hamburger SV,1,3
+864331,2022-07-30,81,DFB Pokal,1st Round,FT,9330,Illertissen,180,FC Heidenheim,0,2
+864329,2022-07-30,81,DFB Pokal,1st Round,FT,17035,Einheit Wernigerode,185,SC Paderborn 07,0,10
+864345,2022-07-30,81,DFB Pokal,1st Round,FT,1325,Carl Zeiss Jena,161,VfL Wolfsburg,0,1
+864332,2022-07-30,81,DFB Pokal,1st Round,FT,1628,Kickers Offenbach,158,Fortuna Dusseldorf,1,4
+864346,2022-07-30,81,DFB Pokal,1st Round,FT,12868,Stuttgarter Kickers,178,SpVgg Greuther Furth,2,0
+864344,2022-07-31,81,DFB Pokal,1st Round,FT,1630,Bremer Sv,174,FC Schalke 04,0,5
+864328,2022-07-31,81,DFB Pokal,1st Round,FT,9345,Schwarz-Weiß Rehden,189,SV Sandhausen,0,4
+864335,2022-07-31,81,DFB Pokal,1st Round,AET,745,FC Kaiserslautern,160,SC Freiburg,1,2
+864330,2022-07-31,81,DFB Pokal,1st Round,FT,1650,SV Rodinghausen,167,1899 Hoffenheim,0,2
+864318,2022-07-31,81,DFB Pokal,1st Round,FT,12767,FV Engers 07,188,Arminia Bielefeld,1,7
+864336,2022-07-31,81,DFB Pokal,1st Round,FT,12822,Oberachern,163,Borussia Monchengladbach,1,9
+864321,2022-07-31,81,DFB Pokal,1st Round,FT,14524,Schott Mainz,166,Hannover 96,0,3
+864339,2022-07-31,81,DFB Pokal,1st Round,FT,14629,BW Lohne,170,FC Augsburg,0,4
+864342,2022-07-31,81,DFB Pokal,1st Round,FT,190,Erzgebirge AUE,164,FSV Mainz 05,0,3
+864333,2022-07-31,81,DFB Pokal,1st Round,PEN,744,Eintracht Braunschweig,159,Hertha Berlin,4,4
+864338,2022-07-31,81,DFB Pokal,1st Round,PEN,4268,Waldhof Mannheim,191,Holstein Kiel,0,0
+864337,2022-08-01,81,DFB Pokal,1st Round,FT,184,FC Ingolstadt 04,181,SV Darmstadt 98,0,3
+864343,2022-08-01,81,DFB Pokal,1st Round,FT,1320,Energie Cottbus,162,Werder Bremen,1,2
+864326,2022-08-01,81,DFB Pokal,1st Round,AET,1328,Chemnitzer FC,182,Union Berlin,1,2
+864348,2022-08-01,81,DFB Pokal,1st Round,FT,179,FC Magdeburg,169,Eintracht Frankfurt,0,4
+864323,2022-08-30,81,DFB Pokal,1st Round,FT,12878,Teutonia Ottensen,173,RB Leipzig,0,8
+864347,2022-08-31,81,DFB Pokal,1st Round,FT,1620,FC Viktoria Koln,157,Bayern Munich,0,5
+958525,2022-10-18,81,DFB Pokal,2nd Round,FT,173,RB Leipzig,175,Hamburger SV,4,0
+958518,2022-10-18,81,DFB Pokal,2nd Round,FT,1625,VfB Lubeck,164,FSV Mainz 05,0,3
+958521,2022-10-18,81,DFB Pokal,2nd Round,FT,4268,Waldhof Mannheim,171,FC Nurnberg,0,1
+958519,2022-10-18,81,DFB Pokal,2nd Round,FT,12868,Stuttgarter Kickers,169,Eintracht Frankfurt,0,2
+958528,2022-10-18,81,DFB Pokal,2nd Round,FT,167,1899 Hoffenheim,174,FC Schalke 04,5,1
+958533,2022-10-18,81,DFB Pokal,2nd Round,FT,181,SV Darmstadt 98,163,Borussia Monchengladbach,2,1
+958522,2022-10-18,81,DFB Pokal,2nd Round,FT,744,Eintracht Braunschweig,161,VfL Wolfsburg,1,2
+958520,2022-10-18,81,DFB Pokal,2nd Round,FT,1660,SV Elversberg,176,Vfl Bochum,0,1
+958524,2022-10-19,81,DFB Pokal,2nd Round,AET,160,SC Freiburg,186,FC St. Pauli,2,1
+958523,2022-10-19,81,DFB Pokal,2nd Round,FT,166,Hannover 96,165,Borussia Dortmund,0,2
+958530,2022-10-19,81,DFB Pokal,2nd Round,PEN,185,SC Paderborn 07,162,Werder Bremen,2,2
+958527,2022-10-19,81,DFB Pokal,2nd Round,PEN,189,SV Sandhausen,785,Karlsruher SC,2,2
+958526,2022-10-19,81,DFB Pokal,2nd Round,FT,170,FC Augsburg,157,Bayern Munich,2,5
+958529,2022-10-19,81,DFB Pokal,2nd Round,FT,172,VfB Stuttgart,188,Arminia Bielefeld,6,0
+958532,2022-10-19,81,DFB Pokal,2nd Round,FT,177,Jahn Regensburg,158,Fortuna Dusseldorf,0,3
+958531,2022-10-19,81,DFB Pokal,2nd Round,FT,182,Union Berlin,180,FC Heidenheim,2,0
+968255,2023-01-31,81,DFB Pokal,Round of 16,FT,185,SC Paderborn 07,172,VfB Stuttgart,1,2
+968256,2023-01-31,81,DFB Pokal,Round of 16,FT,182,Union Berlin,161,VfL Wolfsburg,2,1
+968260,2023-02-01,81,DFB Pokal,Round of 16,FT,173,RB Leipzig,167,1899 Hoffenheim,3,1
+968259,2023-02-01,81,DFB Pokal,Round of 16,FT,164,FSV Mainz 05,157,Bayern Munich,0,4
+968254,2023-02-07,81,DFB Pokal,Round of 16,FT,189,SV Sandhausen,160,SC Freiburg,0,2
+968257,2023-02-07,81,DFB Pokal,Round of 16,FT,169,Eintracht Frankfurt,181,SV Darmstadt 98,4,2
+968261,2023-02-08,81,DFB Pokal,Round of 16,PEN,171,FC Nurnberg,158,Fortuna Dusseldorf,1,1
+968258,2023-02-08,81,DFB Pokal,Round of 16,FT,176,Vfl Bochum,165,Borussia Dortmund,1,2
+1008960,2023-04-04,81,DFB Pokal,Quarter-finals,FT,169,Eintracht Frankfurt,182,Union Berlin,2,0
+1008961,2023-04-04,81,DFB Pokal,Quarter-finals,FT,157,Bayern Munich,160,SC Freiburg,1,2
+1008959,2023-04-05,81,DFB Pokal,Quarter-finals,FT,171,FC Nurnberg,172,VfB Stuttgart,0,1
+1008958,2023-04-05,81,DFB Pokal,Quarter-finals,FT,173,RB Leipzig,165,Borussia Dortmund,2,0
+1021522,2023-05-02,81,DFB Pokal,Semi-finals,FT,160,SC Freiburg,173,RB Leipzig,1,5
+1021523,2023-05-03,81,DFB Pokal,Semi-finals,FT,172,VfB Stuttgart,169,Eintracht Frankfurt,2,3
+1025223,2023-06-03,81,DFB Pokal,Final,FT,173,RB Leipzig,169,Eintracht Frankfurt,2,0

@@ -1,0 +1,215 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+1034678,2023-06-27,2,UEFA Champions League,Preliminary Round,FT,3345,Atlètic Club d'Escaldes,579,Buducnost Podgorica,0,3
+1034679,2023-06-27,2,UEFA Champions League,Preliminary Round,FT,700,Tre Penne,276,Breidablik,1,7
+1042850,2023-06-30,2,UEFA Champions League,Preliminary Round,FT,579,Buducnost Podgorica,276,Breidablik,0,5
+1036636,2023-07-11,2,UEFA Champions League,1st Qualifying Round,FT,2276,FC Urartu,588,Zrinjski,0,1
+1036626,2023-07-11,2,UEFA Champions League,1st Qualifying Round,FT,667,Lincoln Red Imps FC,556,Qarabag,1,2
+1036618,2023-07-11,2,UEFA Champions League,1st Qualifying Round,FT,586,FK Zalgiris Vilnius,4346,Struga,0,0
+1036622,2023-07-11,2,UEFA Champions League,1st Qualifying Round,FT,677,Olimpija Ljubljana,4153,Valmiera / BSS,2,1
+1036628,2023-07-11,2,UEFA Champions League,1st Qualifying Round,FT,3491,Raków Częstochowa,687,Flora Tallinn,1,0
+1036634,2023-07-11,2,UEFA Champions League,1st Qualifying Round,FT,4626,Hamrun Spartans,4195,Maccabi Haifa,0,4
+1047017,2023-07-11,2,UEFA Champions League,1st Qualifying Round,FT,652,Shamrock Rovers,276,Breidablik,0,1
+1036620,2023-07-11,2,UEFA Champions League,1st Qualifying Round,FT,701,KI Klaksvik,651,Ferencvarosi TC,0,0
+1036638,2023-07-11,2,UEFA Champions League,1st Qualifying Round,FT,708,Partizani,388,Bate Borisov,1,1
+1036616,2023-07-11,2,UEFA Champions League,1st Qualifying Round,FT,12733,Ballkani,566,Ludogorets,2,0
+1036640,2023-07-12,2,UEFA Champions League,1st Qualifying Round,FT,562,FC Astana,2262,Dinamo Tbilisi,1,1
+1036624,2023-07-12,2,UEFA Champions League,1st Qualifying Round,FT,649,HJK Helsinki,5354,Larne,1,0
+1036614,2023-07-12,2,UEFA Champions League,1st Qualifying Round,FT,367,BK Hacken,354,The New Saints,3,1
+1036632,2023-07-12,2,UEFA Champions League,1st Qualifying Round,FT,2596,Farul Constanta,568,Sheriff Tiraspol,1,0
+1036630,2023-07-12,2,UEFA Champions League,1st Qualifying Round,FT,656,Slovan Bratislava,11907,Swift Hesperange,1,1
+1036619,2023-07-18,2,UEFA Champions League,1st Qualifying Round,FT,4346,Struga,586,FK Zalgiris Vilnius,1,2
+1036633,2023-07-18,2,UEFA Champions League,1st Qualifying Round,AET,568,Sheriff Tiraspol,2596,Farul Constanta,3,0
+1036629,2023-07-18,2,UEFA Champions League,1st Qualifying Round,FT,687,Flora Tallinn,3491,Raków Częstochowa,0,3
+1036635,2023-07-18,2,UEFA Champions League,1st Qualifying Round,FT,4195,Maccabi Haifa,4626,Hamrun Spartans,2,1
+1036615,2023-07-18,2,UEFA Champions League,1st Qualifying Round,FT,354,The New Saints,367,BK Hacken,0,2
+1036639,2023-07-18,2,UEFA Champions League,1st Qualifying Round,FT,388,Bate Borisov,708,Partizani,2,0
+1036637,2023-07-18,2,UEFA Champions League,1st Qualifying Round,PEN,588,Zrinjski,2276,FC Urartu,2,3
+1047018,2023-07-18,2,UEFA Champions League,1st Qualifying Round,FT,276,Breidablik,652,Shamrock Rovers,2,1
+1036623,2023-07-19,2,UEFA Champions League,1st Qualifying Round,FT,4153,Valmiera / BSS,677,Olimpija Ljubljana,1,2
+1036627,2023-07-19,2,UEFA Champions League,1st Qualifying Round,FT,556,Qarabag,667,Lincoln Red Imps FC,4,0
+1036621,2023-07-19,2,UEFA Champions League,1st Qualifying Round,FT,651,Ferencvarosi TC,701,KI Klaksvik,0,3
+1036641,2023-07-19,2,UEFA Champions League,1st Qualifying Round,FT,2262,Dinamo Tbilisi,562,FC Astana,1,2
+1036617,2023-07-19,2,UEFA Champions League,1st Qualifying Round,FT,566,Ludogorets,12733,Ballkani,4,0
+1036631,2023-07-19,2,UEFA Champions League,1st Qualifying Round,FT,11907,Swift Hesperange,656,Slovan Bratislava,0,2
+1036625,2023-07-19,2,UEFA Champions League,1st Qualifying Round,AET,5354,Larne,649,HJK Helsinki,2,2
+1074580,2023-07-25,2,UEFA Champions League,2nd Qualifying Round,FT,586,FK Zalgiris Vilnius,645,Galatasaray,2,2
+1074592,2023-07-25,2,UEFA Champions League,2nd Qualifying Round,FT,649,HJK Helsinki,329,Molde,1,0
+1074582,2023-07-25,2,UEFA Champions League,2nd Qualifying Round,FT,620,Dinamo Zagreb,562,FC Astana,4,0
+1037423,2023-07-25,2,UEFA Champions League,2nd Qualifying Round,FT,3623,Dnipro-1,617,Panathinaikos,1,3
+1037425,2023-07-25,2,UEFA Champions League,2nd Qualifying Round,FT,2184,Servette FC,742,Genk,1,1
+1074584,2023-07-25,2,UEFA Champions League,2nd Qualifying Round,FT,588,Zrinjski,656,Slovan Bratislava,0,1
+1074586,2023-07-25,2,UEFA Champions League,2nd Qualifying Round,FT,276,Breidablik,400,FC Copenhagen,0,2
+1074596,2023-07-26,2,UEFA Champions League,2nd Qualifying Round,FT,568,Sheriff Tiraspol,4195,Maccabi Haifa,1,0
+1074594,2023-07-26,2,UEFA Champions League,2nd Qualifying Round,FT,3408,Aris,388,Bate Borisov,6,2
+1074598,2023-07-26,2,UEFA Champions League,2nd Qualifying Round,FT,3491,Raków Częstochowa,556,Qarabag,3,2
+1074588,2023-07-26,2,UEFA Champions League,2nd Qualifying Round,FT,566,Ludogorets,677,Olimpija Ljubljana,1,1
+1074590,2023-07-26,2,UEFA Champions League,2nd Qualifying Round,FT,701,KI Klaksvik,367,BK Hacken,0,0
+1037424,2023-08-01,2,UEFA Champions League,2nd Qualifying Round,FT,617,Panathinaikos,3623,Dnipro-1,2,2
+1074595,2023-08-01,2,UEFA Champions League,2nd Qualifying Round,FT,388,Bate Borisov,3408,Aris,3,5
+1074589,2023-08-01,2,UEFA Champions League,2nd Qualifying Round,FT,677,Olimpija Ljubljana,566,Ludogorets,2,1
+1074585,2023-08-01,2,UEFA Champions League,2nd Qualifying Round,FT,656,Slovan Bratislava,588,Zrinjski,2,2
+1074583,2023-08-02,2,UEFA Champions League,2nd Qualifying Round,FT,562,FC Astana,620,Dinamo Zagreb,0,2
+1074599,2023-08-02,2,UEFA Champions League,2nd Qualifying Round,FT,556,Qarabag,3491,Raków Częstochowa,1,1
+1074593,2023-08-02,2,UEFA Champions League,2nd Qualifying Round,FT,329,Molde,649,HJK Helsinki,2,0
+1074591,2023-08-02,2,UEFA Champions League,2nd Qualifying Round,PEN,367,BK Hacken,701,KI Klaksvik,3,3
+1037426,2023-08-02,2,UEFA Champions League,2nd Qualifying Round,PEN,742,Genk,2184,Servette FC,2,2
+1074597,2023-08-02,2,UEFA Champions League,2nd Qualifying Round,AET,4195,Maccabi Haifa,568,Sheriff Tiraspol,4,1
+1074587,2023-08-02,2,UEFA Champions League,2nd Qualifying Round,FT,400,FC Copenhagen,276,Breidablik,6,3
+1074581,2023-08-02,2,UEFA Champions League,2nd Qualifying Round,FT,645,Galatasaray,586,FK Zalgiris Vilnius,1,0
+1104353,2023-08-08,2,UEFA Champions League,3rd Qualifying Round,FT,400,FC Copenhagen,628,Sparta Praha,0,0
+1104345,2023-08-08,2,UEFA Champions League,3rd Qualifying Round,FT,3491,Raków Częstochowa,3408,Aris,2,1
+1094648,2023-08-08,2,UEFA Champions League,3rd Qualifying Round,FT,197,PSV Eindhoven,637,Sturm Graz,4,1
+1104355,2023-08-08,2,UEFA Champions League,3rd Qualifying Round,FT,701,KI Klaksvik,329,Molde,2,1
+1094646,2023-08-08,2,UEFA Champions League,3rd Qualifying Round,FT,217,SC Braga,2646,TSC Backa Topola,3,0
+1104351,2023-08-08,2,UEFA Champions League,3rd Qualifying Round,FT,677,Olimpija Ljubljana,645,Galatasaray,0,3
+1102897,2023-08-09,2,UEFA Champions League,3rd Qualifying Round,FT,617,Panathinaikos,81,Marseille,1,0
+1104347,2023-08-09,2,UEFA Champions League,3rd Qualifying Round,FT,656,Slovan Bratislava,4195,Maccabi Haifa,1,2
+1104357,2023-08-09,2,UEFA Champions League,3rd Qualifying Round,FT,257,Rangers,2184,Servette FC,2,1
+1104356,2023-08-15,2,UEFA Champions League,3rd Qualifying Round,AET,329,Molde,701,KI Klaksvik,2,0
+1104354,2023-08-15,2,UEFA Champions League,3rd Qualifying Round,PEN,628,Sparta Praha,400,FC Copenhagen,3,3
+1104346,2023-08-15,2,UEFA Champions League,3rd Qualifying Round,FT,3408,Aris,3491,Raków Częstochowa,0,1
+1104348,2023-08-15,2,UEFA Champions League,3rd Qualifying Round,FT,4195,Maccabi Haifa,656,Slovan Bratislava,3,1
+1104350,2023-08-15,2,UEFA Champions League,3rd Qualifying Round,FT,620,Dinamo Zagreb,575,AEK Athens FC,1,2
+1104352,2023-08-15,2,UEFA Champions League,3rd Qualifying Round,FT,645,Galatasaray,677,Olimpija Ljubljana,1,0
+1094647,2023-08-15,2,UEFA Champions League,3rd Qualifying Round,FT,2646,TSC Backa Topola,217,SC Braga,1,4
+1094649,2023-08-15,2,UEFA Champions League,3rd Qualifying Round,FT,637,Sturm Graz,197,PSV Eindhoven,1,3
+1104358,2023-08-15,2,UEFA Champions League,3rd Qualifying Round,FT,2184,Servette FC,257,Rangers,1,1
+1102898,2023-08-15,2,UEFA Champions League,3rd Qualifying Round,PEN,81,Marseille,617,Panathinaikos,2,1
+1104349,2023-08-19,2,UEFA Champions League,3rd Qualifying Round,FT,575,AEK Athens FC,620,Dinamo Zagreb,2,2
+1119326,2023-08-22,2,UEFA Champions League,Play-offs,FT,257,Rangers,197,PSV Eindhoven,2,2
+1121330,2023-08-22,2,UEFA Champions League,Play-offs,FT,740,Antwerp,575,AEK Athens FC,1,0
+1119328,2023-08-22,2,UEFA Champions League,Play-offs,FT,3491,Raków Częstochowa,400,FC Copenhagen,0,1
+1119332,2023-08-23,2,UEFA Champions League,Play-offs,FT,217,SC Braga,617,Panathinaikos,2,1
+1119334,2023-08-23,2,UEFA Champions League,Play-offs,FT,329,Molde,645,Galatasaray,2,3
+1119330,2023-08-23,2,UEFA Champions League,Play-offs,FT,4195,Maccabi Haifa,565,BSC Young Boys,0,0
+1119331,2023-08-29,2,UEFA Champions League,Play-offs,FT,565,BSC Young Boys,4195,Maccabi Haifa,3,0
+1119333,2023-08-29,2,UEFA Champions League,Play-offs,FT,617,Panathinaikos,217,SC Braga,0,1
+1119335,2023-08-29,2,UEFA Champions League,Play-offs,FT,645,Galatasaray,329,Molde,2,1
+1119327,2023-08-30,2,UEFA Champions League,Play-offs,FT,197,PSV Eindhoven,257,Rangers,5,1
+1119329,2023-08-30,2,UEFA Champions League,Play-offs,FT,400,FC Copenhagen,3491,Raków Częstochowa,1,1
+1121331,2023-08-30,2,UEFA Champions League,Play-offs,FT,575,AEK Athens FC,740,Antwerp,1,2
+1126144,2023-09-19,2,UEFA Champions League,Group F - 1,FT,489,AC Milan,34,Newcastle,0,0
+1126145,2023-09-19,2,UEFA Champions League,Group G - 1,FT,565,BSC Young Boys,173,RB Leipzig,1,3
+1126149,2023-09-19,2,UEFA Champions League,Group G - 1,FT,50,Manchester City,598,FK Crvena Zvezda,3,1
+1126148,2023-09-19,2,UEFA Champions League,Group F - 1,FT,85,Paris Saint Germain,165,Borussia Dortmund,2,0
+1126146,2023-09-19,2,UEFA Champions League,Group E - 1,FT,209,Feyenoord,247,Celtic,2,0
+1126147,2023-09-19,2,UEFA Champions League,Group E - 1,FT,487,Lazio,530,Atletico Madrid,1,1
+1126150,2023-09-19,2,UEFA Champions League,Group H - 1,FT,529,Barcelona,740,Antwerp,5,0
+1126151,2023-09-19,2,UEFA Champions League,Group H - 1,FT,550,Shakhtar Donetsk,212,FC Porto,1,3
+1126153,2023-09-20,2,UEFA Champions League,Group C - 1,FT,541,Real Madrid,182,Union Berlin,1,0
+1126152,2023-09-20,2,UEFA Champions League,Group A - 1,FT,645,Galatasaray,400,FC Copenhagen,2,2
+1126156,2023-09-20,2,UEFA Champions League,Group B - 1,FT,42,Arsenal,197,PSV Eindhoven,4,0
+1126154,2023-09-20,2,UEFA Champions League,Group A - 1,FT,157,Bayern Munich,33,Manchester United,4,3
+1126158,2023-09-20,2,UEFA Champions League,Group D - 1,FT,211,Benfica,571,Red Bull Salzburg,0,2
+1126157,2023-09-20,2,UEFA Champions League,Group C - 1,FT,217,SC Braga,492,Napoli,1,2
+1126155,2023-09-20,2,UEFA Champions League,Group B - 1,FT,536,Sevilla,116,Lens,1,1
+1126159,2023-09-20,2,UEFA Champions League,Group D - 1,FT,548,Real Sociedad,505,Inter,1,1
+1126160,2023-10-03,2,UEFA Champions League,Group C - 2,FT,182,Union Berlin,217,SC Braga,2,3
+1126161,2023-10-03,2,UEFA Champions League,Group D - 2,FT,571,Red Bull Salzburg,548,Real Sociedad,0,2
+1126162,2023-10-03,2,UEFA Champions League,Group A - 2,FT,33,Manchester United,645,Galatasaray,2,3
+1126164,2023-10-03,2,UEFA Champions League,Group B - 2,FT,116,Lens,42,Arsenal,2,1
+1126165,2023-10-03,2,UEFA Champions League,Group B - 2,FT,197,PSV Eindhoven,536,Sevilla,2,2
+1126163,2023-10-03,2,UEFA Champions League,Group A - 2,FT,400,FC Copenhagen,157,Bayern Munich,1,2
+1126166,2023-10-03,2,UEFA Champions League,Group C - 2,FT,492,Napoli,541,Real Madrid,2,3
+1126167,2023-10-03,2,UEFA Champions League,Group D - 2,FT,505,Inter,211,Benfica,1,0
+1126168,2023-10-04,2,UEFA Champions League,Group E - 2,FT,530,Atletico Madrid,209,Feyenoord,3,2
+1126169,2023-10-04,2,UEFA Champions League,Group H - 2,FT,740,Antwerp,550,Shakhtar Donetsk,2,3
+1126172,2023-10-04,2,UEFA Champions League,Group F - 2,FT,34,Newcastle,85,Paris Saint Germain,4,1
+1126171,2023-10-04,2,UEFA Champions League,Group F - 2,FT,165,Borussia Dortmund,489,AC Milan,0,0
+1126173,2023-10-04,2,UEFA Champions League,Group G - 2,FT,173,RB Leipzig,50,Manchester City,1,3
+1126175,2023-10-04,2,UEFA Champions League,Group H - 2,FT,212,FC Porto,529,Barcelona,0,1
+1126170,2023-10-04,2,UEFA Champions League,Group E - 2,FT,247,Celtic,487,Lazio,1,2
+1126174,2023-10-04,2,UEFA Champions League,Group G - 2,FT,598,FK Crvena Zvezda,565,BSC Young Boys,2,2
+1126177,2023-10-24,2,UEFA Champions League,Group D - 3,FT,505,Inter,571,Red Bull Salzburg,2,1
+1126176,2023-10-24,2,UEFA Champions League,Group A - 3,FT,645,Galatasaray,157,Bayern Munich,1,3
+1126178,2023-10-24,2,UEFA Champions League,Group A - 3,FT,33,Manchester United,400,FC Copenhagen,1,0
+1126179,2023-10-24,2,UEFA Champions League,Group B - 3,FT,116,Lens,197,PSV Eindhoven,1,1
+1126182,2023-10-24,2,UEFA Champions League,Group C - 3,FT,182,Union Berlin,492,Napoli,0,1
+1126183,2023-10-24,2,UEFA Champions League,Group D - 3,FT,211,Benfica,548,Real Sociedad,0,1
+1126181,2023-10-24,2,UEFA Champions League,Group C - 3,FT,217,SC Braga,541,Real Madrid,1,2
+1126180,2023-10-24,2,UEFA Champions League,Group B - 3,FT,536,Sevilla,42,Arsenal,1,2
+1126184,2023-10-25,2,UEFA Champions League,Group E - 3,FT,209,Feyenoord,487,Lazio,3,1
+1126185,2023-10-25,2,UEFA Champions League,Group H - 3,FT,529,Barcelona,550,Shakhtar Donetsk,2,1
+1126188,2023-10-25,2,UEFA Champions League,Group F - 3,FT,34,Newcastle,165,Borussia Dortmund,0,1
+1126187,2023-10-25,2,UEFA Champions League,Group F - 3,FT,85,Paris Saint Germain,489,AC Milan,3,0
+1126189,2023-10-25,2,UEFA Champions League,Group G - 3,FT,173,RB Leipzig,598,FK Crvena Zvezda,3,1
+1126186,2023-10-25,2,UEFA Champions League,Group E - 3,FT,247,Celtic,530,Atletico Madrid,2,2
+1126190,2023-10-25,2,UEFA Champions League,Group G - 3,FT,565,BSC Young Boys,50,Manchester City,1,3
+1126191,2023-10-25,2,UEFA Champions League,Group H - 3,FT,740,Antwerp,212,FC Porto,1,4
+1126192,2023-11-07,2,UEFA Champions League,Group F - 4,FT,165,Borussia Dortmund,34,Newcastle,2,0
+1126193,2023-11-07,2,UEFA Champions League,Group H - 4,FT,550,Shakhtar Donetsk,529,Barcelona,1,0
+1126197,2023-11-07,2,UEFA Champions League,Group G - 4,FT,50,Manchester City,565,BSC Young Boys,3,0
+1126199,2023-11-07,2,UEFA Champions League,Group H - 4,FT,212,FC Porto,740,Antwerp,2,0
+1126195,2023-11-07,2,UEFA Champions League,Group E - 4,FT,487,Lazio,209,Feyenoord,1,0
+1126196,2023-11-07,2,UEFA Champions League,Group F - 4,FT,489,AC Milan,85,Paris Saint Germain,2,1
+1126194,2023-11-07,2,UEFA Champions League,Group E - 4,FT,530,Atletico Madrid,247,Celtic,6,0
+1126198,2023-11-07,2,UEFA Champions League,Group G - 4,FT,598,FK Crvena Zvezda,173,RB Leipzig,1,2
+1126200,2023-11-08,2,UEFA Champions League,Group C - 4,FT,492,Napoli,182,Union Berlin,1,1
+1126201,2023-11-08,2,UEFA Champions League,Group D - 4,FT,548,Real Sociedad,211,Benfica,3,1
+1126204,2023-11-08,2,UEFA Champions League,Group B - 4,FT,42,Arsenal,536,Sevilla,2,0
+1126202,2023-11-08,2,UEFA Champions League,Group A - 4,FT,157,Bayern Munich,645,Galatasaray,2,1
+1126205,2023-11-08,2,UEFA Champions League,Group B - 4,FT,197,PSV Eindhoven,116,Lens,1,0
+1126203,2023-11-08,2,UEFA Champions League,Group A - 4,FT,400,FC Copenhagen,33,Manchester United,4,3
+1126206,2023-11-08,2,UEFA Champions League,Group C - 4,FT,541,Real Madrid,217,SC Braga,3,0
+1126207,2023-11-08,2,UEFA Champions League,Group D - 4,FT,571,Red Bull Salzburg,505,Inter,0,1
+1126208,2023-11-28,2,UEFA Champions League,Group E - 5,FT,487,Lazio,247,Celtic,2,0
+1126209,2023-11-28,2,UEFA Champions League,Group H - 5,FT,550,Shakhtar Donetsk,740,Antwerp,1,0
+1126213,2023-11-28,2,UEFA Champions League,Group G - 5,FT,50,Manchester City,173,RB Leipzig,3,2
+1126211,2023-11-28,2,UEFA Champions League,Group F - 5,FT,85,Paris Saint Germain,34,Newcastle,1,1
+1126210,2023-11-28,2,UEFA Champions League,Group E - 5,FT,209,Feyenoord,530,Atletico Madrid,1,3
+1126212,2023-11-28,2,UEFA Champions League,Group F - 5,FT,489,AC Milan,165,Borussia Dortmund,1,3
+1126215,2023-11-28,2,UEFA Champions League,Group H - 5,FT,529,Barcelona,212,FC Porto,2,1
+1126214,2023-11-28,2,UEFA Champions League,Group G - 5,FT,565,BSC Young Boys,598,FK Crvena Zvezda,2,0
+1126217,2023-11-29,2,UEFA Champions League,Group B - 5,FT,536,Sevilla,197,PSV Eindhoven,2,3
+1126216,2023-11-29,2,UEFA Champions League,Group A - 5,FT,645,Galatasaray,33,Manchester United,3,3
+1126219,2023-11-29,2,UEFA Champions League,Group B - 5,FT,42,Arsenal,116,Lens,6,0
+1126218,2023-11-29,2,UEFA Champions League,Group A - 5,FT,157,Bayern Munich,400,FC Copenhagen,0,0
+1126222,2023-11-29,2,UEFA Champions League,Group D - 5,FT,211,Benfica,505,Inter,3,3
+1126221,2023-11-29,2,UEFA Champions League,Group C - 5,FT,217,SC Braga,182,Union Berlin,1,1
+1126220,2023-11-29,2,UEFA Champions League,Group C - 5,FT,541,Real Madrid,492,Napoli,4,2
+1126223,2023-11-29,2,UEFA Champions League,Group D - 5,FT,548,Real Sociedad,571,Red Bull Salzburg,0,0
+1126224,2023-12-12,2,UEFA Champions League,Group B - 6,FT,116,Lens,536,Sevilla,2,1
+1126225,2023-12-12,2,UEFA Champions League,Group B - 6,FT,197,PSV Eindhoven,42,Arsenal,1,1
+1126226,2023-12-12,2,UEFA Champions League,Group A - 6,FT,33,Manchester United,157,Bayern Munich,0,1
+1126229,2023-12-12,2,UEFA Champions League,Group C - 6,FT,182,Union Berlin,541,Real Madrid,2,3
+1126227,2023-12-12,2,UEFA Champions League,Group A - 6,FT,400,FC Copenhagen,645,Galatasaray,1,0
+1126228,2023-12-12,2,UEFA Champions League,Group C - 6,FT,492,Napoli,217,SC Braga,2,0
+1126230,2023-12-12,2,UEFA Champions League,Group D - 6,FT,505,Inter,548,Real Sociedad,0,0
+1126231,2023-12-12,2,UEFA Champions League,Group D - 6,FT,571,Red Bull Salzburg,211,Benfica,1,3
+1126232,2023-12-13,2,UEFA Champions League,Group G - 6,FT,173,RB Leipzig,565,BSC Young Boys,2,1
+1126233,2023-12-13,2,UEFA Champions League,Group G - 6,FT,598,FK Crvena Zvezda,50,Manchester City,2,3
+1126237,2023-12-13,2,UEFA Champions League,Group F - 6,FT,34,Newcastle,489,AC Milan,1,2
+1126236,2023-12-13,2,UEFA Champions League,Group F - 6,FT,165,Borussia Dortmund,85,Paris Saint Germain,1,1
+1126238,2023-12-13,2,UEFA Champions League,Group H - 6,FT,212,FC Porto,550,Shakhtar Donetsk,5,3
+1126235,2023-12-13,2,UEFA Champions League,Group E - 6,FT,247,Celtic,209,Feyenoord,2,1
+1126234,2023-12-13,2,UEFA Champions League,Group E - 6,FT,530,Atletico Madrid,487,Lazio,2,0
+1126239,2023-12-13,2,UEFA Champions League,Group H - 6,FT,740,Antwerp,529,Barcelona,3,2
+1149512,2024-02-13,2,UEFA Champions League,Round of 16,FT,173,RB Leipzig,541,Real Madrid,0,1
+1149510,2024-02-13,2,UEFA Champions League,Round of 16,FT,400,FC Copenhagen,50,Manchester City,1,3
+1149514,2024-02-14,2,UEFA Champions League,Round of 16,FT,85,Paris Saint Germain,548,Real Sociedad,2,0
+1149516,2024-02-14,2,UEFA Champions League,Round of 16,FT,487,Lazio,157,Bayern Munich,1,0
+1149520,2024-02-20,2,UEFA Champions League,Round of 16,FT,197,PSV Eindhoven,165,Borussia Dortmund,1,1
+1149518,2024-02-20,2,UEFA Champions League,Round of 16,FT,505,Inter,530,Atletico Madrid,1,0
+1149522,2024-02-21,2,UEFA Champions League,Round of 16,FT,212,FC Porto,42,Arsenal,1,0
+1149524,2024-02-21,2,UEFA Champions League,Round of 16,FT,492,Napoli,529,Barcelona,1,1
+1149517,2024-03-05,2,UEFA Champions League,Round of 16,FT,157,Bayern Munich,487,Lazio,3,0
+1149515,2024-03-05,2,UEFA Champions League,Round of 16,FT,548,Real Sociedad,85,Paris Saint Germain,1,2
+1149511,2024-03-06,2,UEFA Champions League,Round of 16,FT,50,Manchester City,400,FC Copenhagen,3,1
+1149513,2024-03-06,2,UEFA Champions League,Round of 16,FT,541,Real Madrid,173,RB Leipzig,1,1
+1149523,2024-03-12,2,UEFA Champions League,Round of 16,PEN,42,Arsenal,212,FC Porto,1,0
+1149525,2024-03-12,2,UEFA Champions League,Round of 16,FT,529,Barcelona,492,Napoli,3,1
+1149521,2024-03-13,2,UEFA Champions League,Round of 16,FT,165,Borussia Dortmund,197,PSV Eindhoven,2,0
+1149519,2024-03-13,2,UEFA Champions League,Round of 16,PEN,530,Atletico Madrid,505,Inter,2,1
+1184777,2024-04-09,2,UEFA Champions League,Quarter-finals,FT,42,Arsenal,157,Bayern Munich,2,2
+1184779,2024-04-09,2,UEFA Champions League,Quarter-finals,FT,541,Real Madrid,50,Manchester City,3,3
+1184783,2024-04-10,2,UEFA Champions League,Quarter-finals,FT,85,Paris Saint Germain,529,Barcelona,2,3
+1184781,2024-04-10,2,UEFA Champions League,Quarter-finals,FT,530,Atletico Madrid,165,Borussia Dortmund,2,1
+1184782,2024-04-16,2,UEFA Champions League,Quarter-finals,FT,165,Borussia Dortmund,530,Atletico Madrid,4,2
+1184784,2024-04-16,2,UEFA Champions League,Quarter-finals,FT,529,Barcelona,85,Paris Saint Germain,1,4
+1184780,2024-04-17,2,UEFA Champions League,Quarter-finals,PEN,50,Manchester City,541,Real Madrid,1,1
+1184778,2024-04-17,2,UEFA Champions League,Quarter-finals,FT,157,Bayern Munich,42,Arsenal,1,0
+1196543,2024-04-30,2,UEFA Champions League,Semi-finals,FT,157,Bayern Munich,541,Real Madrid,2,2
+1196501,2024-05-01,2,UEFA Champions League,Semi-finals,FT,165,Borussia Dortmund,85,Paris Saint Germain,1,0
+1196502,2024-05-07,2,UEFA Champions League,Semi-finals,FT,85,Paris Saint Germain,165,Borussia Dortmund,0,1
+1196544,2024-05-08,2,UEFA Champions League,Semi-finals,FT,541,Real Madrid,157,Bayern Munich,2,1
+1199389,2024-06-01,2,UEFA Champions League,Final,FT,165,Borussia Dortmund,541,Real Madrid,0,2

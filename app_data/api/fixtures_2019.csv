@@ -307,3 +307,446 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 209219,2020-06-27,78,Bundesliga,Regular Season - 34,FT,182,Union Berlin,158,Fortuna Dusseldorf,3,0
 566788,2020-07-02,78,Bundesliga,Relegation Round,FT,162,Werder Bremen,180,FC Heidenheim,0,0
 566789,2020-07-06,78,Bundesliga,Relegation Round,FT,180,FC Heidenheim,162,Werder Bremen,2,2
+209220,2019-07-26,79,2. Bundesliga,Regular Season - 1,FT,172,VfB Stuttgart,166,Hannover 96,2,1
+209221,2019-07-27,79,2. Bundesliga,Regular Season - 1,FT,183,Dynamo Dresden,171,FC Nurnberg,0,1
+209222,2019-07-27,79,2. Bundesliga,Regular Season - 1,FT,191,Holstein Kiel,189,SV Sandhausen,1,1
+209223,2019-07-27,79,2. Bundesliga,Regular Season - 1,FT,1324,VfL Osnabruck,180,FC Heidenheim,1,3
+209224,2019-07-28,79,2. Bundesliga,Regular Season - 1,FT,175,Hamburger SV,181,SV Darmstadt 98,1,1
+209225,2019-07-28,79,2. Bundesliga,Regular Season - 1,FT,177,Jahn Regensburg,176,Vfl Bochum,3,1
+209226,2019-07-28,79,2. Bundesliga,Regular Season - 1,FT,178,SpVgg Greuther Furth,190,Erzgebirge AUE,0,2
+209227,2019-07-28,79,2. Bundesliga,Regular Season - 1,FT,1319,SV Wehen,785,Karlsruher SC,1,2
+209228,2019-07-29,79,2. Bundesliga,Regular Season - 1,FT,188,Arminia Bielefeld,186,FC St. Pauli,1,1
+209229,2019-08-02,79,2. Bundesliga,Regular Season - 2,FT,176,Vfl Bochum,188,Arminia Bielefeld,3,3
+209230,2019-08-02,79,2. Bundesliga,Regular Season - 2,FT,189,SV Sandhausen,1324,VfL Osnabruck,0,1
+209231,2019-08-02,79,2. Bundesliga,Regular Season - 2,FT,186,FC St. Pauli,178,SpVgg Greuther Furth,1,3
+209232,2019-08-03,79,2. Bundesliga,Regular Season - 2,FT,785,Karlsruher SC,183,Dynamo Dresden,4,2
+209233,2019-08-03,79,2. Bundesliga,Regular Season - 2,FT,166,Hannover 96,177,Jahn Regensburg,1,1
+209234,2019-08-04,79,2. Bundesliga,Regular Season - 2,FT,180,FC Heidenheim,172,VfB Stuttgart,2,2
+209235,2019-08-04,79,2. Bundesliga,Regular Season - 2,FT,181,SV Darmstadt 98,191,Holstein Kiel,2,0
+209236,2019-08-04,79,2. Bundesliga,Regular Season - 2,FT,190,Erzgebirge AUE,1319,SV Wehen,3,2
+209237,2019-08-05,79,2. Bundesliga,Regular Season - 2,FT,171,FC Nurnberg,175,Hamburger SV,0,4
+209238,2019-08-16,79,2. Bundesliga,Regular Season - 3,FT,175,Hamburger SV,176,Vfl Bochum,1,0
+209239,2019-08-16,79,2. Bundesliga,Regular Season - 3,FT,189,SV Sandhausen,171,FC Nurnberg,3,2
+209240,2019-08-17,79,2. Bundesliga,Regular Season - 3,FT,172,VfB Stuttgart,186,FC St. Pauli,2,1
+209241,2019-08-17,79,2. Bundesliga,Regular Season - 3,FT,188,Arminia Bielefeld,190,Erzgebirge AUE,3,1
+209242,2019-08-17,79,2. Bundesliga,Regular Season - 3,FT,1319,SV Wehen,166,Hannover 96,0,3
+209245,2019-08-18,79,2. Bundesliga,Regular Season - 3,FT,178,SpVgg Greuther Furth,177,Jahn Regensburg,1,0
+209244,2019-08-18,79,2. Bundesliga,Regular Season - 3,FT,183,Dynamo Dresden,180,FC Heidenheim,2,1
+209243,2019-08-18,79,2. Bundesliga,Regular Season - 3,FT,191,Holstein Kiel,785,Karlsruher SC,2,1
+209246,2019-08-19,79,2. Bundesliga,Regular Season - 3,FT,1324,VfL Osnabruck,181,SV Darmstadt 98,4,0
+209247,2019-08-23,79,2. Bundesliga,Regular Season - 4,FT,181,SV Darmstadt 98,183,Dynamo Dresden,0,0
+209248,2019-08-23,79,2. Bundesliga,Regular Season - 4,FT,190,Erzgebirge AUE,172,VfB Stuttgart,0,0
+209249,2019-08-24,79,2. Bundesliga,Regular Season - 4,FT,166,Hannover 96,178,SpVgg Greuther Furth,1,1
+209251,2019-08-24,79,2. Bundesliga,Regular Season - 4,FT,176,Vfl Bochum,1319,SV Wehen,3,3
+209250,2019-08-24,79,2. Bundesliga,Regular Season - 4,FT,177,Jahn Regensburg,188,Arminia Bielefeld,1,3
+209252,2019-08-25,79,2. Bundesliga,Regular Season - 4,FT,171,FC Nurnberg,1324,VfL Osnabruck,1,0
+209253,2019-08-25,79,2. Bundesliga,Regular Season - 4,FT,180,FC Heidenheim,189,SV Sandhausen,0,2
+209254,2019-08-25,79,2. Bundesliga,Regular Season - 4,FT,785,Karlsruher SC,175,Hamburger SV,2,4
+209255,2019-08-26,79,2. Bundesliga,Regular Season - 4,FT,186,FC St. Pauli,191,Holstein Kiel,2,1
+209256,2019-08-30,79,2. Bundesliga,Regular Season - 5,FT,171,FC Nurnberg,180,FC Heidenheim,2,2
+209257,2019-08-30,79,2. Bundesliga,Regular Season - 5,FT,189,SV Sandhausen,181,SV Darmstadt 98,1,0
+209259,2019-08-31,79,2. Bundesliga,Regular Season - 5,FT,183,Dynamo Dresden,186,FC St. Pauli,3,3
+209258,2019-08-31,79,2. Bundesliga,Regular Season - 5,FT,188,Arminia Bielefeld,178,SpVgg Greuther Furth,2,2
+209260,2019-08-31,79,2. Bundesliga,Regular Season - 5,FT,1319,SV Wehen,177,Jahn Regensburg,0,5
+209261,2019-09-01,79,2. Bundesliga,Regular Season - 5,FT,175,Hamburger SV,166,Hannover 96,3,0
+209262,2019-09-01,79,2. Bundesliga,Regular Season - 5,FT,191,Holstein Kiel,190,Erzgebirge AUE,1,1
+209263,2019-09-01,79,2. Bundesliga,Regular Season - 5,FT,1324,VfL Osnabruck,785,Karlsruher SC,3,0
+209264,2019-09-02,79,2. Bundesliga,Regular Season - 5,FT,172,VfB Stuttgart,176,Vfl Bochum,2,1
+209265,2019-09-13,79,2. Bundesliga,Regular Season - 6,FT,178,SpVgg Greuther Furth,1319,SV Wehen,2,1
+209266,2019-09-13,79,2. Bundesliga,Regular Season - 6,FT,785,Karlsruher SC,189,SV Sandhausen,1,0
+209267,2019-09-14,79,2. Bundesliga,Regular Season - 6,FT,166,Hannover 96,188,Arminia Bielefeld,0,2
+209269,2019-09-14,79,2. Bundesliga,Regular Season - 6,FT,177,Jahn Regensburg,172,VfB Stuttgart,2,3
+209268,2019-09-14,79,2. Bundesliga,Regular Season - 6,FT,180,FC Heidenheim,191,Holstein Kiel,3,0
+209271,2019-09-15,79,2. Bundesliga,Regular Season - 6,FT,176,Vfl Bochum,183,Dynamo Dresden,2,2
+209270,2019-09-15,79,2. Bundesliga,Regular Season - 6,FT,181,SV Darmstadt 98,171,FC Nurnberg,3,3
+209272,2019-09-15,79,2. Bundesliga,Regular Season - 6,FT,190,Erzgebirge AUE,1324,VfL Osnabruck,1,0
+209273,2019-09-16,79,2. Bundesliga,Regular Season - 6,FT,186,FC St. Pauli,175,Hamburger SV,2,0
+209274,2019-09-20,79,2. Bundesliga,Regular Season - 7,FT,180,FC Heidenheim,181,SV Darmstadt 98,1,0
+209275,2019-09-20,79,2. Bundesliga,Regular Season - 7,FT,191,Holstein Kiel,166,Hannover 96,1,2
+209277,2019-09-21,79,2. Bundesliga,Regular Season - 7,FT,171,FC Nurnberg,785,Karlsruher SC,1,1
+209276,2019-09-21,79,2. Bundesliga,Regular Season - 7,FT,172,VfB Stuttgart,178,SpVgg Greuther Furth,2,0
+209278,2019-09-21,79,2. Bundesliga,Regular Season - 7,FT,189,SV Sandhausen,176,Vfl Bochum,1,1
+209279,2019-09-21,79,2. Bundesliga,Regular Season - 7,FT,1319,SV Wehen,188,Arminia Bielefeld,2,5
+209280,2019-09-22,79,2. Bundesliga,Regular Season - 7,FT,175,Hamburger SV,190,Erzgebirge AUE,4,0
+209281,2019-09-22,79,2. Bundesliga,Regular Season - 7,FT,183,Dynamo Dresden,177,Jahn Regensburg,2,1
+209282,2019-09-22,79,2. Bundesliga,Regular Season - 7,FT,1324,VfL Osnabruck,186,FC St. Pauli,1,1
+209283,2019-09-27,79,2. Bundesliga,Regular Season - 8,FT,188,Arminia Bielefeld,172,VfB Stuttgart,0,1
+209284,2019-09-27,79,2. Bundesliga,Regular Season - 8,FT,1319,SV Wehen,1324,VfL Osnabruck,2,0
+209286,2019-09-28,79,2. Bundesliga,Regular Season - 8,FT,176,Vfl Bochum,181,SV Darmstadt 98,2,2
+209285,2019-09-28,79,2. Bundesliga,Regular Season - 8,FT,177,Jahn Regensburg,175,Hamburger SV,2,2
+209287,2019-09-28,79,2. Bundesliga,Regular Season - 8,FT,785,Karlsruher SC,180,FC Heidenheim,1,1
+209289,2019-09-29,79,2. Bundesliga,Regular Season - 8,FT,178,SpVgg Greuther Furth,191,Holstein Kiel,0,3
+209288,2019-09-29,79,2. Bundesliga,Regular Season - 8,FT,186,FC St. Pauli,189,SV Sandhausen,2,0
+209290,2019-09-29,79,2. Bundesliga,Regular Season - 8,FT,190,Erzgebirge AUE,183,Dynamo Dresden,4,1
+209291,2019-09-30,79,2. Bundesliga,Regular Season - 8,FT,166,Hannover 96,171,FC Nurnberg,0,4
+209292,2019-10-04,79,2. Bundesliga,Regular Season - 9,FT,172,VfB Stuttgart,1319,SV Wehen,1,2
+209297,2019-10-04,79,2. Bundesliga,Regular Season - 9,FT,181,SV Darmstadt 98,785,Karlsruher SC,1,1
+209294,2019-10-05,79,2. Bundesliga,Regular Season - 9,FT,175,Hamburger SV,178,SpVgg Greuther Furth,2,0
+209298,2019-10-05,79,2. Bundesliga,Regular Season - 9,FT,183,Dynamo Dresden,166,Hannover 96,0,2
+209299,2019-10-05,79,2. Bundesliga,Regular Season - 9,FT,189,SV Sandhausen,190,Erzgebirge AUE,2,2
+209293,2019-10-06,79,2. Bundesliga,Regular Season - 9,FT,171,FC Nurnberg,186,FC St. Pauli,1,1
+209295,2019-10-06,79,2. Bundesliga,Regular Season - 9,FT,180,FC Heidenheim,176,Vfl Bochum,2,3
+209296,2019-10-06,79,2. Bundesliga,Regular Season - 9,FT,191,Holstein Kiel,177,Jahn Regensburg,1,2
+209300,2019-10-07,79,2. Bundesliga,Regular Season - 9,FT,1324,VfL Osnabruck,188,Arminia Bielefeld,0,1
+209307,2019-10-18,79,2. Bundesliga,Regular Season - 10,FT,178,SpVgg Greuther Furth,183,Dynamo Dresden,2,0
+209308,2019-10-18,79,2. Bundesliga,Regular Season - 10,FT,190,Erzgebirge AUE,171,FC Nurnberg,4,3
+209304,2019-10-19,79,2. Bundesliga,Regular Season - 10,FT,177,Jahn Regensburg,189,SV Sandhausen,1,0
+209305,2019-10-19,79,2. Bundesliga,Regular Season - 10,FT,186,FC St. Pauli,181,SV Darmstadt 98,0,1
+209309,2019-10-19,79,2. Bundesliga,Regular Season - 10,FT,1319,SV Wehen,180,FC Heidenheim,0,0
+209302,2019-10-20,79,2. Bundesliga,Regular Season - 10,FT,166,Hannover 96,1324,VfL Osnabruck,0,0
+209301,2019-10-20,79,2. Bundesliga,Regular Season - 10,FT,172,VfB Stuttgart,191,Holstein Kiel,0,1
+209306,2019-10-20,79,2. Bundesliga,Regular Season - 10,FT,176,Vfl Bochum,785,Karlsruher SC,3,3
+209303,2019-10-21,79,2. Bundesliga,Regular Season - 10,FT,188,Arminia Bielefeld,175,Hamburger SV,1,1
+209314,2019-10-25,79,2. Bundesliga,Regular Season - 11,FT,181,SV Darmstadt 98,190,Erzgebirge AUE,1,0
+209313,2019-10-25,79,2. Bundesliga,Regular Season - 11,FT,191,Holstein Kiel,176,Vfl Bochum,2,1
+209311,2019-10-26,79,2. Bundesliga,Regular Season - 11,FT,175,Hamburger SV,172,VfB Stuttgart,6,2
+209315,2019-10-26,79,2. Bundesliga,Regular Season - 11,FT,183,Dynamo Dresden,188,Arminia Bielefeld,0,1
+209318,2019-10-26,79,2. Bundesliga,Regular Season - 11,FT,785,Karlsruher SC,166,Hannover 96,3,3
+209310,2019-10-27,79,2. Bundesliga,Regular Season - 11,FT,171,FC Nurnberg,177,Jahn Regensburg,1,1
+209312,2019-10-27,79,2. Bundesliga,Regular Season - 11,FT,180,FC Heidenheim,186,FC St. Pauli,1,0
+209317,2019-10-27,79,2. Bundesliga,Regular Season - 11,FT,1324,VfL Osnabruck,178,SpVgg Greuther Furth,0,0
+209316,2019-10-28,79,2. Bundesliga,Regular Season - 11,FT,189,SV Sandhausen,1319,SV Wehen,0,0
+209320,2019-11-01,79,2. Bundesliga,Regular Season - 12,FT,166,Hannover 96,189,SV Sandhausen,1,1
+209322,2019-11-01,79,2. Bundesliga,Regular Season - 12,FT,177,Jahn Regensburg,1324,VfL Osnabruck,3,3
+209325,2019-11-02,79,2. Bundesliga,Regular Season - 12,FT,178,SpVgg Greuther Furth,181,SV Darmstadt 98,3,1
+209323,2019-11-02,79,2. Bundesliga,Regular Season - 12,FT,186,FC St. Pauli,785,Karlsruher SC,2,2
+209326,2019-11-02,79,2. Bundesliga,Regular Season - 12,FT,190,Erzgebirge AUE,180,FC Heidenheim,1,1
+209319,2019-11-03,79,2. Bundesliga,Regular Season - 12,FT,172,VfB Stuttgart,183,Dynamo Dresden,3,1
+209321,2019-11-03,79,2. Bundesliga,Regular Season - 12,FT,188,Arminia Bielefeld,191,Holstein Kiel,2,1
+209327,2019-11-03,79,2. Bundesliga,Regular Season - 12,FT,1319,SV Wehen,175,Hamburger SV,1,1
+209324,2019-11-04,79,2. Bundesliga,Regular Season - 12,FT,176,Vfl Bochum,171,FC Nurnberg,3,1
+209333,2019-11-08,79,2. Bundesliga,Regular Season - 13,FT,183,Dynamo Dresden,1319,SV Wehen,1,0
+209331,2019-11-08,79,2. Bundesliga,Regular Season - 13,FT,186,FC St. Pauli,176,Vfl Bochum,1,1
+209334,2019-11-09,79,2. Bundesliga,Regular Season - 13,FT,189,SV Sandhausen,178,SpVgg Greuther Furth,3,2
+209330,2019-11-09,79,2. Bundesliga,Regular Season - 13,FT,191,Holstein Kiel,175,Hamburger SV,1,1
+209335,2019-11-09,79,2. Bundesliga,Regular Season - 13,FT,1324,VfL Osnabruck,172,VfB Stuttgart,1,0
+209328,2019-11-10,79,2. Bundesliga,Regular Season - 13,FT,171,FC Nurnberg,188,Arminia Bielefeld,1,5
+209329,2019-11-10,79,2. Bundesliga,Regular Season - 13,FT,180,FC Heidenheim,166,Hannover 96,4,0
+209332,2019-11-10,79,2. Bundesliga,Regular Season - 13,FT,181,SV Darmstadt 98,177,Jahn Regensburg,2,2
+209336,2019-11-11,79,2. Bundesliga,Regular Season - 13,FT,785,Karlsruher SC,190,Erzgebirge AUE,1,1
+209342,2019-11-22,79,2. Bundesliga,Regular Season - 14,FT,176,Vfl Bochum,1324,VfL Osnabruck,1,1
+209344,2019-11-22,79,2. Bundesliga,Regular Season - 14,FT,190,Erzgebirge AUE,186,FC St. Pauli,3,1
+209339,2019-11-23,79,2. Bundesliga,Regular Season - 14,FT,175,Hamburger SV,183,Dynamo Dresden,2,1
+209340,2019-11-23,79,2. Bundesliga,Regular Season - 14,FT,188,Arminia Bielefeld,189,SV Sandhausen,1,1
+209345,2019-11-23,79,2. Bundesliga,Regular Season - 14,FT,1319,SV Wehen,191,Holstein Kiel,3,6
+209337,2019-11-24,79,2. Bundesliga,Regular Season - 14,FT,172,VfB Stuttgart,785,Karlsruher SC,3,0
+209341,2019-11-24,79,2. Bundesliga,Regular Season - 14,FT,177,Jahn Regensburg,180,FC Heidenheim,3,1
+209343,2019-11-24,79,2. Bundesliga,Regular Season - 14,FT,178,SpVgg Greuther Furth,171,FC Nurnberg,0,0
+209338,2019-11-25,79,2. Bundesliga,Regular Season - 14,FT,166,Hannover 96,181,SV Darmstadt 98,1,2
+209354,2019-11-29,79,2. Bundesliga,Regular Season - 15,FT,785,Karlsruher SC,177,Jahn Regensburg,4,1
+209353,2019-11-29,79,2. Bundesliga,Regular Season - 15,FT,1324,VfL Osnabruck,175,Hamburger SV,2,1
+209346,2019-11-30,79,2. Bundesliga,Regular Season - 15,FT,171,FC Nurnberg,1319,SV Wehen,0,2
+209350,2019-11-30,79,2. Bundesliga,Regular Season - 15,FT,176,Vfl Bochum,190,Erzgebirge AUE,2,0
+209351,2019-11-30,79,2. Bundesliga,Regular Season - 15,FT,183,Dynamo Dresden,191,Holstein Kiel,1,2
+209348,2019-11-30,79,2. Bundesliga,Regular Season - 15,FT,186,FC St. Pauli,166,Hannover 96,0,1
+209347,2019-12-01,79,2. Bundesliga,Regular Season - 15,FT,180,FC Heidenheim,178,SpVgg Greuther Furth,1,0
+209349,2019-12-01,79,2. Bundesliga,Regular Season - 15,FT,181,SV Darmstadt 98,188,Arminia Bielefeld,1,3
+209352,2019-12-01,79,2. Bundesliga,Regular Season - 15,FT,189,SV Sandhausen,172,VfB Stuttgart,2,1
+209357,2019-12-06,79,2. Bundesliga,Regular Season - 16,FT,175,Hamburger SV,180,FC Heidenheim,0,1
+209359,2019-12-06,79,2. Bundesliga,Regular Season - 16,FT,188,Arminia Bielefeld,785,Karlsruher SC,2,2
+209356,2019-12-07,79,2. Bundesliga,Regular Season - 16,FT,166,Hannover 96,190,Erzgebirge AUE,3,2
+209362,2019-12-07,79,2. Bundesliga,Regular Season - 16,FT,178,SpVgg Greuther Furth,176,Vfl Bochum,3,1
+209358,2019-12-07,79,2. Bundesliga,Regular Season - 16,FT,191,Holstein Kiel,1324,VfL Osnabruck,2,4
+209360,2019-12-08,79,2. Bundesliga,Regular Season - 16,FT,177,Jahn Regensburg,186,FC St. Pauli,1,0
+209361,2019-12-08,79,2. Bundesliga,Regular Season - 16,FT,183,Dynamo Dresden,189,SV Sandhausen,1,1
+209363,2019-12-08,79,2. Bundesliga,Regular Season - 16,FT,1319,SV Wehen,181,SV Darmstadt 98,0,0
+209355,2019-12-09,79,2. Bundesliga,Regular Season - 16,FT,172,VfB Stuttgart,171,FC Nurnberg,3,1
+209368,2019-12-13,79,2. Bundesliga,Regular Season - 17,FT,176,Vfl Bochum,166,Hannover 96,2,1
+209369,2019-12-13,79,2. Bundesliga,Regular Season - 17,FT,190,Erzgebirge AUE,177,Jahn Regensburg,1,0
+209365,2019-12-14,79,2. Bundesliga,Regular Season - 17,FT,180,FC Heidenheim,188,Arminia Bielefeld,0,0
+209366,2019-12-14,79,2. Bundesliga,Regular Season - 17,FT,186,FC St. Pauli,1319,SV Wehen,3,1
+209372,2019-12-14,79,2. Bundesliga,Regular Season - 17,FT,785,Karlsruher SC,178,SpVgg Greuther Furth,1,5
+209364,2019-12-15,79,2. Bundesliga,Regular Season - 17,FT,171,FC Nurnberg,191,Holstein Kiel,2,2
+209370,2019-12-15,79,2. Bundesliga,Regular Season - 17,FT,189,SV Sandhausen,175,Hamburger SV,1,1
+209371,2019-12-15,79,2. Bundesliga,Regular Season - 17,FT,1324,VfL Osnabruck,183,Dynamo Dresden,3,0
+209367,2019-12-16,79,2. Bundesliga,Regular Season - 17,FT,181,SV Darmstadt 98,172,VfB Stuttgart,1,1
+209374,2019-12-20,79,2. Bundesliga,Regular Season - 18,FT,171,FC Nurnberg,183,Dynamo Dresden,2,0
+209381,2019-12-20,79,2. Bundesliga,Regular Season - 18,FT,785,Karlsruher SC,1319,SV Wehen,0,1
+209373,2019-12-21,79,2. Bundesliga,Regular Season - 18,FT,166,Hannover 96,172,VfB Stuttgart,2,2
+209377,2019-12-21,79,2. Bundesliga,Regular Season - 18,FT,181,SV Darmstadt 98,175,Hamburger SV,2,2
+209376,2019-12-21,79,2. Bundesliga,Regular Season - 18,FT,186,FC St. Pauli,188,Arminia Bielefeld,3,0
+209379,2019-12-21,79,2. Bundesliga,Regular Season - 18,FT,190,Erzgebirge AUE,178,SpVgg Greuther Furth,3,1
+209378,2019-12-22,79,2. Bundesliga,Regular Season - 18,FT,176,Vfl Bochum,177,Jahn Regensburg,2,3
+209375,2019-12-22,79,2. Bundesliga,Regular Season - 18,FT,180,FC Heidenheim,1324,VfL Osnabruck,3,1
+209380,2019-12-22,79,2. Bundesliga,Regular Season - 18,FT,189,SV Sandhausen,191,Holstein Kiel,2,2
+209385,2020-01-28,79,2. Bundesliga,Regular Season - 19,FT,188,Arminia Bielefeld,176,Vfl Bochum,2,0
+209386,2020-01-28,79,2. Bundesliga,Regular Season - 19,FT,177,Jahn Regensburg,166,Hannover 96,1,0
+209388,2020-01-28,79,2. Bundesliga,Regular Season - 19,FT,178,SpVgg Greuther Furth,186,FC St. Pauli,3,0
+209390,2020-01-28,79,2. Bundesliga,Regular Season - 19,FT,1319,SV Wehen,190,Erzgebirge AUE,1,0
+209382,2020-01-29,79,2. Bundesliga,Regular Season - 19,FT,172,VfB Stuttgart,180,FC Heidenheim,3,0
+209387,2020-01-29,79,2. Bundesliga,Regular Season - 19,FT,183,Dynamo Dresden,785,Karlsruher SC,1,0
+209384,2020-01-29,79,2. Bundesliga,Regular Season - 19,FT,191,Holstein Kiel,181,SV Darmstadt 98,1,1
+209389,2020-01-29,79,2. Bundesliga,Regular Season - 19,FT,1324,VfL Osnabruck,189,SV Sandhausen,1,3
+209383,2020-01-30,79,2. Bundesliga,Regular Season - 19,FT,175,Hamburger SV,171,FC Nurnberg,4,1
+209394,2020-01-31,79,2. Bundesliga,Regular Season - 20,FT,177,Jahn Regensburg,178,SpVgg Greuther Furth,0,2
+209398,2020-01-31,79,2. Bundesliga,Regular Season - 20,FT,190,Erzgebirge AUE,188,Arminia Bielefeld,0,0
+209391,2020-02-01,79,2. Bundesliga,Regular Season - 20,FT,166,Hannover 96,1319,SV Wehen,2,2
+209395,2020-02-01,79,2. Bundesliga,Regular Season - 20,FT,186,FC St. Pauli,172,VfB Stuttgart,1,1
+209399,2020-02-01,79,2. Bundesliga,Regular Season - 20,FT,785,Karlsruher SC,191,Holstein Kiel,0,2
+209392,2020-02-02,79,2. Bundesliga,Regular Season - 20,FT,171,FC Nurnberg,189,SV Sandhausen,2,0
+209393,2020-02-02,79,2. Bundesliga,Regular Season - 20,FT,180,FC Heidenheim,183,Dynamo Dresden,0,0
+209396,2020-02-02,79,2. Bundesliga,Regular Season - 20,FT,181,SV Darmstadt 98,1324,VfL Osnabruck,2,2
+209397,2020-02-03,79,2. Bundesliga,Regular Season - 20,FT,176,Vfl Bochum,175,Hamburger SV,1,3
+209404,2020-02-07,79,2. Bundesliga,Regular Season - 21,FT,183,Dynamo Dresden,181,SV Darmstadt 98,2,3
+209406,2020-02-07,79,2. Bundesliga,Regular Season - 21,FT,189,SV Sandhausen,180,FC Heidenheim,0,1
+209400,2020-02-08,79,2. Bundesliga,Regular Season - 21,FT,172,VfB Stuttgart,190,Erzgebirge AUE,3,0
+209401,2020-02-08,79,2. Bundesliga,Regular Season - 21,FT,175,Hamburger SV,785,Karlsruher SC,2,0
+209407,2020-02-08,79,2. Bundesliga,Regular Season - 21,FT,1324,VfL Osnabruck,171,FC Nurnberg,0,1
+209405,2020-02-09,79,2. Bundesliga,Regular Season - 21,FT,178,SpVgg Greuther Furth,166,Hannover 96,1,3
+209403,2020-02-09,79,2. Bundesliga,Regular Season - 21,FT,188,Arminia Bielefeld,177,Jahn Regensburg,6,0
+209408,2020-02-09,79,2. Bundesliga,Regular Season - 21,FT,1319,SV Wehen,176,Vfl Bochum,0,1
+209402,2020-02-10,79,2. Bundesliga,Regular Season - 21,FT,191,Holstein Kiel,186,FC St. Pauli,2,1
+209410,2020-02-14,79,2. Bundesliga,Regular Season - 22,FT,180,FC Heidenheim,171,FC Nurnberg,2,2
+209412,2020-02-14,79,2. Bundesliga,Regular Season - 22,FT,186,FC St. Pauli,183,Dynamo Dresden,0,0
+209409,2020-02-15,79,2. Bundesliga,Regular Season - 22,FT,166,Hannover 96,175,Hamburger SV,1,1
+209411,2020-02-15,79,2. Bundesliga,Regular Season - 22,FT,177,Jahn Regensburg,1319,SV Wehen,1,0
+209415,2020-02-15,79,2. Bundesliga,Regular Season - 22,FT,178,SpVgg Greuther Furth,188,Arminia Bielefeld,2,4
+209413,2020-02-16,79,2. Bundesliga,Regular Season - 22,FT,181,SV Darmstadt 98,189,SV Sandhausen,1,0
+209416,2020-02-16,79,2. Bundesliga,Regular Season - 22,FT,190,Erzgebirge AUE,191,Holstein Kiel,1,2
+209417,2020-02-16,79,2. Bundesliga,Regular Season - 22,FT,785,Karlsruher SC,1324,VfL Osnabruck,1,1
+209414,2020-02-17,79,2. Bundesliga,Regular Season - 22,FT,176,Vfl Bochum,172,VfB Stuttgart,0,1
+209426,2020-02-21,79,2. Bundesliga,Regular Season - 23,FT,1319,SV Wehen,178,SpVgg Greuther Furth,1,1
+209425,2020-02-21,79,2. Bundesliga,Regular Season - 23,FT,1324,VfL Osnabruck,190,Erzgebirge AUE,0,0
+209418,2020-02-22,79,2. Bundesliga,Regular Season - 23,FT,172,VfB Stuttgart,177,Jahn Regensburg,2,0
+209420,2020-02-22,79,2. Bundesliga,Regular Season - 23,FT,175,Hamburger SV,186,FC St. Pauli,0,2
+209423,2020-02-22,79,2. Bundesliga,Regular Season - 23,FT,183,Dynamo Dresden,176,Vfl Bochum,1,2
+209421,2020-02-22,79,2. Bundesliga,Regular Season - 23,FT,191,Holstein Kiel,180,FC Heidenheim,0,1
+209419,2020-02-23,79,2. Bundesliga,Regular Season - 23,FT,171,FC Nurnberg,181,SV Darmstadt 98,1,2
+209424,2020-02-23,79,2. Bundesliga,Regular Season - 23,FT,189,SV Sandhausen,785,Karlsruher SC,0,2
+209422,2020-02-23,79,2. Bundesliga,Regular Season - 23,FT,188,Arminia Bielefeld,166,Hannover 96,1,0
+209429,2020-02-28,79,2. Bundesliga,Regular Season - 24,FT,177,Jahn Regensburg,183,Dynamo Dresden,1,2
+209435,2020-02-28,79,2. Bundesliga,Regular Season - 24,FT,785,Karlsruher SC,171,FC Nurnberg,0,1
+209433,2020-02-29,79,2. Bundesliga,Regular Season - 24,FT,178,SpVgg Greuther Furth,172,VfB Stuttgart,2,0
+209431,2020-02-29,79,2. Bundesliga,Regular Season - 24,FT,181,SV Darmstadt 98,180,FC Heidenheim,2,0
+209434,2020-02-29,79,2. Bundesliga,Regular Season - 24,FT,190,Erzgebirge AUE,175,Hamburger SV,3,0
+209432,2020-03-01,79,2. Bundesliga,Regular Season - 24,FT,176,Vfl Bochum,189,SV Sandhausen,4,4
+209430,2020-03-01,79,2. Bundesliga,Regular Season - 24,FT,186,FC St. Pauli,1324,VfL Osnabruck,3,1
+209428,2020-03-01,79,2. Bundesliga,Regular Season - 24,FT,188,Arminia Bielefeld,1319,SV Wehen,1,0
+209427,2020-03-02,79,2. Bundesliga,Regular Season - 24,FT,166,Hannover 96,191,Holstein Kiel,3,1
+209437,2020-03-06,79,2. Bundesliga,Regular Season - 25,FT,171,FC Nurnberg,166,Hannover 96,0,3
+209444,2020-03-06,79,2. Bundesliga,Regular Season - 25,FT,1324,VfL Osnabruck,1319,SV Wehen,2,6
+209438,2020-03-07,79,2. Bundesliga,Regular Season - 25,FT,175,Hamburger SV,177,Jahn Regensburg,2,1
+209439,2020-03-07,79,2. Bundesliga,Regular Season - 25,FT,180,FC Heidenheim,785,Karlsruher SC,3,1
+209441,2020-03-07,79,2. Bundesliga,Regular Season - 25,FT,181,SV Darmstadt 98,176,Vfl Bochum,0,0
+209442,2020-03-08,79,2. Bundesliga,Regular Season - 25,FT,183,Dynamo Dresden,190,Erzgebirge AUE,2,1
+209443,2020-03-08,79,2. Bundesliga,Regular Season - 25,FT,189,SV Sandhausen,186,FC St. Pauli,2,2
+209440,2020-03-08,79,2. Bundesliga,Regular Season - 25,FT,191,Holstein Kiel,178,SpVgg Greuther Furth,1,1
+209436,2020-03-09,79,2. Bundesliga,Regular Season - 25,FT,172,VfB Stuttgart,188,Arminia Bielefeld,1,1
+209449,2020-05-16,79,2. Bundesliga,Regular Season - 26,FT,176,Vfl Bochum,180,FC Heidenheim,3,0
+209447,2020-05-16,79,2. Bundesliga,Regular Season - 26,FT,177,Jahn Regensburg,191,Holstein Kiel,2,2
+209451,2020-05-16,79,2. Bundesliga,Regular Season - 26,FT,190,Erzgebirge AUE,189,SV Sandhausen,3,1
+209452,2020-05-16,79,2. Bundesliga,Regular Season - 26,FT,785,Karlsruher SC,181,SV Darmstadt 98,2,0
+209450,2020-05-17,79,2. Bundesliga,Regular Season - 26,FT,178,SpVgg Greuther Furth,175,Hamburger SV,2,2
+209448,2020-05-17,79,2. Bundesliga,Regular Season - 26,FT,186,FC St. Pauli,171,FC Nurnberg,1,0
+209446,2020-05-17,79,2. Bundesliga,Regular Season - 26,FT,188,Arminia Bielefeld,1324,VfL Osnabruck,1,1
+209453,2020-05-17,79,2. Bundesliga,Regular Season - 26,FT,1319,SV Wehen,172,VfB Stuttgart,2,1
+209454,2020-05-22,79,2. Bundesliga,Regular Season - 27,FT,171,FC Nurnberg,190,Erzgebirge AUE,1,1
+209456,2020-05-22,79,2. Bundesliga,Regular Season - 27,FT,180,FC Heidenheim,1319,SV Wehen,1,0
+209458,2020-05-23,79,2. Bundesliga,Regular Season - 27,FT,181,SV Darmstadt 98,186,FC St. Pauli,4,0
+209460,2020-05-23,79,2. Bundesliga,Regular Season - 27,FT,189,SV Sandhausen,177,Jahn Regensburg,0,0
+209461,2020-05-23,79,2. Bundesliga,Regular Season - 27,FT,1324,VfL Osnabruck,166,Hannover 96,2,4
+209455,2020-05-24,79,2. Bundesliga,Regular Season - 27,FT,175,Hamburger SV,188,Arminia Bielefeld,0,0
+209457,2020-05-24,79,2. Bundesliga,Regular Season - 27,FT,191,Holstein Kiel,172,VfB Stuttgart,3,2
+209462,2020-05-24,79,2. Bundesliga,Regular Season - 27,FT,785,Karlsruher SC,176,Vfl Bochum,0,0
+209466,2020-05-26,79,2. Bundesliga,Regular Season - 28,FT,177,Jahn Regensburg,171,FC Nurnberg,2,2
+209469,2020-05-26,79,2. Bundesliga,Regular Season - 28,FT,178,SpVgg Greuther Furth,1324,VfL Osnabruck,0,2
+209470,2020-05-26,79,2. Bundesliga,Regular Season - 28,FT,190,Erzgebirge AUE,181,SV Darmstadt 98,1,3
+209471,2020-05-26,79,2. Bundesliga,Regular Season - 28,FT,1319,SV Wehen,189,SV Sandhausen,0,1
+209464,2020-05-27,79,2. Bundesliga,Regular Season - 28,FT,166,Hannover 96,785,Karlsruher SC,1,1
+209468,2020-05-27,79,2. Bundesliga,Regular Season - 28,FT,176,Vfl Bochum,191,Holstein Kiel,2,1
+209467,2020-05-27,79,2. Bundesliga,Regular Season - 28,FT,186,FC St. Pauli,180,FC Heidenheim,0,0
+209463,2020-05-28,79,2. Bundesliga,Regular Season - 28,FT,172,VfB Stuttgart,175,Hamburger SV,3,2
+209476,2020-05-29,79,2. Bundesliga,Regular Season - 29,FT,181,SV Darmstadt 98,178,SpVgg Greuther Furth,1,1
+209479,2020-05-29,79,2. Bundesliga,Regular Season - 29,FT,1324,VfL Osnabruck,177,Jahn Regensburg,2,2
+209472,2020-05-30,79,2. Bundesliga,Regular Season - 29,FT,171,FC Nurnberg,176,Vfl Bochum,0,0
+209478,2020-05-30,79,2. Bundesliga,Regular Season - 29,FT,189,SV Sandhausen,166,Hannover 96,3,1
+209475,2020-05-30,79,2. Bundesliga,Regular Season - 29,FT,191,Holstein Kiel,188,Arminia Bielefeld,1,2
+209480,2020-05-30,79,2. Bundesliga,Regular Season - 29,FT,785,Karlsruher SC,186,FC St. Pauli,1,1
+209473,2020-05-31,79,2. Bundesliga,Regular Season - 29,FT,175,Hamburger SV,1319,SV Wehen,3,2
+209474,2020-05-31,79,2. Bundesliga,Regular Season - 29,FT,180,FC Heidenheim,190,Erzgebirge AUE,3,0
+209477,2020-05-31,79,2. Bundesliga,Regular Season - 29,FT,183,Dynamo Dresden,172,VfB Stuttgart,0,2
+209445,2020-06-03,79,2. Bundesliga,Regular Season - 26,FT,166,Hannover 96,183,Dynamo Dresden,3,0
+209486,2020-06-05,79,2. Bundesliga,Regular Season - 30,FT,176,Vfl Bochum,186,FC St. Pauli,2,0
+209487,2020-06-05,79,2. Bundesliga,Regular Season - 30,FT,178,SpVgg Greuther Furth,189,SV Sandhausen,1,2
+209485,2020-06-06,79,2. Bundesliga,Regular Season - 30,FT,177,Jahn Regensburg,181,SV Darmstadt 98,3,0
+209484,2020-06-06,79,2. Bundesliga,Regular Season - 30,FT,188,Arminia Bielefeld,171,FC Nurnberg,1,1
+209489,2020-06-06,79,2. Bundesliga,Regular Season - 30,FT,1319,SV Wehen,183,Dynamo Dresden,2,3
+209482,2020-06-07,79,2. Bundesliga,Regular Season - 30,FT,166,Hannover 96,180,FC Heidenheim,2,1
+209481,2020-06-07,79,2. Bundesliga,Regular Season - 30,FT,172,VfB Stuttgart,1324,VfL Osnabruck,0,0
+209488,2020-06-07,79,2. Bundesliga,Regular Season - 30,FT,190,Erzgebirge AUE,785,Karlsruher SC,1,0
+209483,2020-06-08,79,2. Bundesliga,Regular Season - 30,FT,175,Hamburger SV,191,Holstein Kiel,3,3
+209459,2020-06-09,79,2. Bundesliga,Regular Season - 27,FT,183,Dynamo Dresden,178,SpVgg Greuther Furth,1,1
+209495,2020-06-12,79,2. Bundesliga,Regular Season - 31,FT,183,Dynamo Dresden,175,Hamburger SV,0,1
+209496,2020-06-12,79,2. Bundesliga,Regular Season - 31,FT,189,SV Sandhausen,188,Arminia Bielefeld,0,0
+209490,2020-06-13,79,2. Bundesliga,Regular Season - 31,FT,171,FC Nurnberg,178,SpVgg Greuther Furth,0,1
+209491,2020-06-13,79,2. Bundesliga,Regular Season - 31,FT,180,FC Heidenheim,177,Jahn Regensburg,4,1
+209492,2020-06-13,79,2. Bundesliga,Regular Season - 31,FT,191,Holstein Kiel,1319,SV Wehen,1,2
+209497,2020-06-13,79,2. Bundesliga,Regular Season - 31,FT,1324,VfL Osnabruck,176,Vfl Bochum,0,2
+209494,2020-06-14,79,2. Bundesliga,Regular Season - 31,FT,181,SV Darmstadt 98,166,Hannover 96,3,2
+209493,2020-06-14,79,2. Bundesliga,Regular Season - 31,FT,186,FC St. Pauli,190,Erzgebirge AUE,2,1
+209498,2020-06-14,79,2. Bundesliga,Regular Season - 31,FT,785,Karlsruher SC,172,VfB Stuttgart,2,1
+209465,2020-06-15,79,2. Bundesliga,Regular Season - 28,FT,188,Arminia Bielefeld,183,Dynamo Dresden,4,0
+209501,2020-06-16,79,2. Bundesliga,Regular Season - 32,FT,175,Hamburger SV,1324,VfL Osnabruck,1,1
+209505,2020-06-16,79,2. Bundesliga,Regular Season - 32,FT,178,SpVgg Greuther Furth,180,FC Heidenheim,0,0
+209507,2020-06-16,79,2. Bundesliga,Regular Season - 32,FT,1319,SV Wehen,171,FC Nurnberg,0,6
+209500,2020-06-17,79,2. Bundesliga,Regular Season - 32,FT,166,Hannover 96,186,FC St. Pauli,4,0
+209504,2020-06-17,79,2. Bundesliga,Regular Season - 32,FT,177,Jahn Regensburg,785,Karlsruher SC,2,1
+209506,2020-06-17,79,2. Bundesliga,Regular Season - 32,FT,190,Erzgebirge AUE,176,Vfl Bochum,1,2
+209499,2020-06-17,79,2. Bundesliga,Regular Season - 32,FT,172,VfB Stuttgart,189,SV Sandhausen,5,1
+209502,2020-06-18,79,2. Bundesliga,Regular Season - 32,FT,191,Holstein Kiel,183,Dynamo Dresden,2,0
+209503,2020-06-18,79,2. Bundesliga,Regular Season - 32,FT,188,Arminia Bielefeld,181,SV Darmstadt 98,1,0
+209508,2020-06-21,79,2. Bundesliga,Regular Season - 33,FT,171,FC Nurnberg,172,VfB Stuttgart,0,6
+209512,2020-06-21,79,2. Bundesliga,Regular Season - 33,FT,176,Vfl Bochum,178,SpVgg Greuther Furth,2,2
+209509,2020-06-21,79,2. Bundesliga,Regular Season - 33,FT,180,FC Heidenheim,175,Hamburger SV,2,1
+209511,2020-06-21,79,2. Bundesliga,Regular Season - 33,FT,181,SV Darmstadt 98,1319,SV Wehen,3,1
+209510,2020-06-21,79,2. Bundesliga,Regular Season - 33,FT,186,FC St. Pauli,177,Jahn Regensburg,1,1
+209514,2020-06-21,79,2. Bundesliga,Regular Season - 33,FT,189,SV Sandhausen,183,Dynamo Dresden,0,1
+209513,2020-06-21,79,2. Bundesliga,Regular Season - 33,FT,190,Erzgebirge AUE,166,Hannover 96,2,1
+209516,2020-06-21,79,2. Bundesliga,Regular Season - 33,FT,785,Karlsruher SC,188,Arminia Bielefeld,3,3
+209515,2020-06-21,79,2. Bundesliga,Regular Season - 33,FT,1324,VfL Osnabruck,191,Holstein Kiel,4,1
+209518,2020-06-28,79,2. Bundesliga,Regular Season - 34,FT,166,Hannover 96,176,Vfl Bochum,2,0
+209517,2020-06-28,79,2. Bundesliga,Regular Season - 34,FT,172,VfB Stuttgart,181,SV Darmstadt 98,1,3
+209519,2020-06-28,79,2. Bundesliga,Regular Season - 34,FT,175,Hamburger SV,189,SV Sandhausen,1,5
+209522,2020-06-28,79,2. Bundesliga,Regular Season - 34,FT,177,Jahn Regensburg,190,Erzgebirge AUE,1,2
+209524,2020-06-28,79,2. Bundesliga,Regular Season - 34,FT,178,SpVgg Greuther Furth,785,Karlsruher SC,1,2
+209523,2020-06-28,79,2. Bundesliga,Regular Season - 34,FT,183,Dynamo Dresden,1324,VfL Osnabruck,2,2
+209521,2020-06-28,79,2. Bundesliga,Regular Season - 34,FT,188,Arminia Bielefeld,180,FC Heidenheim,3,0
+209520,2020-06-28,79,2. Bundesliga,Regular Season - 34,FT,191,Holstein Kiel,171,FC Nurnberg,1,1
+209525,2020-06-28,79,2. Bundesliga,Regular Season - 34,FT,1319,SV Wehen,186,FC St. Pauli,5,3
+567723,2020-07-07,79,2. Bundesliga,Relegation Round,FT,171,FC Nurnberg,184,FC Ingolstadt 04,2,0
+567724,2020-07-11,79,2. Bundesliga,Relegation Round,FT,184,FC Ingolstadt 04,171,FC Nurnberg,3,1
+169062,2019-08-09,81,DFB Pokal,1st Round,FT,184,FC Ingolstadt 04,171,FC Nurnberg,0,1
+169046,2019-08-09,81,DFB Pokal,1st Round,FT,189,SV Sandhausen,163,Borussia Monchengladbach,0,1
+169045,2019-08-09,81,DFB Pokal,1st Round,FT,1322,KFC Uerdingen 05,165,Borussia Dortmund,0,2
+169068,2019-08-10,81,DFB Pokal,1st Round,AET,179,FC Magdeburg,160,SC Freiburg,0,1
+169041,2019-08-10,81,DFB Pokal,1st Round,FT,745,FC Kaiserslautern,164,FSV Mainz 05,2,0
+169051,2019-08-10,81,DFB Pokal,1st Round,AET,1619,FC 08 Villingen,158,Fortuna Dusseldorf,1,3
+169060,2019-08-10,81,DFB Pokal,1st Round,FT,1623,SV Drochtersen/assel,174,FC Schalke 04,0,5
+169050,2019-08-10,81,DFB Pokal,1st Round,FT,1662,Tus Dassendorf,183,Dynamo Dresden,0,3
+169049,2019-08-10,81,DFB Pokal,1st Round,FT,4259,Alemannia Aachen,168,Bayer Leverkusen,1,4
+169063,2019-08-10,81,DFB Pokal,1st Round,FT,4265,Verl,170,FC Augsburg,2,1
+169061,2019-08-10,81,DFB Pokal,1st Round,FT,4266,Viktoria Berlin,188,Arminia Bielefeld,0,1
+169066,2019-08-10,81,DFB Pokal,1st Round,FT,4267,Wacker Nordhausen,190,Erzgebirge AUE,1,4
+169038,2019-08-10,81,DFB Pokal,1st Round,PEN,784,FC Wurzburger Kickers,167,1899 Hoffenheim,5,5
+169069,2019-08-10,81,DFB Pokal,1st Round,FT,1652,SSV ULM 1846,180,FC Heidenheim,0,2
+169052,2019-08-10,81,DFB Pokal,1st Round,FT,4261,Baunatal,176,Vfl Bochum,2,3
+169044,2019-08-10,81,DFB Pokal,1st Round,FT,4260,Atlas Delmenhorst,162,Werder Bremen,1,6
+169067,2019-08-11,81,DFB Pokal,1st Round,FT,1324,VfL Osnabruck,173,RB Leipzig,2,3
+169064,2019-08-11,81,DFB Pokal,1st Round,PEN,1625,VfB Lubeck,186,FC St. Pauli,5,5
+169059,2019-08-11,81,DFB Pokal,1st Round,FT,1639,FC Saarbrucken,177,Jahn Regensburg,3,2
+169040,2019-08-11,81,DFB Pokal,1st Round,FT,1643,Germania Halberstadt,182,Union Berlin,0,6
+169042,2019-08-11,81,DFB Pokal,1st Round,PEN,1650,SV Rodinghausen,185,SC Paderborn 07,6,6
+169065,2019-08-11,81,DFB Pokal,1st Round,FT,4262,Eichstätt,159,Hertha Berlin,1,5
+169056,2019-08-11,81,DFB Pokal,1st Round,FT,4263,Oberneuland,181,SV Darmstadt 98,1,6
+169039,2019-08-11,81,DFB Pokal,1st Round,FT,4264,Salmrohr,191,Holstein Kiel,0,6
+169048,2019-08-11,81,DFB Pokal,1st Round,FT,4268,Waldhof Mannheim,169,Eintracht Frankfurt,3,5
+169055,2019-08-11,81,DFB Pokal,1st Round,FT,187,MSV Duisburg,178,SpVgg Greuther Furth,2,0
+169057,2019-08-11,81,DFB Pokal,1st Round,PEN,1319,SV Wehen,192,1. FC Köln,5,5
+169047,2019-08-11,81,DFB Pokal,1st Round,PEN,1328,Chemnitzer FC,175,Hamburger SV,4,4
+169054,2019-08-12,81,DFB Pokal,1st Round,FT,785,Karlsruher SC,166,Hannover 96,2,0
+169043,2019-08-12,81,DFB Pokal,1st Round,AET,1316,Hallescher FC,161,VfL Wolfsburg,3,5
+169058,2019-08-12,81,DFB Pokal,1st Round,FT,1321,Hansa Rostock,172,VfB Stuttgart,0,1
+169053,2019-08-12,81,DFB Pokal,1st Round,FT,1320,Energie Cottbus,157,Bayern Munich,1,3
+238923,2019-10-29,81,DFB Pokal,2nd Round,FT,160,SC Freiburg,182,Union Berlin,1,3
+238931,2019-10-29,81,DFB Pokal,2nd Round,AET,175,Hamburger SV,172,VfB Stuttgart,1,2
+238919,2019-10-29,81,DFB Pokal,2nd Round,FT,187,MSV Duisburg,167,1899 Hoffenheim,0,2
+238920,2019-10-29,81,DFB Pokal,2nd Round,FT,1639,FC Saarbrucken,192,1. FC Köln,3,2
+238925,2019-10-29,81,DFB Pokal,2nd Round,FT,176,Vfl Bochum,157,Bayern Munich,1,2
+238922,2019-10-29,81,DFB Pokal,2nd Round,FT,168,Bayer Leverkusen,185,SC Paderborn 07,1,0
+238921,2019-10-29,81,DFB Pokal,2nd Round,FT,181,SV Darmstadt 98,785,Karlsruher SC,0,1
+238926,2019-10-29,81,DFB Pokal,2nd Round,FT,188,Arminia Bielefeld,174,FC Schalke 04,2,3
+238929,2019-10-30,81,DFB Pokal,2nd Round,FT,161,VfL Wolfsburg,173,RB Leipzig,1,6
+238930,2019-10-30,81,DFB Pokal,2nd Round,FT,162,Werder Bremen,180,FC Heidenheim,4,1
+238917,2019-10-30,81,DFB Pokal,2nd Round,PEN,745,FC Kaiserslautern,171,FC Nurnberg,4,4
+238918,2019-10-30,81,DFB Pokal,2nd Round,PEN,4265,Verl,191,Holstein Kiel,2,2
+238924,2019-10-30,81,DFB Pokal,2nd Round,FT,158,Fortuna Dusseldorf,190,Erzgebirge AUE,2,1
+238928,2019-10-30,81,DFB Pokal,2nd Round,PEN,159,Hertha Berlin,183,Dynamo Dresden,5,5
+238927,2019-10-30,81,DFB Pokal,2nd Round,FT,165,Borussia Dortmund,163,Borussia Monchengladbach,2,1
+238932,2019-10-30,81,DFB Pokal,2nd Round,FT,186,FC St. Pauli,169,Eintracht Frankfurt,1,2
+250165,2020-02-04,81,DFB Pokal,3rd Round,FT,169,Eintracht Frankfurt,173,RB Leipzig,3,1
+250170,2020-02-04,81,DFB Pokal,3rd Round,FT,745,FC Kaiserslautern,158,Fortuna Dusseldorf,2,5
+250169,2020-02-04,81,DFB Pokal,3rd Round,FT,162,Werder Bremen,165,Borussia Dortmund,3,2
+313878,2020-02-04,81,DFB Pokal,3rd Round,AET,174,FC Schalke 04,159,Hertha Berlin,3,2
+250166,2020-02-05,81,DFB Pokal,3rd Round,FT,168,Bayer Leverkusen,172,VfB Stuttgart,2,1
+250171,2020-02-05,81,DFB Pokal,3rd Round,FT,4265,Verl,182,Union Berlin,0,1
+250167,2020-02-05,81,DFB Pokal,3rd Round,FT,157,Bayern Munich,167,1899 Hoffenheim,4,3
+250168,2020-02-05,81,DFB Pokal,3rd Round,PEN,1639,FC Saarbrucken,785,Karlsruher SC,0,0
+324067,2020-03-03,81,DFB Pokal,Quarter-finals,PEN,1639,FC Saarbrucken,158,Fortuna Dusseldorf,2,2
+324068,2020-03-03,81,DFB Pokal,Quarter-finals,FT,174,FC Schalke 04,157,Bayern Munich,0,1
+324069,2020-03-04,81,DFB Pokal,Quarter-finals,FT,168,Bayer Leverkusen,182,Union Berlin,3,1
+324070,2020-03-04,81,DFB Pokal,Quarter-finals,FT,169,Eintracht Frankfurt,162,Werder Bremen,2,0
+354883,2020-06-09,81,DFB Pokal,Semi-finals,FT,1639,FC Saarbrucken,168,Bayer Leverkusen,0,3
+354884,2020-06-10,81,DFB Pokal,Semi-finals,FT,157,Bayern Munich,169,Eintracht Frankfurt,2,1
+564163,2020-07-04,81,DFB Pokal,Final,FT,168,Bayer Leverkusen,157,Bayern Munich,2,4
+240518,2019-09-17,2,UEFA Champions League,Group Stage - 1,FT,165,Borussia Dortmund,529,Barcelona,0,0
+240517,2019-09-17,2,UEFA Champions League,Group Stage - 1,FT,211,Benfica,173,RB Leipzig,1,2
+240524,2019-09-18,2,UEFA Champions League,Group Stage - 1,FT,157,Bayern Munich,598,FK Crvena Zvezda,3,0
+240528,2019-09-18,2,UEFA Champions League,Group Stage - 1,FT,168,Bayer Leverkusen,597,Lokomotiv Moscow,1,2
+240532,2019-10-01,2,UEFA Champions League,Group Stage - 2,FT,47,Tottenham,157,Bayern Munich,2,7
+240535,2019-10-01,2,UEFA Champions League,Group Stage - 2,FT,496,Juventus,168,Bayer Leverkusen,3,0
+240538,2019-10-02,2,UEFA Champions League,Group Stage - 2,FT,560,Slavia Praha,165,Borussia Dortmund,0,2
+240541,2019-10-02,2,UEFA Champions League,Group Stage - 2,FT,173,RB Leipzig,80,Lyon,0,2
+240546,2019-10-22,2,UEFA Champions League,Group Stage - 3,FT,530,Atletico Madrid,168,Bayer Leverkusen,1,0
+240550,2019-10-22,2,UEFA Champions League,Group Stage - 3,FT,553,Olympiakos Piraeus,157,Bayern Munich,2,3
+240553,2019-10-23,2,UEFA Champions League,Group Stage - 3,FT,173,RB Leipzig,596,Zenit Saint Petersburg,2,1
+240558,2019-10-23,2,UEFA Champions League,Group Stage - 3,FT,505,Inter,165,Borussia Dortmund,2,0
+240561,2019-11-05,2,UEFA Champions League,Group Stage - 4,FT,596,Zenit Saint Petersburg,173,RB Leipzig,0,2
+240566,2019-11-05,2,UEFA Champions League,Group Stage - 4,FT,165,Borussia Dortmund,505,Inter,3,2
+240569,2019-11-06,2,UEFA Champions League,Group Stage - 4,FT,157,Bayern Munich,553,Olympiakos Piraeus,2,0
+240576,2019-11-06,2,UEFA Champions League,Group Stage - 4,FT,168,Bayer Leverkusen,530,Atletico Madrid,2,1
+240578,2019-11-26,2,UEFA Champions League,Group Stage - 5,FT,597,Lokomotiv Moscow,168,Bayer Leverkusen,0,2
+240581,2019-11-26,2,UEFA Champions League,Group Stage - 5,FT,598,FK Crvena Zvezda,157,Bayern Munich,0,6
+240589,2019-11-27,2,UEFA Champions League,Group Stage - 5,FT,173,RB Leipzig,211,Benfica,2,2
+240590,2019-11-27,2,UEFA Champions League,Group Stage - 5,FT,529,Barcelona,165,Borussia Dortmund,3,1
+240596,2019-12-10,2,UEFA Champions League,Group Stage - 6,FT,80,Lyon,173,RB Leipzig,2,2
+240597,2019-12-10,2,UEFA Champions League,Group Stage - 6,FT,165,Borussia Dortmund,560,Slavia Praha,2,1
+240605,2019-12-11,2,UEFA Champions League,Group Stage - 6,FT,157,Bayern Munich,47,Tottenham,3,1
+240608,2019-12-11,2,UEFA Champions League,Group Stage - 6,FT,168,Bayer Leverkusen,496,Juventus,0,2
+292852,2020-02-18,2,UEFA Champions League,8th Finals,FT,165,Borussia Dortmund,85,Paris Saint Germain,2,1
+292858,2020-02-19,2,UEFA Champions League,8th Finals,FT,47,Tottenham,173,RB Leipzig,0,1
+292860,2020-02-25,2,UEFA Champions League,8th Finals,FT,49,Chelsea,157,Bayern Munich,0,3
+292859,2020-03-10,2,UEFA Champions League,8th Finals,FT,173,RB Leipzig,47,Tottenham,3,0
+292853,2020-03-11,2,UEFA Champions League,8th Finals,FT,85,Paris Saint Germain,165,Borussia Dortmund,2,0
+292861,2020-08-08,2,UEFA Champions League,8th Finals,FT,157,Bayern Munich,49,Chelsea,4,1
+570967,2020-08-13,2,UEFA Champions League,Quarter-finals,FT,173,RB Leipzig,530,Atletico Madrid,2,1
+585042,2020-08-14,2,UEFA Champions League,Quarter-finals,FT,529,Barcelona,157,Bayern Munich,2,8
+589000,2020-08-18,2,UEFA Champions League,Semi-finals,FT,173,RB Leipzig,85,Paris Saint Germain,0,3
+589197,2020-08-19,2,UEFA Champions League,Semi-finals,FT,80,Lyon,157,Bayern Munich,0,3
+591151,2020-08-23,2,UEFA Champions League,Final,FT,85,Paris Saint Germain,157,Bayern Munich,0,1
+368983,2019-07-25,3,UEFA Europa League,2nd Qualifying Round,FT,687,Flora Tallinn,169,Eintracht Frankfurt,1,2
+368984,2019-08-01,3,UEFA Europa League,2nd Qualifying Round,FT,169,Eintracht Frankfurt,687,Flora Tallinn,2,1
+368931,2019-08-08,3,UEFA Europa League,3rd Qualifying Round,FT,660,FC Vaduz,169,Eintracht Frankfurt,0,5
+368932,2019-08-15,3,UEFA Europa League,3rd Qualifying Round,FT,169,Eintracht Frankfurt,660,FC Vaduz,1,0
+368851,2019-08-22,3,UEFA Europa League,Play-offs,FT,95,Strasbourg,169,Eintracht Frankfurt,1,0
+368852,2019-08-29,3,UEFA Europa League,Play-offs,FT,169,Eintracht Frankfurt,95,Strasbourg,3,0
+368693,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,169,Eintracht Frankfurt,42,Arsenal,0,3
+368695,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,161,VfL Wolfsburg,3619,Oleksandria,3,1
+368698,2019-09-19,3,UEFA Europa League,Group Stage - 1,FT,163,Borussia Monchengladbach,1025,Wolfsberger AC,0,4
+368714,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,564,Başakşehir,163,Borussia Monchengladbach,1,1
+368710,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,1063,Saint Etienne,161,VfL Wolfsburg,1,1
+368721,2019-10-03,3,UEFA Europa League,Group Stage - 2,FT,224,Vitória SC,169,Eintracht Frankfurt,0,1
+368738,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,497,AS Roma,163,Borussia Monchengladbach,1,1
+368734,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,631,Gent,161,VfL Wolfsburg,2,2
+368747,2019-10-24,3,UEFA Europa League,Group Stage - 3,FT,169,Eintracht Frankfurt,733,Standard Liege,2,1
+368759,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,733,Standard Liege,169,Eintracht Frankfurt,2,1
+368770,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,161,VfL Wolfsburg,631,Gent,1,3
+368774,2019-11-07,3,UEFA Europa League,Group Stage - 4,FT,163,Borussia Monchengladbach,497,AS Roma,2,1
+368789,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,1025,Wolfsberger AC,163,Borussia Monchengladbach,0,1
+368785,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,3619,Oleksandria,161,VfL Wolfsburg,0,1
+368796,2019-11-28,3,UEFA Europa League,Group Stage - 5,FT,42,Arsenal,169,Eintracht Frankfurt,1,2
+368805,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,169,Eintracht Frankfurt,224,Vitória SC,2,3
+368817,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,161,VfL Wolfsburg,1063,Saint Etienne,1,0
+368822,2019-12-12,3,UEFA Europa League,Group Stage - 6,FT,163,Borussia Monchengladbach,564,Başakşehir,1,2
+368665,2020-02-20,3,UEFA Europa League,16th Finals,FT,169,Eintracht Frankfurt,571,Red Bull Salzburg,4,1
+368677,2020-02-20,3,UEFA Europa League,16th Finals,FT,161,VfL Wolfsburg,375,Malmo FF,2,1
+368671,2020-02-20,3,UEFA Europa League,16th Finals,FT,168,Bayer Leverkusen,212,FC Porto,2,1
+368672,2020-02-27,3,UEFA Europa League,16th Finals,FT,212,FC Porto,168,Bayer Leverkusen,1,3
+368678,2020-02-27,3,UEFA Europa League,16th Finals,FT,375,Malmo FF,161,VfL Wolfsburg,0,3
+368666,2020-02-28,3,UEFA Europa League,16th Finals,FT,571,Red Bull Salzburg,169,Eintracht Frankfurt,2,2
+368639,2020-03-12,3,UEFA Europa League,8th Finals,FT,169,Eintracht Frankfurt,551,FC Basel 1893,0,3
+368647,2020-03-12,3,UEFA Europa League,8th Finals,FT,161,VfL Wolfsburg,550,Shakhtar Donetsk,1,2
+368645,2020-03-12,3,UEFA Europa League,8th Finals,FT,257,Rangers,168,Bayer Leverkusen,1,3
+574713,2020-08-05,3,UEFA Europa League,8th Finals,FT,550,Shakhtar Donetsk,161,VfL Wolfsburg,3,0
+368646,2020-08-06,3,UEFA Europa League,8th Finals,FT,168,Bayer Leverkusen,257,Rangers,1,0
+368640,2020-08-06,3,UEFA Europa League,8th Finals,FT,551,FC Basel 1893,169,Eintracht Frankfurt,1,0
+584107,2020-08-10,3,UEFA Europa League,Quarter-finals,FT,505,Inter,168,Bayer Leverkusen,2,1
