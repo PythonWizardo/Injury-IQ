@@ -689,8 +689,8 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1635673,2026-11-25,2,UEFA Champions League,League Stage - 5,FT,505,Inter,172,VfB Stuttgart,2.0,0.0
 1635696,2026-12-08,2,UEFA Champions League,League Stage - 6,FT,33,Manchester United,173,RB Leipzig,1.0,1.0
 1635633,2026-12-08,2,UEFA Champions League,League Stage - 6,FT,157,Bayern München,560,Slavia Praha,3.0,5.0
-1635650,2026-12-09,2,UEFA Champions League,League Stage - 6,NS,165,Borussia Dortmund,505,Inter,,
-1635740,2026-12-09,2,UEFA Champions League,League Stage - 6,NS,172,VfB Stuttgart,79,Lille,,
+1635650,2026-12-09,2,UEFA Champions League,League Stage - 6,FT,165,Borussia Dortmund,505,Inter,2.0,1.0
+1635740,2026-12-09,2,UEFA Champions League,League Stage - 6,FT,172,VfB Stuttgart,79,Lille,0.0,1.0
 1635619,2027-01-19,2,UEFA Champions League,League Stage - 7,NS,66,Aston Villa,165,Borussia Dortmund,,
 1635739,2027-01-19,2,UEFA Champions League,League Stage - 7,NS,172,VfB Stuttgart,569,Club Brugge KV,,
 1635694,2027-01-20,2,UEFA Champions League,League Stage - 7,NS,33,Manchester United,157,Bayern München,,
@@ -699,6 +699,7 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1635653,2027-01-27,2,UEFA Champions League,League Stage - 8,NS,165,Borussia Dortmund,575,AEK Athens FC,,
 1635709,2027-01-27,2,UEFA Champions League,League Stage - 8,NS,197,PSV Eindhoven,172,VfB Stuttgart,,
 1635664,2027-01-27,2,UEFA Champions League,League Stage - 8,NS,209,Feyenoord,173,RB Leipzig,,
+1636226,2026-12-10,3,UEFA Europa League,League Stage - 6,1H,168,Bayer Leverkusen,549,Beşiktaş,1.0,0.0
 1636225,2026-09-16,3,UEFA Europa League,League Stage - 1,FT,168,Bayer Leverkusen,4360,Celje,2.0,0.0
 1636304,2026-09-17,3,UEFA Europa League,League Stage - 1,FT,1124,OFI,167,1899 Hoffenheim,2.0,0.0
 1636279,2026-10-15,3,UEFA Europa League,League Stage - 2,FT,347,Lech Poznan,168,Bayer Leverkusen,0.0,4.0
@@ -709,8 +710,7 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1636223,2026-11-05,3,UEFA Europa League,League Stage - 4,FT,168,Bayer Leverkusen,81,Marseille,0.0,1.0
 1636255,2026-11-26,3,UEFA Europa League,League Stage - 5,FT,620,Dinamo Zagreb,168,Bayer Leverkusen,0.0,2.0
 1636270,2026-11-26,3,UEFA Europa League,League Stage - 5,FT,167,1899 Hoffenheim,637,Sturm Graz,3.0,1.0
-1636214,2026-12-10,3,UEFA Europa League,League Stage - 6,NS,554,Anderlecht,167,1899 Hoffenheim,,
-1636226,2026-12-10,3,UEFA Europa League,League Stage - 6,NS,168,Bayer Leverkusen,549,Beşiktaş,,
+1636214,2026-12-10,3,UEFA Europa League,League Stage - 6,FT,554,Anderlecht,167,1899 Hoffenheim,1.0,4.0
 1636310,2027-01-21,3,UEFA Europa League,League Stage - 7,NS,553,Olympiakos Piraeus,167,1899 Hoffenheim,,
 1636224,2027-01-21,3,UEFA Europa League,League Stage - 7,NS,168,Bayer Leverkusen,571,Red Bull Salzburg,,
 1636291,2027-01-28,3,UEFA Europa League,League Stage - 8,NS,80,Lyon,168,Bayer Leverkusen,,
@@ -721,5 +721,5 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1636454,2026-10-22,848,UEFA Europa Conference League,League Stage - 2,FT,91,Monaco,160,SC Freiburg,3.0,0.0
 1636476,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,998,Trabzonspor,160,SC Freiburg,0.0,1.0
 1636410,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,160,SC Freiburg,415,Twente,2.0,1.0
-1636409,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,NS,160,SC Freiburg,617,Panathinaikos,,
+1636409,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,FT,160,SC Freiburg,617,Panathinaikos,2.0,1.0
 1636436,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,3872,Kauno Žalgiris,160,SC Freiburg,,

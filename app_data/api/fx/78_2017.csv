@@ -1,0 +1,307 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+11225,2017-08-18,78,Bundesliga,Regular Season - 1,FT,157,Bayern Munich,168,Bayer Leverkusen,3,1
+11223,2017-08-19,78,Bundesliga,Regular Season - 1,FT,159,Hertha Berlin,172,VfB Stuttgart,2,0
+11224,2017-08-19,78,Bundesliga,Regular Season - 1,FT,161,VfL Wolfsburg,165,Borussia Dortmund,0,3
+11221,2017-08-19,78,Bundesliga,Regular Season - 1,FT,164,FSV Mainz 05,166,Hannover 96,0,1
+11220,2017-08-19,78,Bundesliga,Regular Season - 1,FT,167,1899 Hoffenheim,162,Werder Bremen,1,0
+11222,2017-08-19,78,Bundesliga,Regular Season - 1,FT,175,Hamburger SV,170,FC Augsburg,1,0
+11219,2017-08-19,78,Bundesliga,Regular Season - 1,FT,174,FC Schalke 04,173,RB Leipzig,2,0
+11218,2017-08-20,78,Bundesliga,Regular Season - 1,FT,160,SC Freiburg,169,Eintracht Frankfurt,0,0
+11217,2017-08-20,78,Bundesliga,Regular Season - 1,FT,163,Borussia Monchengladbach,192,1. FC Köln,1,0
+11216,2017-08-25,78,Bundesliga,Regular Season - 2,FT,192,1. FC Köln,175,Hamburger SV,1,3
+11215,2017-08-26,78,Bundesliga,Regular Season - 2,FT,162,Werder Bremen,157,Bayern Munich,0,2
+11211,2017-08-26,78,Bundesliga,Regular Season - 2,FT,168,Bayer Leverkusen,167,1899 Hoffenheim,2,2
+11212,2017-08-26,78,Bundesliga,Regular Season - 2,FT,169,Eintracht Frankfurt,161,VfL Wolfsburg,0,1
+11213,2017-08-26,78,Bundesliga,Regular Season - 2,FT,170,FC Augsburg,163,Borussia Monchengladbach,2,2
+11214,2017-08-26,78,Bundesliga,Regular Season - 2,FT,172,VfB Stuttgart,164,FSV Mainz 05,1,0
+11210,2017-08-26,78,Bundesliga,Regular Season - 2,FT,165,Borussia Dortmund,159,Hertha Berlin,2,0
+11209,2017-08-27,78,Bundesliga,Regular Season - 2,FT,173,RB Leipzig,160,SC Freiburg,4,1
+11208,2017-08-27,78,Bundesliga,Regular Season - 2,FT,166,Hannover 96,174,FC Schalke 04,1,0
+11207,2017-09-08,78,Bundesliga,Regular Season - 3,FT,175,Hamburger SV,173,RB Leipzig,0,2
+11205,2017-09-09,78,Bundesliga,Regular Season - 3,FT,160,SC Freiburg,165,Borussia Dortmund,0,0
+11206,2017-09-09,78,Bundesliga,Regular Season - 3,FT,161,VfL Wolfsburg,166,Hannover 96,1,1
+11202,2017-09-09,78,Bundesliga,Regular Season - 3,FT,163,Borussia Monchengladbach,169,Eintracht Frankfurt,0,1
+11204,2017-09-09,78,Bundesliga,Regular Season - 3,FT,164,FSV Mainz 05,168,Bayer Leverkusen,3,1
+11203,2017-09-09,78,Bundesliga,Regular Season - 3,FT,170,FC Augsburg,192,1. FC Köln,3,0
+11201,2017-09-09,78,Bundesliga,Regular Season - 3,FT,167,1899 Hoffenheim,157,Bayern Munich,2,0
+11200,2017-09-10,78,Bundesliga,Regular Season - 3,FT,159,Hertha Berlin,162,Werder Bremen,1,1
+11199,2017-09-10,78,Bundesliga,Regular Season - 3,FT,174,FC Schalke 04,172,VfB Stuttgart,3,1
+11198,2017-09-15,78,Bundesliga,Regular Season - 4,FT,166,Hannover 96,175,Hamburger SV,2,0
+11194,2017-09-16,78,Bundesliga,Regular Season - 4,FT,157,Bayern Munich,164,FSV Mainz 05,4,0
+11197,2017-09-16,78,Bundesliga,Regular Season - 4,FT,162,Werder Bremen,174,FC Schalke 04,1,2
+11195,2017-09-16,78,Bundesliga,Regular Season - 4,FT,169,Eintracht Frankfurt,170,FC Augsburg,1,2
+11196,2017-09-16,78,Bundesliga,Regular Season - 4,FT,172,VfB Stuttgart,161,VfL Wolfsburg,1,0
+11193,2017-09-16,78,Bundesliga,Regular Season - 4,FT,173,RB Leipzig,163,Borussia Monchengladbach,2,2
+11192,2017-09-17,78,Bundesliga,Regular Season - 4,FT,167,1899 Hoffenheim,159,Hertha Berlin,1,1
+11191,2017-09-17,78,Bundesliga,Regular Season - 4,FT,168,Bayer Leverkusen,160,SC Freiburg,4,0
+11190,2017-09-17,78,Bundesliga,Regular Season - 4,FT,165,Borussia Dortmund,192,1. FC Köln,5,0
+11189,2017-09-19,78,Bundesliga,Regular Season - 5,FT,163,Borussia Monchengladbach,172,VfB Stuttgart,2,0
+11188,2017-09-19,78,Bundesliga,Regular Season - 5,FT,161,VfL Wolfsburg,162,Werder Bremen,1,1
+11186,2017-09-19,78,Bundesliga,Regular Season - 5,FT,170,FC Augsburg,173,RB Leipzig,1,0
+11187,2017-09-19,78,Bundesliga,Regular Season - 5,FT,174,FC Schalke 04,157,Bayern Munich,0,3
+11185,2017-09-20,78,Bundesliga,Regular Season - 5,FT,192,1. FC Köln,169,Eintracht Frankfurt,0,1
+11183,2017-09-20,78,Bundesliga,Regular Season - 5,FT,159,Hertha Berlin,168,Bayer Leverkusen,2,1
+11184,2017-09-20,78,Bundesliga,Regular Season - 5,FT,160,SC Freiburg,166,Hannover 96,1,1
+11181,2017-09-20,78,Bundesliga,Regular Season - 5,FT,164,FSV Mainz 05,167,1899 Hoffenheim,2,3
+11182,2017-09-20,78,Bundesliga,Regular Season - 5,FT,175,Hamburger SV,165,Borussia Dortmund,0,3
+11180,2017-09-22,78,Bundesliga,Regular Season - 6,FT,157,Bayern Munich,161,VfL Wolfsburg,2,2
+11179,2017-09-23,78,Bundesliga,Regular Season - 6,FT,162,Werder Bremen,160,SC Freiburg,0,0
+11176,2017-09-23,78,Bundesliga,Regular Season - 6,FT,164,FSV Mainz 05,159,Hertha Berlin,1,0
+11175,2017-09-23,78,Bundesliga,Regular Season - 6,FT,167,1899 Hoffenheim,174,FC Schalke 04,2,0
+11178,2017-09-23,78,Bundesliga,Regular Season - 6,FT,172,VfB Stuttgart,170,FC Augsburg,0,0
+11177,2017-09-23,78,Bundesliga,Regular Season - 6,FT,173,RB Leipzig,169,Eintracht Frankfurt,2,1
+11174,2017-09-23,78,Bundesliga,Regular Season - 6,FT,165,Borussia Dortmund,163,Borussia Monchengladbach,6,1
+11173,2017-09-24,78,Bundesliga,Regular Season - 6,FT,166,Hannover 96,192,1. FC Köln,0,0
+11172,2017-09-24,78,Bundesliga,Regular Season - 6,FT,168,Bayer Leverkusen,175,Hamburger SV,3,0
+11171,2017-09-29,78,Bundesliga,Regular Season - 7,FT,174,FC Schalke 04,168,Bayer Leverkusen,1,1
+11170,2017-09-30,78,Bundesliga,Regular Season - 7,FT,161,VfL Wolfsburg,164,FSV Mainz 05,1,1
+11167,2017-09-30,78,Bundesliga,Regular Season - 7,FT,163,Borussia Monchengladbach,166,Hannover 96,2,1
+11168,2017-09-30,78,Bundesliga,Regular Season - 7,FT,169,Eintracht Frankfurt,172,VfB Stuttgart,2,1
+11169,2017-09-30,78,Bundesliga,Regular Season - 7,FT,170,FC Augsburg,165,Borussia Dortmund,1,2
+11166,2017-09-30,78,Bundesliga,Regular Season - 7,FT,175,Hamburger SV,162,Werder Bremen,0,0
+11165,2017-10-01,78,Bundesliga,Regular Season - 7,FT,160,SC Freiburg,167,1899 Hoffenheim,3,2
+11164,2017-10-01,78,Bundesliga,Regular Season - 7,FT,159,Hertha Berlin,157,Bayern Munich,2,2
+11163,2017-10-01,78,Bundesliga,Regular Season - 7,FT,192,1. FC Köln,173,RB Leipzig,1,2
+11162,2017-10-13,78,Bundesliga,Regular Season - 8,FT,172,VfB Stuttgart,192,1. FC Köln,2,1
+11158,2017-10-14,78,Bundesliga,Regular Season - 8,FT,157,Bayern Munich,160,SC Freiburg,5,0
+11161,2017-10-14,78,Bundesliga,Regular Season - 8,FT,159,Hertha Berlin,174,FC Schalke 04,0,2
+11159,2017-10-14,78,Bundesliga,Regular Season - 8,FT,164,FSV Mainz 05,175,Hamburger SV,3,2
+11160,2017-10-14,78,Bundesliga,Regular Season - 8,FT,166,Hannover 96,169,Eintracht Frankfurt,1,2
+11157,2017-10-14,78,Bundesliga,Regular Season - 8,FT,167,1899 Hoffenheim,170,FC Augsburg,2,2
+11156,2017-10-14,78,Bundesliga,Regular Season - 8,FT,165,Borussia Dortmund,173,RB Leipzig,2,3
+11155,2017-10-15,78,Bundesliga,Regular Season - 8,FT,168,Bayer Leverkusen,161,VfL Wolfsburg,2,2
+11154,2017-10-15,78,Bundesliga,Regular Season - 8,FT,162,Werder Bremen,163,Borussia Monchengladbach,0,2
+11153,2017-10-20,78,Bundesliga,Regular Season - 9,FT,174,FC Schalke 04,164,FSV Mainz 05,2,0
+11149,2017-10-21,78,Bundesliga,Regular Season - 9,FT,163,Borussia Monchengladbach,168,Bayer Leverkusen,1,5
+11150,2017-10-21,78,Bundesliga,Regular Season - 9,FT,169,Eintracht Frankfurt,165,Borussia Dortmund,2,2
+11151,2017-10-21,78,Bundesliga,Regular Season - 9,FT,170,FC Augsburg,166,Hannover 96,1,2
+11152,2017-10-21,78,Bundesliga,Regular Season - 9,FT,173,RB Leipzig,172,VfB Stuttgart,1,0
+11148,2017-10-21,78,Bundesliga,Regular Season - 9,FT,175,Hamburger SV,157,Bayern Munich,0,1
+11147,2017-10-22,78,Bundesliga,Regular Season - 9,FT,192,1. FC Köln,162,Werder Bremen,0,0
+11146,2017-10-22,78,Bundesliga,Regular Season - 9,FT,160,SC Freiburg,159,Hertha Berlin,1,1
+11145,2017-10-22,78,Bundesliga,Regular Season - 9,FT,161,VfL Wolfsburg,167,1899 Hoffenheim,1,1
+11144,2017-10-27,78,Bundesliga,Regular Season - 10,FT,164,FSV Mainz 05,169,Eintracht Frankfurt,1,1
+11143,2017-10-28,78,Bundesliga,Regular Season - 10,FT,159,Hertha Berlin,175,Hamburger SV,2,1
+11142,2017-10-28,78,Bundesliga,Regular Season - 10,FT,166,Hannover 96,165,Borussia Dortmund,4,2
+11139,2017-10-28,78,Bundesliga,Regular Season - 10,FT,167,1899 Hoffenheim,163,Borussia Monchengladbach,1,3
+11140,2017-10-28,78,Bundesliga,Regular Season - 10,FT,168,Bayer Leverkusen,192,1. FC Köln,2,1
+11141,2017-10-28,78,Bundesliga,Regular Season - 10,FT,174,FC Schalke 04,161,VfL Wolfsburg,1,1
+11138,2017-10-28,78,Bundesliga,Regular Season - 10,FT,157,Bayern Munich,173,RB Leipzig,2,0
+11137,2017-10-29,78,Bundesliga,Regular Season - 10,FT,162,Werder Bremen,170,FC Augsburg,0,3
+11136,2017-10-29,78,Bundesliga,Regular Season - 10,FT,172,VfB Stuttgart,160,SC Freiburg,3,0
+11135,2017-11-03,78,Bundesliga,Regular Season - 11,FT,169,Eintracht Frankfurt,162,Werder Bremen,2,1
+11134,2017-11-04,78,Bundesliga,Regular Season - 11,FT,160,SC Freiburg,174,FC Schalke 04,0,1
+11130,2017-11-04,78,Bundesliga,Regular Season - 11,FT,163,Borussia Monchengladbach,164,FSV Mainz 05,1,1
+11131,2017-11-04,78,Bundesliga,Regular Season - 11,FT,170,FC Augsburg,168,Bayer Leverkusen,1,1
+11133,2017-11-04,78,Bundesliga,Regular Season - 11,FT,173,RB Leipzig,166,Hannover 96,2,1
+11132,2017-11-04,78,Bundesliga,Regular Season - 11,FT,175,Hamburger SV,172,VfB Stuttgart,3,1
+11129,2017-11-04,78,Bundesliga,Regular Season - 11,FT,165,Borussia Dortmund,157,Bayern Munich,1,3
+11128,2017-11-05,78,Bundesliga,Regular Season - 11,FT,192,1. FC Köln,167,1899 Hoffenheim,0,3
+11127,2017-11-05,78,Bundesliga,Regular Season - 11,FT,161,VfL Wolfsburg,159,Hertha Berlin,3,3
+11126,2017-11-17,78,Bundesliga,Regular Season - 12,FT,172,VfB Stuttgart,165,Borussia Dortmund,2,1
+11123,2017-11-18,78,Bundesliga,Regular Season - 12,FT,157,Bayern Munich,170,FC Augsburg,3,0
+11125,2017-11-18,78,Bundesliga,Regular Season - 12,FT,161,VfL Wolfsburg,160,SC Freiburg,3,1
+11124,2017-11-18,78,Bundesliga,Regular Season - 12,FT,164,FSV Mainz 05,192,1. FC Köln,1,0
+11121,2017-11-18,78,Bundesliga,Regular Season - 12,FT,167,1899 Hoffenheim,169,Eintracht Frankfurt,1,1
+11122,2017-11-18,78,Bundesliga,Regular Season - 12,FT,168,Bayer Leverkusen,173,RB Leipzig,2,2
+11120,2017-11-18,78,Bundesliga,Regular Season - 12,FT,159,Hertha Berlin,163,Borussia Monchengladbach,2,4
+11119,2017-11-19,78,Bundesliga,Regular Season - 12,FT,174,FC Schalke 04,175,Hamburger SV,2,0
+11118,2017-11-19,78,Bundesliga,Regular Season - 12,FT,162,Werder Bremen,166,Hannover 96,4,0
+11117,2017-11-24,78,Bundesliga,Regular Season - 13,FT,166,Hannover 96,172,VfB Stuttgart,1,1
+11116,2017-11-25,78,Bundesliga,Regular Season - 13,FT,160,SC Freiburg,164,FSV Mainz 05,2,1
+11112,2017-11-25,78,Bundesliga,Regular Season - 13,FT,165,Borussia Dortmund,174,FC Schalke 04,4,4
+11113,2017-11-25,78,Bundesliga,Regular Season - 13,FT,169,Eintracht Frankfurt,168,Bayer Leverkusen,0,1
+11114,2017-11-25,78,Bundesliga,Regular Season - 13,FT,170,FC Augsburg,161,VfL Wolfsburg,2,1
+11115,2017-11-25,78,Bundesliga,Regular Season - 13,FT,173,RB Leipzig,162,Werder Bremen,2,0
+11111,2017-11-25,78,Bundesliga,Regular Season - 13,FT,163,Borussia Monchengladbach,157,Bayern Munich,2,1
+11110,2017-11-26,78,Bundesliga,Regular Season - 13,FT,175,Hamburger SV,167,1899 Hoffenheim,3,0
+11109,2017-11-26,78,Bundesliga,Regular Season - 13,FT,192,1. FC Köln,159,Hertha Berlin,0,2
+11108,2017-12-01,78,Bundesliga,Regular Season - 14,FT,160,SC Freiburg,175,Hamburger SV,0,0
+11105,2017-12-02,78,Bundesliga,Regular Season - 14,FT,157,Bayern Munich,166,Hannover 96,3,1
+11107,2017-12-02,78,Bundesliga,Regular Season - 14,FT,162,Werder Bremen,172,VfB Stuttgart,1,0
+11106,2017-12-02,78,Bundesliga,Regular Season - 14,FT,164,FSV Mainz 05,170,FC Augsburg,1,3
+11103,2017-12-02,78,Bundesliga,Regular Season - 14,FT,167,1899 Hoffenheim,173,RB Leipzig,4,0
+11104,2017-12-02,78,Bundesliga,Regular Season - 14,FT,168,Bayer Leverkusen,165,Borussia Dortmund,1,1
+11102,2017-12-02,78,Bundesliga,Regular Season - 14,FT,174,FC Schalke 04,192,1. FC Köln,2,2
+11101,2017-12-03,78,Bundesliga,Regular Season - 14,FT,159,Hertha Berlin,169,Eintracht Frankfurt,1,2
+11100,2017-12-03,78,Bundesliga,Regular Season - 14,FT,161,VfL Wolfsburg,163,Borussia Monchengladbach,3,0
+11099,2017-12-08,78,Bundesliga,Regular Season - 15,FT,172,VfB Stuttgart,168,Bayer Leverkusen,0,2
+11095,2017-12-09,78,Bundesliga,Regular Season - 15,FT,165,Borussia Dortmund,162,Werder Bremen,1,2
+11096,2017-12-09,78,Bundesliga,Regular Season - 15,FT,169,Eintracht Frankfurt,157,Bayern Munich,0,1
+11098,2017-12-09,78,Bundesliga,Regular Season - 15,FT,173,RB Leipzig,164,FSV Mainz 05,2,2
+11097,2017-12-09,78,Bundesliga,Regular Season - 15,FT,175,Hamburger SV,161,VfL Wolfsburg,0,0
+11094,2017-12-09,78,Bundesliga,Regular Season - 15,FT,163,Borussia Monchengladbach,174,FC Schalke 04,1,1
+11093,2017-12-10,78,Bundesliga,Regular Season - 15,FT,192,1. FC Köln,160,SC Freiburg,3,4
+11092,2017-12-10,78,Bundesliga,Regular Season - 15,FT,166,Hannover 96,167,1899 Hoffenheim,2,0
+11091,2017-12-10,78,Bundesliga,Regular Season - 15,FT,170,FC Augsburg,159,Hertha Berlin,1,1
+11090,2017-12-12,78,Bundesliga,Regular Season - 16,FT,161,VfL Wolfsburg,173,RB Leipzig,1,1
+11087,2017-12-12,78,Bundesliga,Regular Season - 16,FT,160,SC Freiburg,163,Borussia Monchengladbach,1,0
+11088,2017-12-12,78,Bundesliga,Regular Season - 16,FT,164,FSV Mainz 05,165,Borussia Dortmund,0,2
+11089,2017-12-12,78,Bundesliga,Regular Season - 16,FT,175,Hamburger SV,169,Eintracht Frankfurt,1,2
+11086,2017-12-13,78,Bundesliga,Regular Season - 16,FT,167,1899 Hoffenheim,172,VfB Stuttgart,1,0
+11083,2017-12-13,78,Bundesliga,Regular Season - 16,FT,157,Bayern Munich,192,1. FC Köln,1,0
+11085,2017-12-13,78,Bundesliga,Regular Season - 16,FT,159,Hertha Berlin,166,Hannover 96,3,1
+11082,2017-12-13,78,Bundesliga,Regular Season - 16,FT,168,Bayer Leverkusen,162,Werder Bremen,1,0
+11084,2017-12-13,78,Bundesliga,Regular Season - 16,FT,174,FC Schalke 04,170,FC Augsburg,3,2
+11081,2017-12-15,78,Bundesliga,Regular Season - 17,FT,163,Borussia Monchengladbach,175,Hamburger SV,3,1
+11080,2017-12-16,78,Bundesliga,Regular Season - 17,FT,162,Werder Bremen,164,FSV Mainz 05,2,2
+11076,2017-12-16,78,Bundesliga,Regular Season - 17,FT,169,Eintracht Frankfurt,174,FC Schalke 04,2,2
+11077,2017-12-16,78,Bundesliga,Regular Season - 17,FT,170,FC Augsburg,160,SC Freiburg,3,3
+11079,2017-12-16,78,Bundesliga,Regular Season - 17,FT,172,VfB Stuttgart,157,Bayern Munich,0,1
+11078,2017-12-16,78,Bundesliga,Regular Season - 17,FT,192,1. FC Köln,161,VfL Wolfsburg,1,0
+11075,2017-12-16,78,Bundesliga,Regular Season - 17,FT,165,Borussia Dortmund,167,1899 Hoffenheim,2,1
+11074,2017-12-17,78,Bundesliga,Regular Season - 17,FT,166,Hannover 96,168,Bayer Leverkusen,4,4
+11073,2017-12-17,78,Bundesliga,Regular Season - 17,FT,173,RB Leipzig,159,Hertha Berlin,2,3
+11072,2018-01-12,78,Bundesliga,Regular Season - 18,FT,168,Bayer Leverkusen,157,Bayern Munich,1,3
+11071,2018-01-13,78,Bundesliga,Regular Season - 18,FT,162,Werder Bremen,167,1899 Hoffenheim,1,1
+11069,2018-01-13,78,Bundesliga,Regular Season - 18,FT,166,Hannover 96,164,FSV Mainz 05,3,2
+11067,2018-01-13,78,Bundesliga,Regular Season - 18,FT,169,Eintracht Frankfurt,160,SC Freiburg,1,1
+11068,2018-01-13,78,Bundesliga,Regular Season - 18,FT,170,FC Augsburg,175,Hamburger SV,1,0
+11070,2018-01-13,78,Bundesliga,Regular Season - 18,FT,172,VfB Stuttgart,159,Hertha Berlin,1,0
+11066,2018-01-13,78,Bundesliga,Regular Season - 18,FT,173,RB Leipzig,174,FC Schalke 04,3,1
+11065,2018-01-14,78,Bundesliga,Regular Season - 18,FT,192,1. FC Köln,163,Borussia Monchengladbach,2,1
+11064,2018-01-14,78,Bundesliga,Regular Season - 18,FT,165,Borussia Dortmund,161,VfL Wolfsburg,0,0
+11063,2018-01-19,78,Bundesliga,Regular Season - 19,FT,159,Hertha Berlin,165,Borussia Dortmund,1,1
+11061,2018-01-20,78,Bundesliga,Regular Season - 19,FT,160,SC Freiburg,173,RB Leipzig,2,1
+11062,2018-01-20,78,Bundesliga,Regular Season - 19,FT,161,VfL Wolfsburg,169,Eintracht Frankfurt,1,3
+11059,2018-01-20,78,Bundesliga,Regular Season - 19,FT,163,Borussia Monchengladbach,170,FC Augsburg,2,0
+11060,2018-01-20,78,Bundesliga,Regular Season - 19,FT,164,FSV Mainz 05,172,VfB Stuttgart,3,2
+11058,2018-01-20,78,Bundesliga,Regular Season - 19,FT,167,1899 Hoffenheim,168,Bayer Leverkusen,1,4
+11057,2018-01-20,78,Bundesliga,Regular Season - 19,FT,175,Hamburger SV,192,1. FC Köln,0,2
+11056,2018-01-21,78,Bundesliga,Regular Season - 19,FT,157,Bayern Munich,162,Werder Bremen,4,2
+11055,2018-01-21,78,Bundesliga,Regular Season - 19,FT,174,FC Schalke 04,166,Hannover 96,1,1
+11054,2018-01-26,78,Bundesliga,Regular Season - 20,FT,169,Eintracht Frankfurt,163,Borussia Monchengladbach,2,0
+11049,2018-01-27,78,Bundesliga,Regular Season - 20,FT,157,Bayern Munich,167,1899 Hoffenheim,5,2
+11050,2018-01-27,78,Bundesliga,Regular Season - 20,FT,165,Borussia Dortmund,160,SC Freiburg,2,2
+11053,2018-01-27,78,Bundesliga,Regular Season - 20,FT,172,VfB Stuttgart,174,FC Schalke 04,0,2
+11052,2018-01-27,78,Bundesliga,Regular Season - 20,FT,173,RB Leipzig,175,Hamburger SV,1,1
+11051,2018-01-27,78,Bundesliga,Regular Season - 20,FT,192,1. FC Köln,170,FC Augsburg,1,1
+11048,2018-01-27,78,Bundesliga,Regular Season - 20,FT,162,Werder Bremen,159,Hertha Berlin,0,0
+11047,2018-01-28,78,Bundesliga,Regular Season - 20,FT,168,Bayer Leverkusen,164,FSV Mainz 05,2,0
+11046,2018-01-28,78,Bundesliga,Regular Season - 20,FT,166,Hannover 96,161,VfL Wolfsburg,0,1
+11045,2018-02-02,78,Bundesliga,Regular Season - 21,FT,192,1. FC Köln,165,Borussia Dortmund,2,3
+11042,2018-02-03,78,Bundesliga,Regular Season - 21,FT,159,Hertha Berlin,167,1899 Hoffenheim,1,1
+11043,2018-02-03,78,Bundesliga,Regular Season - 21,FT,160,SC Freiburg,168,Bayer Leverkusen,0,0
+11044,2018-02-03,78,Bundesliga,Regular Season - 21,FT,161,VfL Wolfsburg,172,VfB Stuttgart,1,1
+11041,2018-02-03,78,Bundesliga,Regular Season - 21,FT,164,FSV Mainz 05,157,Bayern Munich,0,2
+11040,2018-02-03,78,Bundesliga,Regular Season - 21,FT,174,FC Schalke 04,162,Werder Bremen,1,2
+11039,2018-02-03,78,Bundesliga,Regular Season - 21,FT,163,Borussia Monchengladbach,173,RB Leipzig,0,1
+11038,2018-02-04,78,Bundesliga,Regular Season - 21,FT,170,FC Augsburg,169,Eintracht Frankfurt,3,0
+11037,2018-02-04,78,Bundesliga,Regular Season - 21,FT,175,Hamburger SV,166,Hannover 96,1,1
+11036,2018-02-09,78,Bundesliga,Regular Season - 22,FT,173,RB Leipzig,170,FC Augsburg,2,0
+11033,2018-02-10,78,Bundesliga,Regular Season - 22,FT,165,Borussia Dortmund,175,Hamburger SV,2,0
+11035,2018-02-10,78,Bundesliga,Regular Season - 22,FT,166,Hannover 96,160,SC Freiburg,2,1
+11031,2018-02-10,78,Bundesliga,Regular Season - 22,FT,167,1899 Hoffenheim,164,FSV Mainz 05,4,2
+11032,2018-02-10,78,Bundesliga,Regular Season - 22,FT,168,Bayer Leverkusen,159,Hertha Berlin,0,2
+11034,2018-02-10,78,Bundesliga,Regular Season - 22,FT,169,Eintracht Frankfurt,192,1. FC Köln,4,2
+11030,2018-02-10,78,Bundesliga,Regular Season - 22,FT,157,Bayern Munich,174,FC Schalke 04,2,1
+11029,2018-02-11,78,Bundesliga,Regular Season - 22,FT,172,VfB Stuttgart,163,Borussia Monchengladbach,1,0
+11028,2018-02-11,78,Bundesliga,Regular Season - 22,FT,162,Werder Bremen,161,VfL Wolfsburg,3,1
+11027,2018-02-16,78,Bundesliga,Regular Season - 23,FT,159,Hertha Berlin,164,FSV Mainz 05,0,2
+11025,2018-02-17,78,Bundesliga,Regular Season - 23,FT,160,SC Freiburg,162,Werder Bremen,1,0
+11026,2018-02-17,78,Bundesliga,Regular Season - 23,FT,161,VfL Wolfsburg,157,Bayern Munich,1,2
+11024,2018-02-17,78,Bundesliga,Regular Season - 23,FT,175,Hamburger SV,168,Bayer Leverkusen,1,2
+11023,2018-02-17,78,Bundesliga,Regular Season - 23,FT,192,1. FC Köln,166,Hannover 96,1,1
+11022,2018-02-17,78,Bundesliga,Regular Season - 23,FT,174,FC Schalke 04,167,1899 Hoffenheim,2,1
+11021,2018-02-18,78,Bundesliga,Regular Season - 23,FT,170,FC Augsburg,172,VfB Stuttgart,0,1
+11020,2018-02-18,78,Bundesliga,Regular Season - 23,FT,163,Borussia Monchengladbach,165,Borussia Dortmund,0,1
+11019,2018-02-19,78,Bundesliga,Regular Season - 23,FT,169,Eintracht Frankfurt,173,RB Leipzig,2,1
+11018,2018-02-23,78,Bundesliga,Regular Season - 24,FT,164,FSV Mainz 05,161,VfL Wolfsburg,1,1
+11015,2018-02-24,78,Bundesliga,Regular Season - 24,FT,157,Bayern Munich,159,Hertha Berlin,0,0
+11016,2018-02-24,78,Bundesliga,Regular Season - 24,FT,166,Hannover 96,163,Borussia Monchengladbach,0,1
+11014,2018-02-24,78,Bundesliga,Regular Season - 24,FT,167,1899 Hoffenheim,160,SC Freiburg,1,1
+11017,2018-02-24,78,Bundesliga,Regular Season - 24,FT,172,VfB Stuttgart,169,Eintracht Frankfurt,1,0
+11013,2018-02-24,78,Bundesliga,Regular Season - 24,FT,162,Werder Bremen,175,Hamburger SV,1,0
+11012,2018-02-25,78,Bundesliga,Regular Season - 24,FT,168,Bayer Leverkusen,174,FC Schalke 04,0,2
+11011,2018-02-25,78,Bundesliga,Regular Season - 24,FT,173,RB Leipzig,192,1. FC Köln,1,2
+11010,2018-02-26,78,Bundesliga,Regular Season - 24,FT,165,Borussia Dortmund,170,FC Augsburg,1,1
+11009,2018-03-02,78,Bundesliga,Regular Season - 25,FT,163,Borussia Monchengladbach,162,Werder Bremen,2,2
+11008,2018-03-03,78,Bundesliga,Regular Season - 25,FT,161,VfL Wolfsburg,168,Bayer Leverkusen,1,2
+11004,2018-03-03,78,Bundesliga,Regular Season - 25,FT,169,Eintracht Frankfurt,166,Hannover 96,1,0
+11005,2018-03-03,78,Bundesliga,Regular Season - 25,FT,170,FC Augsburg,167,1899 Hoffenheim,0,2
+11006,2018-03-03,78,Bundesliga,Regular Season - 25,FT,174,FC Schalke 04,159,Hertha Berlin,1,0
+11007,2018-03-03,78,Bundesliga,Regular Season - 25,FT,175,Hamburger SV,164,FSV Mainz 05,0,0
+11003,2018-03-03,78,Bundesliga,Regular Season - 25,FT,173,RB Leipzig,165,Borussia Dortmund,1,1
+11002,2018-03-04,78,Bundesliga,Regular Season - 25,FT,192,1. FC Köln,172,VfB Stuttgart,2,3
+11001,2018-03-04,78,Bundesliga,Regular Season - 25,FT,160,SC Freiburg,157,Bayern Munich,0,4
+11000,2018-03-09,78,Bundesliga,Regular Season - 26,FT,164,FSV Mainz 05,174,FC Schalke 04,0,1
+10997,2018-03-10,78,Bundesliga,Regular Season - 26,FT,157,Bayern Munich,175,Hamburger SV,6,0
+10999,2018-03-10,78,Bundesliga,Regular Season - 26,FT,159,Hertha Berlin,160,SC Freiburg,0,0
+10998,2018-03-10,78,Bundesliga,Regular Season - 26,FT,166,Hannover 96,170,FC Augsburg,1,3
+10996,2018-03-10,78,Bundesliga,Regular Season - 26,FT,167,1899 Hoffenheim,161,VfL Wolfsburg,3,0
+10995,2018-03-10,78,Bundesliga,Regular Season - 26,FT,168,Bayer Leverkusen,163,Borussia Monchengladbach,2,0
+10994,2018-03-11,78,Bundesliga,Regular Season - 26,FT,172,VfB Stuttgart,173,RB Leipzig,0,0
+10993,2018-03-11,78,Bundesliga,Regular Season - 26,FT,165,Borussia Dortmund,169,Eintracht Frankfurt,3,2
+10992,2018-03-12,78,Bundesliga,Regular Season - 26,FT,162,Werder Bremen,192,1. FC Köln,3,1
+10991,2018-03-16,78,Bundesliga,Regular Season - 27,FT,160,SC Freiburg,172,VfB Stuttgart,1,2
+10987,2018-03-17,78,Bundesliga,Regular Season - 27,FT,163,Borussia Monchengladbach,167,1899 Hoffenheim,3,3
+10988,2018-03-17,78,Bundesliga,Regular Season - 27,FT,169,Eintracht Frankfurt,164,FSV Mainz 05,3,0
+10989,2018-03-17,78,Bundesliga,Regular Season - 27,FT,170,FC Augsburg,162,Werder Bremen,1,3
+10990,2018-03-17,78,Bundesliga,Regular Season - 27,FT,175,Hamburger SV,159,Hertha Berlin,1,2
+10986,2018-03-17,78,Bundesliga,Regular Season - 27,FT,161,VfL Wolfsburg,174,FC Schalke 04,0,1
+10985,2018-03-18,78,Bundesliga,Regular Season - 27,FT,165,Borussia Dortmund,166,Hannover 96,1,0
+10984,2018-03-18,78,Bundesliga,Regular Season - 27,FT,192,1. FC Köln,168,Bayer Leverkusen,2,0
+10983,2018-03-18,78,Bundesliga,Regular Season - 27,FT,173,RB Leipzig,157,Bayern Munich,2,1
+10981,2018-03-31,78,Bundesliga,Regular Season - 28,FT,166,Hannover 96,173,RB Leipzig,2,3
+10978,2018-03-31,78,Bundesliga,Regular Season - 28,FT,167,1899 Hoffenheim,192,1. FC Köln,6,0
+10979,2018-03-31,78,Bundesliga,Regular Season - 28,FT,168,Bayer Leverkusen,170,FC Augsburg,0,0
+10982,2018-03-31,78,Bundesliga,Regular Season - 28,FT,172,VfB Stuttgart,175,Hamburger SV,1,1
+10980,2018-03-31,78,Bundesliga,Regular Season - 28,FT,174,FC Schalke 04,160,SC Freiburg,2,0
+10977,2018-03-31,78,Bundesliga,Regular Season - 28,FT,157,Bayern Munich,165,Borussia Dortmund,6,0
+10976,2018-03-31,78,Bundesliga,Regular Season - 28,FT,159,Hertha Berlin,161,VfL Wolfsburg,0,0
+10975,2018-04-01,78,Bundesliga,Regular Season - 28,FT,162,Werder Bremen,169,Eintracht Frankfurt,2,1
+10974,2018-04-01,78,Bundesliga,Regular Season - 28,FT,164,FSV Mainz 05,163,Borussia Monchengladbach,0,0
+10973,2018-04-06,78,Bundesliga,Regular Season - 29,FT,166,Hannover 96,162,Werder Bremen,2,1
+10972,2018-04-07,78,Bundesliga,Regular Season - 29,FT,160,SC Freiburg,161,VfL Wolfsburg,0,2
+10969,2018-04-07,78,Bundesliga,Regular Season - 29,FT,163,Borussia Monchengladbach,159,Hertha Berlin,2,1
+10970,2018-04-07,78,Bundesliga,Regular Season - 29,FT,170,FC Augsburg,157,Bayern Munich,1,4
+10971,2018-04-07,78,Bundesliga,Regular Season - 29,FT,192,1. FC Köln,164,FSV Mainz 05,1,1
+10968,2018-04-07,78,Bundesliga,Regular Season - 29,FT,175,Hamburger SV,174,FC Schalke 04,3,2
+10967,2018-04-08,78,Bundesliga,Regular Season - 29,FT,165,Borussia Dortmund,172,VfB Stuttgart,3,0
+10966,2018-04-08,78,Bundesliga,Regular Season - 29,FT,169,Eintracht Frankfurt,167,1899 Hoffenheim,1,1
+10965,2018-04-09,78,Bundesliga,Regular Season - 29,FT,173,RB Leipzig,168,Bayer Leverkusen,1,4
+10964,2018-04-13,78,Bundesliga,Regular Season - 30,FT,161,VfL Wolfsburg,170,FC Augsburg,0,0
+10962,2018-04-14,78,Bundesliga,Regular Season - 30,FT,159,Hertha Berlin,192,1. FC Köln,2,1
+10960,2018-04-14,78,Bundesliga,Regular Season - 30,FT,167,1899 Hoffenheim,175,Hamburger SV,2,0
+10961,2018-04-14,78,Bundesliga,Regular Season - 30,FT,168,Bayer Leverkusen,169,Eintracht Frankfurt,4,1
+10963,2018-04-14,78,Bundesliga,Regular Season - 30,FT,172,VfB Stuttgart,166,Hannover 96,1,1
+10959,2018-04-14,78,Bundesliga,Regular Season - 30,FT,157,Bayern Munich,163,Borussia Monchengladbach,5,1
+10958,2018-04-15,78,Bundesliga,Regular Season - 30,FT,174,FC Schalke 04,165,Borussia Dortmund,2,0
+10957,2018-04-15,78,Bundesliga,Regular Season - 30,FT,162,Werder Bremen,173,RB Leipzig,1,1
+10956,2018-04-16,78,Bundesliga,Regular Season - 30,FT,164,FSV Mainz 05,160,SC Freiburg,2,0
+10955,2018-04-20,78,Bundesliga,Regular Season - 31,FT,163,Borussia Monchengladbach,161,VfL Wolfsburg,3,0
+10952,2018-04-21,78,Bundesliga,Regular Season - 31,FT,166,Hannover 96,157,Bayern Munich,0,3
+10950,2018-04-21,78,Bundesliga,Regular Season - 31,FT,169,Eintracht Frankfurt,159,Hertha Berlin,0,3
+10954,2018-04-21,78,Bundesliga,Regular Season - 31,FT,172,VfB Stuttgart,162,Werder Bremen,2,0
+10953,2018-04-21,78,Bundesliga,Regular Season - 31,FT,173,RB Leipzig,167,1899 Hoffenheim,2,5
+10951,2018-04-21,78,Bundesliga,Regular Season - 31,FT,175,Hamburger SV,160,SC Freiburg,1,0
+10949,2018-04-21,78,Bundesliga,Regular Season - 31,FT,165,Borussia Dortmund,168,Bayer Leverkusen,4,0
+10948,2018-04-22,78,Bundesliga,Regular Season - 31,FT,170,FC Augsburg,164,FSV Mainz 05,2,0
+10947,2018-04-22,78,Bundesliga,Regular Season - 31,FT,192,1. FC Köln,174,FC Schalke 04,2,2
+10946,2018-04-27,78,Bundesliga,Regular Season - 32,FT,167,1899 Hoffenheim,166,Hannover 96,3,1
+10941,2018-04-28,78,Bundesliga,Regular Season - 32,FT,157,Bayern Munich,169,Eintracht Frankfurt,4,1
+10943,2018-04-28,78,Bundesliga,Regular Season - 32,FT,159,Hertha Berlin,170,FC Augsburg,2,2
+10944,2018-04-28,78,Bundesliga,Regular Season - 32,FT,160,SC Freiburg,192,1. FC Köln,3,2
+10945,2018-04-28,78,Bundesliga,Regular Season - 32,FT,161,VfL Wolfsburg,175,Hamburger SV,1,3
+10942,2018-04-28,78,Bundesliga,Regular Season - 32,FT,174,FC Schalke 04,163,Borussia Monchengladbach,1,1
+10940,2018-04-28,78,Bundesliga,Regular Season - 32,FT,168,Bayer Leverkusen,172,VfB Stuttgart,0,1
+10939,2018-04-29,78,Bundesliga,Regular Season - 32,FT,164,FSV Mainz 05,173,RB Leipzig,3,0
+10938,2018-04-29,78,Bundesliga,Regular Season - 32,FT,162,Werder Bremen,165,Borussia Dortmund,1,1
+10937,2018-05-05,78,Bundesliga,Regular Season - 33,FT,162,Werder Bremen,168,Bayer Leverkusen,0,0
+10930,2018-05-05,78,Bundesliga,Regular Season - 33,FT,163,Borussia Monchengladbach,160,SC Freiburg,3,1
+10929,2018-05-05,78,Bundesliga,Regular Season - 33,FT,165,Borussia Dortmund,164,FSV Mainz 05,1,2
+10934,2018-05-05,78,Bundesliga,Regular Season - 33,FT,166,Hannover 96,159,Hertha Berlin,3,1
+10931,2018-05-05,78,Bundesliga,Regular Season - 33,FT,169,Eintracht Frankfurt,175,Hamburger SV,3,0
+10932,2018-05-05,78,Bundesliga,Regular Season - 33,FT,170,FC Augsburg,174,FC Schalke 04,1,2
+10936,2018-05-05,78,Bundesliga,Regular Season - 33,FT,172,VfB Stuttgart,167,1899 Hoffenheim,2,0
+10935,2018-05-05,78,Bundesliga,Regular Season - 33,FT,173,RB Leipzig,161,VfL Wolfsburg,4,1
+10933,2018-05-05,78,Bundesliga,Regular Season - 33,FT,192,1. FC Köln,157,Bayern Munich,1,3
+10922,2018-05-12,78,Bundesliga,Regular Season - 34,FT,157,Bayern Munich,172,VfB Stuttgart,1,4
+10926,2018-05-12,78,Bundesliga,Regular Season - 34,FT,159,Hertha Berlin,173,RB Leipzig,2,6
+10927,2018-05-12,78,Bundesliga,Regular Season - 34,FT,160,SC Freiburg,170,FC Augsburg,2,0
+10928,2018-05-12,78,Bundesliga,Regular Season - 34,FT,161,VfL Wolfsburg,192,1. FC Köln,4,1
+10924,2018-05-12,78,Bundesliga,Regular Season - 34,FT,164,FSV Mainz 05,162,Werder Bremen,1,2
+10920,2018-05-12,78,Bundesliga,Regular Season - 34,FT,167,1899 Hoffenheim,165,Borussia Dortmund,3,1
+10921,2018-05-12,78,Bundesliga,Regular Season - 34,FT,168,Bayer Leverkusen,166,Hannover 96,3,2
+10923,2018-05-12,78,Bundesliga,Regular Season - 34,FT,174,FC Schalke 04,169,Eintracht Frankfurt,1,0
+10925,2018-05-12,78,Bundesliga,Regular Season - 34,FT,175,Hamburger SV,163,Borussia Monchengladbach,2,1

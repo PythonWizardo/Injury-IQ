@@ -97,7 +97,7 @@ team_id,team,player_id,name,age,number,position
 163,Borussia Mönchengladbach,31043,K. Diks,29,4.0,Defender
 163,Borussia Mönchengladbach,585708,E. Fard,17,,Defender
 163,Borussia Mönchengladbach,33095,D. Hashioka,26,14.0,Defender
-163,Borussia Mönchengladbach,162536,D. Herold,22,20.0,Midfielder
+163,Borussia Mönchengladbach,162536,D. Herold,22,20.0,Defender
 163,Borussia Mönchengladbach,38114,K. Itakura,28,6.0,Defender
 163,Borussia Mönchengladbach,125418,Y. Konoplya,26,22.0,Defender
 163,Borussia Mönchengladbach,462217,J. Leszczyński,18,5.0,Defender
@@ -107,7 +107,7 @@ team_id,team,player_id,name,age,number,position
 163,Borussia Mönchengladbach,280358,J. Castrop,22,17.0,Midfielder
 163,Borussia Mönchengladbach,585704,F. Fleck,18,27.0,Midfielder
 163,Borussia Mönchengladbach,178250,E. Leopold,25,8.0,Midfielder
-163,Borussia Mönchengladbach,501906,W. Mohya,17,36.0,Midfielder
+163,Borussia Mönchengladbach,501906,W. Mohya,17,36.0,Attacker
 163,Borussia Mönchengladbach,25638,F. Neuhaus,28,10.0,Midfielder
 163,Borussia Mönchengladbach,621893,M. Nguefack,18,34.0,Midfielder
 163,Borussia Mönchengladbach,24969,P. Sander,27,16.0,Defender
@@ -116,9 +116,9 @@ team_id,team,player_id,name,age,number,position
 163,Borussia Mönchengladbach,335095,H. Bolin,22,38.0,Midfielder
 163,Borussia Mönchengladbach,585705,I. M. Danfa,19,39.0,Attacker
 163,Borussia Mönchengladbach,725,R. Hack,27,25.0,Attacker
-163,Borussia Mönchengladbach,20784,F. Honorat,29,9.0,Midfielder
+163,Borussia Mönchengladbach,20784,F. Honorat,29,9.0,Attacker
 163,Borussia Mönchengladbach,26256,T. Kleindienst,30,11.0,Attacker
-163,Borussia Mönchengladbach,38753,N. Kühn,25,19.0,Midfielder
+163,Borussia Mönchengladbach,38753,N. Kühn,25,19.0,Attacker
 163,Borussia Mönchengladbach,47895,I. Lidberg,27,3.0,Attacker
 163,Borussia Mönchengladbach,106851,S. Machino,26,18.0,Attacker
 164,FSV Mainz 05,280399,M. Kinzig,22,40.0,Goalkeeper
@@ -481,7 +481,7 @@ team_id,team,player_id,name,age,number,position
 192,1. FC Köln,61224,L. Lochoshvili,27,24.0,Defender
 192,1. FC Köln,7578,G. Mensah,28,14.0,Defender
 192,1. FC Köln,48765,J. Schmied,27,2.0,Defender
-192,1. FC Köln,191740,S. Sebulonsen,25,28.0,Midfielder
+192,1. FC Köln,191740,S. Sebulonsen,25,28.0,Defender
 192,1. FC Köln,404656,Jahmai Simpson-Pusey,20,22.0,Defender
 192,1. FC Köln,26303,B. Sosa,27,3.0,Defender
 192,1. FC Köln,456257,Luis Magnus Stapelmann,18,38.0,Defender

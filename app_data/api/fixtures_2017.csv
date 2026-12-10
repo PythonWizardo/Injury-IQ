@@ -305,3 +305,428 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 10921,2018-05-12,78,Bundesliga,Regular Season - 34,FT,168,Bayer Leverkusen,166,Hannover 96,3,2
 10923,2018-05-12,78,Bundesliga,Regular Season - 34,FT,174,FC Schalke 04,169,Eintracht Frankfurt,1,0
 10925,2018-05-12,78,Bundesliga,Regular Season - 34,FT,175,Hamburger SV,163,Borussia Monchengladbach,2,1
+11531,2017-07-28,79,2. Bundesliga,Regular Season - 1,FT,176,Vfl Bochum,186,FC St. Pauli,0,1
+11530,2017-07-29,79,2. Bundesliga,Regular Season - 1,FT,184,FC Ingolstadt 04,182,Union Berlin,0,1
+11529,2017-07-29,79,2. Bundesliga,Regular Season - 1,FT,181,SV Darmstadt 98,178,SpVgg Greuther Furth,1,0
+11528,2017-07-29,79,2. Bundesliga,Regular Season - 1,FT,188,Arminia Bielefeld,177,Jahn Regensburg,2,1
+11527,2017-07-30,79,2. Bundesliga,Regular Season - 1,FT,171,FC Nurnberg,745,FC Kaiserslautern,3,0
+11525,2017-07-30,79,2. Bundesliga,Regular Season - 1,FT,183,Dynamo Dresden,187,MSV Duisburg,1,0
+11526,2017-07-30,79,2. Bundesliga,Regular Season - 1,FT,191,Holstein Kiel,189,SV Sandhausen,2,2
+11524,2017-07-31,79,2. Bundesliga,Regular Season - 1,FT,158,Fortuna Dusseldorf,744,Eintracht Braunschweig,2,2
+11523,2017-08-04,79,2. Bundesliga,Regular Season - 2,FT,182,Union Berlin,191,Holstein Kiel,4,3
+11522,2017-08-04,79,2. Bundesliga,Regular Season - 2,FT,189,SV Sandhausen,184,FC Ingolstadt 04,1,0
+11521,2017-08-04,79,2. Bundesliga,Regular Season - 2,FT,745,FC Kaiserslautern,181,SV Darmstadt 98,1,1
+11520,2017-08-05,79,2. Bundesliga,Regular Season - 2,FT,187,MSV Duisburg,176,Vfl Bochum,1,1
+11519,2017-08-05,79,2. Bundesliga,Regular Season - 2,FT,744,Eintracht Braunschweig,180,FC Heidenheim,2,0
+11518,2017-08-06,79,2. Bundesliga,Regular Season - 2,FT,177,Jahn Regensburg,171,FC Nurnberg,0,1
+11517,2017-08-06,79,2. Bundesliga,Regular Season - 2,FT,178,SpVgg Greuther Furth,188,Arminia Bielefeld,1,2
+11516,2017-08-06,79,2. Bundesliga,Regular Season - 2,FT,190,Erzgebirge AUE,158,Fortuna Dusseldorf,0,2
+11515,2017-08-07,79,2. Bundesliga,Regular Season - 2,FT,186,FC St. Pauli,183,Dynamo Dresden,2,2
+11514,2017-08-09,79,2. Bundesliga,Regular Season - 1,FT,180,FC Heidenheim,190,Erzgebirge AUE,2,1
+11513,2017-08-18,79,2. Bundesliga,Regular Season - 3,FT,181,SV Darmstadt 98,186,FC St. Pauli,3,0
+11512,2017-08-18,79,2. Bundesliga,Regular Season - 3,FT,744,Eintracht Braunschweig,190,Erzgebirge AUE,1,1
+11511,2017-08-19,79,2. Bundesliga,Regular Season - 3,FT,158,Fortuna Dusseldorf,745,FC Kaiserslautern,2,0
+11510,2017-08-19,79,2. Bundesliga,Regular Season - 3,FT,180,FC Heidenheim,187,MSV Duisburg,1,2
+11509,2017-08-19,79,2. Bundesliga,Regular Season - 3,FT,183,Dynamo Dresden,189,SV Sandhausen,0,4
+11507,2017-08-20,79,2. Bundesliga,Regular Season - 3,FT,171,FC Nurnberg,182,Union Berlin,2,2
+11506,2017-08-20,79,2. Bundesliga,Regular Season - 3,FT,184,FC Ingolstadt 04,177,Jahn Regensburg,2,4
+11508,2017-08-20,79,2. Bundesliga,Regular Season - 3,FT,191,Holstein Kiel,178,SpVgg Greuther Furth,3,1
+11505,2017-08-21,79,2. Bundesliga,Regular Season - 3,FT,188,Arminia Bielefeld,176,Vfl Bochum,2,0
+11504,2017-08-25,79,2. Bundesliga,Regular Season - 4,FT,178,SpVgg Greuther Furth,184,FC Ingolstadt 04,0,1
+11503,2017-08-25,79,2. Bundesliga,Regular Season - 4,FT,187,MSV Duisburg,181,SV Darmstadt 98,1,2
+11502,2017-08-26,79,2. Bundesliga,Regular Season - 4,FT,177,Jahn Regensburg,191,Holstein Kiel,1,2
+11501,2017-08-26,79,2. Bundesliga,Regular Season - 4,FT,186,FC St. Pauli,180,FC Heidenheim,1,0
+11500,2017-08-26,79,2. Bundesliga,Regular Season - 4,FT,190,Erzgebirge AUE,171,FC Nurnberg,3,1
+11499,2017-08-27,79,2. Bundesliga,Regular Season - 4,FT,176,Vfl Bochum,183,Dynamo Dresden,3,2
+11498,2017-08-27,79,2. Bundesliga,Regular Season - 4,FT,182,Union Berlin,188,Arminia Bielefeld,1,1
+11497,2017-08-27,79,2. Bundesliga,Regular Season - 4,FT,189,SV Sandhausen,158,Fortuna Dusseldorf,1,2
+11496,2017-08-28,79,2. Bundesliga,Regular Season - 4,FT,745,FC Kaiserslautern,744,Eintracht Braunschweig,1,1
+11495,2017-09-08,79,2. Bundesliga,Regular Season - 5,FT,180,FC Heidenheim,177,Jahn Regensburg,1,3
+11494,2017-09-08,79,2. Bundesliga,Regular Season - 5,FT,183,Dynamo Dresden,178,SpVgg Greuther Furth,1,1
+11492,2017-09-09,79,2. Bundesliga,Regular Season - 5,FT,184,FC Ingolstadt 04,190,Erzgebirge AUE,1,2
+11491,2017-09-09,79,2. Bundesliga,Regular Season - 5,FT,188,Arminia Bielefeld,187,MSV Duisburg,0,4
+11493,2017-09-09,79,2. Bundesliga,Regular Season - 5,FT,191,Holstein Kiel,745,FC Kaiserslautern,2,1
+11489,2017-09-10,79,2. Bundesliga,Regular Season - 5,FT,158,Fortuna Dusseldorf,182,Union Berlin,3,2
+11490,2017-09-10,79,2. Bundesliga,Regular Season - 5,FT,181,SV Darmstadt 98,176,Vfl Bochum,1,2
+11488,2017-09-10,79,2. Bundesliga,Regular Season - 5,FT,744,Eintracht Braunschweig,189,SV Sandhausen,1,1
+11487,2017-09-11,79,2. Bundesliga,Regular Season - 5,FT,171,FC Nurnberg,186,FC St. Pauli,0,1
+11486,2017-09-15,79,2. Bundesliga,Regular Season - 6,FT,190,Erzgebirge AUE,191,Holstein Kiel,0,3
+11485,2017-09-15,79,2. Bundesliga,Regular Season - 6,FT,182,Union Berlin,744,Eintracht Braunschweig,1,1
+11482,2017-09-16,79,2. Bundesliga,Regular Season - 6,FT,186,FC St. Pauli,184,FC Ingolstadt 04,0,4
+11483,2017-09-16,79,2. Bundesliga,Regular Season - 6,FT,187,MSV Duisburg,171,FC Nurnberg,1,6
+11484,2017-09-16,79,2. Bundesliga,Regular Season - 6,FT,189,SV Sandhausen,745,FC Kaiserslautern,1,0
+11481,2017-09-17,79,2. Bundesliga,Regular Season - 6,FT,176,Vfl Bochum,180,FC Heidenheim,1,2
+11478,2017-09-17,79,2. Bundesliga,Regular Season - 6,FT,177,Jahn Regensburg,183,Dynamo Dresden,0,2
+11479,2017-09-17,79,2. Bundesliga,Regular Season - 6,FT,178,SpVgg Greuther Furth,158,Fortuna Dusseldorf,3,1
+11480,2017-09-17,79,2. Bundesliga,Regular Season - 6,FT,181,SV Darmstadt 98,188,Arminia Bielefeld,4,3
+11474,2017-09-19,79,2. Bundesliga,Regular Season - 7,FT,184,FC Ingolstadt 04,187,MSV Duisburg,2,2
+11477,2017-09-19,79,2. Bundesliga,Regular Season - 7,FT,189,SV Sandhausen,182,Union Berlin,1,0
+11476,2017-09-19,79,2. Bundesliga,Regular Season - 7,FT,191,Holstein Kiel,186,FC St. Pauli,0,1
+11475,2017-09-19,79,2. Bundesliga,Regular Season - 7,FT,745,FC Kaiserslautern,190,Erzgebirge AUE,0,2
+11473,2017-09-20,79,2. Bundesliga,Regular Season - 7,FT,158,Fortuna Dusseldorf,177,Jahn Regensburg,1,0
+11472,2017-09-20,79,2. Bundesliga,Regular Season - 7,FT,180,FC Heidenheim,181,SV Darmstadt 98,2,2
+11470,2017-09-20,79,2. Bundesliga,Regular Season - 7,FT,183,Dynamo Dresden,188,Arminia Bielefeld,0,2
+11471,2017-09-20,79,2. Bundesliga,Regular Season - 7,FT,744,Eintracht Braunschweig,178,SpVgg Greuther Furth,3,0
+11469,2017-09-21,79,2. Bundesliga,Regular Season - 7,FT,171,FC Nurnberg,176,Vfl Bochum,3,1
+11468,2017-09-22,79,2. Bundesliga,Regular Season - 8,FT,187,MSV Duisburg,191,Holstein Kiel,1,3
+11467,2017-09-22,79,2. Bundesliga,Regular Season - 8,FT,190,Erzgebirge AUE,189,SV Sandhausen,1,0
+11466,2017-09-23,79,2. Bundesliga,Regular Season - 8,FT,177,Jahn Regensburg,744,Eintracht Braunschweig,2,1
+11465,2017-09-23,79,2. Bundesliga,Regular Season - 8,FT,186,FC St. Pauli,158,Fortuna Dusseldorf,1,2
+11464,2017-09-23,79,2. Bundesliga,Regular Season - 8,FT,188,Arminia Bielefeld,180,FC Heidenheim,1,1
+11463,2017-09-24,79,2. Bundesliga,Regular Season - 8,FT,176,Vfl Bochum,184,FC Ingolstadt 04,2,0
+11461,2017-09-24,79,2. Bundesliga,Regular Season - 8,FT,178,SpVgg Greuther Furth,171,FC Nurnberg,1,3
+11462,2017-09-24,79,2. Bundesliga,Regular Season - 8,FT,181,SV Darmstadt 98,183,Dynamo Dresden,3,3
+11460,2017-09-25,79,2. Bundesliga,Regular Season - 8,FT,182,Union Berlin,745,FC Kaiserslautern,5,0
+11458,2017-09-29,79,2. Bundesliga,Regular Season - 9,FT,184,FC Ingolstadt 04,181,SV Darmstadt 98,3,0
+11459,2017-09-29,79,2. Bundesliga,Regular Season - 9,FT,745,FC Kaiserslautern,178,SpVgg Greuther Furth,3,0
+11456,2017-09-30,79,2. Bundesliga,Regular Season - 9,FT,171,FC Nurnberg,188,Arminia Bielefeld,1,2
+11455,2017-09-30,79,2. Bundesliga,Regular Season - 9,FT,190,Erzgebirge AUE,182,Union Berlin,1,2
+11457,2017-09-30,79,2. Bundesliga,Regular Season - 9,FT,191,Holstein Kiel,176,Vfl Bochum,3,0
+11453,2017-10-01,79,2. Bundesliga,Regular Season - 9,FT,180,FC Heidenheim,183,Dynamo Dresden,0,2
+11454,2017-10-01,79,2. Bundesliga,Regular Season - 9,FT,189,SV Sandhausen,177,Jahn Regensburg,2,0
+11452,2017-10-01,79,2. Bundesliga,Regular Season - 9,FT,744,Eintracht Braunschweig,186,FC St. Pauli,0,2
+11451,2017-10-02,79,2. Bundesliga,Regular Season - 9,FT,158,Fortuna Dusseldorf,187,MSV Duisburg,3,1
+11449,2017-10-13,79,2. Bundesliga,Regular Season - 10,FT,186,FC St. Pauli,745,FC Kaiserslautern,1,1
+11450,2017-10-13,79,2. Bundesliga,Regular Season - 10,FT,187,MSV Duisburg,744,Eintracht Braunschweig,0,0
+11448,2017-10-14,79,2. Bundesliga,Regular Season - 10,FT,176,Vfl Bochum,189,SV Sandhausen,2,0
+11447,2017-10-14,79,2. Bundesliga,Regular Season - 10,FT,183,Dynamo Dresden,184,FC Ingolstadt 04,2,2
+11446,2017-10-14,79,2. Bundesliga,Regular Season - 10,FT,188,Arminia Bielefeld,158,Fortuna Dusseldorf,0,2
+11444,2017-10-15,79,2. Bundesliga,Regular Season - 10,FT,177,Jahn Regensburg,182,Union Berlin,0,2
+11445,2017-10-15,79,2. Bundesliga,Regular Season - 10,FT,178,SpVgg Greuther Furth,190,Erzgebirge AUE,2,1
+11443,2017-10-15,79,2. Bundesliga,Regular Season - 10,FT,180,FC Heidenheim,191,Holstein Kiel,3,5
+11442,2017-10-16,79,2. Bundesliga,Regular Season - 10,FT,181,SV Darmstadt 98,171,FC Nurnberg,3,4
+11441,2017-10-20,79,2. Bundesliga,Regular Season - 11,FT,158,Fortuna Dusseldorf,181,SV Darmstadt 98,1,0
+11440,2017-10-20,79,2. Bundesliga,Regular Season - 11,FT,184,FC Ingolstadt 04,180,FC Heidenheim,3,0
+11439,2017-10-21,79,2. Bundesliga,Regular Season - 11,FT,182,Union Berlin,178,SpVgg Greuther Furth,3,1
+11438,2017-10-21,79,2. Bundesliga,Regular Season - 11,FT,191,Holstein Kiel,188,Arminia Bielefeld,2,1
+11437,2017-10-21,79,2. Bundesliga,Regular Season - 11,FT,744,Eintracht Braunschweig,176,Vfl Bochum,1,0
+11436,2017-10-22,79,2. Bundesliga,Regular Season - 11,FT,171,FC Nurnberg,183,Dynamo Dresden,2,1
+11434,2017-10-22,79,2. Bundesliga,Regular Season - 11,FT,190,Erzgebirge AUE,177,Jahn Regensburg,1,0
+11435,2017-10-22,79,2. Bundesliga,Regular Season - 11,FT,745,FC Kaiserslautern,187,MSV Duisburg,0,1
+11433,2017-10-23,79,2. Bundesliga,Regular Season - 11,FT,189,SV Sandhausen,186,FC St. Pauli,1,1
+11432,2017-10-27,79,2. Bundesliga,Regular Season - 12,FT,186,FC St. Pauli,190,Erzgebirge AUE,1,1
+11431,2017-10-27,79,2. Bundesliga,Regular Season - 12,FT,188,Arminia Bielefeld,184,FC Ingolstadt 04,1,3
+11428,2017-10-28,79,2. Bundesliga,Regular Season - 12,FT,177,Jahn Regensburg,745,FC Kaiserslautern,3,1
+11429,2017-10-28,79,2. Bundesliga,Regular Season - 12,FT,178,SpVgg Greuther Furth,189,SV Sandhausen,2,1
+11430,2017-10-28,79,2. Bundesliga,Regular Season - 12,FT,181,SV Darmstadt 98,191,Holstein Kiel,1,1
+11426,2017-10-29,79,2. Bundesliga,Regular Season - 12,FT,180,FC Heidenheim,171,FC Nurnberg,1,0
+11427,2017-10-29,79,2. Bundesliga,Regular Season - 12,FT,187,MSV Duisburg,182,Union Berlin,1,1
+11425,2017-10-29,79,2. Bundesliga,Regular Season - 12,FT,183,Dynamo Dresden,744,Eintracht Braunschweig,1,1
+11424,2017-10-30,79,2. Bundesliga,Regular Season - 12,FT,176,Vfl Bochum,158,Fortuna Dusseldorf,0,0
+11423,2017-11-03,79,2. Bundesliga,Regular Season - 13,FT,189,SV Sandhausen,187,MSV Duisburg,0,1
+11422,2017-11-03,79,2. Bundesliga,Regular Season - 13,FT,745,FC Kaiserslautern,176,Vfl Bochum,0,0
+11420,2017-11-04,79,2. Bundesliga,Regular Season - 13,FT,177,Jahn Regensburg,178,SpVgg Greuther Furth,3,2
+11421,2017-11-04,79,2. Bundesliga,Regular Season - 13,FT,182,Union Berlin,186,FC St. Pauli,1,0
+11419,2017-11-04,79,2. Bundesliga,Regular Season - 13,FT,744,Eintracht Braunschweig,181,SV Darmstadt 98,2,2
+11417,2017-11-05,79,2. Bundesliga,Regular Season - 13,FT,158,Fortuna Dusseldorf,180,FC Heidenheim,2,2
+11416,2017-11-05,79,2. Bundesliga,Regular Season - 13,FT,190,Erzgebirge AUE,188,Arminia Bielefeld,1,1
+11418,2017-11-05,79,2. Bundesliga,Regular Season - 13,FT,191,Holstein Kiel,183,Dynamo Dresden,3,0
+11415,2017-11-06,79,2. Bundesliga,Regular Season - 13,FT,171,FC Nurnberg,184,FC Ingolstadt 04,1,2
+11414,2017-11-17,79,2. Bundesliga,Regular Season - 14,FT,181,SV Darmstadt 98,189,SV Sandhausen,1,2
+11413,2017-11-17,79,2. Bundesliga,Regular Season - 14,FT,188,Arminia Bielefeld,744,Eintracht Braunschweig,2,2
+11411,2017-11-18,79,2. Bundesliga,Regular Season - 14,FT,171,FC Nurnberg,191,Holstein Kiel,2,2
+11412,2017-11-18,79,2. Bundesliga,Regular Season - 14,FT,176,Vfl Bochum,178,SpVgg Greuther Furth,1,1
+11410,2017-11-18,79,2. Bundesliga,Regular Season - 14,FT,180,FC Heidenheim,182,Union Berlin,4,3
+11407,2017-11-19,79,2. Bundesliga,Regular Season - 14,FT,184,FC Ingolstadt 04,158,Fortuna Dusseldorf,1,0
+11408,2017-11-19,79,2. Bundesliga,Regular Season - 14,FT,186,FC St. Pauli,177,Jahn Regensburg,2,2
+11409,2017-11-19,79,2. Bundesliga,Regular Season - 14,FT,187,MSV Duisburg,190,Erzgebirge AUE,3,0
+11406,2017-11-20,79,2. Bundesliga,Regular Season - 14,FT,183,Dynamo Dresden,745,FC Kaiserslautern,1,2
+11405,2017-11-24,79,2. Bundesliga,Regular Season - 15,FT,182,Union Berlin,181,SV Darmstadt 98,3,3
+11404,2017-11-24,79,2. Bundesliga,Regular Season - 15,FT,189,SV Sandhausen,180,FC Heidenheim,1,2
+11403,2017-11-25,79,2. Bundesliga,Regular Season - 15,FT,177,Jahn Regensburg,187,MSV Duisburg,4,0
+11402,2017-11-25,79,2. Bundesliga,Regular Season - 15,FT,191,Holstein Kiel,184,FC Ingolstadt 04,0,0
+11401,2017-11-25,79,2. Bundesliga,Regular Season - 15,FT,744,Eintracht Braunschweig,171,FC Nurnberg,2,3
+11400,2017-11-26,79,2. Bundesliga,Regular Season - 15,FT,178,SpVgg Greuther Furth,186,FC St. Pauli,4,0
+11398,2017-11-26,79,2. Bundesliga,Regular Season - 15,FT,190,Erzgebirge AUE,176,Vfl Bochum,1,1
+11399,2017-11-26,79,2. Bundesliga,Regular Season - 15,FT,745,FC Kaiserslautern,188,Arminia Bielefeld,0,2
+11397,2017-11-27,79,2. Bundesliga,Regular Season - 15,FT,158,Fortuna Dusseldorf,183,Dynamo Dresden,1,3
+11396,2017-12-01,79,2. Bundesliga,Regular Season - 16,FT,180,FC Heidenheim,745,FC Kaiserslautern,3,2
+11395,2017-12-01,79,2. Bundesliga,Regular Season - 16,FT,188,Arminia Bielefeld,186,FC St. Pauli,5,0
+11392,2017-12-02,79,2. Bundesliga,Regular Season - 16,FT,171,FC Nurnberg,189,SV Sandhausen,1,0
+11394,2017-12-02,79,2. Bundesliga,Regular Season - 16,FT,187,MSV Duisburg,178,SpVgg Greuther Furth,2,0
+11393,2017-12-02,79,2. Bundesliga,Regular Season - 16,FT,191,Holstein Kiel,158,Fortuna Dusseldorf,2,2
+11391,2017-12-03,79,2. Bundesliga,Regular Season - 16,FT,176,Vfl Bochum,182,Union Berlin,2,1
+11390,2017-12-03,79,2. Bundesliga,Regular Season - 16,FT,181,SV Darmstadt 98,177,Jahn Regensburg,0,1
+11389,2017-12-03,79,2. Bundesliga,Regular Season - 16,FT,183,Dynamo Dresden,190,Erzgebirge AUE,4,0
+11388,2017-12-04,79,2. Bundesliga,Regular Season - 16,FT,184,FC Ingolstadt 04,744,Eintracht Braunschweig,0,2
+11387,2017-12-08,79,2. Bundesliga,Regular Season - 17,FT,190,Erzgebirge AUE,181,SV Darmstadt 98,1,0
+11386,2017-12-08,79,2. Bundesliga,Regular Season - 17,FT,744,Eintracht Braunschweig,191,Holstein Kiel,0,0
+11383,2017-12-09,79,2. Bundesliga,Regular Season - 17,FT,177,Jahn Regensburg,176,Vfl Bochum,0,1
+11384,2017-12-09,79,2. Bundesliga,Regular Season - 17,FT,178,SpVgg Greuther Furth,180,FC Heidenheim,1,0
+11385,2017-12-09,79,2. Bundesliga,Regular Season - 17,FT,182,Union Berlin,183,Dynamo Dresden,0,1
+11381,2017-12-10,79,2. Bundesliga,Regular Season - 17,FT,186,FC St. Pauli,187,MSV Duisburg,2,2
+11382,2017-12-10,79,2. Bundesliga,Regular Season - 17,FT,189,SV Sandhausen,188,Arminia Bielefeld,3,1
+11380,2017-12-10,79,2. Bundesliga,Regular Season - 17,FT,745,FC Kaiserslautern,184,FC Ingolstadt 04,1,1
+11379,2017-12-11,79,2. Bundesliga,Regular Season - 17,FT,158,Fortuna Dusseldorf,171,FC Nurnberg,0,2
+11378,2017-12-15,79,2. Bundesliga,Regular Season - 18,FT,182,Union Berlin,184,FC Ingolstadt 04,1,2
+11377,2017-12-15,79,2. Bundesliga,Regular Season - 18,FT,744,Eintracht Braunschweig,158,Fortuna Dusseldorf,0,1
+11376,2017-12-16,79,2. Bundesliga,Regular Season - 18,FT,177,Jahn Regensburg,188,Arminia Bielefeld,3,2
+11374,2017-12-16,79,2. Bundesliga,Regular Season - 18,FT,190,Erzgebirge AUE,180,FC Heidenheim,1,1
+11375,2017-12-16,79,2. Bundesliga,Regular Season - 18,FT,745,FC Kaiserslautern,171,FC Nurnberg,1,1
+11372,2017-12-17,79,2. Bundesliga,Regular Season - 18,FT,178,SpVgg Greuther Furth,181,SV Darmstadt 98,1,1
+11371,2017-12-17,79,2. Bundesliga,Regular Season - 18,FT,187,MSV Duisburg,183,Dynamo Dresden,2,0
+11373,2017-12-17,79,2. Bundesliga,Regular Season - 18,FT,189,SV Sandhausen,191,Holstein Kiel,3,1
+11370,2017-12-18,79,2. Bundesliga,Regular Season - 18,FT,186,FC St. Pauli,176,Vfl Bochum,2,1
+11369,2018-01-23,79,2. Bundesliga,Regular Season - 19,FT,176,Vfl Bochum,187,MSV Duisburg,0,2
+11367,2018-01-23,79,2. Bundesliga,Regular Season - 19,FT,171,FC Nurnberg,177,Jahn Regensburg,2,2
+11366,2018-01-23,79,2. Bundesliga,Regular Season - 19,FT,184,FC Ingolstadt 04,189,SV Sandhausen,0,0
+11368,2018-01-23,79,2. Bundesliga,Regular Season - 19,FT,191,Holstein Kiel,182,Union Berlin,2,2
+11365,2018-01-24,79,2. Bundesliga,Regular Season - 19,FT,158,Fortuna Dusseldorf,190,Erzgebirge AUE,2,1
+11364,2018-01-24,79,2. Bundesliga,Regular Season - 19,FT,180,FC Heidenheim,744,Eintracht Braunschweig,2,0
+11363,2018-01-24,79,2. Bundesliga,Regular Season - 19,FT,188,Arminia Bielefeld,178,SpVgg Greuther Furth,0,0
+11362,2018-01-25,79,2. Bundesliga,Regular Season - 19,FT,183,Dynamo Dresden,186,FC St. Pauli,1,3
+11360,2018-01-26,79,2. Bundesliga,Regular Season - 20,FT,177,Jahn Regensburg,184,FC Ingolstadt 04,3,2
+11361,2018-01-26,79,2. Bundesliga,Regular Season - 20,FT,182,Union Berlin,171,FC Nurnberg,0,1
+11359,2018-01-27,79,2. Bundesliga,Regular Season - 20,FT,178,SpVgg Greuther Furth,191,Holstein Kiel,0,0
+11358,2018-01-27,79,2. Bundesliga,Regular Season - 20,FT,187,MSV Duisburg,180,FC Heidenheim,3,3
+11357,2018-01-27,79,2. Bundesliga,Regular Season - 20,FT,745,FC Kaiserslautern,158,Fortuna Dusseldorf,1,3
+11355,2018-01-28,79,2. Bundesliga,Regular Season - 20,FT,186,FC St. Pauli,181,SV Darmstadt 98,0,1
+11356,2018-01-28,79,2. Bundesliga,Regular Season - 20,FT,189,SV Sandhausen,183,Dynamo Dresden,1,0
+11354,2018-01-28,79,2. Bundesliga,Regular Season - 20,FT,190,Erzgebirge AUE,744,Eintracht Braunschweig,1,3
+11353,2018-01-29,79,2. Bundesliga,Regular Season - 20,FT,176,Vfl Bochum,188,Arminia Bielefeld,0,1
+11352,2018-02-02,79,2. Bundesliga,Regular Season - 21,FT,158,Fortuna Dusseldorf,189,SV Sandhausen,1,0
+11351,2018-02-02,79,2. Bundesliga,Regular Season - 21,FT,171,FC Nurnberg,190,Erzgebirge AUE,4,1
+11348,2018-02-03,79,2. Bundesliga,Regular Season - 21,FT,180,FC Heidenheim,186,FC St. Pauli,3,1
+11349,2018-02-03,79,2. Bundesliga,Regular Season - 21,FT,184,FC Ingolstadt 04,178,SpVgg Greuther Furth,3,0
+11350,2018-02-03,79,2. Bundesliga,Regular Season - 21,FT,191,Holstein Kiel,177,Jahn Regensburg,1,1
+11347,2018-02-04,79,2. Bundesliga,Regular Season - 21,FT,181,SV Darmstadt 98,187,MSV Duisburg,1,2
+11345,2018-02-04,79,2. Bundesliga,Regular Season - 21,FT,183,Dynamo Dresden,176,Vfl Bochum,2,0
+11346,2018-02-04,79,2. Bundesliga,Regular Season - 21,FT,744,Eintracht Braunschweig,745,FC Kaiserslautern,1,2
+11344,2018-02-05,79,2. Bundesliga,Regular Season - 21,FT,188,Arminia Bielefeld,182,Union Berlin,1,1
+11343,2018-02-09,79,2. Bundesliga,Regular Season - 22,FT,176,Vfl Bochum,181,SV Darmstadt 98,2,1
+11342,2018-02-09,79,2. Bundesliga,Regular Season - 22,FT,745,FC Kaiserslautern,191,Holstein Kiel,3,1
+11339,2018-02-10,79,2. Bundesliga,Regular Season - 22,FT,177,Jahn Regensburg,180,FC Heidenheim,2,0
+11341,2018-02-10,79,2. Bundesliga,Regular Season - 22,FT,182,Union Berlin,158,Fortuna Dusseldorf,3,1
+11340,2018-02-10,79,2. Bundesliga,Regular Season - 22,FT,187,MSV Duisburg,188,Arminia Bielefeld,2,2
+11337,2018-02-11,79,2. Bundesliga,Regular Season - 22,FT,178,SpVgg Greuther Furth,183,Dynamo Dresden,1,0
+11338,2018-02-11,79,2. Bundesliga,Regular Season - 22,FT,189,SV Sandhausen,744,Eintracht Braunschweig,0,0
+11336,2018-02-11,79,2. Bundesliga,Regular Season - 22,FT,190,Erzgebirge AUE,184,FC Ingolstadt 04,0,0
+11335,2018-02-12,79,2. Bundesliga,Regular Season - 22,FT,186,FC St. Pauli,171,FC Nurnberg,0,0
+11333,2018-02-16,79,2. Bundesliga,Regular Season - 23,FT,180,FC Heidenheim,176,Vfl Bochum,1,0
+11334,2018-02-16,79,2. Bundesliga,Regular Season - 23,FT,745,FC Kaiserslautern,189,SV Sandhausen,0,1
+11331,2018-02-17,79,2. Bundesliga,Regular Season - 23,FT,158,Fortuna Dusseldorf,178,SpVgg Greuther Furth,1,1
+11330,2018-02-17,79,2. Bundesliga,Regular Season - 23,FT,184,FC Ingolstadt 04,186,FC St. Pauli,0,1
+11329,2018-02-17,79,2. Bundesliga,Regular Season - 23,FT,188,Arminia Bielefeld,181,SV Darmstadt 98,2,0
+11332,2018-02-17,79,2. Bundesliga,Regular Season - 23,FT,191,Holstein Kiel,190,Erzgebirge AUE,2,2
+11328,2018-02-18,79,2. Bundesliga,Regular Season - 23,FT,171,FC Nurnberg,187,MSV Duisburg,3,1
+11326,2018-02-18,79,2. Bundesliga,Regular Season - 23,FT,183,Dynamo Dresden,177,Jahn Regensburg,1,0
+11327,2018-02-18,79,2. Bundesliga,Regular Season - 23,FT,744,Eintracht Braunschweig,182,Union Berlin,1,0
+11325,2018-02-21,79,2. Bundesliga,Regular Season - 19,FT,181,SV Darmstadt 98,745,FC Kaiserslautern,1,2
+11324,2018-02-23,79,2. Bundesliga,Regular Season - 24,FT,177,Jahn Regensburg,158,Fortuna Dusseldorf,4,3
+11323,2018-02-23,79,2. Bundesliga,Regular Season - 24,FT,188,Arminia Bielefeld,183,Dynamo Dresden,2,3
+11321,2018-02-24,79,2. Bundesliga,Regular Season - 24,FT,178,SpVgg Greuther Furth,744,Eintracht Braunschweig,2,1
+11322,2018-02-24,79,2. Bundesliga,Regular Season - 24,FT,182,Union Berlin,189,SV Sandhausen,2,1
+11320,2018-02-24,79,2. Bundesliga,Regular Season - 24,FT,187,MSV Duisburg,184,FC Ingolstadt 04,2,1
+11319,2018-02-24,79,2. Bundesliga,Regular Season - 24,FT,190,Erzgebirge AUE,745,FC Kaiserslautern,2,1
+11318,2018-02-25,79,2. Bundesliga,Regular Season - 24,FT,176,Vfl Bochum,171,FC Nurnberg,0,0
+11317,2018-02-25,79,2. Bundesliga,Regular Season - 24,FT,181,SV Darmstadt 98,180,FC Heidenheim,1,1
+11316,2018-02-25,79,2. Bundesliga,Regular Season - 24,FT,186,FC St. Pauli,191,Holstein Kiel,3,2
+11314,2018-03-02,79,2. Bundesliga,Regular Season - 25,FT,183,Dynamo Dresden,181,SV Darmstadt 98,0,2
+11315,2018-03-02,79,2. Bundesliga,Regular Season - 25,FT,745,FC Kaiserslautern,182,Union Berlin,4,3
+11311,2018-03-03,79,2. Bundesliga,Regular Season - 25,FT,171,FC Nurnberg,178,SpVgg Greuther Furth,0,2
+11313,2018-03-03,79,2. Bundesliga,Regular Season - 25,FT,189,SV Sandhausen,190,Erzgebirge AUE,1,1
+11312,2018-03-03,79,2. Bundesliga,Regular Season - 25,FT,191,Holstein Kiel,187,MSV Duisburg,5,0
+11310,2018-03-04,79,2. Bundesliga,Regular Season - 25,FT,158,Fortuna Dusseldorf,186,FC St. Pauli,2,1
+11309,2018-03-04,79,2. Bundesliga,Regular Season - 25,FT,180,FC Heidenheim,188,Arminia Bielefeld,2,2
+11308,2018-03-04,79,2. Bundesliga,Regular Season - 25,FT,744,Eintracht Braunschweig,177,Jahn Regensburg,2,1
+11307,2018-03-05,79,2. Bundesliga,Regular Season - 25,FT,184,FC Ingolstadt 04,176,Vfl Bochum,0,1
+11306,2018-03-09,79,2. Bundesliga,Regular Season - 26,FT,183,Dynamo Dresden,180,FC Heidenheim,3,2
+11305,2018-03-09,79,2. Bundesliga,Regular Season - 26,FT,188,Arminia Bielefeld,171,FC Nurnberg,1,0
+11304,2018-03-10,79,2. Bundesliga,Regular Season - 26,FT,176,Vfl Bochum,191,Holstein Kiel,1,1
+11302,2018-03-10,79,2. Bundesliga,Regular Season - 26,FT,178,SpVgg Greuther Furth,745,FC Kaiserslautern,2,1
+11303,2018-03-10,79,2. Bundesliga,Regular Season - 26,FT,181,SV Darmstadt 98,184,FC Ingolstadt 04,1,1
+11301,2018-03-10,79,2. Bundesliga,Regular Season - 26,FT,186,FC St. Pauli,744,Eintracht Braunschweig,0,0
+11298,2018-03-11,79,2. Bundesliga,Regular Season - 26,FT,177,Jahn Regensburg,189,SV Sandhausen,2,1
+11300,2018-03-11,79,2. Bundesliga,Regular Season - 26,FT,182,Union Berlin,190,Erzgebirge AUE,0,0
+11299,2018-03-11,79,2. Bundesliga,Regular Season - 26,FT,187,MSV Duisburg,158,Fortuna Dusseldorf,1,2
+11296,2018-03-16,79,2. Bundesliga,Regular Season - 27,FT,158,Fortuna Dusseldorf,188,Arminia Bielefeld,4,2
+11297,2018-03-16,79,2. Bundesliga,Regular Season - 27,FT,191,Holstein Kiel,180,FC Heidenheim,2,1
+11295,2018-03-17,79,2. Bundesliga,Regular Season - 27,FT,182,Union Berlin,177,Jahn Regensburg,2,2
+11294,2018-03-17,79,2. Bundesliga,Regular Season - 27,FT,189,SV Sandhausen,176,Vfl Bochum,2,3
+11293,2018-03-17,79,2. Bundesliga,Regular Season - 27,FT,745,FC Kaiserslautern,186,FC St. Pauli,1,1
+11292,2018-03-18,79,2. Bundesliga,Regular Season - 27,FT,171,FC Nurnberg,181,SV Darmstadt 98,1,1
+11291,2018-03-18,79,2. Bundesliga,Regular Season - 27,FT,184,FC Ingolstadt 04,183,Dynamo Dresden,4,2
+11290,2018-03-18,79,2. Bundesliga,Regular Season - 27,FT,744,Eintracht Braunschweig,187,MSV Duisburg,3,2
+11289,2018-03-19,79,2. Bundesliga,Regular Season - 27,FT,190,Erzgebirge AUE,178,SpVgg Greuther Furth,2,1
+11287,2018-03-31,79,2. Bundesliga,Regular Season - 28,FT,180,FC Heidenheim,184,FC Ingolstadt 04,1,2
+11286,2018-03-31,79,2. Bundesliga,Regular Season - 28,FT,183,Dynamo Dresden,171,FC Nurnberg,1,1
+11288,2018-03-31,79,2. Bundesliga,Regular Season - 28,FT,187,MSV Duisburg,745,FC Kaiserslautern,1,4
+11285,2018-04-01,79,2. Bundesliga,Regular Season - 28,FT,176,Vfl Bochum,744,Eintracht Braunschweig,2,0
+11283,2018-04-01,79,2. Bundesliga,Regular Season - 28,FT,177,Jahn Regensburg,190,Erzgebirge AUE,1,3
+11284,2018-04-01,79,2. Bundesliga,Regular Season - 28,FT,178,SpVgg Greuther Furth,182,Union Berlin,2,1
+11282,2018-04-01,79,2. Bundesliga,Regular Season - 28,FT,186,FC St. Pauli,189,SV Sandhausen,1,1
+11281,2018-04-01,79,2. Bundesliga,Regular Season - 28,FT,188,Arminia Bielefeld,191,Holstein Kiel,1,1
+11280,2018-04-02,79,2. Bundesliga,Regular Season - 28,FT,181,SV Darmstadt 98,158,Fortuna Dusseldorf,1,0
+11278,2018-04-06,79,2. Bundesliga,Regular Season - 29,FT,158,Fortuna Dusseldorf,176,Vfl Bochum,1,2
+11279,2018-04-06,79,2. Bundesliga,Regular Season - 29,FT,189,SV Sandhausen,178,SpVgg Greuther Furth,0,0
+11275,2018-04-07,79,2. Bundesliga,Regular Season - 29,FT,171,FC Nurnberg,180,FC Heidenheim,3,2
+11277,2018-04-07,79,2. Bundesliga,Regular Season - 29,FT,182,Union Berlin,187,MSV Duisburg,0,0
+11274,2018-04-07,79,2. Bundesliga,Regular Season - 29,FT,190,Erzgebirge AUE,186,FC St. Pauli,2,1
+11276,2018-04-07,79,2. Bundesliga,Regular Season - 29,FT,191,Holstein Kiel,181,SV Darmstadt 98,0,0
+11272,2018-04-08,79,2. Bundesliga,Regular Season - 29,FT,184,FC Ingolstadt 04,188,Arminia Bielefeld,2,2
+11271,2018-04-08,79,2. Bundesliga,Regular Season - 29,FT,744,Eintracht Braunschweig,183,Dynamo Dresden,1,1
+11273,2018-04-08,79,2. Bundesliga,Regular Season - 29,FT,745,FC Kaiserslautern,177,Jahn Regensburg,1,1
+11270,2018-04-13,79,2. Bundesliga,Regular Season - 30,FT,176,Vfl Bochum,745,FC Kaiserslautern,3,2
+11269,2018-04-13,79,2. Bundesliga,Regular Season - 30,FT,178,SpVgg Greuther Furth,177,Jahn Regensburg,1,2
+11266,2018-04-14,79,2. Bundesliga,Regular Season - 30,FT,183,Dynamo Dresden,191,Holstein Kiel,0,4
+11267,2018-04-14,79,2. Bundesliga,Regular Season - 30,FT,186,FC St. Pauli,182,Union Berlin,0,1
+11268,2018-04-14,79,2. Bundesliga,Regular Season - 30,FT,187,MSV Duisburg,189,SV Sandhausen,0,2
+11265,2018-04-14,79,2. Bundesliga,Regular Season - 30,FT,188,Arminia Bielefeld,190,Erzgebirge AUE,2,0
+11262,2018-04-15,79,2. Bundesliga,Regular Season - 30,FT,180,FC Heidenheim,158,Fortuna Dusseldorf,3,1
+11264,2018-04-15,79,2. Bundesliga,Regular Season - 30,FT,181,SV Darmstadt 98,744,Eintracht Braunschweig,1,1
+11263,2018-04-15,79,2. Bundesliga,Regular Season - 30,FT,184,FC Ingolstadt 04,171,FC Nurnberg,1,1
+11261,2018-04-20,79,2. Bundesliga,Regular Season - 31,FT,178,SpVgg Greuther Furth,176,Vfl Bochum,1,1
+11260,2018-04-20,79,2. Bundesliga,Regular Season - 31,FT,744,Eintracht Braunschweig,188,Arminia Bielefeld,0,0
+11257,2018-04-21,79,2. Bundesliga,Regular Season - 31,FT,177,Jahn Regensburg,186,FC St. Pauli,3,1
+11259,2018-04-21,79,2. Bundesliga,Regular Season - 31,FT,182,Union Berlin,180,FC Heidenheim,1,1
+11258,2018-04-21,79,2. Bundesliga,Regular Season - 31,FT,189,SV Sandhausen,181,SV Darmstadt 98,1,1
+11256,2018-04-22,79,2. Bundesliga,Regular Season - 31,FT,158,Fortuna Dusseldorf,184,FC Ingolstadt 04,3,0
+11254,2018-04-22,79,2. Bundesliga,Regular Season - 31,FT,190,Erzgebirge AUE,187,MSV Duisburg,1,3
+11255,2018-04-22,79,2. Bundesliga,Regular Season - 31,FT,745,FC Kaiserslautern,183,Dynamo Dresden,0,1
+11253,2018-04-23,79,2. Bundesliga,Regular Season - 31,FT,191,Holstein Kiel,171,FC Nurnberg,1,3
+11252,2018-04-27,79,2. Bundesliga,Regular Season - 32,FT,176,Vfl Bochum,190,Erzgebirge AUE,2,1
+11251,2018-04-27,79,2. Bundesliga,Regular Season - 32,FT,188,Arminia Bielefeld,745,FC Kaiserslautern,3,2
+11250,2018-04-28,79,2. Bundesliga,Regular Season - 32,FT,181,SV Darmstadt 98,182,Union Berlin,3,1
+11248,2018-04-28,79,2. Bundesliga,Regular Season - 32,FT,183,Dynamo Dresden,158,Fortuna Dusseldorf,1,2
+11249,2018-04-28,79,2. Bundesliga,Regular Season - 32,FT,186,FC St. Pauli,178,SpVgg Greuther Furth,3,0
+11245,2018-04-29,79,2. Bundesliga,Regular Season - 32,FT,180,FC Heidenheim,189,SV Sandhausen,2,0
+11246,2018-04-29,79,2. Bundesliga,Regular Season - 32,FT,184,FC Ingolstadt 04,191,Holstein Kiel,1,5
+11247,2018-04-29,79,2. Bundesliga,Regular Season - 32,FT,187,MSV Duisburg,177,Jahn Regensburg,4,1
+11244,2018-04-30,79,2. Bundesliga,Regular Season - 32,FT,171,FC Nurnberg,744,Eintracht Braunschweig,2,0
+11239,2018-05-06,79,2. Bundesliga,Regular Season - 33,FT,158,Fortuna Dusseldorf,191,Holstein Kiel,1,1
+11240,2018-05-06,79,2. Bundesliga,Regular Season - 33,FT,177,Jahn Regensburg,181,SV Darmstadt 98,0,3
+11241,2018-05-06,79,2. Bundesliga,Regular Season - 33,FT,178,SpVgg Greuther Furth,187,MSV Duisburg,2,2
+11243,2018-05-06,79,2. Bundesliga,Regular Season - 33,FT,182,Union Berlin,176,Vfl Bochum,3,1
+11238,2018-05-06,79,2. Bundesliga,Regular Season - 33,FT,186,FC St. Pauli,188,Arminia Bielefeld,1,0
+11242,2018-05-06,79,2. Bundesliga,Regular Season - 33,FT,189,SV Sandhausen,171,FC Nurnberg,0,2
+11236,2018-05-06,79,2. Bundesliga,Regular Season - 33,FT,190,Erzgebirge AUE,183,Dynamo Dresden,0,0
+11235,2018-05-06,79,2. Bundesliga,Regular Season - 33,FT,744,Eintracht Braunschweig,184,FC Ingolstadt 04,0,2
+11237,2018-05-06,79,2. Bundesliga,Regular Season - 33,FT,745,FC Kaiserslautern,180,FC Heidenheim,1,0
+11230,2018-05-13,79,2. Bundesliga,Regular Season - 34,FT,171,FC Nurnberg,158,Fortuna Dusseldorf,2,3
+11234,2018-05-13,79,2. Bundesliga,Regular Season - 34,FT,176,Vfl Bochum,177,Jahn Regensburg,1,1
+11228,2018-05-13,79,2. Bundesliga,Regular Season - 34,FT,180,FC Heidenheim,178,SpVgg Greuther Furth,1,1
+11233,2018-05-13,79,2. Bundesliga,Regular Season - 34,FT,181,SV Darmstadt 98,190,Erzgebirge AUE,1,0
+11227,2018-05-13,79,2. Bundesliga,Regular Season - 34,FT,183,Dynamo Dresden,182,Union Berlin,0,1
+11229,2018-05-13,79,2. Bundesliga,Regular Season - 34,FT,184,FC Ingolstadt 04,745,FC Kaiserslautern,1,3
+11232,2018-05-13,79,2. Bundesliga,Regular Season - 34,FT,187,MSV Duisburg,186,FC St. Pauli,2,0
+11226,2018-05-13,79,2. Bundesliga,Regular Season - 34,FT,188,Arminia Bielefeld,189,SV Sandhausen,0,0
+11231,2018-05-13,79,2. Bundesliga,Regular Season - 34,FT,191,Holstein Kiel,744,Eintracht Braunschweig,6,2
+57461,2017-08-11,81,DFB Pokal,1st Round,FT,1648,TuS Koblenz,183,Dynamo Dresden,2,3
+57458,2017-08-11,81,DFB Pokal,1st Round,FT,191,Holstein Kiel,744,Eintracht Braunschweig,2,1
+57459,2017-08-11,81,DFB Pokal,1st Round,AET,785,Karlsruher SC,168,Bayer Leverkusen,0,3
+57460,2017-08-11,81,DFB Pokal,1st Round,FT,1621,Rot-weiss Essen,163,Borussia Monchengladbach,1,2
+57455,2017-08-12,81,DFB Pokal,1st Round,FT,1314,SpVgg Unterhaching,180,FC Heidenheim,0,4
+57450,2017-08-12,81,DFB Pokal,1st Round,FT,1328,Chemnitzer FC,157,Bayern Munich,0,5
+57451,2017-08-12,81,DFB Pokal,1st Round,FT,1642,FC Rielasingen-Arlen,165,Borussia Dortmund,0,4
+57452,2017-08-12,81,DFB Pokal,1st Round,FT,1643,Germania Halberstadt,160,SC Freiburg,1,2
+57453,2017-08-12,81,DFB Pokal,1st Round,FT,1644,Leher,192,1. FC Köln,0,5
+57454,2017-08-12,81,DFB Pokal,1st Round,FT,1645,Luneburger SK Hansa,164,FSV Mainz 05,1,3
+57456,2017-08-12,81,DFB Pokal,1st Round,FT,1646,SV Eichede,745,FC Kaiserslautern,0,4
+57457,2017-08-12,81,DFB Pokal,1st Round,FT,1647,TuS Erndtebruck,169,Eintracht Frankfurt,0,3
+57448,2017-08-12,81,DFB Pokal,1st Round,FT,177,Jahn Regensburg,181,SV Darmstadt 98,3,1
+57447,2017-08-12,81,DFB Pokal,1st Round,AET,188,Arminia Bielefeld,158,Fortuna Dusseldorf,1,3
+57449,2017-08-12,81,DFB Pokal,1st Round,FT,1329,Rot-weiss Erfurt,167,1899 Hoffenheim,0,1
+57446,2017-08-12,81,DFB Pokal,1st Round,FT,784,FC Wurzburger Kickers,162,Werder Bremen,0,3
+57444,2017-08-13,81,DFB Pokal,1st Round,FT,786,TSV 1860 Munich,184,FC Ingolstadt 04,1,2
+57445,2017-08-13,81,DFB Pokal,1st Round,FT,1324,VfL Osnabruck,175,Hamburger SV,3,1
+57438,2017-08-13,81,DFB Pokal,1st Round,FT,1631,Eintracht Norderstedt,161,VfL Wolfsburg,0,1
+57441,2017-08-13,81,DFB Pokal,1st Round,FT,1635,FC Schweinfurt 05,189,SV Sandhausen,2,1
+57437,2017-08-13,81,DFB Pokal,1st Round,FT,1637,Bonner SC,166,Hannover 96,2,6
+57439,2017-08-13,81,DFB Pokal,1st Round,FT,1638,FC Nottingen,176,Vfl Bochum,2,5
+57440,2017-08-13,81,DFB Pokal,1st Round,AET,1639,FC Saarbrucken,182,Union Berlin,1,2
+57442,2017-08-13,81,DFB Pokal,1st Round,FT,1640,Sportfreunde Dorfmerkingen,173,RB Leipzig,0,5
+57443,2017-08-13,81,DFB Pokal,1st Round,FT,1641,Sv Morlautern,178,SpVgg Greuther Furth,0,5
+57435,2017-08-13,81,DFB Pokal,1st Round,FT,179,FC Magdeburg,170,FC Augsburg,2,0
+57436,2017-08-13,81,DFB Pokal,1st Round,FT,1319,SV Wehen,190,Erzgebirge Aue,2,0
+57434,2017-08-13,81,DFB Pokal,1st Round,PEN,1320,Energie Cottbus,172,VfB Stuttgart,4,4
+57433,2017-08-14,81,DFB Pokal,1st Round,FT,185,SC Paderborn 07,186,FC St. Pauli,2,1
+57432,2017-08-14,81,DFB Pokal,1st Round,FT,187,MSV Duisburg,171,FC Nurnberg,1,2
+57431,2017-08-14,81,DFB Pokal,1st Round,FT,1636,BFC Dynamo,174,FC Schalke 04,0,2
+57430,2017-08-14,81,DFB Pokal,1st Round,FT,1321,Hansa Rostock,159,Hertha Berlin,0,2
+57427,2017-10-24,81,DFB Pokal,2nd Round,FT,158,Fortuna Dusseldorf,163,Borussia Monchengladbach,0,1
+57426,2017-10-24,81,DFB Pokal,2nd Round,FT,168,Bayer Leverkusen,182,Union Berlin,4,1
+57428,2017-10-24,81,DFB Pokal,2nd Round,FT,185,SC Paderborn 07,176,Vfl Bochum,2,0
+57429,2017-10-24,81,DFB Pokal,2nd Round,FT,1319,SV Wehen,174,FC Schalke 04,1,3
+57424,2017-10-24,81,DFB Pokal,2nd Round,AET,164,FSV Mainz 05,191,Holstein Kiel,3,2
+57425,2017-10-24,81,DFB Pokal,2nd Round,FT,178,SpVgg Greuther Furth,184,FC Ingolstadt 04,1,3
+57422,2017-10-24,81,DFB Pokal,2nd Round,FT,179,FC Magdeburg,165,Borussia Dortmund,0,5
+57423,2017-10-24,81,DFB Pokal,2nd Round,FT,1635,FC Schweinfurt 05,169,Eintracht Frankfurt,0,4
+57419,2017-10-25,81,DFB Pokal,2nd Round,FT,159,Hertha Berlin,192,1. FC Köln,1,3
+57421,2017-10-25,81,DFB Pokal,2nd Round,FT,161,VfL Wolfsburg,166,Hannover 96,1,0
+57418,2017-10-25,81,DFB Pokal,2nd Round,FT,745,FC Kaiserslautern,172,VfB Stuttgart,1,3
+57420,2017-10-25,81,DFB Pokal,2nd Round,FT,1324,VfL Osnabruck,171,FC Nurnberg,2,3
+57416,2017-10-25,81,DFB Pokal,2nd Round,FT,160,SC Freiburg,183,Dynamo Dresden,3,1
+57417,2017-10-25,81,DFB Pokal,2nd Round,FT,162,Werder Bremen,167,1899 Hoffenheim,1,0
+57415,2017-10-25,81,DFB Pokal,2nd Round,PEN,173,RB Leipzig,157,Bayern Munich,2,2
+57414,2017-10-25,81,DFB Pokal,2nd Round,FT,177,Jahn Regensburg,180,FC Heidenheim,2,5
+57412,2017-12-19,81,DFB Pokal,3rd Round,FT,164,FSV Mainz 05,172,VfB Stuttgart,3,1
+57413,2017-12-19,81,DFB Pokal,3rd Round,FT,185,SC Paderborn 07,184,FC Ingolstadt 04,1,0
+57410,2017-12-19,81,DFB Pokal,3rd Round,AET,171,FC Nurnberg,161,VfL Wolfsburg,0,2
+57411,2017-12-19,81,DFB Pokal,3rd Round,FT,174,FC Schalke 04,192,1. FC Köln,1,0
+57409,2017-12-20,81,DFB Pokal,3rd Round,FT,162,Werder Bremen,160,SC Freiburg,3,2
+57408,2017-12-20,81,DFB Pokal,3rd Round,FT,163,Borussia Monchengladbach,168,Bayer Leverkusen,0,1
+57406,2017-12-20,81,DFB Pokal,3rd Round,FT,157,Bayern Munich,165,Borussia Dortmund,2,1
+57407,2017-12-20,81,DFB Pokal,3rd Round,AET,180,FC Heidenheim,169,Eintracht Frankfurt,1,2
+57405,2018-02-06,81,DFB Pokal,Quarter-finals,FT,185,SC Paderborn 07,157,Bayern Munich,0,6
+57404,2018-02-06,81,DFB Pokal,Quarter-finals,AET,168,Bayer Leverkusen,162,Werder Bremen,4,2
+57403,2018-02-07,81,DFB Pokal,Quarter-finals,FT,169,Eintracht Frankfurt,164,FSV Mainz 05,3,0
+57402,2018-02-07,81,DFB Pokal,Quarter-finals,FT,174,FC Schalke 04,161,VfL Wolfsburg,1,0
+57401,2018-04-17,81,DFB Pokal,Semi-finals,FT,168,Bayer Leverkusen,157,Bayern Munich,2,6
+57400,2018-04-18,81,DFB Pokal,Semi-finals,FT,174,FC Schalke 04,169,Eintracht Frankfurt,0,1
+57399,2018-05-19,81,DFB Pokal,Final,FT,157,Bayern Munich,169,Eintracht Frankfurt,1,3
+152751,2017-08-15,2,UEFA Champions League,Play-offs,FT,167,1899 Hoffenheim,40,Liverpool,1,2
+152752,2017-08-23,2,UEFA Champions League,Play-offs,FT,40,Liverpool,167,1899 Hoffenheim,4,2
+152651,2017-09-12,2,UEFA Champions League,Group Stage - 1,FT,157,Bayern Munich,554,Anderlecht,3,0
+152664,2017-09-13,2,UEFA Champions League,Group Stage - 1,FT,47,Tottenham,165,Borussia Dortmund,3,1
+152661,2017-09-13,2,UEFA Champions League,Group Stage - 1,FT,173,RB Leipzig,91,Monaco,1,1
+152671,2017-09-26,2,UEFA Champions League,Group Stage - 2,FT,165,Borussia Dortmund,541,Real Madrid,1,3
+152669,2017-09-26,2,UEFA Champions League,Group Stage - 2,FT,549,Beşiktaş,173,RB Leipzig,2,0
+152676,2017-09-27,2,UEFA Champions League,Group Stage - 2,FT,85,Paris Saint Germain,157,Bayern Munich,3,0
+152686,2017-10-17,2,UEFA Champions League,Group Stage - 3,FT,173,RB Leipzig,212,FC Porto,3,2
+152687,2017-10-17,2,UEFA Champions League,Group Stage - 3,FT,2247,Apoel Nicosia,165,Borussia Dortmund,1,1
+152693,2017-10-18,2,UEFA Champions League,Group Stage - 3,FT,157,Bayern Munich,247,Celtic,3,0
+152700,2017-10-31,2,UEFA Champions League,Group Stage - 4,FT,247,Celtic,157,Bayern Munich,1,2
+152711,2017-11-01,2,UEFA Champions League,Group Stage - 4,FT,165,Borussia Dortmund,2247,Apoel Nicosia,1,1
+152710,2017-11-01,2,UEFA Champions League,Group Stage - 4,FT,212,FC Porto,173,RB Leipzig,3,1
+152718,2017-11-21,2,UEFA Champions League,Group Stage - 5,FT,91,Monaco,173,RB Leipzig,1,4
+152720,2017-11-21,2,UEFA Champions League,Group Stage - 5,FT,165,Borussia Dortmund,47,Tottenham,1,2
+152724,2017-11-22,2,UEFA Champions League,Group Stage - 5,FT,554,Anderlecht,157,Bayern Munich,1,2
+152731,2017-12-05,2,UEFA Champions League,Group Stage - 6,FT,157,Bayern Munich,85,Paris Saint Germain,3,1
+152741,2017-12-06,2,UEFA Champions League,Group Stage - 6,FT,173,RB Leipzig,549,Beşiktaş,1,2
+152743,2017-12-06,2,UEFA Champions League,Group Stage - 6,FT,541,Real Madrid,165,Borussia Dortmund,3,2
+152641,2018-02-20,2,UEFA Champions League,8th Finals,FT,157,Bayern Munich,549,Beşiktaş,5,0
+152642,2018-03-14,2,UEFA Champions League,8th Finals,FT,549,Beşiktaş,157,Bayern Munich,1,3
+152625,2018-04-03,2,UEFA Champions League,Quarter-finals,FT,536,Sevilla,157,Bayern Munich,1,2
+152626,2018-04-11,2,UEFA Champions League,Quarter-finals,FT,157,Bayern Munich,536,Sevilla,0,0
+152623,2018-04-25,2,UEFA Champions League,Semi-finals,FT,157,Bayern Munich,541,Real Madrid,1,2
+152624,2018-05-01,2,UEFA Champions League,Semi-finals,FT,541,Real Madrid,157,Bayern Munich,2,2
+349955,2017-07-27,3,UEFA Europa League,3rd Qualifying Round,FT,160,SC Freiburg,615,NK Domzale,1,0
+349956,2017-08-03,3,UEFA Europa League,3rd Qualifying Round,FT,615,NK Domzale,160,SC Freiburg,2,0
+349719,2017-09-14,3,UEFA Europa League,Group Stage - 1,FT,167,1899 Hoffenheim,217,SC Braga,1,2
+349726,2017-09-14,3,UEFA Europa League,Group Stage - 1,FT,159,Hertha Berlin,531,Athletic Club,0,0
+349734,2017-09-14,3,UEFA Europa League,Group Stage - 1,FT,42,Arsenal,192,1. FC Köln,3,1
+349740,2017-09-28,3,UEFA Europa League,Group Stage - 2,FT,192,1. FC Köln,598,FK Crvena Zvezda,0,1
+349739,2017-09-28,3,UEFA Europa League,Group Stage - 2,FT,376,Ostersunds FK,159,Hertha Berlin,1,0
+349755,2017-09-28,3,UEFA Europa League,Group Stage - 2,FT,566,Ludogorets,167,1899 Hoffenheim,2,1
+349764,2017-10-19,3,UEFA Europa League,Group Stage - 3,FT,388,Bate Borisov,192,1. FC Köln,1,0
+349763,2017-10-19,3,UEFA Europa League,Group Stage - 3,FT,599,Zorya Luhansk,159,Hertha Berlin,2,1
+349780,2017-10-19,3,UEFA Europa League,Group Stage - 3,FT,167,1899 Hoffenheim,564,Başakşehir,3,1
+349792,2017-11-02,3,UEFA Europa League,Group Stage - 4,FT,564,Başakşehir,167,1899 Hoffenheim,1,1
+349798,2017-11-02,3,UEFA Europa League,Group Stage - 4,FT,159,Hertha Berlin,599,Zorya Luhansk,2,0
+349799,2017-11-02,3,UEFA Europa League,Group Stage - 4,FT,192,1. FC Köln,388,Bate Borisov,5,2
+349813,2017-11-23,3,UEFA Europa League,Group Stage - 5,FT,192,1. FC Köln,42,Arsenal,1,0
+349811,2017-11-23,3,UEFA Europa League,Group Stage - 5,FT,531,Athletic Club,159,Hertha Berlin,3,2
+349828,2017-11-23,3,UEFA Europa League,Group Stage - 5,FT,217,SC Braga,167,1899 Hoffenheim,3,1
+349839,2017-12-07,3,UEFA Europa League,Group Stage - 6,FT,167,1899 Hoffenheim,566,Ludogorets,1,1
+349846,2017-12-07,3,UEFA Europa League,Group Stage - 6,FT,159,Hertha Berlin,376,Ostersunds FK,1,1
+349847,2017-12-07,3,UEFA Europa League,Group Stage - 6,FT,598,FK Crvena Zvezda,192,1. FC Köln,1,0
+349685,2018-02-15,3,UEFA Europa League,16th Finals,FT,165,Borussia Dortmund,499,Atalanta,3,2
+349703,2018-02-15,3,UEFA Europa League,16th Finals,FT,492,Napoli,173,RB Leipzig,1,3
+349704,2018-02-22,3,UEFA Europa League,16th Finals,FT,173,RB Leipzig,492,Napoli,0,2
+349686,2018-02-22,3,UEFA Europa League,16th Finals,FT,499,Atalanta,165,Borussia Dortmund,1,1
+349667,2018-03-08,3,UEFA Europa League,8th Finals,FT,165,Borussia Dortmund,571,Red Bull Salzburg,1,2
+349673,2018-03-08,3,UEFA Europa League,8th Finals,FT,173,RB Leipzig,596,Zenit Saint Petersburg,2,1
+349674,2018-03-15,3,UEFA Europa League,8th Finals,FT,596,Zenit Saint Petersburg,173,RB Leipzig,1,1
+349668,2018-03-15,3,UEFA Europa League,8th Finals,FT,571,Red Bull Salzburg,165,Borussia Dortmund,0,0
+349655,2018-04-05,3,UEFA Europa League,Quarter-finals,FT,173,RB Leipzig,81,Marseille,1,0
+349656,2018-04-12,3,UEFA Europa League,Quarter-finals,FT,81,Marseille,173,RB Leipzig,5,2

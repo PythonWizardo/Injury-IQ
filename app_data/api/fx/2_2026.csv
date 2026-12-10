@@ -188,13 +188,15 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1635615,2026-12-08,2,UEFA Champions League,League Stage - 6,FT,497,AS Roma,228,Sporting CP,0.0,0.0
 1635626,2026-12-08,2,UEFA Champions League,League Stage - 6,FT,529,Barcelona,50,Manchester City,2.0,1.0
 1635608,2026-12-08,2,UEFA Champions League,League Stage - 6,FT,575,AEK Athens FC,645,Galatasaray,3.0,3.0
-1635687,2026-12-09,2,UEFA Champions League,League Stage - 6,NS,40,Liverpool,212,FC Porto,,
-1635610,2026-12-09,2,UEFA Champions League,League Stage - 6,NS,42,Arsenal,541,Real Madrid,,
-1635680,2026-12-09,2,UEFA Champions League,League Stage - 6,NS,116,Lens,327,Bodo/Glimt,,
-1635650,2026-12-09,2,UEFA Champions League,League Stage - 6,NS,165,Borussia Dortmund,505,Inter,,
-1635740,2026-12-09,2,UEFA Champions League,League Stage - 6,NS,172,VfB Stuttgart,79,Lille,,
-1635706,2026-12-09,2,UEFA Champions League,League Stage - 6,NS,197,PSV Eindhoven,530,Atletico Madrid,,
-1635676,2026-12-09,2,UEFA Champions League,League Stage - 6,NS,1026,Lask Linz,611,Fenerbahçe,,
+1635637,2026-12-09,2,UEFA Champions League,League Stage - 6,FT,543,Real Betis,895,Como,0.0,0.0
+1635732,2026-12-09,2,UEFA Champions League,League Stage - 6,FT,656,Slovan Bratislava,550,Shakhtar Donetsk,0.0,3.0
+1635687,2026-12-09,2,UEFA Champions League,League Stage - 6,FT,40,Liverpool,212,FC Porto,1.0,2.0
+1635610,2026-12-09,2,UEFA Champions League,League Stage - 6,FT,42,Arsenal,541,Real Madrid,2.0,4.0
+1635680,2026-12-09,2,UEFA Champions League,League Stage - 6,FT,116,Lens,327,Bodo/Glimt,4.0,0.0
+1635650,2026-12-09,2,UEFA Champions League,League Stage - 6,FT,165,Borussia Dortmund,505,Inter,2.0,1.0
+1635740,2026-12-09,2,UEFA Champions League,League Stage - 6,FT,172,VfB Stuttgart,79,Lille,0.0,1.0
+1635706,2026-12-09,2,UEFA Champions League,League Stage - 6,FT,197,PSV Eindhoven,530,Atletico Madrid,1.0,1.0
+1635676,2026-12-09,2,UEFA Champions League,League Stage - 6,FT,1026,Lask Linz,611,Fenerbahçe,2.0,2.0
 1635638,2027-01-19,2,UEFA Champions League,League Stage - 7,NS,327,Bodo/Glimt,530,Atletico Madrid,,
 1635668,2027-01-19,2,UEFA Champions League,League Stage - 7,NS,645,Galatasaray,209,Feyenoord,,
 1635619,2027-01-19,2,UEFA Champions League,League Stage - 7,NS,66,Aston Villa,165,Borussia Dortmund,,
@@ -231,5 +233,3 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1635644,2027-01-27,2,UEFA Champions League,League Stage - 8,NS,569,Club Brugge KV,327,Bodo/Glimt,,
 1635730,2027-01-27,2,UEFA Champions League,League Stage - 8,NS,656,Slovan Bratislava,505,Inter,,
 1635675,2027-01-27,2,UEFA Champions League,League Stage - 8,NS,1026,Lask Linz,212,FC Porto,,
-1635637,2026-12-09,2,UEFA Champions League,League Stage - 6,2H,543,Real Betis,895,Como,0.0,0.0
-1635732,2026-12-09,2,UEFA Champions League,League Stage - 6,2H,656,Slovan Bratislava,550,Shakhtar Donetsk,0.0,1.0

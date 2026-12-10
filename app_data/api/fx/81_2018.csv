@@ -1,0 +1,64 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+57507,2018-08-17,81,DFB Pokal,1st Round,FT,179,FC Magdeburg,181,SV Darmstadt 98,0,1
+57509,2018-08-17,81,DFB Pokal,1st Round,AET,1319,SV Wehen,186,FC St. Pauli,3,2
+57508,2018-08-17,81,DFB Pokal,1st Round,FT,1635,FC Schweinfurt 05,174,FC Schalke 04,0,2
+57499,2018-08-18,81,DFB Pokal,1st Round,FT,745,FC Kaiserslautern,167,1899 Hoffenheim,1,6
+57501,2018-08-18,81,DFB Pokal,1st Round,FT,1623,SV Drochtersen/assel,157,Bayern Munich,0,1
+57504,2018-08-18,81,DFB Pokal,1st Round,AET,1650,SV Rodinghausen,183,Dynamo Dresden,3,2
+57500,2018-08-18,81,DFB Pokal,1st Round,FT,1652,SSV ULM 1846,169,Eintracht Frankfurt,2,1
+57498,2018-08-18,81,DFB Pokal,1st Round,FT,1659,CFR Pforzheim,168,Bayer Leverkusen,0,1
+57502,2018-08-18,81,DFB Pokal,1st Round,FT,1660,SV Elversberg,161,VfL Wolfsburg,0,1
+57503,2018-08-18,81,DFB Pokal,1st Round,FT,1661,SV Linx,171,FC Nurnberg,1,2
+57505,2018-08-18,81,DFB Pokal,1st Round,FT,1662,Tus Dassendorf,187,MSV Duisburg,0,1
+57506,2018-08-18,81,DFB Pokal,1st Round,FT,1663,Wormatia Worms,162,Werder Bremen,1,6
+57495,2018-08-18,81,DFB Pokal,1st Round,FT,190,Erzgebirge Aue,164,FSV Mainz 05,1,3
+57497,2018-08-18,81,DFB Pokal,1st Round,FT,1647,TuS Erndtebruck,175,Hamburger SV,3,5
+57496,2018-08-18,81,DFB Pokal,1st Round,FT,1658,Rot-weiss Oberhausen,189,SV Sandhausen,0,6
+57494,2018-08-18,81,DFB Pokal,1st Round,FT,1321,Hansa Rostock,172,VfB Stuttgart,2,0
+57489,2018-08-19,81,DFB Pokal,1st Round,FT,785,Karlsruher SC,166,Hannover 96,0,6
+57488,2018-08-19,81,DFB Pokal,1st Round,FT,1620,FC Viktoria Koln,173,RB Leipzig,1,3
+57485,2018-08-19,81,DFB Pokal,1st Round,FT,1636,BFC Dynamo,192,1. FC Köln,1,9
+57493,2018-08-19,81,DFB Pokal,1st Round,FT,1649,Weiche Flensburg,176,Vfl Bochum,1,0
+57486,2018-08-19,81,DFB Pokal,1st Round,FT,1651,BSG Chemie Leipzig,177,Jahn Regensburg,2,1
+57487,2018-08-19,81,DFB Pokal,1st Round,FT,1654,FC Lok Stendal,188,Arminia Bielefeld,0,5
+57490,2018-08-19,81,DFB Pokal,1st Round,FT,1655,SSV Jeddeloh,180,FC Heidenheim,2,5
+57491,2018-08-19,81,DFB Pokal,1st Round,FT,1656,TSV Steinbach,170,FC Augsburg,1,2
+57492,2018-08-19,81,DFB Pokal,1st Round,FT,1657,TuS RW Koblenz,158,Fortuna Dusseldorf,0,5
+57484,2018-08-19,81,DFB Pokal,1st Round,FT,786,TSV 1860 Munich,191,Holstein Kiel,1,3
+57483,2018-08-19,81,DFB Pokal,1st Round,FT,1325,Carl Zeiss Jena,182,Union Berlin,2,4
+57482,2018-08-19,81,DFB Pokal,1st Round,FT,1653,BSC Hastedt,163,Borussia Monchengladbach,1,11
+57481,2018-08-20,81,DFB Pokal,1st Round,FT,185,SC Paderborn 07,184,FC Ingolstadt 04,2,1
+57479,2018-08-20,81,DFB Pokal,1st Round,FT,744,Eintracht Braunschweig,159,Hertha Berlin,1,2
+57480,2018-08-20,81,DFB Pokal,1st Round,PEN,1320,Energie Cottbus,160,SC Freiburg,3,3
+57478,2018-08-20,81,DFB Pokal,1st Round,AET,178,SpVgg Greuther Furth,165,Borussia Dortmund,1,2
+57476,2018-10-30,81,DFB Pokal,2nd Round,FT,166,Hannover 96,161,VfL Wolfsburg,0,2
+57474,2018-10-30,81,DFB Pokal,2nd Round,FT,181,SV Darmstadt 98,159,Hertha Berlin,0,2
+57475,2018-10-30,81,DFB Pokal,2nd Round,FT,1651,BSG Chemie Leipzig,185,SC Paderborn 07,0,3
+57477,2018-10-30,81,DFB Pokal,2nd Round,FT,1652,SSV ULM 1846,158,Fortuna Dusseldorf,1,5
+57470,2018-10-30,81,DFB Pokal,2nd Round,AET,170,FC Augsburg,164,FSV Mainz 05,3,2
+57471,2018-10-30,81,DFB Pokal,2nd Round,FT,180,FC Heidenheim,189,SV Sandhausen,3,0
+57473,2018-10-30,81,DFB Pokal,2nd Round,FT,1319,SV Wehen,175,Hamburger SV,0,3
+57472,2018-10-30,81,DFB Pokal,2nd Round,FT,1650,SV Rodinghausen,157,Bayern Munich,1,2
+57466,2018-10-31,81,DFB Pokal,2nd Round,AET,165,Borussia Dortmund,182,Union Berlin,3,2
+57467,2018-10-31,81,DFB Pokal,2nd Round,PEN,192,1. FC Köln,174,FC Schalke 04,2,2
+57468,2018-10-31,81,DFB Pokal,2nd Round,PEN,1321,Hansa Rostock,171,FC Nurnberg,3,3
+57469,2018-10-31,81,DFB Pokal,2nd Round,FT,1649,Weiche Flensburg,162,Werder Bremen,1,5
+57463,2018-10-31,81,DFB Pokal,2nd Round,FT,163,Borussia Monchengladbach,168,Bayer Leverkusen,0,5
+57465,2018-10-31,81,DFB Pokal,2nd Round,FT,173,RB Leipzig,167,1899 Hoffenheim,2,0
+57462,2018-10-31,81,DFB Pokal,2nd Round,FT,188,Arminia Bielefeld,187,MSV Duisburg,0,3
+57464,2018-10-31,81,DFB Pokal,2nd Round,FT,191,Holstein Kiel,160,SC Freiburg,2,1
+57511,2019-02-05,81,DFB Pokal,3rd Round,FT,175,Hamburger SV,171,FC Nurnberg,1,0
+57510,2019-02-05,81,DFB Pokal,3rd Round,FT,180,FC Heidenheim,168,Bayer Leverkusen,2,1
+57512,2019-02-05,81,DFB Pokal,3rd Round,PEN,165,Borussia Dortmund,162,Werder Bremen,4,4
+57513,2019-02-05,81,DFB Pokal,3rd Round,FT,187,MSV Duisburg,185,SC Paderborn 07,1,3
+57515,2019-02-06,81,DFB Pokal,3rd Round,FT,173,RB Leipzig,161,VfL Wolfsburg,1,0
+57514,2019-02-06,81,DFB Pokal,3rd Round,FT,191,Holstein Kiel,170,FC Augsburg,0,1
+57517,2019-02-06,81,DFB Pokal,3rd Round,AET,159,Hertha Berlin,157,Bayern Munich,2,3
+57516,2019-02-06,81,DFB Pokal,3rd Round,FT,174,FC Schalke 04,158,Fortuna Dusseldorf,4,1
+107271,2019-04-02,81,DFB Pokal,Quarter-finals,FT,185,SC Paderborn 07,175,Hamburger SV,0,2
+107272,2019-04-02,81,DFB Pokal,Quarter-finals,AET,170,FC Augsburg,173,RB Leipzig,1,2
+107273,2019-04-03,81,DFB Pokal,Quarter-finals,FT,157,Bayern Munich,180,FC Heidenheim,5,4
+107274,2019-04-03,81,DFB Pokal,Quarter-finals,FT,174,FC Schalke 04,162,Werder Bremen,0,2
+108265,2019-04-23,81,DFB Pokal,Semi-finals,FT,175,Hamburger SV,173,RB Leipzig,1,3
+108266,2019-04-24,81,DFB Pokal,Semi-finals,FT,162,Werder Bremen,157,Bayern Munich,2,3
+113989,2019-05-25,81,DFB Pokal,Final,FT,173,RB Leipzig,157,Bayern Munich,0,3

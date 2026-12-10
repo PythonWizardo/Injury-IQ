@@ -1,0 +1,217 @@
+fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
+78673,2018-06-26,2,UEFA Champions League,Preliminary Round - Semi-finals,AET,591,FC Santa Coloma,2248,Drita,0,2
+78672,2018-06-26,2,UEFA Champions League,Preliminary Round - Semi-finals,FT,2249,La Fiorita,667,Lincoln Red Imps FC,0,2
+78671,2018-06-29,2,UEFA Champions League,Preliminary Round - Final,AET,667,Lincoln Red Imps FC,2248,Drita,1,4
+78670,2018-07-10,2,UEFA Champions League,1st Qualifying Round,FT,685,Torpedo Kutaisi,568,Sheriff Tiraspol,2,1
+78669,2018-07-10,2,UEFA Champions League,1st Qualifying Round,FT,687,Flora Tallinn,563,Hapoel Beer Sheva,1,4
+78668,2018-07-10,2,UEFA Champions League,1st Qualifying Round,FT,578,F91 Dudelange,610,Fehérvár FC,1,1
+78667,2018-07-10,2,UEFA Champions League,1st Qualifying Round,FT,582,Alashkert,247,Celtic,0,3
+78666,2018-07-10,2,UEFA Champions League,1st Qualifying Round,FT,580,Vikingur Gota,649,HJK Helsinki,1,2
+78665,2018-07-10,2,UEFA Champions League,1st Qualifying Round,FT,609,Shkendija,354,The New Saints,5,0
+78663,2018-07-10,2,UEFA Champions League,1st Qualifying Round,FT,653,Cork City,339,Legia Warszawa,0,1
+78664,2018-07-10,2,UEFA Champions League,1st Qualifying Round,FT,2248,Drita,375,Malmo FF,0,3
+78662,2018-07-11,2,UEFA Champions League,1st Qualifying Round,FT,562,FC Astana,673,Sutjeska,1,0
+78660,2018-07-11,2,UEFA Champions League,1st Qualifying Round,FT,589,Spartaks Jurmala,598,FK Crvena Zvezda,0,0
+78661,2018-07-11,2,UEFA Champions League,1st Qualifying Round,FT,612,Suduva Marijampole,2247,Apoel Nicosia,3,1
+78659,2018-07-11,2,UEFA Champions League,1st Qualifying Round,FT,1120,Spartak Trnava,588,Zrinjski,1,0
+78658,2018-07-11,2,UEFA Champions League,1st Qualifying Round,FT,566,Ludogorets,697,Crusaders FC,7,0
+78657,2018-07-11,2,UEFA Champions League,1st Qualifying Round,FT,577,FK Kukesi,659,Valletta FC,0,0
+78656,2018-07-11,2,UEFA Champions League,1st Qualifying Round,FT,677,Olimpija Ljubljana,556,Qarabag,0,1
+78655,2018-07-11,2,UEFA Champions League,1st Qualifying Round,FT,274,Valur Reykjavik,331,Rosenborg,1,0
+78653,2018-07-17,2,UEFA Champions League,1st Qualifying Round,FT,649,HJK Helsinki,580,Vikingur Gota,3,1
+78654,2018-07-17,2,UEFA Champions League,1st Qualifying Round,FT,659,Valletta FC,577,FK Kukesi,1,1
+78652,2018-07-17,2,UEFA Champions League,1st Qualifying Round,FT,375,Malmo FF,2248,Drita,2,0
+78651,2018-07-17,2,UEFA Champions League,1st Qualifying Round,FT,563,Hapoel Beer Sheva,687,Flora Tallinn,3,1
+78650,2018-07-17,2,UEFA Champions League,1st Qualifying Round,FT,2247,Apoel Nicosia,612,Suduva Marijampole,1,0
+78649,2018-07-17,2,UEFA Champions League,1st Qualifying Round,FT,354,The New Saints,609,Shkendija,4,0
+78648,2018-07-17,2,UEFA Champions League,1st Qualifying Round,FT,610,Fehérvár FC,578,F91 Dudelange,2,1
+78647,2018-07-17,2,UEFA Champions League,1st Qualifying Round,FT,598,FK Crvena Zvezda,589,Spartaks Jurmala,2,0
+78646,2018-07-17,2,UEFA Champions League,1st Qualifying Round,FT,339,Legia Warszawa,653,Cork City,3,0
+78645,2018-07-17,2,UEFA Champions League,1st Qualifying Round,FT,697,Crusaders FC,566,Ludogorets,0,2
+78642,2018-07-18,2,UEFA Champions League,1st Qualifying Round,FT,556,Qarabag,677,Olimpija Ljubljana,0,0
+78643,2018-07-18,2,UEFA Champions League,1st Qualifying Round,FT,568,Sheriff Tiraspol,685,Torpedo Kutaisi,3,0
+78644,2018-07-18,2,UEFA Champions League,1st Qualifying Round,FT,588,Zrinjski,1120,Spartak Trnava,1,1
+78641,2018-07-18,2,UEFA Champions League,1st Qualifying Round,FT,331,Rosenborg,274,Valur Reykjavik,3,1
+78640,2018-07-18,2,UEFA Champions League,1st Qualifying Round,FT,673,Sutjeska,562,FC Astana,0,2
+78639,2018-07-18,2,UEFA Champions League,1st Qualifying Round,FT,247,Celtic,582,Alashkert,3,0
+78638,2018-07-24,2,UEFA Champions League,2nd Qualifying Round,FT,562,FC Astana,397,FC Midtjylland,2,1
+78637,2018-07-24,2,UEFA Champions League,2nd Qualifying Round,FT,2246,CFR 1907 Cluj,375,Malmo FF,0,1
+78636,2018-07-24,2,UEFA Champions League,2nd Qualifying Round,FT,619,PAOK,551,FC Basel 1893,2,1
+78635,2018-07-24,2,UEFA Champions League,2nd Qualifying Round,FT,620,Dinamo Zagreb,563,Hapoel Beer Sheva,5,0
+78634,2018-07-24,2,UEFA Champions League,2nd Qualifying Round,FT,609,Shkendija,568,Sheriff Tiraspol,1,0
+78633,2018-07-24,2,UEFA Champions League,2nd Qualifying Round,FT,598,FK Crvena Zvezda,612,Suduva Marijampole,3,0
+78632,2018-07-24,2,UEFA Champions League,2nd Qualifying Round,FT,339,Legia Warszawa,1120,Spartak Trnava,0,2
+78629,2018-07-25,2,UEFA Champions League,2nd Qualifying Round,FT,388,Bate Borisov,649,HJK Helsinki,0,0
+78631,2018-07-25,2,UEFA Champions League,2nd Qualifying Round,FT,566,Ludogorets,610,Fehérvár FC,0,0
+78630,2018-07-25,2,UEFA Champions League,2nd Qualifying Round,FT,577,FK Kukesi,556,Qarabag,0,0
+78628,2018-07-25,2,UEFA Champions League,2nd Qualifying Round,FT,194,Ajax,637,Sturm Graz,2,0
+78627,2018-07-25,2,UEFA Champions League,2nd Qualifying Round,FT,247,Celtic,331,Rosenborg,3,1
+78625,2018-07-31,2,UEFA Champions League,2nd Qualifying Round,FT,563,Hapoel Beer Sheva,620,Dinamo Zagreb,2,2
+78626,2018-07-31,2,UEFA Champions League,2nd Qualifying Round,FT,568,Sheriff Tiraspol,609,Shkendija,0,0
+78624,2018-07-31,2,UEFA Champions League,2nd Qualifying Round,FT,1120,Spartak Trnava,339,Legia Warszawa,0,1
+78623,2018-08-01,2,UEFA Champions League,2nd Qualifying Round,FT,649,HJK Helsinki,388,Bate Borisov,1,2
+78621,2018-08-01,2,UEFA Champions League,2nd Qualifying Round,FT,397,FC Midtjylland,562,FC Astana,0,0
+78622,2018-08-01,2,UEFA Champions League,2nd Qualifying Round,FT,556,Qarabag,577,FK Kukesi,3,0
+78620,2018-08-01,2,UEFA Champions League,2nd Qualifying Round,FT,375,Malmo FF,2246,CFR 1907 Cluj,1,1
+78619,2018-08-01,2,UEFA Champions League,2nd Qualifying Round,FT,612,Suduva Marijampole,598,FK Crvena Zvezda,0,2
+78617,2018-08-01,2,UEFA Champions League,2nd Qualifying Round,FT,551,FC Basel 1893,619,PAOK,0,3
+78618,2018-08-01,2,UEFA Champions League,2nd Qualifying Round,FT,610,Fehérvár FC,566,Ludogorets,1,0
+78616,2018-08-01,2,UEFA Champions League,2nd Qualifying Round,FT,637,Sturm Graz,194,Ajax,1,3
+78615,2018-08-01,2,UEFA Champions League,2nd Qualifying Round,FT,331,Rosenborg,247,Celtic,0,0
+78614,2018-08-07,2,UEFA Champions League,3rd Qualifying Round,FT,562,FC Astana,620,Dinamo Zagreb,0,2
+78613,2018-08-07,2,UEFA Champions League,3rd Qualifying Round,FT,556,Qarabag,388,Bate Borisov,0,1
+78612,2018-08-07,2,UEFA Champions League,3rd Qualifying Round,FT,375,Malmo FF,610,Fehérvár FC,1,1
+78611,2018-08-07,2,UEFA Champions League,3rd Qualifying Round,FT,560,Slavia Praha,572,Dynamo Kyiv,1,1
+78610,2018-08-07,2,UEFA Champions League,3rd Qualifying Round,FT,733,Standard Liege,194,Ajax,2,2
+78609,2018-08-07,2,UEFA Champions League,3rd Qualifying Round,FT,598,FK Crvena Zvezda,1120,Spartak Trnava,1,1
+78608,2018-08-07,2,UEFA Champions League,3rd Qualifying Round,FT,211,Benfica,611,Fenerbahçe,1,0
+78607,2018-08-08,2,UEFA Champions League,3rd Qualifying Round,FT,571,Red Bull Salzburg,609,Shkendija,3,0
+78606,2018-08-08,2,UEFA Champions League,3rd Qualifying Round,FT,619,PAOK,558,Spartak Moscow,3,2
+78605,2018-08-08,2,UEFA Champions League,3rd Qualifying Round,FT,247,Celtic,575,AEK Athens FC,1,1
+78604,2018-08-14,2,UEFA Champions League,3rd Qualifying Round,FT,572,Dynamo Kyiv,560,Slavia Praha,2,0
+78603,2018-08-14,2,UEFA Champions League,3rd Qualifying Round,FT,388,Bate Borisov,556,Qarabag,1,1
+78602,2018-08-14,2,UEFA Champions League,3rd Qualifying Round,FT,558,Spartak Moscow,619,PAOK,0,0
+78598,2018-08-14,2,UEFA Champions League,3rd Qualifying Round,FT,575,AEK Athens FC,247,Celtic,2,1
+78601,2018-08-14,2,UEFA Champions League,3rd Qualifying Round,FT,610,Fehérvár FC,375,Malmo FF,0,0
+78600,2018-08-14,2,UEFA Champions League,3rd Qualifying Round,FT,611,Fenerbahçe,211,Benfica,1,1
+78599,2018-08-14,2,UEFA Champions League,3rd Qualifying Round,FT,620,Dinamo Zagreb,562,FC Astana,1,0
+78597,2018-08-14,2,UEFA Champions League,3rd Qualifying Round,FT,609,Shkendija,571,Red Bull Salzburg,0,1
+78595,2018-08-14,2,UEFA Champions League,3rd Qualifying Round,FT,194,Ajax,733,Standard Liege,3,0
+78596,2018-08-14,2,UEFA Champions League,3rd Qualifying Round,AET,1120,Spartak Trnava,598,FK Crvena Zvezda,1,2
+78593,2018-08-21,2,UEFA Champions League,Play-offs,FT,211,Benfica,619,PAOK,1,1
+78592,2018-08-21,2,UEFA Champions League,Play-offs,FT,388,Bate Borisov,197,PSV Eindhoven,2,3
+78594,2018-08-21,2,UEFA Champions League,Play-offs,FT,598,FK Crvena Zvezda,571,Red Bull Salzburg,0,0
+78589,2018-08-22,2,UEFA Champions League,Play-offs,FT,194,Ajax,572,Dynamo Kyiv,3,1
+78590,2018-08-22,2,UEFA Champions League,Play-offs,FT,565,BSC Young Boys,620,Dinamo Zagreb,1,1
+78591,2018-08-22,2,UEFA Champions League,Play-offs,FT,610,Fehérvár FC,575,AEK Athens FC,1,2
+78588,2018-08-28,2,UEFA Champions League,Play-offs,FT,572,Dynamo Kyiv,194,Ajax,0,0
+78586,2018-08-28,2,UEFA Champions League,Play-offs,FT,575,AEK Athens FC,610,Fehérvár FC,1,1
+78587,2018-08-28,2,UEFA Champions League,Play-offs,FT,620,Dinamo Zagreb,565,BSC Young Boys,1,2
+78584,2018-08-29,2,UEFA Champions League,Play-offs,FT,197,PSV Eindhoven,388,Bate Borisov,3,0
+78585,2018-08-29,2,UEFA Champions League,Play-offs,FT,571,Red Bull Salzburg,598,FK Crvena Zvezda,2,2
+78583,2018-08-29,2,UEFA Champions League,Play-offs,FT,619,PAOK,211,Benfica,1,4
+39147,2018-09-18,2,UEFA Champions League,Group Stage - 1,FT,505,Inter,47,Tottenham,2,1
+39146,2018-09-18,2,UEFA Champions League,Group Stage - 1,FT,529,Barcelona,197,PSV Eindhoven,4,0
+39151,2018-09-18,2,UEFA Champions League,Group Stage - 1,FT,40,Liverpool,85,Paris Saint Germain,3,2
+39149,2018-09-18,2,UEFA Champions League,Group Stage - 1,FT,91,Monaco,530,Atletico Madrid,1,2
+39152,2018-09-18,2,UEFA Champions League,Group Stage - 1,FT,174,FC Schalke 04,212,FC Porto,1,1
+39148,2018-09-18,2,UEFA Champions League,Group Stage - 1,FT,569,Club Brugge KV,165,Borussia Dortmund,0,1
+39150,2018-09-18,2,UEFA Champions League,Group Stage - 1,FT,598,FK Crvena Zvezda,492,Napoli,0,0
+39153,2018-09-18,2,UEFA Champions League,Group Stage - 1,FT,645,Galatasaray,597,Lokomotiv Moscow,3,0
+39154,2018-09-19,2,UEFA Champions League,Group Stage - 1,FT,194,Ajax,575,AEK Athens FC,3,0
+39155,2018-09-19,2,UEFA Champions League,Group Stage - 1,FT,550,Shakhtar Donetsk,167,1899 Hoffenheim,2,2
+39157,2018-09-19,2,UEFA Champions League,Group Stage - 1,FT,50,Manchester City,80,Lyon,1,2
+39156,2018-09-19,2,UEFA Champions League,Group Stage - 1,FT,211,Benfica,157,Bayern Munich,0,2
+39161,2018-09-19,2,UEFA Champions League,Group Stage - 1,FT,532,Valencia,496,Juventus,0,2
+39159,2018-09-19,2,UEFA Champions League,Group Stage - 1,FT,541,Real Madrid,497,AS Roma,3,0
+39160,2018-09-19,2,UEFA Champions League,Group Stage - 1,FT,565,BSC Young Boys,33,Manchester United,0,3
+39158,2018-09-19,2,UEFA Champions League,Group Stage - 1,FT,567,Plzen,555,CSKA Moscow,2,2
+39162,2018-10-02,2,UEFA Champions League,Group Stage - 2,FT,167,1899 Hoffenheim,50,Manchester City,1,2
+39163,2018-10-02,2,UEFA Champions League,Group Stage - 2,FT,496,Juventus,565,BSC Young Boys,3,0
+39169,2018-10-02,2,UEFA Champions League,Group Stage - 2,FT,33,Manchester United,532,Valencia,0,0
+39166,2018-10-02,2,UEFA Champions League,Group Stage - 2,FT,80,Lyon,550,Shakhtar Donetsk,2,2
+39165,2018-10-02,2,UEFA Champions League,Group Stage - 2,FT,157,Bayern Munich,194,Ajax,1,1
+39167,2018-10-02,2,UEFA Champions League,Group Stage - 2,FT,497,AS Roma,567,Plzen,5,0
+39168,2018-10-02,2,UEFA Champions League,Group Stage - 2,FT,555,CSKA Moscow,541,Real Madrid,1,0
+39164,2018-10-02,2,UEFA Champions League,Group Stage - 2,FT,575,AEK Athens FC,211,Benfica,2,3
+39170,2018-10-03,2,UEFA Champions League,Group Stage - 2,FT,85,Paris Saint Germain,598,FK Crvena Zvezda,6,1
+39171,2018-10-03,2,UEFA Champions League,Group Stage - 2,FT,597,Lokomotiv Moscow,174,FC Schalke 04,0,1
+39175,2018-10-03,2,UEFA Champions League,Group Stage - 2,FT,47,Tottenham,529,Barcelona,2,4
+39173,2018-10-03,2,UEFA Champions League,Group Stage - 2,FT,165,Borussia Dortmund,91,Monaco,3,0
+39174,2018-10-03,2,UEFA Champions League,Group Stage - 2,FT,197,PSV Eindhoven,505,Inter,1,2
+39177,2018-10-03,2,UEFA Champions League,Group Stage - 2,FT,212,FC Porto,645,Galatasaray,1,0
+39176,2018-10-03,2,UEFA Champions League,Group Stage - 2,FT,492,Napoli,40,Liverpool,1,0
+39172,2018-10-03,2,UEFA Champions League,Group Stage - 2,FT,530,Atletico Madrid,569,Club Brugge KV,3,1
+39179,2018-10-23,2,UEFA Champions League,Group Stage - 3,FT,565,BSC Young Boys,532,Valencia,1,1
+39178,2018-10-23,2,UEFA Champions League,Group Stage - 3,FT,575,AEK Athens FC,157,Bayern Munich,0,2
+39185,2018-10-23,2,UEFA Champions League,Group Stage - 3,FT,33,Manchester United,496,Juventus,0,1
+39181,2018-10-23,2,UEFA Champions League,Group Stage - 3,FT,167,1899 Hoffenheim,80,Lyon,3,3
+39180,2018-10-23,2,UEFA Champions League,Group Stage - 3,FT,194,Ajax,211,Benfica,1,0
+39183,2018-10-23,2,UEFA Champions League,Group Stage - 3,FT,497,AS Roma,555,CSKA Moscow,3,0
+39184,2018-10-23,2,UEFA Champions League,Group Stage - 3,FT,541,Real Madrid,567,Plzen,2,1
+39182,2018-10-23,2,UEFA Champions League,Group Stage - 3,FT,550,Shakhtar Donetsk,50,Manchester City,0,3
+39187,2018-10-24,2,UEFA Champions League,Group Stage - 3,FT,197,PSV Eindhoven,47,Tottenham,2,2
+39186,2018-10-24,2,UEFA Champions League,Group Stage - 3,FT,569,Club Brugge KV,91,Monaco,1,1
+39190,2018-10-24,2,UEFA Champions League,Group Stage - 3,FT,40,Liverpool,598,FK Crvena Zvezda,4,0
+39191,2018-10-24,2,UEFA Champions League,Group Stage - 3,FT,85,Paris Saint Germain,492,Napoli,2,2
+39188,2018-10-24,2,UEFA Champions League,Group Stage - 3,FT,165,Borussia Dortmund,530,Atletico Madrid,4,0
+39189,2018-10-24,2,UEFA Champions League,Group Stage - 3,FT,529,Barcelona,505,Inter,2,0
+39193,2018-10-24,2,UEFA Champions League,Group Stage - 3,FT,597,Lokomotiv Moscow,212,FC Porto,1,3
+39192,2018-10-24,2,UEFA Champions League,Group Stage - 3,FT,645,Galatasaray,174,FC Schalke 04,0,0
+39194,2018-11-06,2,UEFA Champions League,Group Stage - 4,FT,91,Monaco,569,Club Brugge KV,0,4
+39195,2018-11-06,2,UEFA Champions League,Group Stage - 4,FT,598,FK Crvena Zvezda,40,Liverpool,2,0
+39198,2018-11-06,2,UEFA Champions League,Group Stage - 4,FT,47,Tottenham,197,PSV Eindhoven,2,1
+39201,2018-11-06,2,UEFA Champions League,Group Stage - 4,FT,174,FC Schalke 04,645,Galatasaray,2,0
+39200,2018-11-06,2,UEFA Champions League,Group Stage - 4,FT,212,FC Porto,597,Lokomotiv Moscow,4,1
+39199,2018-11-06,2,UEFA Champions League,Group Stage - 4,FT,492,Napoli,85,Paris Saint Germain,1,1
+39197,2018-11-06,2,UEFA Champions League,Group Stage - 4,FT,505,Inter,529,Barcelona,1,1
+39196,2018-11-06,2,UEFA Champions League,Group Stage - 4,FT,530,Atletico Madrid,165,Borussia Dortmund,2,0
+39203,2018-11-07,2,UEFA Champions League,Group Stage - 4,FT,532,Valencia,565,BSC Young Boys,3,1
+39202,2018-11-07,2,UEFA Champions League,Group Stage - 4,FT,555,CSKA Moscow,497,AS Roma,1,2
+39207,2018-11-07,2,UEFA Champions League,Group Stage - 4,FT,50,Manchester City,550,Shakhtar Donetsk,6,0
+39206,2018-11-07,2,UEFA Champions League,Group Stage - 4,FT,80,Lyon,167,1899 Hoffenheim,2,2
+39204,2018-11-07,2,UEFA Champions League,Group Stage - 4,FT,157,Bayern Munich,575,AEK Athens FC,2,0
+39205,2018-11-07,2,UEFA Champions League,Group Stage - 4,FT,211,Benfica,194,Ajax,1,1
+39209,2018-11-07,2,UEFA Champions League,Group Stage - 4,FT,496,Juventus,33,Manchester United,1,2
+39208,2018-11-07,2,UEFA Champions League,Group Stage - 4,FT,567,Plzen,541,Real Madrid,0,5
+39211,2018-11-27,2,UEFA Champions League,Group Stage - 5,FT,555,CSKA Moscow,567,Plzen,1,2
+39210,2018-11-27,2,UEFA Champions League,Group Stage - 5,FT,575,AEK Athens FC,194,Ajax,0,2
+39217,2018-11-27,2,UEFA Champions League,Group Stage - 5,FT,33,Manchester United,565,BSC Young Boys,1,0
+39214,2018-11-27,2,UEFA Champions League,Group Stage - 5,FT,80,Lyon,50,Manchester City,2,2
+39212,2018-11-27,2,UEFA Champions League,Group Stage - 5,FT,157,Bayern Munich,211,Benfica,5,1
+39213,2018-11-27,2,UEFA Champions League,Group Stage - 5,FT,167,1899 Hoffenheim,550,Shakhtar Donetsk,2,3
+39216,2018-11-27,2,UEFA Champions League,Group Stage - 5,FT,496,Juventus,532,Valencia,1,0
+39215,2018-11-27,2,UEFA Champions League,Group Stage - 5,FT,497,AS Roma,541,Real Madrid,0,2
+39218,2018-11-28,2,UEFA Champions League,Group Stage - 5,FT,530,Atletico Madrid,91,Monaco,2,0
+39219,2018-11-28,2,UEFA Champions League,Group Stage - 5,FT,597,Lokomotiv Moscow,645,Galatasaray,2,0
+39222,2018-11-28,2,UEFA Champions League,Group Stage - 5,FT,47,Tottenham,505,Inter,1,0
+39224,2018-11-28,2,UEFA Champions League,Group Stage - 5,FT,85,Paris Saint Germain,40,Liverpool,2,1
+39220,2018-11-28,2,UEFA Champions League,Group Stage - 5,FT,165,Borussia Dortmund,569,Club Brugge KV,0,0
+39221,2018-11-28,2,UEFA Champions League,Group Stage - 5,FT,197,PSV Eindhoven,529,Barcelona,1,2
+39225,2018-11-28,2,UEFA Champions League,Group Stage - 5,FT,212,FC Porto,174,FC Schalke 04,3,1
+39223,2018-11-28,2,UEFA Champions League,Group Stage - 5,FT,492,Napoli,598,FK Crvena Zvezda,3,1
+39226,2018-12-11,2,UEFA Champions League,Group Stage - 6,FT,174,FC Schalke 04,597,Lokomotiv Moscow,1,0
+39227,2018-12-11,2,UEFA Champions League,Group Stage - 6,FT,645,Galatasaray,212,FC Porto,2,3
+39233,2018-12-11,2,UEFA Champions League,Group Stage - 6,FT,40,Liverpool,492,Napoli,1,0
+39229,2018-12-11,2,UEFA Champions League,Group Stage - 6,FT,91,Monaco,165,Borussia Dortmund,0,2
+39231,2018-12-11,2,UEFA Champions League,Group Stage - 6,FT,505,Inter,197,PSV Eindhoven,1,1
+39230,2018-12-11,2,UEFA Champions League,Group Stage - 6,FT,529,Barcelona,47,Tottenham,1,1
+39228,2018-12-11,2,UEFA Champions League,Group Stage - 6,FT,569,Club Brugge KV,530,Atletico Madrid,0,0
+39232,2018-12-11,2,UEFA Champions League,Group Stage - 6,FT,598,FK Crvena Zvezda,85,Paris Saint Germain,1,4
+39235,2018-12-12,2,UEFA Champions League,Group Stage - 6,FT,541,Real Madrid,555,CSKA Moscow,0,3
+39234,2018-12-12,2,UEFA Champions League,Group Stage - 6,FT,567,Plzen,497,AS Roma,2,1
+39238,2018-12-12,2,UEFA Champions League,Group Stage - 6,FT,50,Manchester City,167,1899 Hoffenheim,2,1
+39236,2018-12-12,2,UEFA Champions League,Group Stage - 6,FT,194,Ajax,157,Bayern Munich,3,3
+39237,2018-12-12,2,UEFA Champions League,Group Stage - 6,FT,211,Benfica,575,AEK Athens FC,1,0
+39241,2018-12-12,2,UEFA Champions League,Group Stage - 6,FT,532,Valencia,33,Manchester United,2,1
+39239,2018-12-12,2,UEFA Champions League,Group Stage - 6,FT,550,Shakhtar Donetsk,80,Lyon,1,1
+39240,2018-12-12,2,UEFA Champions League,Group Stage - 6,FT,565,BSC Young Boys,496,Juventus,2,1
+65906,2019-02-12,2,UEFA Champions League,8th Finals,FT,33,Manchester United,85,Paris Saint Germain,0,2
+65905,2019-02-12,2,UEFA Champions League,8th Finals,FT,497,AS Roma,212,FC Porto,2,1
+65908,2019-02-13,2,UEFA Champions League,8th Finals,FT,47,Tottenham,165,Borussia Dortmund,3,0
+65907,2019-02-13,2,UEFA Champions League,8th Finals,FT,194,Ajax,541,Real Madrid,1,2
+65909,2019-02-19,2,UEFA Champions League,8th Finals,FT,40,Liverpool,157,Bayern Munich,0,0
+65910,2019-02-19,2,UEFA Champions League,8th Finals,FT,80,Lyon,529,Barcelona,0,0
+65912,2019-02-20,2,UEFA Champions League,8th Finals,FT,174,FC Schalke 04,50,Manchester City,2,3
+65911,2019-02-20,2,UEFA Champions League,8th Finals,FT,530,Atletico Madrid,496,Juventus,2,0
+65913,2019-03-05,2,UEFA Champions League,8th Finals,FT,165,Borussia Dortmund,47,Tottenham,0,1
+65914,2019-03-05,2,UEFA Champions League,8th Finals,FT,541,Real Madrid,194,Ajax,1,4
+65916,2019-03-06,2,UEFA Champions League,8th Finals,FT,85,Paris Saint Germain,33,Manchester United,1,3
+65915,2019-03-06,2,UEFA Champions League,8th Finals,AET,212,FC Porto,497,AS Roma,3,1
+65918,2019-03-12,2,UEFA Champions League,8th Finals,FT,50,Manchester City,174,FC Schalke 04,7,0
+65917,2019-03-12,2,UEFA Champions League,8th Finals,FT,496,Juventus,530,Atletico Madrid,3,0
+65920,2019-03-13,2,UEFA Champions League,8th Finals,FT,157,Bayern Munich,40,Liverpool,1,3
+65919,2019-03-13,2,UEFA Champions League,8th Finals,FT,529,Barcelona,80,Lyon,5,1
+107692,2019-04-09,2,UEFA Champions League,Quarter-finals,FT,40,Liverpool,212,FC Porto,2,0
+107693,2019-04-09,2,UEFA Champions League,Quarter-finals,FT,47,Tottenham,50,Manchester City,1,0
+107695,2019-04-10,2,UEFA Champions League,Quarter-finals,FT,33,Manchester United,529,Barcelona,0,1
+107694,2019-04-10,2,UEFA Champions League,Quarter-finals,FT,194,Ajax,496,Juventus,1,1
+107697,2019-04-16,2,UEFA Champions League,Quarter-finals,FT,496,Juventus,194,Ajax,1,2
+107696,2019-04-16,2,UEFA Champions League,Quarter-finals,FT,529,Barcelona,33,Manchester United,3,0
+107699,2019-04-17,2,UEFA Champions League,Quarter-finals,FT,50,Manchester City,47,Tottenham,4,3
+107698,2019-04-17,2,UEFA Champions League,Quarter-finals,FT,212,FC Porto,40,Liverpool,1,4
+112254,2019-04-30,2,UEFA Champions League,Semi-finals,FT,47,Tottenham,194,Ajax,0,1
+112255,2019-05-01,2,UEFA Champions League,Semi-finals,FT,529,Barcelona,40,Liverpool,3,0
+112256,2019-05-07,2,UEFA Champions League,Semi-finals,FT,40,Liverpool,529,Barcelona,4,0
+112257,2019-05-08,2,UEFA Champions League,Semi-finals,FT,194,Ajax,47,Tottenham,2,3
+125534,2019-06-01,2,UEFA Champions League,Final,FT,47,Tottenham,40,Liverpool,0,2
