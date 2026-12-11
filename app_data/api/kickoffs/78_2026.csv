@@ -107,7 +107,7 @@ fixture_id,kickoff,league_id,season,status,home_id,home,away_id,away,goals_home,
 1575243,2026-12-05T17:30:00+00:00,78,2026,FT,169,Eintracht Frankfurt,162,Werder Bremen,2.0,1.0
 1575246,2026-12-06T14:30:00+00:00,78,2026,FT,174,FC Schalke 04,165,Borussia Dortmund,0.0,1.0
 1575247,2026-12-06T16:30:00+00:00,78,2026,FT,1660,SV Elversberg,172,VfB Stuttgart,5.0,2.0
-1575253,2026-12-11T19:30:00+00:00,78,2026,NS,175,Hamburger SV,174,FC Schalke 04,,
+1575253,2026-12-11T19:30:00+00:00,78,2026,FT,175,Hamburger SV,174,FC Schalke 04,1.0,3.0
 1575250,2026-12-12T14:30:00+00:00,78,2026,NS,165,Borussia Dortmund,170,FC Augsburg,,
 1575251,2026-12-12T14:30:00+00:00,78,2026,NS,172,VfB Stuttgart,182,Union Berlin,,
 1575256,2026-12-12T14:30:00+00:00,78,2026,NS,185,SC Paderborn 07,1660,SV Elversberg,,

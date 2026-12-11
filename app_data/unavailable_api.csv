@@ -1,77 +1,74 @@
 club,player,status,reason,fixture_date,source,as_of
-Hamburger SV,Miro Muheim,Out,Calf Injury,2026-12-11,API-Football,2026-12-10
-Hamburger SV,Bilal Nadir,Out,Muscle Injury,2026-12-11,API-Football,2026-12-10
-Hamburger SV,Warmed Omari,Out,Ankle Injury,2026-12-11,API-Football,2026-12-10
-Hamburger SV,Immanuel Pherai,Out,Illness,2026-12-11,API-Football,2026-12-10
-Hamburger SV,Yussuf Poulsen,Out,Thigh Injury,2026-12-11,API-Football,2026-12-10
-Hamburger SV,Nicolai Remberg,Out,Knee Injury - ACL,2026-12-11,API-Football,2026-12-10
-FC Schalke 04,Junior Dina Ebimbe,Out,Thigh Injury,2026-12-11,API-Football,2026-12-10
-FC Schalke 04,Bryan Lasme,Out,Thigh Injury,2026-12-11,API-Football,2026-12-10
-FC Schalke 04,R. Schallenberg,Out,Leg Injury,2026-12-11,API-Football,2026-12-10
-FC Schalke 04,Satoshi Tanaka,Out,Illness,2026-12-11,API-Football,2026-12-10
-FC Schalke 04,L. Vozar,Out,Thigh Injury,2026-12-11,API-Football,2026-12-10
-FC Schalke 04,Maximilian Wöber,Out,Muscle Injury,2026-12-11,API-Football,2026-12-10
-Borussia Dortmund,Waldemar Anton,Out,Illness,2026-12-12,API-Football,2026-12-10
-Borussia Dortmund,Emre Can,Out,Knee Injury,2026-12-12,API-Football,2026-12-10
-Borussia Dortmund,Samuele Inácio,Out,Knee Injury,2026-12-12,API-Football,2026-12-10
-Borussia Dortmund,Gregor Kobel,Out,Knee Injury,2026-12-12,API-Football,2026-12-10
-Borussia Dortmund,G. Konstantelias,Out,Knee Injury - ACL,2026-12-12,API-Football,2026-12-10
-Borussia Dortmund,J. Lerma,Out,Muscle Injury,2026-12-12,API-Football,2026-12-10
-Borussia Dortmund,Luca Reggiani,Out,Foot Injury,2026-12-12,API-Football,2026-12-10
-Borussia Dortmund,Marcel Sabitzer,Out,Calf Injury,2026-12-12,API-Football,2026-12-10
-Borussia Dortmund,Daniel Svensson,Out,Hip Injury,2026-12-12,API-Football,2026-12-10
-Borussia Dortmund,E. dos Santos,Doubtful,Illness,2026-12-12,API-Football,2026-12-10
-Borussia Dortmund,Konstantinos Karetsas,Doubtful,Ankle Injury,2026-12-12,API-Football,2026-12-10
-FC Augsburg,S. Mounie,Out,Injury,2026-12-12,API-Football,2026-12-10
-FC Augsburg,Chrislain Matsima,Doubtful,Groin Injury,2026-12-12,API-Football,2026-12-10
-VfB Stuttgart,Jeff Chabot,Out,Thigh Injury,2026-12-12,API-Football,2026-12-10
-VfB Stuttgart,Yanik Spalt,Out,Hip Injury,2026-12-12,API-Football,2026-12-10
-VfB Stuttgart,Maximilian Mittelstädt,Doubtful,Muscle Injury,2026-12-12,API-Football,2026-12-10
-1.FC Union Berlin,Josip Juranovic,Out,Illness,2026-12-12,API-Football,2026-12-10
-1.FC Union Berlin,Rani Khedira,Out,Injury,2026-12-12,API-Football,2026-12-10
-1.FC Union Berlin,A. Markgraf,Out,Knee Injury,2026-12-12,API-Football,2026-12-10
-1.FC Union Berlin,Stanley Nsoki,Out,Muscle Injury,2026-12-12,API-Football,2026-12-10
-1.FC Union Berlin,Robert Skov,Out,Injury,2026-12-12,API-Football,2026-12-10
-1.FC Union Berlin,Felix Uduokhai,Out,Muscle Injury,2026-12-12,API-Football,2026-12-10
-SC Paderborn 07,L. Curda,Out,Hip Injury,2026-12-12,API-Football,2026-12-10
-SC Paderborn 07,T. Gayret,Out,Knee Injury,2026-12-12,API-Football,2026-12-10
-SC Paderborn 07,Gabriel Vidovic,Doubtful,Shin Injury,2026-12-12,API-Football,2026-12-10
-SV 07 Elversberg,Cole Campbell,Out,Ankle Injury,2026-12-12,API-Football,2026-12-10
-1.FC Köln,Alessio Castro-Montes,Out,Calf Injury,2026-12-12,API-Football,2026-12-10
-1.FC Köln,Thijs Dallinga,Out,Knee Injury,2026-12-12,API-Football,2026-12-10
-1.FC Köln,Timo Hübers,Out,Knee Injury,2026-12-12,API-Football,2026-12-10
-1.FC Köln,Imad Rondic,Out,Muscle Injury,2026-12-12,API-Football,2026-12-10
-1.FC Köln,Joël Schmied,Out,Muscle Injury,2026-12-12,API-Football,2026-12-10
-1.FC Köln,Ellyes Skhiri,Out,Ankle Injury,2026-12-12,API-Football,2026-12-10
-1.FC Köln,Rav van den Berg,Out,Muscle Injury,2026-12-12,API-Football,2026-12-10
-RB Leipzig,M. Estève,Out,Face Injury,2026-12-12,API-Football,2026-12-10
-RB Leipzig,Marc Guiu,Out,Hamstring Injury,2026-12-12,API-Football,2026-12-10
-RB Leipzig,Assan Ouédraogo,Out,Shoulder Injury,2026-12-12,API-Football,2026-12-10
-RB Leipzig,Nicolas Seiwald,Out,Calf Injury,2026-12-12,API-Football,2026-12-10
-Borussia Mönchengladbach,D. Hashioka,Out,Injury,2026-12-12,API-Football,2026-12-10
-Borussia Mönchengladbach,E. Leopold,Out,Knee Injury - ACL,2026-12-12,API-Football,2026-12-10
-Borussia Mönchengladbach,J. Leszczyński,Out,Knee Injury,2026-12-12,API-Football,2026-12-10
-Borussia Mönchengladbach,Lukas Ullrich,Out,Broken Collarbone,2026-12-12,API-Football,2026-12-10
-Borussia Mönchengladbach,Franck Honorat,Doubtful,Face Injury,2026-12-12,API-Football,2026-12-10
-Eintracht Frankfurt,O. Hojlund,Out,Knee Injury,2026-12-12,API-Football,2026-12-10
-Eintracht Frankfurt,Robin Koch,Out,Injury,2026-12-12,API-Football,2026-12-10
-Eintracht Frankfurt,Farès Chaïbi,Doubtful,Muscle Injury,2026-12-12,API-Football,2026-12-10
-Eintracht Frankfurt,Ritsu Doan,Doubtful,Ankle Injury,2026-12-12,API-Football,2026-12-10
-1.FSV Mainz 05,Dominik Kohr,Out,Foot Injury,2026-12-13,API-Football,2026-12-10
-1.FSV Mainz 05,Kacper Potulski,Out,Hamstring Injury,2026-12-13,API-Football,2026-12-10
-1.FSV Mainz 05,Silas,Out,Broken Shinbone,2026-12-13,API-Football,2026-12-10
-SC Freiburg,Derry Scherhant,Out,Toe Injury,2026-12-13,API-Football,2026-12-10
-TSG 1899 Hoffenheim,Bernardo,Out,Muscle Injury,2026-12-13,API-Football,2026-12-10
-TSG 1899 Hoffenheim,Nathan De Cat,Out,Knee Injury,2026-12-13,API-Football,2026-12-10
-TSG 1899 Hoffenheim,Valentin Gendrey,Out,Ankle Injury,2026-12-13,API-Football,2026-12-10
-TSG 1899 Hoffenheim,Albian Hajdari,Out,Foot Injury,2026-12-13,API-Football,2026-12-10
-TSG 1899 Hoffenheim,Ozan Kabak,Out,Red Card,2026-12-13,API-Football,2026-12-10
-TSG 1899 Hoffenheim,Andrej Kramaric,Out,Injury,2026-12-13,API-Football,2026-12-10
-Bayern Munich,Serge Gnabry,Out,Muscle Injury,2026-12-13,API-Football,2026-12-10
-Bayern Munich,Harry Kane,Out,Ankle Injury,2026-12-13,API-Football,2026-12-10
-Bayern Munich,Joshua Kimmich,Out,Red Card,2026-12-13,API-Football,2026-12-10
-Bayern Munich,Konrad Laimer,Out,Ankle Injury,2026-12-13,API-Football,2026-12-10
-Bayern Munich,Jamal Musiala,Out,Muscle Injury,2026-12-13,API-Football,2026-12-10
-Bayern Munich,Manuel Neuer,Out,Foot Injury,2026-12-13,API-Football,2026-12-10
-Bayern Munich,I. Saibari,Out,Ankle Injury,2026-12-13,API-Football,2026-12-10
-Bayern Munich,Michael Olise,Doubtful,Foot Injury,2026-12-13,API-Football,2026-12-10
+Borussia Dortmund,Waldemar Anton,Out,Illness,2026-12-12,API-Football,2026-12-11
+Borussia Dortmund,Emre Can,Out,Knee Injury,2026-12-12,API-Football,2026-12-11
+Borussia Dortmund,Samuele Inácio,Out,Knee Injury,2026-12-12,API-Football,2026-12-11
+Borussia Dortmund,Gregor Kobel,Out,Knee Injury,2026-12-12,API-Football,2026-12-11
+Borussia Dortmund,G. Konstantelias,Out,Knee Injury - ACL,2026-12-12,API-Football,2026-12-11
+Borussia Dortmund,J. Lerma,Out,Muscle Injury,2026-12-12,API-Football,2026-12-11
+Borussia Dortmund,Luca Reggiani,Out,Foot Injury,2026-12-12,API-Football,2026-12-11
+Borussia Dortmund,Marcel Sabitzer,Out,Calf Injury,2026-12-12,API-Football,2026-12-11
+Borussia Dortmund,Daniel Svensson,Out,Hip Injury,2026-12-12,API-Football,2026-12-11
+Borussia Dortmund,E. dos Santos,Doubtful,Illness,2026-12-12,API-Football,2026-12-11
+Borussia Dortmund,Konstantinos Karetsas,Doubtful,Ankle Injury,2026-12-12,API-Football,2026-12-11
+FC Augsburg,S. Mounie,Out,Injury,2026-12-12,API-Football,2026-12-11
+FC Augsburg,C. Brackelmann,Doubtful,Foot Injury,2026-12-12,API-Football,2026-12-11
+VfB Stuttgart,Jeff Chabot,Out,Thigh Injury,2026-12-12,API-Football,2026-12-11
+VfB Stuttgart,Ramon Hendriks,Out,Foot Injury,2026-12-12,API-Football,2026-12-11
+VfB Stuttgart,Yanik Spalt,Out,Hip Injury,2026-12-12,API-Football,2026-12-11
+1.FC Union Berlin,Josip Juranovic,Out,Illness,2026-12-12,API-Football,2026-12-11
+1.FC Union Berlin,Rani Khedira,Out,Injury,2026-12-12,API-Football,2026-12-11
+1.FC Union Berlin,A. Markgraf,Out,Knee Injury,2026-12-12,API-Football,2026-12-11
+1.FC Union Berlin,Stanley Nsoki,Out,Muscle Injury,2026-12-12,API-Football,2026-12-11
+1.FC Union Berlin,Robert Skov,Out,Injury,2026-12-12,API-Football,2026-12-11
+1.FC Union Berlin,Felix Uduokhai,Out,Muscle Injury,2026-12-12,API-Football,2026-12-11
+SC Paderborn 07,L. Curda,Out,Hip Injury,2026-12-12,API-Football,2026-12-11
+SC Paderborn 07,T. Gayret,Out,Knee Injury,2026-12-12,API-Football,2026-12-11
+SV 07 Elversberg,Cole Campbell,Out,Ankle Injury,2026-12-12,API-Football,2026-12-11
+1.FC Köln,Alessio Castro-Montes,Out,Calf Injury,2026-12-12,API-Football,2026-12-11
+1.FC Köln,Thijs Dallinga,Out,Knee Injury,2026-12-12,API-Football,2026-12-11
+1.FC Köln,Timo Hübers,Out,Knee Injury,2026-12-12,API-Football,2026-12-11
+1.FC Köln,Joël Schmied,Out,Muscle Injury,2026-12-12,API-Football,2026-12-11
+1.FC Köln,Ellyes Skhiri,Out,Ankle Injury,2026-12-12,API-Football,2026-12-11
+1.FC Köln,Rav van den Berg,Out,Muscle Injury,2026-12-12,API-Football,2026-12-11
+RB Leipzig,M. Estève,Out,Face Injury,2026-12-12,API-Football,2026-12-11
+RB Leipzig,Marc Guiu,Out,Hamstring Injury,2026-12-12,API-Football,2026-12-11
+RB Leipzig,Castello Lukeba,Out,Muscle Injury,2026-12-12,API-Football,2026-12-11
+RB Leipzig,Assan Ouédraogo,Out,Shoulder Injury,2026-12-12,API-Football,2026-12-11
+RB Leipzig,Nicolas Seiwald,Out,Calf Injury,2026-12-12,API-Football,2026-12-11
+Borussia Mönchengladbach,D. Hashioka,Out,Injury,2026-12-12,API-Football,2026-12-11
+Borussia Mönchengladbach,E. Leopold,Out,Knee Injury - ACL,2026-12-12,API-Football,2026-12-11
+Borussia Mönchengladbach,J. Leszczyński,Out,Knee Injury,2026-12-12,API-Football,2026-12-11
+Borussia Mönchengladbach,Lukas Ullrich,Out,Broken Collarbone,2026-12-12,API-Football,2026-12-11
+Eintracht Frankfurt,O. Hojlund,Out,Knee Injury,2026-12-12,API-Football,2026-12-11
+Eintracht Frankfurt,Robin Koch,Out,Injury,2026-12-12,API-Football,2026-12-11
+1.FSV Mainz 05,Dominik Kohr,Out,Foot Injury,2026-12-13,API-Football,2026-12-11
+1.FSV Mainz 05,Kacper Potulski,Out,Hamstring Injury,2026-12-13,API-Football,2026-12-11
+1.FSV Mainz 05,Silas,Out,Broken Shinbone,2026-12-13,API-Football,2026-12-11
+SC Freiburg,Derry Scherhant,Out,Toe Injury,2026-12-13,API-Football,2026-12-11
+TSG 1899 Hoffenheim,Bernardo,Out,Muscle Injury,2026-12-13,API-Football,2026-12-11
+TSG 1899 Hoffenheim,Nathan De Cat,Out,Knee Injury,2026-12-13,API-Football,2026-12-11
+TSG 1899 Hoffenheim,Valentin Gendrey,Out,Ankle Injury,2026-12-13,API-Football,2026-12-11
+TSG 1899 Hoffenheim,Albian Hajdari,Out,Foot Injury,2026-12-13,API-Football,2026-12-11
+TSG 1899 Hoffenheim,Ozan Kabak,Out,Red Card,2026-12-13,API-Football,2026-12-11
+TSG 1899 Hoffenheim,Andrej Kramaric,Out,Injury,2026-12-13,API-Football,2026-12-11
+Bayern Munich,Serge Gnabry,Out,Muscle Injury,2026-12-13,API-Football,2026-12-11
+Bayern Munich,Harry Kane,Out,Ankle Injury,2026-12-13,API-Football,2026-12-11
+Bayern Munich,Joshua Kimmich,Out,Red Card,2026-12-13,API-Football,2026-12-11
+Bayern Munich,Konrad Laimer,Out,Ankle Injury,2026-12-13,API-Football,2026-12-11
+Bayern Munich,Jamal Musiala,Out,Muscle Injury,2026-12-13,API-Football,2026-12-11
+Bayern Munich,Manuel Neuer,Out,Foot Injury,2026-12-13,API-Football,2026-12-11
+Bayern Munich,I. Saibari,Out,Ankle Injury,2026-12-13,API-Football,2026-12-11
+Bayern Munich,Michael Olise,Doubtful,Foot Injury,2026-12-13,API-Football,2026-12-11
+SV Werder Bremen,Felix Agu,Out,Calf Injury,2026-12-13,API-Football,2026-12-11
+SV Werder Bremen,Skelly Alvero,Out,Calf Injury,2026-12-13,API-Football,2026-12-11
+SV Werder Bremen,Olivier Deman,Out,Foot Injury,2026-12-13,API-Football,2026-12-11
+SV Werder Bremen,Salim Musah,Out,Muscle Injury,2026-12-13,API-Football,2026-12-11
+SV Werder Bremen,M. N'Diaye,Out,Groin Injury,2026-12-13,API-Football,2026-12-11
+SV Werder Bremen,Jens Stage,Out,Muscle Injury,2026-12-13,API-Football,2026-12-11
+SV Werder Bremen,Keke Topp,Out,Knee Injury - ACL,2026-12-13,API-Football,2026-12-11
+SV Werder Bremen,Mitchell Weiser,Out,Muscle Injury,2026-12-13,API-Football,2026-12-11
+Bayer 04 Leverkusen,Robert Andrich,Out,Calf Injury,2026-12-13,API-Football,2026-12-11
+Bayer 04 Leverkusen,K. Eichhorn,Out,Illness,2026-12-13,API-Football,2026-12-11
+Bayer 04 Leverkusen,F. Medina,Out,Red Card,2026-12-13,API-Football,2026-12-11
+Bayer 04 Leverkusen,Martin Terrier,Out,Muscle Injury,2026-12-13,API-Football,2026-12-11
+Bayer 04 Leverkusen,Patrik Schick,Doubtful,Hamstring Injury,2026-12-13,API-Football,2026-12-11

@@ -107,7 +107,7 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1575243,2026-12-05,78,Bundesliga,Regular Season - 12,FT,169,Eintracht Frankfurt,162,Werder Bremen,2.0,1.0
 1575246,2026-12-06,78,Bundesliga,Regular Season - 12,FT,174,FC Schalke 04,165,Borussia Dortmund,0.0,1.0
 1575247,2026-12-06,78,Bundesliga,Regular Season - 12,FT,1660,SV Elversberg,172,VfB Stuttgart,5.0,2.0
-1575253,2026-12-11,78,Bundesliga,Regular Season - 13,NS,175,Hamburger SV,174,FC Schalke 04,,
+1575253,2026-12-11,78,Bundesliga,Regular Season - 13,FT,175,Hamburger SV,174,FC Schalke 04,1.0,3.0
 1575250,2026-12-12,78,Bundesliga,Regular Season - 13,NS,165,Borussia Dortmund,170,FC Augsburg,,
 1575251,2026-12-12,78,Bundesliga,Regular Season - 13,NS,172,VfB Stuttgart,182,Union Berlin,,
 1575256,2026-12-12,78,Bundesliga,Regular Season - 13,NS,185,SC Paderborn 07,1660,SV Elversberg,,

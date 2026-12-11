@@ -125,8 +125,8 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1576259,2026-12-06,79,2. Bundesliga,Regular Season - 14,FT,161,VfL Wolfsburg,179,1. FC Magdeburg,0.0,3.0
 1576253,2026-12-06,79,2. Bundesliga,Regular Season - 14,FT,181,SV Darmstadt 98,744,Eintracht Braunschweig,1.0,0.0
 1576258,2026-12-06,79,2. Bundesliga,Regular Season - 14,FT,186,FC St. Pauli,180,1. FC Heidenheim,2.0,1.0
-1576266,2026-12-11,79,2. Bundesliga,Regular Season - 15,NS,179,1. FC Magdeburg,171,1. FC Nürnberg,,
-1576260,2026-12-11,79,2. Bundesliga,Regular Season - 15,NS,188,Arminia Bielefeld,745,1. FC Kaiserslautern,,
+1576266,2026-12-11,79,2. Bundesliga,Regular Season - 15,FT,179,1. FC Magdeburg,171,1. FC Nürnberg,1.0,1.0
+1576260,2026-12-11,79,2. Bundesliga,Regular Season - 15,FT,188,Arminia Bielefeld,745,1. FC Kaiserslautern,2.0,2.0
 1576264,2026-12-12,79,2. Bundesliga,Regular Season - 15,NS,159,Hertha BSC,181,SV Darmstadt 98,,
 1576265,2026-12-12,79,2. Bundesliga,Regular Season - 15,NS,191,Holstein Kiel,166,Hannover 96,,
 1576262,2026-12-12,79,2. Bundesliga,Regular Season - 15,NS,744,Eintracht Braunschweig,785,Karlsruher SC,,

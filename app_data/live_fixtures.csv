@@ -299,11 +299,11 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-12-08,Champions League,6,RB Leipzig,RB Leipzig,Manchester United FC,False,True,1.0,1.0,2026
 2026-12-09,Champions League,6,Borussia Dortmund,Borussia Dortmund,Inter Mailand,True,True,2.0,1.0,2026
 2026-12-09,Champions League,6,VfB Stuttgart,VfB Stuttgart,Lille OSC,True,True,0.0,1.0,2026
-2026-12-10,Conference League,5,SC Freiburg,SC Freiburg,Panathinaikos FC,True,False,,,2026
-2026-12-10,Europa League,6,TSG Hoffenheim,TSG 1899 Hoffenheim,RSC Anderlecht,False,False,,,2026
-2026-12-10,Europa League,6,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Besiktas Istanbul,True,False,,,2026
-2026-12-11,Bundesliga,13,Hamburger SV,Hamburger SV,FC Schalke 04,True,False,,,2026
-2026-12-11,Bundesliga,13,FC Schalke 04,FC Schalke 04,Hamburger SV,False,False,,,2026
+2026-12-10,Conference League,5,SC Freiburg,SC Freiburg,Panathinaikos FC,True,True,2.0,1.0,2026
+2026-12-10,Europa League,6,TSG Hoffenheim,TSG 1899 Hoffenheim,RSC Anderlecht,False,True,4.0,1.0,2026
+2026-12-10,Europa League,6,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Besiktas Istanbul,True,True,4.0,0.0,2026
+2026-12-11,Bundesliga,13,Hamburger SV,Hamburger SV,FC Schalke 04,True,True,1.0,3.0,2026
+2026-12-11,Bundesliga,13,FC Schalke 04,FC Schalke 04,Hamburger SV,False,True,3.0,1.0,2026
 2026-12-12,Bundesliga,13,Borussia Dortmund,Borussia Dortmund,FC Augsburg,True,False,,,2026
 2026-12-12,Bundesliga,13,FC Augsburg,FC Augsburg,Borussia Dortmund,False,False,,,2026
 2026-12-12,Bundesliga,13,VfB Stuttgart,VfB Stuttgart,1. FC Union Berlin,True,False,,,2026

@@ -1303,25 +1303,24 @@ fixture_id,date,team_id,team,player_id,name,type,reason
 1575250,2026-12-12,165,Borussia Dortmund,494379,E. dos Santos,Questionable,Illness
 1575250,2026-12-12,165,Borussia Dortmund,404891,K. Karetsas,Questionable,Ankle Injury
 1575250,2026-12-12,170,FC Augsburg,3395,S. Mounie,Missing Fixture,Injury
-1575250,2026-12-12,170,FC Augsburg,163039,C. Matsima,Questionable,Groin Injury
+1575250,2026-12-12,170,FC Augsburg,178403,C. Brackelmann,Questionable,Foot Injury
 1575254,2026-12-12,192,1. FC Köln,8641,A. Castro-Montes,Missing Fixture,Calf Injury
 1575254,2026-12-12,192,1. FC Köln,93016,T. Dallinga,Missing Fixture,Knee Injury
 1575254,2026-12-12,192,1. FC Köln,90641,T. Hubers,Missing Fixture,Knee Injury
-1575254,2026-12-12,192,1. FC Köln,80497,I. Rondic,Missing Fixture,Muscle Injury
 1575254,2026-12-12,192,1. FC Köln,48765,J. Schmied,Missing Fixture,Muscle Injury
 1575254,2026-12-12,192,1. FC Köln,21587,E. Skhiri,Missing Fixture,Ankle Injury
 1575254,2026-12-12,192,1. FC Köln,287916,R. van den Berg,Missing Fixture,Muscle Injury
 1575254,2026-12-12,173,RB Leipzig,179400,M. Esteve,Missing Fixture,Face Injury
 1575254,2026-12-12,173,RB Leipzig,392270,M. Guiu,Missing Fixture,Hamstring Injury
+1575254,2026-12-12,173,RB Leipzig,162761,C. Lukeba,Missing Fixture,Muscle Injury
 1575254,2026-12-12,173,RB Leipzig,380978,A. Ouedraogo,Missing Fixture,Shoulder Injury
 1575254,2026-12-12,173,RB Leipzig,7328,N. Seiwald,Missing Fixture,Calf Injury
 1575256,2026-12-12,185,SC Paderborn 07,163078,L. Curda,Missing Fixture,Hip Injury
 1575256,2026-12-12,185,SC Paderborn 07,108640,T. Gayret,Missing Fixture,Knee Injury
-1575256,2026-12-12,185,SC Paderborn 07,280334,G. Vidovic,Questionable,Shin Injury
 1575256,2026-12-12,1660,SV Elversberg,328617,C. Campbell,Missing Fixture,Ankle Injury
 1575251,2026-12-12,172,VfB Stuttgart,38112,J. Chabot,Missing Fixture,Thigh Injury
+1575251,2026-12-12,172,VfB Stuttgart,135883,R. Hendriks,Missing Fixture,Foot Injury
 1575251,2026-12-12,172,VfB Stuttgart,535120,Y. Spalt,Missing Fixture,Hip Injury
-1575251,2026-12-12,172,VfB Stuttgart,25342,M. Mittelstadt,Questionable,Muscle Injury
 1575251,2026-12-12,182,Union Berlin,14330,J. Juranovic,Missing Fixture,Illness
 1575251,2026-12-12,182,Union Berlin,25300,R. Khedira,Missing Fixture,Injury
 1575251,2026-12-12,182,Union Berlin,413294,A. Markgraf,Missing Fixture,Knee Injury
@@ -1332,9 +1331,36 @@ fixture_id,date,team_id,team,player_id,name,type,reason
 1575249,2026-12-12,163,Borussia Mönchengladbach,178250,E. Leopold,Missing Fixture,Knee Injury - ACL
 1575249,2026-12-12,163,Borussia Mönchengladbach,462217,J. Leszczynski,Missing Fixture,Knee Injury
 1575249,2026-12-12,163,Borussia Mönchengladbach,327646,L. Ullrich,Missing Fixture,Broken Collarbone
-1575249,2026-12-12,163,Borussia Mönchengladbach,20784,F. Honorat,Questionable,Face Injury
 1575249,2026-12-12,169,Eintracht Frankfurt,339874,O. Hojlund,Missing Fixture,Knee Injury
 1575249,2026-12-12,169,Eintracht Frankfurt,26238,R. Koch,Missing Fixture,Injury
-1575249,2026-12-12,169,Eintracht Frankfurt,276670,F. Chaibi,Questionable,Muscle Injury
-1575249,2026-12-12,169,Eintracht Frankfurt,2598,R. Doan,Questionable,Ankle Injury
+1575252,2026-12-13,164,FSV Mainz 05,979,D. Kohr,Missing Fixture,Foot Injury
+1575252,2026-12-13,164,FSV Mainz 05,442546,K. Potulski,Missing Fixture,Hamstring Injury
+1575252,2026-12-13,164,FSV Mainz 05,20617,Silas,Missing Fixture,Broken Shinbone
 1575252,2026-12-13,160,SC Freiburg,286710,D. Scherhant,Missing Fixture,Toe Injury
+1575248,2026-12-13,167,1899 Hoffenheim,18964,Bernardo,Missing Fixture,Muscle Injury
+1575248,2026-12-13,167,1899 Hoffenheim,453903,N. De Cat,Missing Fixture,Knee Injury
+1575248,2026-12-13,167,1899 Hoffenheim,127631,V. Gendrey,Missing Fixture,Ankle Injury
+1575248,2026-12-13,167,1899 Hoffenheim,278453,A. Hajdari,Missing Fixture,Foot Injury
+1575248,2026-12-13,167,1899 Hoffenheim,26300,O. Kabak,Missing Fixture,Red Card
+1575248,2026-12-13,167,1899 Hoffenheim,726,A. Kramaric,Missing Fixture,Injury
+1575248,2026-12-13,157,Bayern München,510,S. Gnabry,Missing Fixture,Muscle Injury
+1575248,2026-12-13,157,Bayern München,184,H. Kane,Missing Fixture,Ankle Injury
+1575248,2026-12-13,157,Bayern München,502,J. Kimmich,Missing Fixture,Red Card
+1575248,2026-12-13,157,Bayern München,1157,K. Laimer,Missing Fixture,Ankle Injury
+1575248,2026-12-13,157,Bayern München,181812,J. Musiala,Missing Fixture,Muscle Injury
+1575248,2026-12-13,157,Bayern München,497,M. Neuer,Missing Fixture,Foot Injury
+1575248,2026-12-13,157,Bayern München,161897,I. Saibari,Missing Fixture,Ankle Injury
+1575248,2026-12-13,157,Bayern München,19617,M. Olise,Questionable,Foot Injury
+1575255,2026-12-13,162,Werder Bremen,26319,F. Agu,Missing Fixture,Calf Injury
+1575255,2026-12-13,162,Werder Bremen,193720,S. Alvero,Missing Fixture,Calf Injury
+1575255,2026-12-13,162,Werder Bremen,8673,O. Deman,Missing Fixture,Foot Injury
+1575255,2026-12-13,162,Werder Bremen,432519,S. Musah,Missing Fixture,Muscle Injury
+1575255,2026-12-13,162,Werder Bremen,175415,M. N'Diaye,Missing Fixture,Groin Injury
+1575255,2026-12-13,162,Werder Bremen,15592,J. Stage,Missing Fixture,Muscle Injury
+1575255,2026-12-13,162,Werder Bremen,334334,K. Topp,Missing Fixture,Knee Injury - ACL
+1575255,2026-12-13,162,Werder Bremen,973,M. Weiser,Missing Fixture,Muscle Injury
+1575255,2026-12-13,168,Bayer Leverkusen,24903,R. Andrich,Missing Fixture,Calf Injury
+1575255,2026-12-13,168,Bayer Leverkusen,503467,K. Eichhorn,Missing Fixture,Illness
+1575255,2026-12-13,168,Bayer Leverkusen,6231,F. Medina,Missing Fixture,Red Card
+1575255,2026-12-13,168,Bayer Leverkusen,663,M. Terrier,Missing Fixture,Muscle Injury
+1575255,2026-12-13,168,Bayer Leverkusen,794,P. Schick,Questionable,Hamstring Injury

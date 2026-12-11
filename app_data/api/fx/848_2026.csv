@@ -1,12 +1,4 @@
 fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
-1636394,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,HT,51,Brighton,91,Monaco,1.0,0.0
-1636422,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,HT,254,Heart Of Midlothian,3364,Borac Banja Luka,0.0,0.0
-1636377,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,HT,406,Aarhus,415,Twente,0.0,0.0
-1636418,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,HT,608,HNK Hajduk Split,398,FC Nordsjaelland,0.0,2.0
-1636470,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,HT,735,St. Truiden,194,Ajax,0.0,0.0
-1636472,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,HT,1012,FC Thun,631,Gent,2.0,2.0
-1636451,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,HT,2240,Mjallby AIF,3403,Pafos,0.0,1.0
-1636403,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,HT,3327,Egnatia Rrogozhinë,3872,Kauno Žalgiris,1.0,0.0
 1554410,2026-07-07,848,UEFA Europa Conference League,1st Qualifying Round,FT,2036,UNA Strassen,2249,La Fiorita,1.0,0.0
 1554389,2026-07-07,848,UEFA Europa Conference League,1st Qualifying Round,FT,20406,AF Elbasani,388,Bate Borisov,1.0,1.0
 1554414,2026-07-08,848,UEFA Europa Conference League,1st Qualifying Round,FT,648,Zira,685,Torpedo Kutaisi,3.0,0.0
@@ -347,6 +339,14 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1636441,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,FT,1165,KuPS,853,CSKA Sofia,0.0,1.0
 1636425,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,FT,3502,FC Iberia 1999,598,FK Crvena Zvezda,0.0,1.0
 1636467,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,FT,10124,Riga,499,Atalanta,1.0,6.0
+1636394,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,FT,51,Brighton,91,Monaco,2.0,2.0
+1636422,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,FT,254,Heart Of Midlothian,3364,Borac Banja Luka,1.0,0.0
+1636377,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,FT,406,Aarhus,415,Twente,1.0,0.0
+1636418,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,FT,608,HNK Hajduk Split,398,FC Nordsjaelland,0.0,4.0
+1636470,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,FT,735,St. Truiden,194,Ajax,2.0,0.0
+1636472,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,FT,1012,FC Thun,631,Gent,2.0,3.0
+1636451,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,FT,2240,Mjallby AIF,3403,Pafos,0.0,1.0
+1636403,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,FT,3327,Egnatia Rrogozhinë,3872,Kauno Žalgiris,3.0,1.0
 1636455,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,91,Monaco,667,Lincoln Red Imps FC,,
 1636380,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,194,Ajax,546,Getafe,,
 1636390,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,217,SC Braga,3327,Egnatia Rrogozhinë,,
