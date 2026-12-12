@@ -304,16 +304,16 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-12-10,Europa League,6,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Besiktas Istanbul,True,True,4.0,0.0,2026
 2026-12-11,Bundesliga,13,Hamburger SV,Hamburger SV,FC Schalke 04,True,True,1.0,3.0,2026
 2026-12-11,Bundesliga,13,FC Schalke 04,FC Schalke 04,Hamburger SV,False,True,3.0,1.0,2026
-2026-12-12,Bundesliga,13,Borussia Dortmund,Borussia Dortmund,FC Augsburg,True,False,,,2026
-2026-12-12,Bundesliga,13,FC Augsburg,FC Augsburg,Borussia Dortmund,False,False,,,2026
-2026-12-12,Bundesliga,13,VfB Stuttgart,VfB Stuttgart,1. FC Union Berlin,True,False,,,2026
-2026-12-12,Bundesliga,13,1. FC Union Berlin,1.FC Union Berlin,VfB Stuttgart,False,False,,,2026
-2026-12-12,Bundesliga,13,1. FC Köln,1.FC Köln,RB Leipzig,True,False,,,2026
-2026-12-12,Bundesliga,13,RB Leipzig,RB Leipzig,1. FC Köln,False,False,,,2026
-2026-12-12,Bundesliga,13,SC Paderborn 07,SC Paderborn 07,SV 07 Elversberg,True,False,,,2026
-2026-12-12,Bundesliga,13,SV 07 Elversberg,SV 07 Elversberg,SC Paderborn 07,False,False,,,2026
-2026-12-12,Bundesliga,13,Borussia Mönchengladbach,Borussia Mönchengladbach,Eintracht Frankfurt,True,False,,,2026
-2026-12-12,Bundesliga,13,Eintracht Frankfurt,Eintracht Frankfurt,Borussia Mönchengladbach,False,False,,,2026
+2026-12-12,Bundesliga,13,Borussia Dortmund,Borussia Dortmund,FC Augsburg,True,True,4.0,2.0,2026
+2026-12-12,Bundesliga,13,FC Augsburg,FC Augsburg,Borussia Dortmund,False,True,2.0,4.0,2026
+2026-12-12,Bundesliga,13,VfB Stuttgart,VfB Stuttgart,1. FC Union Berlin,True,True,2.0,1.0,2026
+2026-12-12,Bundesliga,13,1. FC Union Berlin,1.FC Union Berlin,VfB Stuttgart,False,True,1.0,2.0,2026
+2026-12-12,Bundesliga,13,1. FC Köln,1.FC Köln,RB Leipzig,True,True,4.0,1.0,2026
+2026-12-12,Bundesliga,13,RB Leipzig,RB Leipzig,1. FC Köln,False,True,1.0,4.0,2026
+2026-12-12,Bundesliga,13,SC Paderborn 07,SC Paderborn 07,SV 07 Elversberg,True,True,1.0,4.0,2026
+2026-12-12,Bundesliga,13,SV 07 Elversberg,SV 07 Elversberg,SC Paderborn 07,False,True,4.0,1.0,2026
+2026-12-12,Bundesliga,13,Borussia Mönchengladbach,Borussia Mönchengladbach,Eintracht Frankfurt,True,True,2.0,2.0,2026
+2026-12-12,Bundesliga,13,Eintracht Frankfurt,Eintracht Frankfurt,Borussia Mönchengladbach,False,True,2.0,2.0,2026
 2026-12-13,Bundesliga,13,1. FSV Mainz 05,1.FSV Mainz 05,SC Freiburg,True,False,,,2026
 2026-12-13,Bundesliga,13,SC Freiburg,SC Freiburg,1. FSV Mainz 05,False,False,,,2026
 2026-12-13,Bundesliga,13,TSG Hoffenheim,TSG 1899 Hoffenheim,FC Bayern München,True,False,,,2026
@@ -373,8 +373,8 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2027-01-13,Bundesliga,16,Hamburger SV,Hamburger SV,SC Freiburg,False,False,,,2026
 2027-01-13,Bundesliga,16,1. FC Union Berlin,1.FC Union Berlin,SC Paderborn 07,True,False,,,2026
 2027-01-13,Bundesliga,16,SC Paderborn 07,SC Paderborn 07,1. FC Union Berlin,False,False,,,2026
-2027-01-13,Bundesliga,16,FC Schalke 04,FC Schalke 04,SV Werder Bremen,True,False,,,2026
-2027-01-13,Bundesliga,16,SV Werder Bremen,SV Werder Bremen,FC Schalke 04,False,False,,,2026
+2027-01-14,Bundesliga,16,FC Schalke 04,FC Schalke 04,SV Werder Bremen,True,False,,,2026
+2027-01-14,Bundesliga,16,SV Werder Bremen,SV Werder Bremen,FC Schalke 04,False,False,,,2026
 2027-01-15,Bundesliga,17,VfB Stuttgart,VfB Stuttgart,1. FSV Mainz 05,True,False,,,2026
 2027-01-15,Bundesliga,17,1. FSV Mainz 05,1.FSV Mainz 05,VfB Stuttgart,False,False,,,2026
 2027-01-16,Bundesliga,17,Borussia Dortmund,Borussia Dortmund,SC Freiburg,True,False,,,2026

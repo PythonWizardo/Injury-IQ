@@ -1307,6 +1307,7 @@ fixture_id,date,team_id,team,player_id,name,type,reason
 1575254,2026-12-12,192,1. FC Köln,8641,A. Castro-Montes,Missing Fixture,Calf Injury
 1575254,2026-12-12,192,1. FC Köln,93016,T. Dallinga,Missing Fixture,Knee Injury
 1575254,2026-12-12,192,1. FC Köln,90641,T. Hubers,Missing Fixture,Knee Injury
+1575254,2026-12-12,192,1. FC Köln,80497,I. Rondic,Missing Fixture,Muscle Injury
 1575254,2026-12-12,192,1. FC Köln,48765,J. Schmied,Missing Fixture,Muscle Injury
 1575254,2026-12-12,192,1. FC Köln,21587,E. Skhiri,Missing Fixture,Ankle Injury
 1575254,2026-12-12,192,1. FC Köln,287916,R. van den Berg,Missing Fixture,Muscle Injury
@@ -1349,8 +1350,8 @@ fixture_id,date,team_id,team,player_id,name,type,reason
 1575248,2026-12-13,157,Bayern München,1157,K. Laimer,Missing Fixture,Ankle Injury
 1575248,2026-12-13,157,Bayern München,181812,J. Musiala,Missing Fixture,Muscle Injury
 1575248,2026-12-13,157,Bayern München,497,M. Neuer,Missing Fixture,Foot Injury
+1575248,2026-12-13,157,Bayern München,19617,M. Olise,Missing Fixture,Foot Injury
 1575248,2026-12-13,157,Bayern München,161897,I. Saibari,Missing Fixture,Ankle Injury
-1575248,2026-12-13,157,Bayern München,19617,M. Olise,Questionable,Foot Injury
 1575255,2026-12-13,162,Werder Bremen,26319,F. Agu,Missing Fixture,Calf Injury
 1575255,2026-12-13,162,Werder Bremen,193720,S. Alvero,Missing Fixture,Calf Injury
 1575255,2026-12-13,162,Werder Bremen,8673,O. Deman,Missing Fixture,Foot Injury

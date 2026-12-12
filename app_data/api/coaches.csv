@@ -19,6 +19,7 @@ team_id,coach,start,end
 165,E. Terzić,2022-07-01,2024-07-01
 165,E. Terzić,2020-12-01,2021-06-01
 167,C. Ilzer,2024-11-01,
+167,P. Matarazzo,2023-02-01,
 168,K. Hjulmand,2025-01-01,
 168,Carles Martínez,2026-08-01,
 169,A. Hütter,2026-10-01,
@@ -50,9 +51,11 @@ team_id,coach,start,end
 174,M. Kreutzer,2022-10-01,2022-10-01
 175,M. Polzin,2024-11-01,
 175,M. Polzin,2024-02-01,2024-02-01
+182,B. Svensson,2024-07-01,2024-12-01
 182,S. Baumgart,2024-12-01,
 182,M. Lustrinelli,2026-10-01,
-182,A. Hofschneider,2018-01-01,
+182,A. Hofschneider,2017-12-04,2018-06-30
+182,A. Hofschneider,2016-02-23,2016-06-30
 182,Mauro Lustrinelli,2026-07-01,
 185,R. Müller,2016-07-01,
 185,R. Kettemann,2025-07-01,

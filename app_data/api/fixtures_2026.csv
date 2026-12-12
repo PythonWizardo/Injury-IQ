@@ -108,11 +108,11 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1575246,2026-12-06,78,Bundesliga,Regular Season - 12,FT,174,FC Schalke 04,165,Borussia Dortmund,0.0,1.0
 1575247,2026-12-06,78,Bundesliga,Regular Season - 12,FT,1660,SV Elversberg,172,VfB Stuttgart,5.0,2.0
 1575253,2026-12-11,78,Bundesliga,Regular Season - 13,FT,175,Hamburger SV,174,FC Schalke 04,1.0,3.0
-1575250,2026-12-12,78,Bundesliga,Regular Season - 13,NS,165,Borussia Dortmund,170,FC Augsburg,,
-1575251,2026-12-12,78,Bundesliga,Regular Season - 13,NS,172,VfB Stuttgart,182,Union Berlin,,
-1575256,2026-12-12,78,Bundesliga,Regular Season - 13,NS,185,SC Paderborn 07,1660,SV Elversberg,,
-1575254,2026-12-12,78,Bundesliga,Regular Season - 13,NS,192,1. FC Köln,173,RB Leipzig,,
-1575249,2026-12-12,78,Bundesliga,Regular Season - 13,NS,163,Borussia Mönchengladbach,169,Eintracht Frankfurt,,
+1575250,2026-12-12,78,Bundesliga,Regular Season - 13,FT,165,Borussia Dortmund,170,FC Augsburg,4.0,2.0
+1575251,2026-12-12,78,Bundesliga,Regular Season - 13,FT,172,VfB Stuttgart,182,Union Berlin,2.0,1.0
+1575256,2026-12-12,78,Bundesliga,Regular Season - 13,FT,185,SC Paderborn 07,1660,SV Elversberg,1.0,4.0
+1575254,2026-12-12,78,Bundesliga,Regular Season - 13,FT,192,1. FC Köln,173,RB Leipzig,4.0,1.0
+1575249,2026-12-12,78,Bundesliga,Regular Season - 13,FT,163,Borussia Mönchengladbach,169,Eintracht Frankfurt,2.0,2.0
 1575252,2026-12-13,78,Bundesliga,Regular Season - 13,NS,164,FSV Mainz 05,160,SC Freiburg,,
 1575248,2026-12-13,78,Bundesliga,Regular Season - 13,NS,167,1899 Hoffenheim,157,Bayern München,,
 1575255,2026-12-13,78,Bundesliga,Regular Season - 13,NS,162,Werder Bremen,168,Bayer Leverkusen,,
@@ -433,10 +433,9 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1576258,2026-12-06,79,2. Bundesliga,Regular Season - 14,FT,186,FC St. Pauli,180,1. FC Heidenheim,2.0,1.0
 1576266,2026-12-11,79,2. Bundesliga,Regular Season - 15,FT,179,1. FC Magdeburg,171,1. FC Nürnberg,1.0,1.0
 1576260,2026-12-11,79,2. Bundesliga,Regular Season - 15,FT,188,Arminia Bielefeld,745,1. FC Kaiserslautern,2.0,2.0
-1576264,2026-12-12,79,2. Bundesliga,Regular Season - 15,NS,159,Hertha BSC,181,SV Darmstadt 98,,
-1576265,2026-12-12,79,2. Bundesliga,Regular Season - 15,NS,191,Holstein Kiel,166,Hannover 96,,
-1576262,2026-12-12,79,2. Bundesliga,Regular Season - 15,NS,744,Eintracht Braunschweig,785,Karlsruher SC,,
-1576267,2026-12-12,79,2. Bundesliga,Regular Season - 15,NS,183,Dynamo Dresden,1320,Energie Cottbus,,
+1576264,2026-12-12,79,2. Bundesliga,Regular Season - 15,FT,159,Hertha BSC,181,SV Darmstadt 98,1.0,1.0
+1576265,2026-12-12,79,2. Bundesliga,Regular Season - 15,FT,191,Holstein Kiel,166,Hannover 96,4.0,0.0
+1576262,2026-12-12,79,2. Bundesliga,Regular Season - 15,FT,744,Eintracht Braunschweig,785,Karlsruher SC,4.0,2.0
 1576261,2026-12-13,79,2. Bundesliga,Regular Season - 15,NS,176,VfL Bochum,180,1. FC Heidenheim,,
 1576263,2026-12-13,79,2. Bundesliga,Regular Season - 15,NS,178,SpVgg Greuther Fürth,161,VfL Wolfsburg,,
 1576268,2026-12-13,79,2. Bundesliga,Regular Season - 15,NS,1324,VfL Osnabrück,186,FC St. Pauli,,
@@ -611,6 +610,7 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1576438,2027-05-23,79,2. Bundesliga,Regular Season - 34,NS,186,FC St. Pauli,744,Eintracht Braunschweig,,
 1576436,2027-05-23,79,2. Bundesliga,Regular Season - 34,NS,785,Karlsruher SC,178,SpVgg Greuther Fürth,,
 1576432,2027-05-23,79,2. Bundesliga,Regular Season - 34,NS,1320,Energie Cottbus,745,1. FC Kaiserslautern,,
+1576267,2026-12-12,79,2. Bundesliga,Regular Season - 15,2H,183,Dynamo Dresden,1320,Energie Cottbus,2.0,0.0
 1550694,2026-08-21,81,DFB Pokal,Round of 64,FT,1313,Preußen Münster,785,Karlsruher SC,1.0,2.0
 1550691,2026-08-21,81,DFB Pokal,Round of 64,AET,4268,Waldhof Mannheim,745,1. FC Kaiserslautern,0.0,1.0
 1550698,2026-08-21,81,DFB Pokal,Round of 64,FT,19466,SC St. Tönis,169,Eintracht Frankfurt,0.0,11.0
