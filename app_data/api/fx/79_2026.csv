@@ -130,9 +130,10 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1576264,2026-12-12,79,2. Bundesliga,Regular Season - 15,FT,159,Hertha BSC,181,SV Darmstadt 98,1.0,1.0
 1576265,2026-12-12,79,2. Bundesliga,Regular Season - 15,FT,191,Holstein Kiel,166,Hannover 96,4.0,0.0
 1576262,2026-12-12,79,2. Bundesliga,Regular Season - 15,FT,744,Eintracht Braunschweig,785,Karlsruher SC,4.0,2.0
-1576261,2026-12-13,79,2. Bundesliga,Regular Season - 15,NS,176,VfL Bochum,180,1. FC Heidenheim,,
-1576263,2026-12-13,79,2. Bundesliga,Regular Season - 15,NS,178,SpVgg Greuther Fürth,161,VfL Wolfsburg,,
-1576268,2026-12-13,79,2. Bundesliga,Regular Season - 15,NS,1324,VfL Osnabrück,186,FC St. Pauli,,
+1576267,2026-12-12,79,2. Bundesliga,Regular Season - 15,FT,183,Dynamo Dresden,1320,Energie Cottbus,3.0,0.0
+1576261,2026-12-13,79,2. Bundesliga,Regular Season - 15,FT,176,VfL Bochum,180,1. FC Heidenheim,4.0,2.0
+1576263,2026-12-13,79,2. Bundesliga,Regular Season - 15,FT,178,SpVgg Greuther Fürth,161,VfL Wolfsburg,0.0,2.0
+1576268,2026-12-13,79,2. Bundesliga,Regular Season - 15,FT,1324,VfL Osnabrück,186,FC St. Pauli,0.0,0.0
 1576275,2026-12-18,79,2. Bundesliga,Regular Season - 16,NS,171,1. FC Nürnberg,1324,VfL Osnabrück,,
 1576270,2026-12-18,79,2. Bundesliga,Regular Season - 16,NS,1320,Energie Cottbus,191,Holstein Kiel,,
 1576277,2026-12-19,79,2. Bundesliga,Regular Season - 16,NS,161,VfL Wolfsburg,188,Arminia Bielefeld,,
@@ -304,4 +305,3 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1576438,2027-05-23,79,2. Bundesliga,Regular Season - 34,NS,186,FC St. Pauli,744,Eintracht Braunschweig,,
 1576436,2027-05-23,79,2. Bundesliga,Regular Season - 34,NS,785,Karlsruher SC,178,SpVgg Greuther Fürth,,
 1576432,2027-05-23,79,2. Bundesliga,Regular Season - 34,NS,1320,Energie Cottbus,745,1. FC Kaiserslautern,,
-1576267,2026-12-12,79,2. Bundesliga,Regular Season - 15,2H,183,Dynamo Dresden,1320,Energie Cottbus,2.0,0.0

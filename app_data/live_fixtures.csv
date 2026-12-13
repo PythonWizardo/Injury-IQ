@@ -314,10 +314,10 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-12-12,Bundesliga,13,SV 07 Elversberg,SV 07 Elversberg,SC Paderborn 07,False,True,4.0,1.0,2026
 2026-12-12,Bundesliga,13,Borussia Mönchengladbach,Borussia Mönchengladbach,Eintracht Frankfurt,True,True,2.0,2.0,2026
 2026-12-12,Bundesliga,13,Eintracht Frankfurt,Eintracht Frankfurt,Borussia Mönchengladbach,False,True,2.0,2.0,2026
-2026-12-13,Bundesliga,13,1. FSV Mainz 05,1.FSV Mainz 05,SC Freiburg,True,False,,,2026
-2026-12-13,Bundesliga,13,SC Freiburg,SC Freiburg,1. FSV Mainz 05,False,False,,,2026
-2026-12-13,Bundesliga,13,TSG Hoffenheim,TSG 1899 Hoffenheim,FC Bayern München,True,False,,,2026
-2026-12-13,Bundesliga,13,FC Bayern München,Bayern Munich,TSG Hoffenheim,False,False,,,2026
+2026-12-13,Bundesliga,13,1. FSV Mainz 05,1.FSV Mainz 05,SC Freiburg,True,True,1.0,4.0,2026
+2026-12-13,Bundesliga,13,SC Freiburg,SC Freiburg,1. FSV Mainz 05,False,True,4.0,1.0,2026
+2026-12-13,Bundesliga,13,TSG Hoffenheim,TSG 1899 Hoffenheim,FC Bayern München,True,True,3.0,1.0,2026
+2026-12-13,Bundesliga,13,FC Bayern München,Bayern Munich,TSG Hoffenheim,False,True,1.0,3.0,2026
 2026-12-13,Bundesliga,13,SV Werder Bremen,SV Werder Bremen,Bayer 04 Leverkusen,True,False,,,2026
 2026-12-13,Bundesliga,13,Bayer 04 Leverkusen,Bayer 04 Leverkusen,SV Werder Bremen,False,False,,,2026
 2026-12-17,Conference League,6,SC Freiburg,SC Freiburg,FK Kauno Žalgiris,False,False,,,2026

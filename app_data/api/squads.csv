@@ -153,7 +153,7 @@ team_id,team,player_id,name,age,number,position
 165,Borussia Dortmund,26292,A. Meyer,34,33.0,Goalkeeper
 165,Borussia Dortmund,280463,S. Ostrzinski,22,31.0,Goalkeeper
 165,Borussia Dortmund,25368,W. Anton,29,3.0,Defender
-165,Borussia Dortmund,2194,R. Bensebaïni,30,5.0,Midfielder
+165,Borussia Dortmund,2194,R. Bensebaïni,30,5.0,Defender
 165,Borussia Dortmund,409215,Kouakou Joane Gadou,18,22.0,Defender
 165,Borussia Dortmund,341839,F. Mané,20,39.0,Defender
 165,Borussia Dortmund,507692,Kauã Prates,17,36.0,Defender
@@ -174,7 +174,7 @@ team_id,team,player_id,name,age,number,position
 165,Borussia Dortmund,568612,T. Yamamoto,18,43.0,Midfielder
 165,Borussia Dortmund,494379,E. de Pina Duarte dos Santos,16,44.0,Midfielder
 165,Borussia Dortmund,486522,M. Albert,16,41.0,Attacker
-165,Borussia Dortmund,158644,M. Beier,23,14.0,Attacker
+165,Borussia Dortmund,158644,M. Beier,23,14.0,Midfielder
 165,Borussia Dortmund,21393,S. Guirassy,29,9.0,Attacker
 165,Borussia Dortmund,478991,S. Inacio,17,40.0,Attacker
 165,Borussia Dortmund,129791,Fábio Silva,24,21.0,Attacker
@@ -285,7 +285,7 @@ team_id,team,player_id,name,age,number,position
 170,FC Augsburg,143831,R. Fellhauer,27,19.0,Midfielder
 170,FC Augsburg,606184,L. Husic,17,38.0,Midfielder
 170,FC Augsburg,279993,A. Kade,21,30.0,Midfielder
-170,FC Augsburg,178093,Y. Keitel,25,14.0,Defender
+170,FC Augsburg,178093,Y. Keitel,25,14.0,Midfielder
 170,FC Augsburg,348888,M. Kömür,20,10.0,Midfielder
 170,FC Augsburg,110,H. Massengo,24,4.0,Midfielder
 170,FC Augsburg,163032,F. Rieder,23,32.0,Midfielder
@@ -368,12 +368,12 @@ team_id,team,player_id,name,age,number,position
 174,FC Schalke 04,583908,M. Khadr,19,45.0,Defender
 174,FC Schalke 04,81164,H. Kuruçay,28,4.0,Defender
 174,FC Schalke 04,2048,M. Wöber,27,39.0,Defender
-174,FC Schalke 04,137129,A. Aouchiche,23,24.0,Attacker
+174,FC Schalke 04,137129,A. Aouchiche,23,24.0,Midfielder
 174,FC Schalke 04,26397,J. Bachmann,29,14.0,Midfielder
 174,FC Schalke 04,90594,J. Dina Ebimbe,25,29.0,Midfielder
 174,FC Schalke 04,280090,S. El-Faouzi,23,23.0,Midfielder
 174,FC Schalke 04,566877,E. Gashi,20,40.0,Midfielder
-174,FC Schalke 04,25466,K. Karaman,31,19.0,Attacker
+174,FC Schalke 04,25466,K. Karaman,31,19.0,Midfielder
 174,FC Schalke 04,1725,D. Ljubičić,28,21.0,Midfielder
 174,FC Schalke 04,26525,F. Porath,28,27.0,Midfielder
 174,FC Schalke 04,88140,R. Schallenberg,27,6.0,Midfielder
@@ -381,7 +381,7 @@ team_id,team,player_id,name,age,number,position
 174,FC Schalke 04,585777,L. Vozar,18,38.0,Midfielder
 174,FC Schalke 04,125173,J. Adamu,24,20.0,Attacker
 174,FC Schalke 04,790,E. Džeko,39,10.0,Attacker
-174,FC Schalke 04,24888,Hwang Hee-Chan,29,7.0,Attacker
+174,FC Schalke 04,24888,Hwang Hee-Chan,29,7.0,Midfielder
 174,FC Schalke 04,24228,B. Lasme,27,11.0,Attacker
 174,FC Schalke 04,634823,J. Ndiaye,20,35.0,Attacker
 174,FC Schalke 04,115,M. Sylla,26,9.0,Attacker
@@ -391,7 +391,7 @@ team_id,team,player_id,name,age,number,position
 175,Hamburger SV,264378,S. Tangvik,23,12.0,Goalkeeper
 175,Hamburger SV,668671,J. Bissi Mouelle,18,48.0,Defender
 175,Hamburger SV,1408,S. Bornauw,26,33.0,Defender
-175,Hamburger SV,5973,N. Capaldo,27,24.0,Midfielder
+175,Hamburger SV,5973,N. Capaldo,27,24.0,Defender
 175,Hamburger SV,283252,Z. El Ouahdi,24,7.0,Midfielder
 175,Hamburger SV,570798,L. Lemke,16,37.0,Defender
 175,Hamburger SV,48489,M. Muheim,27,28.0,Defender
@@ -413,7 +413,7 @@ team_id,team,player_id,name,age,number,position
 175,Hamburger SV,69971,T. Moffi,27,9.0,Attacker
 175,Hamburger SV,441501,Kelvin Ojo,18,46.0,Attacker
 175,Hamburger SV,1167,Y. Poulsen,31,15.0,Attacker
-175,Hamburger SV,470282,Alexander Røssing-Lelesiit,18,38.0,Attacker
+175,Hamburger SV,470282,Alexander Røssing-Lelesiit,18,38.0,Midfielder
 175,Hamburger SV,444962,Otto Emerson Stange,18,19.0,Attacker
 182,Union Berlin,127471,C. Klaus,31,25.0,Goalkeeper
 182,Union Berlin,262815,M. Raab,27,31.0,Goalkeeper

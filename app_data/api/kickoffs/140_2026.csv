@@ -1,5 +1,4 @@
 fixture_id,kickoff,league_id,season,status,home_id,home,away_id,away,goals_home,goals_away
-1570484,2026-12-12T20:00:00+00:00,140,2026,1H,543,Real Betis,4665,Racing Santander,0.0,1.0
 1570333,2026-08-15T17:30:00+00:00,140,2026,FT,542,Alaves,546,Getafe,3.0,0.0
 1570341,2026-08-15T19:30:00+00:00,140,2026,FT,536,Sevilla,728,Rayo Vallecano,2.0,1.0
 1570339,2026-08-16T15:00:00+00:00,140,2026,FT,4665,Racing Santander,533,Villarreal,2.0,2.0
@@ -156,9 +155,10 @@ fixture_id,kickoff,league_id,season,status,home_id,home,away_id,away,goals_home,
 1570488,2026-12-12T13:00:00+00:00,140,2026,FT,539,Levante,542,Alaves,3.0,3.0
 1570492,2026-12-12T15:15:00+00:00,140,2026,FT,533,Villarreal,728,Rayo Vallecano,2.0,0.0
 1570489,2026-12-12T17:30:00+00:00,140,2026,FT,535,Malaga,529,Barcelona,0.0,6.0
-1570483,2026-12-13T13:00:00+00:00,140,2026,NS,530,Atletico Madrid,532,Valencia,,
-1570485,2026-12-13T15:15:00+00:00,140,2026,NS,544,Deportivo La Coruna,531,Athletic Club,,
-1570491,2026-12-13T17:30:00+00:00,140,2026,NS,548,Real Sociedad,546,Getafe,,
+1570484,2026-12-12T20:00:00+00:00,140,2026,FT,543,Real Betis,4665,Racing Santander,1.0,1.0
+1570483,2026-12-13T13:00:00+00:00,140,2026,FT,530,Atletico Madrid,532,Valencia,2.0,2.0
+1570485,2026-12-13T15:15:00+00:00,140,2026,FT,544,Deportivo La Coruna,531,Athletic Club,1.0,1.0
+1570491,2026-12-13T17:30:00+00:00,140,2026,FT,548,Real Sociedad,546,Getafe,2.0,0.0
 1570490,2026-12-13T20:00:00+00:00,140,2026,NS,541,Real Madrid,727,Osasuna,,
 1570487,2026-12-14T20:00:00+00:00,140,2026,NS,540,Espanyol,538,Celta Vigo,,
 1570501,2026-12-19T13:00:00+00:00,140,2026,NS,536,Sevilla,4665,Racing Santander,,
