@@ -187,7 +187,8 @@ pip install -r requirements.txt
 python3 -m streamlit run app.py          # the app; app_data/ is in the repository
 ```
 
-The full pipeline needs the raw data (about 250 MB, not in the repository; `update_data.py` downloads it):
+The full pipeline needs the raw data (about 250 MB, not in the repository; `update_data.py` downloads it).
+`compare_models.py` also needs CatBoost, which the app does not: `pip install catboost==1.2.10`.
 
 ```bash
 python3 update_data.py                    # 0) public Transfermarkt data -> daten/
