@@ -1,5 +1,4 @@
 fixture_id,kickoff,league_id,season,status,home_id,home,away_id,away,goals_home,goals_away
-1557510,2026-12-13T19:00:00+00:00,39,2026,HT,52,Crystal Palace,33,Manchester United,1.0,0.0
 1557367,2026-08-21T19:00:00+00:00,39,2026,FT,42,Arsenal,1346,Coventry,3.0,0.0
 1557368,2026-08-22T11:30:00+00:00,39,2026,FT,64,Hull City,33,Manchester United,2.0,0.0
 1557369,2026-08-22T14:00:00+00:00,39,2026,FT,45,Everton,52,Crystal Palace,2.0,0.0
@@ -148,7 +147,8 @@ fixture_id,kickoff,league_id,season,status,home_id,home,away_id,away,goals_home,
 1557508,2026-12-13T14:00:00+00:00,39,2026,FT,51,Brighton,45,Everton,2.0,1.0
 1557516,2026-12-13T14:00:00+00:00,39,2026,FT,746,Sunderland,65,Nottingham Forest,2.0,2.0
 1557509,2026-12-13T16:30:00+00:00,39,2026,FT,1346,Coventry,66,Aston Villa,0.0,6.0
-1557512,2026-12-14T20:00:00+00:00,39,2026,NS,64,Hull City,47,Tottenham,,
+1557510,2026-12-13T19:00:00+00:00,39,2026,FT,52,Crystal Palace,33,Manchester United,2.0,1.0
+1557512,2026-12-14T20:00:00+00:00,39,2026,FT,64,Hull City,47,Tottenham,2.0,0.0
 1557519,2026-12-19T12:30:00+00:00,39,2026,NS,55,Brentford,34,Newcastle,,
 1557518,2026-12-19T15:00:00+00:00,39,2026,NS,35,Bournemouth,1346,Coventry,,
 1557524,2026-12-19T15:00:00+00:00,39,2026,NS,50,Manchester City,64,Hull City,,

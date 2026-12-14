@@ -115,6 +115,7 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1575249,2026-12-12,78,Bundesliga,Regular Season - 13,FT,163,Borussia Mönchengladbach,169,Eintracht Frankfurt,2.0,2.0
 1575252,2026-12-13,78,Bundesliga,Regular Season - 13,FT,164,FSV Mainz 05,160,SC Freiburg,1.0,4.0
 1575248,2026-12-13,78,Bundesliga,Regular Season - 13,FT,167,1899 Hoffenheim,157,Bayern München,3.0,1.0
+1575255,2026-12-13,78,Bundesliga,Regular Season - 13,FT,162,Werder Bremen,168,Bayer Leverkusen,0.0,3.0
 1575257,2026-12-18,78,Bundesliga,Regular Season - 14,NS,157,Bayern München,162,Werder Bremen,,
 1575265,2026-12-19,78,Bundesliga,Regular Season - 14,NS,164,FSV Mainz 05,192,1. FC Köln,,
 1575259,2026-12-19,78,Bundesliga,Regular Season - 14,NS,168,Bayer Leverkusen,169,Eintracht Frankfurt,,
@@ -304,7 +305,6 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1575442,2027-05-22,78,Bundesliga,Regular Season - 34,NS,182,Union Berlin,163,Borussia Mönchengladbach,,
 1575443,2027-05-22,78,Bundesliga,Regular Season - 34,NS,192,1. FC Köln,185,SC Paderborn 07,,
 1575445,2027-05-22,78,Bundesliga,Regular Season - 34,NS,1660,SV Elversberg,162,Werder Bremen,,
-1575255,2026-12-13,78,Bundesliga,Regular Season - 13,2H,162,Werder Bremen,168,Bayer Leverkusen,0.0,2.0
 1576134,2026-08-07,79,2. Bundesliga,Regular Season - 1,FT,176,VfL Bochum,159,Hertha BSC,0.0,1.0
 1576139,2026-08-08,79,2. Bundesliga,Regular Season - 1,FT,179,1. FC Magdeburg,744,Eintracht Braunschweig,1.0,6.0
 1576137,2026-08-08,79,2. Bundesliga,Regular Season - 1,FT,180,1. FC Heidenheim,1324,VfL Osnabrück,4.0,3.0
@@ -667,6 +667,10 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1648357,2026-12-02,81,DFB Pokal,Round of 16,FT,745,1. FC Kaiserslautern,160,SC Freiburg,1.0,2.0
 1648355,2026-12-02,81,DFB Pokal,Round of 16,FT,169,Eintracht Frankfurt,165,Borussia Dortmund,5.0,2.0
 1648354,2026-12-02,81,DFB Pokal,Round of 16,FT,176,VfL Bochum,170,FC Augsburg,1.0,2.0
+1657372,2027-02-02,81,DFB Pokal,Quarter-finals,NS,169,Eintracht Frankfurt,160,SC Freiburg,,
+1657370,2027-02-02,81,DFB Pokal,Quarter-finals,NS,170,FC Augsburg,157,Bayern München,,
+1657371,2027-02-02,81,DFB Pokal,Quarter-finals,NS,181,SV Darmstadt 98,173,RB Leipzig,,
+1657373,2027-02-02,81,DFB Pokal,Quarter-finals,NS,191,Holstein Kiel,172,VfB Stuttgart,,
 1635652,2026-09-08,2,UEFA Champions League,League Stage - 1,FT,165,Borussia Dortmund,533,Villarreal,3.0,2.0
 1635741,2026-09-09,2,UEFA Champions League,League Stage - 1,FT,172,VfB Stuttgart,759,Viking,3.0,1.0
 1635632,2026-09-10,2,UEFA Champions League,League Stage - 1,FT,157,Bayern München,327,Bodo/Glimt,5.0,0.0

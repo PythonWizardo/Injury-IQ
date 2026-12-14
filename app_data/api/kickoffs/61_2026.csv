@@ -1,5 +1,4 @@
 fixture_id,kickoff,league_id,season,status,home_id,home,away_id,away,goals_home,goals_away
-1552854,2026-12-13T19:45:00+00:00,61,2026,1H,80,Lyon,81,Marseille,0.0,0.0
 1552733,2026-08-21T18:45:00+00:00,61,2026,FT,81,Marseille,95,Strasbourg,4.0,0.0
 1552732,2026-08-22T15:15:00+00:00,61,2026,FT,116,Lens,108,Auxerre,5.0,2.0
 1552734,2026-08-22T18:45:00+00:00,61,2026,FT,84,Nice,97,Lorient,0.0,0.0
@@ -125,6 +124,7 @@ fixture_id,kickoff,league_id,season,status,home_id,home,away_id,away,goals_home,
 1552849,2026-12-12T19:45:00+00:00,61,2026,FT,111,Le Havre,1298,Le Mans,2.0,0.0
 1552850,2026-12-13T14:00:00+00:00,61,2026,FT,97,Lorient,79,Lille,2.0,0.0
 1552853,2026-12-13T16:15:00+00:00,61,2026,FT,94,Rennes,91,Monaco,4.0,2.0
+1552854,2026-12-13T19:45:00+00:00,61,2026,FT,80,Lyon,81,Marseille,1.0,2.0
 1552855,2027-01-02T16:00:00+00:00,61,2026,NS,106,Stade Brestois 29,81,Marseille,,
 1552859,2027-01-02T20:00:00+00:00,61,2026,NS,91,Monaco,84,Nice,,
 1552861,2027-01-02T20:00:00+00:00,61,2026,NS,96,Toulouse,77,Angers,,

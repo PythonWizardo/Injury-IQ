@@ -115,6 +115,7 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1575249,2026-12-12,78,Bundesliga,Regular Season - 13,FT,163,Borussia Mönchengladbach,169,Eintracht Frankfurt,2.0,2.0
 1575252,2026-12-13,78,Bundesliga,Regular Season - 13,FT,164,FSV Mainz 05,160,SC Freiburg,1.0,4.0
 1575248,2026-12-13,78,Bundesliga,Regular Season - 13,FT,167,1899 Hoffenheim,157,Bayern München,3.0,1.0
+1575255,2026-12-13,78,Bundesliga,Regular Season - 13,FT,162,Werder Bremen,168,Bayer Leverkusen,0.0,3.0
 1575257,2026-12-18,78,Bundesliga,Regular Season - 14,NS,157,Bayern München,162,Werder Bremen,,
 1575265,2026-12-19,78,Bundesliga,Regular Season - 14,NS,164,FSV Mainz 05,192,1. FC Köln,,
 1575259,2026-12-19,78,Bundesliga,Regular Season - 14,NS,168,Bayer Leverkusen,169,Eintracht Frankfurt,,
@@ -304,4 +305,3 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1575442,2027-05-22,78,Bundesliga,Regular Season - 34,NS,182,Union Berlin,163,Borussia Mönchengladbach,,
 1575443,2027-05-22,78,Bundesliga,Regular Season - 34,NS,192,1. FC Köln,185,SC Paderborn 07,,
 1575445,2027-05-22,78,Bundesliga,Regular Season - 34,NS,1660,SV Elversberg,162,Werder Bremen,,
-1575255,2026-12-13,78,Bundesliga,Regular Season - 13,2H,162,Werder Bremen,168,Bayer Leverkusen,0.0,2.0

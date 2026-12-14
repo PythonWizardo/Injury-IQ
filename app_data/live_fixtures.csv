@@ -318,8 +318,8 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-12-13,Bundesliga,13,SC Freiburg,SC Freiburg,1. FSV Mainz 05,False,True,4.0,1.0,2026
 2026-12-13,Bundesliga,13,TSG Hoffenheim,TSG 1899 Hoffenheim,FC Bayern München,True,True,3.0,1.0,2026
 2026-12-13,Bundesliga,13,FC Bayern München,Bayern Munich,TSG Hoffenheim,False,True,1.0,3.0,2026
-2026-12-13,Bundesliga,13,SV Werder Bremen,SV Werder Bremen,Bayer 04 Leverkusen,True,False,,,2026
-2026-12-13,Bundesliga,13,Bayer 04 Leverkusen,Bayer 04 Leverkusen,SV Werder Bremen,False,False,,,2026
+2026-12-13,Bundesliga,13,SV Werder Bremen,SV Werder Bremen,Bayer 04 Leverkusen,True,True,0.0,3.0,2026
+2026-12-13,Bundesliga,13,Bayer 04 Leverkusen,Bayer 04 Leverkusen,SV Werder Bremen,False,True,3.0,0.0,2026
 2026-12-17,Conference League,6,SC Freiburg,SC Freiburg,FK Kauno Žalgiris,False,False,,,2026
 2026-12-18,Bundesliga,14,FC Bayern München,Bayern Munich,SV Werder Bremen,True,False,,,2026
 2026-12-18,Bundesliga,14,SV Werder Bremen,SV Werder Bremen,FC Bayern München,False,False,,,2026
@@ -441,6 +441,12 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2027-01-30,Bundesliga,19,VfB Stuttgart,VfB Stuttgart,1. FC Köln,False,False,,,2026
 2027-01-30,Bundesliga,19,SV 07 Elversberg,SV 07 Elversberg,Borussia Mönchengladbach,True,False,,,2026
 2027-01-30,Bundesliga,19,Borussia Mönchengladbach,Borussia Mönchengladbach,SV 07 Elversberg,False,False,,,2026
+2027-02-02,DFB-Pokal,4,FC Augsburg,FC Augsburg,FC Bayern München,True,False,,,2026
+2027-02-02,DFB-Pokal,4,FC Bayern München,Bayern Munich,FC Augsburg,False,False,,,2026
+2027-02-02,DFB-Pokal,4,RB Leipzig,RB Leipzig,SV Darmstadt 98,False,False,,,2026
+2027-02-02,DFB-Pokal,4,VfB Stuttgart,VfB Stuttgart,Holstein Kiel,False,False,,,2026
+2027-02-02,DFB-Pokal,4,Eintracht Frankfurt,Eintracht Frankfurt,SC Freiburg,True,False,,,2026
+2027-02-02,DFB-Pokal,4,SC Freiburg,SC Freiburg,Eintracht Frankfurt,False,False,,,2026
 2027-02-06,Bundesliga,20,FC Bayern München,Bayern Munich,SV 07 Elversberg,True,False,,,2026
 2027-02-06,Bundesliga,20,SV 07 Elversberg,SV 07 Elversberg,FC Bayern München,False,False,,,2026
 2027-02-06,Bundesliga,20,VfB Stuttgart,VfB Stuttgart,TSG Hoffenheim,True,False,,,2026
