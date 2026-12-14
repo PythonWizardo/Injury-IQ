@@ -7,7 +7,7 @@ Course project for *Introduction to Machine Learning and Deep Learning*, Univers
 Moritz Berlemann and Linus Bucher.
 
 - Live demo: https://injury-iq.streamlit.app
-- Website: https://claude.ai/artifact/WovjvEWsVkxjMHVUvycEFp
+- Website: https://pythonwizardo.github.io/Injury-IQ/
 
 ## Results
 
@@ -232,6 +232,7 @@ the app goes to `logs/requests.csv`.
 | `train_evaluate.py` | Validation and test of six models, bootstrap, calibration, traffic light, SHAP, figures |
 | `prepare_dashboard.py` | Out-of-sample scores, traffic-light thresholds, track record, saved model |
 | `app.py` | The Streamlit app |
+| `docs/` | The project website (GitHub Pages) |
 
 ## Limits
 
