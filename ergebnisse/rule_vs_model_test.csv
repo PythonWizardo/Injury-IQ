@@ -1,0 +1,4 @@
+flag,flagged,injured,share_of_injuries
+Rule: at least 2 muscle injuries in 365 days,0.11,0.0633,0.26
+"LightGBM mid-term, same share flagged",0.11,0.0626,0.257
+"XGBoost final, same share flagged",0.11,0.0786,0.323

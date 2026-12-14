@@ -1,0 +1,16 @@
+case,value
+clean record: share of weeks,0.34
+clean record: share of injuries,0.12
+clean record: AUC inside the group,0.782
+clean record: share of weeks red,0.0
+injury history: AUC inside the group,0.68
+all test weeks: AUC,0.738
+what-if weeks tested,6425.0
+what-if: score goes down,0.995
+what-if: score unchanged,0.005
+what-if: score goes up,0.0
+AUC validation season 2020/21,0.675
+AUC validation season 2021/22,0.708
+AUC validation season 2022/23,0.703
+AUC validation season 2023/24,0.693
+AUC validation season 2024/25,0.66

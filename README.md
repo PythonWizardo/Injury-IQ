@@ -28,6 +28,17 @@ above our mid-term model (+0.027 to +0.062). Against LightGBM on the Bundesliga 
 +0.018), so small and not certain. For the staff the traffic light matters most: red players were injured in 7.2% of
 cases, yellow 3.8%, green 1.2%. The red group is 14% of all player-weeks and contains 36% of the injuries.
 
+At the mid-term our model only tied the best simple rule, "at least two muscle injuries in the last 365 days".
+Flagging the same 11% of player-weeks on the test season, the rule finds 6.3% injured, the mid-term model 6.3% and
+the final model 7.9% (difference to the rule +1.5 points, 95% CI +0.0 to +3.2; `compare_rule.py`). A small edge, at
+the limit of what this season can show.
+
+**Where it struggles** (`edge_cases.py`). Players with no muscle injury on file are 34% of the test weeks and 12% of
+the injuries; the model still ranks them well (AUC 0.78) but never flags them red, so green is no all-clear. Among
+players who all have an injury history the AUC is 0.68. Planning zero minutes lowers the score in 99.5% of 6,425
+test weeks with at least 60 minutes and never raises it (at the mid-term it rose in 12%). Validation seasons range
+from 0.66 to 0.71.
+
 ## How it works
 
 **Question.** One row per player and Monday. Label: does a muscle injury (hamstring, thigh, calf, groin, adductor,
@@ -136,8 +147,9 @@ seeds.
 Nothing passed, so the model stays as it is. The one candidate that passed at first, injuries per 1000 minutes, did
 not hold up with other seeds (AUC +0.0004 and 0.0000, PR-AUC lower both times): a gain of that size is noise. Still
 open: national-team minutes outside tournaments (qualifiers, Nations League, friendlies). API-Football has them with
-player minutes from 2018 (friendlies from 2022); the daily update is downloading them and the test follows with
-`python3 test_ideas.py api`.
+player minutes from 2018 (friendlies from 2022). The daily update downloads them within the API limit; by 14
+December 3,165 of 6,753 matches were in, too few to test fairly, so this test is not run yet. Once complete it runs
+with `python3 test_ideas.py api`.
 
 **Two injury sources.** We also tried to take everything from API-Football, injuries included, to have a single
 source. Before training we compared the injuries for the 495 players that are in both sources
@@ -161,8 +173,9 @@ the model that many injured weeks were healthy. So the labels stay Transfermarkt
 after that are scored but not used for training.
 
 **A note on the test season.** We looked at the test season after each round of new data: 30 features 0.712, 31
-features 0.732, 32 features 0.730, and after the second model round 0.738. The decisions themselves were always
-taken on the validation seasons. Differences of about ±0.01 are within the uncertainty.
+features 0.732, 32 features 0.730, and after the second model round 0.738. After that the model stayed fixed; the comparison
+with the simple rule above was computed on it afterwards. The decisions themselves were always taken on the validation
+seasons. Differences of about ±0.01 are within the uncertainty.
 
 ## Run it
 
@@ -193,6 +206,8 @@ The running season needs the API data. With a key from api-sports.io (`API_FOOTB
 python3 update_live.py                    # fixtures and results (OpenLigaDB, no key)
 python3 update_injuries.py                # absences + all API-Football data -> app_data/api/
 python3 compare_injury_sources.py         # the comparison of the two injury sources
+python3 compare_rule.py                   # final model vs. the best simple rule on the test season
+python3 edge_cases.py                     # where the model struggles
 ```
 
 Every morning the GitHub Action (`.github/workflows/weekly_update.yml`, secret `API_FOOTBALL_KEY`) runs
@@ -213,7 +228,7 @@ the app goes to `logs/requests.csv`.
 | `api_football.py` | Minutes per player and game, squads, coaches, injury periods, match statistics, kick-off times and national-team minutes (`app_data/api/`) |
 | `api_bridge.py` | Matches API clubs and players to Transfermarkt and adds the running season |
 | `build_player_weeks.py` | The player-week table with label and features |
-| `compare_models.py`, `test_new_features.py`, `test_ideas.py` (with `extra_features.py`), `compare_injury_sources.py` | The experiments behind the decisions above |
+| `compare_models.py`, `test_new_features.py`, `test_ideas.py` (with `extra_features.py`), `compare_injury_sources.py`, `compare_rule.py`, `edge_cases.py` | The experiments behind the decisions above |
 | `train_evaluate.py` | Validation and test of six models, bootstrap, calibration, traffic light, SHAP, figures |
 | `prepare_dashboard.py` | Out-of-sample scores, traffic-light thresholds, track record, saved model |
 | `app.py` | The Streamlit app |
