@@ -441,12 +441,10 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2027-01-30,Bundesliga,19,VfB Stuttgart,VfB Stuttgart,1. FC Köln,False,False,,,2026
 2027-01-30,Bundesliga,19,SV 07 Elversberg,SV 07 Elversberg,Borussia Mönchengladbach,True,False,,,2026
 2027-01-30,Bundesliga,19,Borussia Mönchengladbach,Borussia Mönchengladbach,SV 07 Elversberg,False,False,,,2026
-2027-02-02,DFB-Pokal,4,FC Augsburg,FC Augsburg,FC Bayern München,True,False,,,2026
-2027-02-02,DFB-Pokal,4,FC Bayern München,Bayern Munich,FC Augsburg,False,False,,,2026
-2027-02-02,DFB-Pokal,4,RB Leipzig,RB Leipzig,SV Darmstadt 98,False,False,,,2026
-2027-02-02,DFB-Pokal,4,VfB Stuttgart,VfB Stuttgart,Holstein Kiel,False,False,,,2026
 2027-02-02,DFB-Pokal,4,Eintracht Frankfurt,Eintracht Frankfurt,SC Freiburg,True,False,,,2026
 2027-02-02,DFB-Pokal,4,SC Freiburg,SC Freiburg,Eintracht Frankfurt,False,False,,,2026
+2027-02-03,DFB-Pokal,4,FC Augsburg,FC Augsburg,FC Bayern München,True,False,,,2026
+2027-02-03,DFB-Pokal,4,FC Bayern München,Bayern Munich,FC Augsburg,False,False,,,2026
 2027-02-06,Bundesliga,20,FC Bayern München,Bayern Munich,SV 07 Elversberg,True,False,,,2026
 2027-02-06,Bundesliga,20,SV 07 Elversberg,SV 07 Elversberg,FC Bayern München,False,False,,,2026
 2027-02-06,Bundesliga,20,VfB Stuttgart,VfB Stuttgart,TSG Hoffenheim,True,False,,,2026
@@ -465,6 +463,8 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2027-02-06,Bundesliga,20,1. FC Union Berlin,1.FC Union Berlin,FC Schalke 04,False,False,,,2026
 2027-02-06,Bundesliga,20,SC Paderborn 07,SC Paderborn 07,Borussia Dortmund,True,False,,,2026
 2027-02-06,Bundesliga,20,Borussia Dortmund,Borussia Dortmund,SC Paderborn 07,False,False,,,2026
+2027-02-09,DFB-Pokal,4,VfB Stuttgart,VfB Stuttgart,Holstein Kiel,False,False,,,2026
+2027-02-10,DFB-Pokal,4,RB Leipzig,RB Leipzig,SV Darmstadt 98,False,False,,,2026
 2027-02-13,Bundesliga,21,Borussia Dortmund,Borussia Dortmund,VfB Stuttgart,True,False,,,2026
 2027-02-13,Bundesliga,21,VfB Stuttgart,VfB Stuttgart,Borussia Dortmund,False,False,,,2026
 2027-02-13,Bundesliga,21,RB Leipzig,RB Leipzig,Bayer 04 Leverkusen,True,False,,,2026
