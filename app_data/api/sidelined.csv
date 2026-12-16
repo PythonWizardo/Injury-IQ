@@ -3588,7 +3588,6 @@ player_id,type,start,end
 455252,Knock,2025-03-31,2025-04-04
 461130,Yellow Cards,2024-12-03,2024-12-05
 463280,Muscle Bruise,2026-10-27,
-468966,Hamstring Injury,2026-10-23,
 471444,Illness,2024-12-12,2025-01-16
 479721,Injury,2025-03-08,2025-05-16
 494106,Red Card,2025-08-08,
@@ -33155,6 +33154,7 @@ player_id,type,start,end
 462217,Knee Injury,2024-09-14,2024-11-08
 462217,Jumpers Knee,2026-10-11,
 465666,Muscle Bruise,2026-08-26,
+468966,Hamstring Injury,2026-10-23,
 470282,Yellow Cards,2024-11-29,2024-12-01
 478991,Jumpers Knee,2026-11-18,
 478991,Meniscus Injury,2026-11-15,
