@@ -319,7 +319,7 @@ team_id,team,player_id,name,age,number,position
 172,VfB Stuttgart,24854,G. Prömel,30,21.0,Midfielder
 172,VfB Stuttgart,535120,Y. Spalt,18,47.0,Midfielder
 172,VfB Stuttgart,137210,A. Stiller,24,6.0,Midfielder
-172,VfB Stuttgart,570641,E. Yigit,17,19.0,Midfielder
+172,VfB Stuttgart,570641,E. Yigit,17,10.0,Midfielder
 172,VfB Stuttgart,46930,E. Demirović,27,9.0,Midfielder
 172,VfB Stuttgart,24798,C. Führich,27,10.0,Midfielder
 172,VfB Stuttgart,128533,J. Leweling,24,18.0,Attacker
@@ -344,10 +344,10 @@ team_id,team,player_id,name,age,number,position
 173,RB Leipzig,343286,E. Banzuzi,20,6.0,Midfielder
 173,RB Leipzig,715,C. Baumgartner,26,14.0,Midfielder
 173,RB Leipzig,277003,N. El Aynaoui,24,21.0,Midfielder
-173,RB Leipzig,469695,V. Gebel,18,24.0,Midfielder
-173,RB Leipzig,328225,B. Gruda,21,10.0,Midfielder
+173,RB Leipzig,469695,V. Gebel,18,21.0,Midfielder
+173,RB Leipzig,328225,B. Gruda,21,10.0,Attacker
 173,RB Leipzig,606949,B. Kaltefleiter,17,5.0,Midfielder
-173,RB Leipzig,606731,T. Langsteiner,17,31.0,Midfielder
+173,RB Leipzig,606731,T. Langsteiner,17,8.0,Midfielder
 173,RB Leipzig,398192,A. MaksimoviÄ,18,30.0,Midfielder
 173,RB Leipzig,380978,A. Ouédraogo,19,8.0,Midfielder
 173,RB Leipzig,203007,R. Reitz,23,20.0,Midfielder
@@ -357,7 +357,7 @@ team_id,team,player_id,name,age,number,position
 173,RB Leipzig,392270,Marc Guiu,19,9.0,Attacker
 173,RB Leipzig,570742,S. Konate,16,13.0,Attacker
 173,RB Leipzig,269,C. Nkunku,28,28.0,Attacker
-173,RB Leipzig,314511,A. Nusa,20,7.0,Midfielder
+173,RB Leipzig,314511,A. Nusa,20,7.0,Attacker
 173,RB Leipzig,326102,Rômulo,23,40.0,Attacker
 174,FC Schalke 04,1972,L. Karius,32,1.0,Goalkeeper
 174,FC Schalke 04,24893,K. Müller,34,22.0,Goalkeeper
@@ -376,7 +376,7 @@ team_id,team,player_id,name,age,number,position
 174,FC Schalke 04,90594,J. Dina Ebimbe,25,29.0,Midfielder
 174,FC Schalke 04,280090,S. El-Faouzi,23,23.0,Midfielder
 174,FC Schalke 04,566877,E. Gashi,20,40.0,Midfielder
-174,FC Schalke 04,25466,K. Karaman,31,19.0,Midfielder
+174,FC Schalke 04,25466,K. Karaman,31,19.0,Attacker
 174,FC Schalke 04,1725,D. Ljubičić,28,21.0,Midfielder
 174,FC Schalke 04,26525,F. Porath,28,27.0,Midfielder
 174,FC Schalke 04,88140,R. Schallenberg,27,6.0,Midfielder
@@ -384,7 +384,7 @@ team_id,team,player_id,name,age,number,position
 174,FC Schalke 04,585777,L. Vozar,18,38.0,Midfielder
 174,FC Schalke 04,125173,J. Adamu,24,20.0,Attacker
 174,FC Schalke 04,790,E. Džeko,39,10.0,Attacker
-174,FC Schalke 04,24888,Hwang Hee-Chan,29,7.0,Midfielder
+174,FC Schalke 04,24888,Hwang Hee-Chan,29,7.0,Attacker
 174,FC Schalke 04,24228,B. Lasme,27,11.0,Attacker
 174,FC Schalke 04,634823,J. Ndiaye,20,35.0,Attacker
 174,FC Schalke 04,115,M. Sylla,26,9.0,Attacker
@@ -466,7 +466,7 @@ team_id,team,player_id,name,age,number,position
 185,SC Paderborn 07,380512,Ruben Müller,20,2.0,Midfielder
 185,SC Paderborn 07,7592,R. Obermair,29,23.0,Midfielder
 185,SC Paderborn 07,342268,L. Ulrich,20,28.0,Midfielder
-185,SC Paderborn 07,70099,O. Batista Meier,24,7.0,Midfielder
+185,SC Paderborn 07,70099,O. Batista Meier,24,7.0,Attacker
 185,SC Paderborn 07,328235,S. Marino,21,30.0,Attacker
 185,SC Paderborn 07,24826,S. Michel,35,11.0,Attacker
 185,SC Paderborn 07,573737,A. Millgramm,21,19.0,Attacker
@@ -486,7 +486,7 @@ team_id,team,player_id,name,age,number,position
 192,1. FC Köln,48765,J. Schmied,27,2.0,Defender
 192,1. FC Köln,191740,S. Sebulonsen,25,28.0,Defender
 192,1. FC Köln,404656,Jahmai Simpson-Pusey,20,22.0,Defender
-192,1. FC Köln,26303,B. Sosa,27,3.0,Midfielder
+192,1. FC Köln,26303,B. Sosa,27,3.0,Defender
 192,1. FC Köln,456257,Luis Magnus Stapelmann,18,38.0,Defender
 192,1. FC Köln,287916,R. van den Berg,21,33.0,Defender
 192,1. FC Köln,48198,Í. Bergmann Jóhannesson,22,8.0,Midfielder
@@ -500,7 +500,7 @@ team_id,team,player_id,name,age,number,position
 192,1. FC Köln,432310,S. El Mala,19,10.0,Attacker
 192,1. FC Köln,448969,Reigan Heskey,17,11.0,Attacker
 192,1. FC Köln,25380,L. Maina,26,37.0,Midfielder
-192,1. FC Köln,380690,M. Moore,18,47.0,Midfielder
+192,1. FC Köln,380690,M. Moore,18,47.0,Attacker
 192,1. FC Köln,80497,I. Rondić,26,15.0,Attacker
 192,1. FC Köln,181908,J. Thielmann,23,29.0,Midfielder
 192,1. FC Köln,26260,L. Waldschmidt,30,7.0,Attacker
