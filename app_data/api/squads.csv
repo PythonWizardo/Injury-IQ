@@ -26,7 +26,7 @@ team_id,team,player_id,name,age,number,position
 157,Bayern München,630895,Bara Ndiaye,18,39.0,Midfielder
 157,Bayern München,657672,B. Assomo,16,9.0,Attacker
 157,Bayern München,478668,T. Binder,18,46.0,Attacker
-157,Bayern München,568042,M. Cardozo,17,11.0,Midfielder
+157,Bayern München,568042,M. Cardozo,17,49.0,Midfielder
 157,Bayern München,568436,N. Codjo-Evora,18,36.0,Attacker
 157,Bayern München,2489,L. Díaz,29,14.0,Midfielder
 157,Bayern München,510,S. Gnabry,30,7.0,Attacker
@@ -53,8 +53,8 @@ team_id,team,player_id,name,age,number,position
 160,SC Freiburg,25313,J. Beste,27,19.0,Midfielder
 160,SC Freiburg,375930,K. Goto,20,42.0,Attacker
 160,SC Freiburg,26248,V. Grifo,32,32.0,Midfielder
-160,SC Freiburg,26255,L. Höler,31,9.0,Midfielder
-160,SC Freiburg,431149,Cyriaque Kalou Irié,20,22.0,Attacker
+160,SC Freiburg,26255,L. Höler,31,9.0,Attacker
+160,SC Freiburg,431149,Cyriaque Kalou Irié,20,22.0,Midfielder
 160,SC Freiburg,202696,I. Matanović,22,31.0,Attacker
 160,SC Freiburg,286710,D. Scherhant,23,7.0,Attacker
 160,SC Freiburg,199143,Y. Suzuki,24,14.0,Midfielder
@@ -154,7 +154,7 @@ team_id,team,player_id,name,age,number,position
 165,Borussia Dortmund,280463,S. Ostrzinski,22,31.0,Goalkeeper
 165,Borussia Dortmund,567736,M. Adje,17,47.0,Defender
 165,Borussia Dortmund,25368,W. Anton,29,3.0,Defender
-165,Borussia Dortmund,2194,R. Bensebaïni,30,5.0,Midfielder
+165,Borussia Dortmund,2194,R. Bensebaïni,30,5.0,Defender
 165,Borussia Dortmund,409215,Kouakou Joane Gadou,18,22.0,Defender
 165,Borussia Dortmund,341839,F. Mané,20,39.0,Defender
 165,Borussia Dortmund,507692,Kauã Prates,17,36.0,Defender
@@ -175,7 +175,7 @@ team_id,team,player_id,name,age,number,position
 165,Borussia Dortmund,568612,T. Yamamoto,18,43.0,Midfielder
 165,Borussia Dortmund,494379,E. de Pina Duarte dos Santos,16,44.0,Midfielder
 165,Borussia Dortmund,486522,M. Albert,16,41.0,Attacker
-165,Borussia Dortmund,158644,M. Beier,23,14.0,Attacker
+165,Borussia Dortmund,158644,M. Beier,23,14.0,Midfielder
 165,Borussia Dortmund,21393,S. Guirassy,29,9.0,Attacker
 165,Borussia Dortmund,478991,S. Inacio,17,40.0,Attacker
 165,Borussia Dortmund,129791,Fábio Silva,24,21.0,Attacker
@@ -233,13 +233,13 @@ team_id,team,player_id,name,age,number,position
 168,Bayer Leverkusen,25635,J. Hofmann,33,7.0,Midfielder
 168,Bayer Leverkusen,380587,I. Maza,20,30.0,Midfielder
 168,Bayer Leverkusen,610695,G. Minutillo,15,45.0,Midfielder
-168,Bayer Leverkusen,231029,N. Tella,26,23.0,Attacker
+168,Bayer Leverkusen,231029,N. Tella,26,23.0,Midfielder
 168,Bayer Leverkusen,162037,M. Tillman,23,10.0,Midfielder
 168,Bayer Leverkusen,343320,E. Ben Seghir,20,29.0,Attacker
 168,Bayer Leverkusen,39071,V. Boniface,25,22.0,Attacker
 168,Bayer Leverkusen,502054,D. Buck,17,37.0,Attacker
 168,Bayer Leverkusen,444961,M. Culbreath,18,42.0,Midfielder
-168,Bayer Leverkusen,277,M. Diaby,26,19.0,Midfielder
+168,Bayer Leverkusen,277,M. Diaby,26,19.0,Attacker
 168,Bayer Leverkusen,505295,Christian Kofane,19,35.0,Attacker
 168,Bayer Leverkusen,345388,Afonso Moreira,21,9.0,Midfielder
 168,Bayer Leverkusen,794,P. Schick,29,14.0,Attacker

@@ -726,4 +726,4 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1636476,2026-11-05,848,UEFA Europa Conference League,League Stage - 3,FT,998,Trabzonspor,160,SC Freiburg,0.0,1.0
 1636410,2026-11-26,848,UEFA Europa Conference League,League Stage - 4,FT,160,SC Freiburg,415,Twente,2.0,1.0
 1636409,2026-12-10,848,UEFA Europa Conference League,League Stage - 5,FT,160,SC Freiburg,617,Panathinaikos,2.0,1.0
-1636436,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,NS,3872,Kauno Žalgiris,160,SC Freiburg,,
+1636436,2026-12-17,848,UEFA Europa Conference League,League Stage - 6,FT,3872,Kauno Žalgiris,160,SC Freiburg,0.0,3.0
