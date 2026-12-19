@@ -321,8 +321,8 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-12-13,Bundesliga,13,SV Werder Bremen,SV Werder Bremen,Bayer 04 Leverkusen,True,True,0.0,3.0,2026
 2026-12-13,Bundesliga,13,Bayer 04 Leverkusen,Bayer 04 Leverkusen,SV Werder Bremen,False,True,3.0,0.0,2026
 2026-12-17,Conference League,6,SC Freiburg,SC Freiburg,FK Kauno Žalgiris,False,True,3.0,0.0,2026
-2026-12-18,Bundesliga,14,FC Bayern München,Bayern Munich,SV Werder Bremen,True,False,,,2026
-2026-12-18,Bundesliga,14,SV Werder Bremen,SV Werder Bremen,FC Bayern München,False,False,,,2026
+2026-12-18,Bundesliga,14,FC Bayern München,Bayern Munich,SV Werder Bremen,True,True,2.0,0.0,2026
+2026-12-18,Bundesliga,14,SV Werder Bremen,SV Werder Bremen,FC Bayern München,False,True,0.0,2.0,2026
 2026-12-19,Bundesliga,14,Bayer 04 Leverkusen,Bayer 04 Leverkusen,Eintracht Frankfurt,True,False,,,2026
 2026-12-19,Bundesliga,14,Eintracht Frankfurt,Eintracht Frankfurt,Bayer 04 Leverkusen,False,False,,,2026
 2026-12-19,Bundesliga,14,FC Augsburg,FC Augsburg,SC Paderborn 07,True,False,,,2026

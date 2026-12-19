@@ -1369,8 +1369,8 @@ fixture_id,date,team_id,team,player_id,name,type,reason
 1575257,2026-12-18,157,Bayern München,1157,K. Laimer,Missing Fixture,Ankle Injury
 1575257,2026-12-18,157,Bayern München,181812,J. Musiala,Missing Fixture,Muscle Injury
 1575257,2026-12-18,157,Bayern München,497,M. Neuer,Missing Fixture,Foot Injury
+1575257,2026-12-18,157,Bayern München,328033,A. Pavlovic,Missing Fixture,Injury
 1575257,2026-12-18,157,Bayern München,161897,I. Saibari,Missing Fixture,Ankle Injury
-1575257,2026-12-18,157,Bayern München,203376,J. Urbig,Missing Fixture,Head Injury
 1575257,2026-12-18,162,Werder Bremen,193720,S. Alvero,Missing Fixture,Illness
 1575257,2026-12-18,162,Werder Bremen,8673,O. Deman,Missing Fixture,Foot Injury
 1575257,2026-12-18,162,Werder Bremen,25314,M. Friedl,Missing Fixture,Red Card
@@ -1387,15 +1387,15 @@ fixture_id,date,team_id,team,player_id,name,type,reason
 1575261,2026-12-19,185,SC Paderborn 07,334331,M. Hansen,Missing Fixture,Concussion
 1575259,2026-12-19,168,Bayer Leverkusen,24903,R. Andrich,Missing Fixture,Calf Injury
 1575259,2026-12-19,168,Bayer Leverkusen,503467,K. Eichhorn,Missing Fixture,Illness
-1575259,2026-12-19,168,Bayer Leverkusen,663,M. Terrier,Missing Fixture,Muscle Injury
 1575259,2026-12-19,169,Eintracht Frankfurt,26238,R. Koch,Missing Fixture,Muscle Injury
+1575264,2026-12-19,1660,SV Elversberg,328617,C. Campbell,Questionable,Ankle Injury
 1575264,2026-12-19,175,Hamburger SV,48489,M. Muheim,Missing Fixture,Calf Injury
 1575264,2026-12-19,175,Hamburger SV,283216,B. Nadir,Missing Fixture,Muscle Injury
 1575264,2026-12-19,175,Hamburger SV,162265,W. Omari,Missing Fixture,Ankle Injury
 1575264,2026-12-19,175,Hamburger SV,260898,N. Remberg,Missing Fixture,Knee Injury - ACL
+1575265,2026-12-19,164,FSV Mainz 05,979,D. Kohr,Missing Fixture,Illness
 1575265,2026-12-19,164,FSV Mainz 05,442546,K. Potulski,Missing Fixture,Hamstring Injury
-1575265,2026-12-19,164,FSV Mainz 05,20617,Silas,Missing Fixture,Broken Shinbone
-1575265,2026-12-19,164,FSV Mainz 05,33889,K. Sano,Questionable,Eye Injury
+1575265,2026-12-19,164,FSV Mainz 05,33889,K. Sano,Missing Fixture,Eye Injury
 1575265,2026-12-19,192,1. FC Köln,8641,A. Castro-Montes,Missing Fixture,Calf Injury
 1575265,2026-12-19,192,1. FC Köln,93016,T. Dallinga,Missing Fixture,Knee Injury
 1575265,2026-12-19,192,1. FC Köln,90641,T. Hubers,Missing Fixture,Knee Injury
@@ -1414,14 +1414,12 @@ fixture_id,date,team_id,team,player_id,name,type,reason
 1575258,2026-12-19,165,Borussia Dortmund,637,F. Nmecha,Missing Fixture,Yellow Cards
 1575258,2026-12-19,165,Borussia Dortmund,568225,L. Reggiani,Missing Fixture,Foot Injury
 1575258,2026-12-19,165,Borussia Dortmund,494379,E. dos Santos,Questionable,Illness
-1575258,2026-12-19,165,Borussia Dortmund,1159,M. Sabitzer,Questionable,Calf Injury
 1575258,2026-12-19,165,Borussia Dortmund,198654,D. Svensson,Questionable,Hip Injury
 1575260,2026-12-20,160,SC Freiburg,202696,I. Matanovic,Missing Fixture,Foot Injury
 1575260,2026-12-20,160,SC Freiburg,286710,D. Scherhant,Questionable,Toe Injury
 1575260,2026-12-20,172,VfB Stuttgart,38112,J. Chabot,Missing Fixture,Thigh Injury
 1575260,2026-12-20,172,VfB Stuttgart,135883,R. Hendriks,Missing Fixture,Foot Injury
 1575260,2026-12-20,172,VfB Stuttgart,535120,Y. Spalt,Missing Fixture,Hip Injury
-1575260,2026-12-20,172,VfB Stuttgart,327993,D. Seimen,Questionable,Muscle Injury
 1575262,2026-12-20,182,Union Berlin,14330,J. Juranovic,Missing Fixture,Illness
 1575262,2026-12-20,182,Union Berlin,25300,R. Khedira,Missing Fixture,Injury
 1575262,2026-12-20,182,Union Berlin,128853,D. Kohn,Missing Fixture,Red Card
@@ -1438,9 +1436,7 @@ fixture_id,date,team_id,team,player_id,name,type,reason
 1575263,2026-12-20,174,FC Schalke 04,90594,J. Dina Ebimbe,Missing Fixture,Thigh Injury
 1575263,2026-12-20,174,FC Schalke 04,24228,B. Lasme,Missing Fixture,Thigh Injury
 1575263,2026-12-20,174,FC Schalke 04,88140,R. Schallenberg,Missing Fixture,Leg Injury
-1575263,2026-12-20,174,FC Schalke 04,585777,L. Vozar,Missing Fixture,Thigh Injury
 1575263,2026-12-20,174,FC Schalke 04,2048,M. Wober,Missing Fixture,Muscle Injury
 1575263,2026-12-20,163,Borussia Mönchengladbach,33095,D. Hashioka,Missing Fixture,Muscle Injury
 1575263,2026-12-20,163,Borussia Mönchengladbach,178250,E. Leopold,Missing Fixture,Knee Injury - ACL
-1575263,2026-12-20,163,Borussia Mönchengladbach,462217,J. Leszczynski,Missing Fixture,Knee Injury
 1575263,2026-12-20,163,Borussia Mönchengladbach,327646,L. Ullrich,Missing Fixture,Broken Collarbone

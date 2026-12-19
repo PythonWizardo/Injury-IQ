@@ -134,8 +134,8 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1576261,2026-12-13,79,2. Bundesliga,Regular Season - 15,FT,176,VfL Bochum,180,1. FC Heidenheim,4.0,2.0
 1576263,2026-12-13,79,2. Bundesliga,Regular Season - 15,FT,178,SpVgg Greuther Fürth,161,VfL Wolfsburg,0.0,2.0
 1576268,2026-12-13,79,2. Bundesliga,Regular Season - 15,FT,1324,VfL Osnabrück,186,FC St. Pauli,0.0,0.0
-1576275,2026-12-18,79,2. Bundesliga,Regular Season - 16,NS,171,1. FC Nürnberg,1324,VfL Osnabrück,,
-1576270,2026-12-18,79,2. Bundesliga,Regular Season - 16,NS,1320,Energie Cottbus,191,Holstein Kiel,,
+1576275,2026-12-18,79,2. Bundesliga,Regular Season - 16,FT,171,1. FC Nürnberg,1324,VfL Osnabrück,2.0,2.0
+1576270,2026-12-18,79,2. Bundesliga,Regular Season - 16,FT,1320,Energie Cottbus,191,Holstein Kiel,1.0,0.0
 1576277,2026-12-19,79,2. Bundesliga,Regular Season - 16,NS,161,VfL Wolfsburg,188,Arminia Bielefeld,,
 1576276,2026-12-19,79,2. Bundesliga,Regular Season - 16,NS,186,FC St. Pauli,159,Hertha BSC,,
 1576274,2026-12-19,79,2. Bundesliga,Regular Season - 16,NS,785,Karlsruher SC,183,Dynamo Dresden,,

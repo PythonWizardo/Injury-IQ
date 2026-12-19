@@ -905,6 +905,7 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1647641,2026-11-14,10,Friendlies,Friendly International,FT,23263,Basque Country,2379,Venezuela,1.0,0.0
 1586133,2026-11-15,10,Friendlies,Friendly International,FT,4673,New Zealand,1537,India,3.0,0.0
 1649546,2026-11-15,10,Friendlies,Friendly International,FT,10287,France U20,22429,Denmark U20,3.0,2.0
+1649020,2026-11-15,10,Friendlies,Friendly International,FT,8221,Scotland U21,27072,USA U21,1.0,1.0
 1649021,2026-11-16,10,Friendlies,Friendly International,FT,21476,Poland U18,21465,Czechia U18,1.0,0.0
 1649022,2026-11-16,10,Friendlies,Friendly International,FT,16201,Chile U20,10293,Mexico U20,2.0,2.0
 1649547,2026-11-16,10,Friendlies,Friendly International,FT,8203,Kosovo U21,8207,Luxembourg U21,0.0,2.0
@@ -946,4 +947,3 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1657487,2026-12-15,10,Friendlies,Friendly International,FT,10307,Uruguay U20,16201,Chile U20,1.0,1.0
 1657488,2026-12-17,10,Friendlies,Friendly International,FT,22431,Japan U18,22592,South Korea U18,1.0,3.0
 1657489,2026-12-17,10,Friendlies,Friendly International,FT,10307,Uruguay U20,16201,Chile U20,4.0,0.0
-1649020,2026-11-15,10,Friendlies,Friendly International,NS,8221,Scotland U21,27072,USA U21,,
