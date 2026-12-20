@@ -117,11 +117,11 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1575248,2026-12-13,78,Bundesliga,Regular Season - 13,FT,167,1899 Hoffenheim,157,Bayern München,3.0,1.0
 1575255,2026-12-13,78,Bundesliga,Regular Season - 13,FT,162,Werder Bremen,168,Bayer Leverkusen,0.0,3.0
 1575257,2026-12-18,78,Bundesliga,Regular Season - 14,FT,157,Bayern München,162,Werder Bremen,2.0,0.0
-1575265,2026-12-19,78,Bundesliga,Regular Season - 14,NS,164,FSV Mainz 05,192,1. FC Köln,,
-1575259,2026-12-19,78,Bundesliga,Regular Season - 14,NS,168,Bayer Leverkusen,169,Eintracht Frankfurt,,
-1575261,2026-12-19,78,Bundesliga,Regular Season - 14,NS,170,FC Augsburg,185,SC Paderborn 07,,
-1575264,2026-12-19,78,Bundesliga,Regular Season - 14,NS,1660,SV Elversberg,175,Hamburger SV,,
-1575258,2026-12-19,78,Bundesliga,Regular Season - 14,NS,173,RB Leipzig,165,Borussia Dortmund,,
+1575265,2026-12-19,78,Bundesliga,Regular Season - 14,FT,164,FSV Mainz 05,192,1. FC Köln,2.0,2.0
+1575259,2026-12-19,78,Bundesliga,Regular Season - 14,FT,168,Bayer Leverkusen,169,Eintracht Frankfurt,4.0,1.0
+1575261,2026-12-19,78,Bundesliga,Regular Season - 14,FT,170,FC Augsburg,185,SC Paderborn 07,3.0,2.0
+1575264,2026-12-19,78,Bundesliga,Regular Season - 14,FT,1660,SV Elversberg,175,Hamburger SV,1.0,1.0
+1575258,2026-12-19,78,Bundesliga,Regular Season - 14,FT,173,RB Leipzig,165,Borussia Dortmund,2.0,0.0
 1575260,2026-12-20,78,Bundesliga,Regular Season - 14,NS,160,SC Freiburg,172,VfB Stuttgart,,
 1575262,2026-12-20,78,Bundesliga,Regular Season - 14,NS,182,Union Berlin,167,1899 Hoffenheim,,
 1575263,2026-12-20,78,Bundesliga,Regular Season - 14,NS,174,FC Schalke 04,163,Borussia Mönchengladbach,,
