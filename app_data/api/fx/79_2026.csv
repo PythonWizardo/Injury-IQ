@@ -140,9 +140,9 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1576276,2026-12-19,79,2. Bundesliga,Regular Season - 16,FT,186,FC St. Pauli,159,Hertha BSC,1.0,4.0
 1576274,2026-12-19,79,2. Bundesliga,Regular Season - 16,FT,785,Karlsruher SC,183,Dynamo Dresden,3.0,4.0
 1576269,2026-12-19,79,2. Bundesliga,Regular Season - 16,FT,176,VfL Bochum,179,1. FC Magdeburg,2.0,3.0
-1576272,2026-12-20,79,2. Bundesliga,Regular Season - 16,NS,166,Hannover 96,745,1. FC Kaiserslautern,,
-1576273,2026-12-20,79,2. Bundesliga,Regular Season - 16,NS,180,1. FC Heidenheim,744,Eintracht Braunschweig,,
-1576271,2026-12-20,79,2. Bundesliga,Regular Season - 16,NS,181,SV Darmstadt 98,178,SpVgg Greuther Fürth,,
+1576272,2026-12-20,79,2. Bundesliga,Regular Season - 16,FT,166,Hannover 96,745,1. FC Kaiserslautern,3.0,1.0
+1576273,2026-12-20,79,2. Bundesliga,Regular Season - 16,FT,180,1. FC Heidenheim,744,Eintracht Braunschweig,3.0,2.0
+1576271,2026-12-20,79,2. Bundesliga,Regular Season - 16,FT,181,SV Darmstadt 98,178,SpVgg Greuther Fürth,2.0,0.0
 1576280,2027-01-15,79,2. Bundesliga,Regular Season - 17,NS,178,SpVgg Greuther Fürth,785,Karlsruher SC,,
 1576278,2027-01-15,79,2. Bundesliga,Regular Season - 17,NS,188,Arminia Bielefeld,166,Hannover 96,,
 1576284,2027-01-16,79,2. Bundesliga,Regular Season - 17,NS,179,1. FC Magdeburg,180,1. FC Heidenheim,,

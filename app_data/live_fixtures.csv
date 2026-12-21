@@ -333,12 +333,12 @@ date,competition,matchday,team,club,opponent,home,finished,goals_for,goals_again
 2026-12-19,Bundesliga,14,Hamburger SV,Hamburger SV,SV 07 Elversberg,False,True,1.0,1.0,2026
 2026-12-19,Bundesliga,14,RB Leipzig,RB Leipzig,Borussia Dortmund,True,True,2.0,0.0,2026
 2026-12-19,Bundesliga,14,Borussia Dortmund,Borussia Dortmund,RB Leipzig,False,True,0.0,2.0,2026
-2026-12-20,Bundesliga,14,SC Freiburg,SC Freiburg,VfB Stuttgart,True,False,,,2026
-2026-12-20,Bundesliga,14,VfB Stuttgart,VfB Stuttgart,SC Freiburg,False,False,,,2026
-2026-12-20,Bundesliga,14,1. FC Union Berlin,1.FC Union Berlin,TSG Hoffenheim,True,False,,,2026
-2026-12-20,Bundesliga,14,TSG Hoffenheim,TSG 1899 Hoffenheim,1. FC Union Berlin,False,False,,,2026
-2026-12-20,Bundesliga,14,FC Schalke 04,FC Schalke 04,Borussia Mönchengladbach,True,False,,,2026
-2026-12-20,Bundesliga,14,Borussia Mönchengladbach,Borussia Mönchengladbach,FC Schalke 04,False,False,,,2026
+2026-12-20,Bundesliga,14,SC Freiburg,SC Freiburg,VfB Stuttgart,True,True,2.0,1.0,2026
+2026-12-20,Bundesliga,14,VfB Stuttgart,VfB Stuttgart,SC Freiburg,False,True,1.0,2.0,2026
+2026-12-20,Bundesliga,14,1. FC Union Berlin,1.FC Union Berlin,TSG Hoffenheim,True,True,1.0,5.0,2026
+2026-12-20,Bundesliga,14,TSG Hoffenheim,TSG 1899 Hoffenheim,1. FC Union Berlin,False,True,5.0,1.0,2026
+2026-12-20,Bundesliga,14,FC Schalke 04,FC Schalke 04,Borussia Mönchengladbach,True,True,2.0,1.0,2026
+2026-12-20,Bundesliga,14,Borussia Mönchengladbach,Borussia Mönchengladbach,FC Schalke 04,False,True,1.0,2.0,2026
 2027-01-08,Bundesliga,15,Borussia Dortmund,Borussia Dortmund,1. FSV Mainz 05,True,False,,,2026
 2027-01-08,Bundesliga,15,1. FSV Mainz 05,1.FSV Mainz 05,Borussia Dortmund,False,False,,,2026
 2027-01-09,Bundesliga,15,VfB Stuttgart,VfB Stuttgart,FC Augsburg,True,False,,,2026

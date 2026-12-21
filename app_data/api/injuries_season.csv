@@ -1417,8 +1417,8 @@ fixture_id,date,team_id,team,player_id,name,type,reason
 1575258,2026-12-19,165,Borussia Dortmund,637,F. Nmecha,Missing Fixture,Yellow Cards
 1575258,2026-12-19,165,Borussia Dortmund,568225,L. Reggiani,Missing Fixture,Foot Injury
 1575258,2026-12-19,165,Borussia Dortmund,198654,D. Svensson,Questionable,Hip Injury
-1575260,2026-12-20,160,SC Freiburg,202696,I. Matanovic,Missing Fixture,Foot Injury
-1575260,2026-12-20,160,SC Freiburg,286710,D. Scherhant,Questionable,Toe Injury
+1575260,2026-12-20,160,SC Freiburg,286710,D. Scherhant,Missing Fixture,Toe Injury
+1575260,2026-12-20,160,SC Freiburg,202696,I. Matanovic,Questionable,Foot Injury
 1575260,2026-12-20,172,VfB Stuttgart,38112,J. Chabot,Missing Fixture,Thigh Injury
 1575260,2026-12-20,172,VfB Stuttgart,135883,R. Hendriks,Missing Fixture,Foot Injury
 1575260,2026-12-20,172,VfB Stuttgart,535120,Y. Spalt,Missing Fixture,Hip Injury
