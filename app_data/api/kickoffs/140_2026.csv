@@ -170,7 +170,7 @@ fixture_id,kickoff,league_id,season,status,home_id,home,away_id,away,goals_home,
 1570493,2026-12-20T17:30:00+00:00,140,2026,FT,542,Alaves,797,Elche,2.0,0.0
 1570498,2026-12-20T17:30:00+00:00,140,2026,FT,546,Getafe,539,Levante,1.0,0.0
 1570497,2026-12-20T20:00:00+00:00,140,2026,FT,544,Deportivo La Coruna,541,Real Madrid,0.0,3.0
-1570494,2026-12-21T20:00:00+00:00,140,2026,NS,531,Athletic Club,543,Real Betis,,
+1570494,2026-12-21T20:00:00+00:00,140,2026,FT,531,Athletic Club,543,Real Betis,2.0,1.0
 1570509,2027-01-02T13:00:00+00:00,140,2026,NS,728,Rayo Vallecano,530,Atletico Madrid,,
 1570506,2027-01-02T15:15:00+00:00,140,2026,NS,539,Levante,532,Valencia,,
 1570511,2027-01-02T17:30:00+00:00,140,2026,NS,548,Real Sociedad,727,Osasuna,,

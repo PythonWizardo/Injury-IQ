@@ -107,16 +107,16 @@ team_id,team,player_id,name,age,number,position
 163,Borussia Mönchengladbach,280358,J. Castrop,22,17.0,Midfielder
 163,Borussia Mönchengladbach,585704,F. Fleck,18,27.0,Midfielder
 163,Borussia Mönchengladbach,178250,E. Leopold,25,8.0,Midfielder
-163,Borussia Mönchengladbach,501906,W. Mohya,17,36.0,Attacker
+163,Borussia Mönchengladbach,501906,W. Mohya,17,36.0,Midfielder
 163,Borussia Mönchengladbach,25638,F. Neuhaus,28,10.0,Midfielder
 163,Borussia Mönchengladbach,621893,M. Nguefack,18,34.0,Midfielder
-163,Borussia Mönchengladbach,24969,P. Sander,27,16.0,Defender
+163,Borussia Mönchengladbach,24969,P. Sander,27,16.0,Midfielder
 163,Borussia Mönchengladbach,25461,K. Stöger,32,7.0,Midfielder
 163,Borussia Mönchengladbach,351084,Z. Uno,22,47.0,Midfielder
 163,Borussia Mönchengladbach,335095,H. Bolin,22,38.0,Midfielder
 163,Borussia Mönchengladbach,585705,I. M. Danfa,19,39.0,Attacker
 163,Borussia Mönchengladbach,725,R. Hack,27,25.0,Midfielder
-163,Borussia Mönchengladbach,20784,F. Honorat,29,9.0,Attacker
+163,Borussia Mönchengladbach,20784,F. Honorat,29,9.0,Midfielder
 163,Borussia Mönchengladbach,26256,T. Kleindienst,30,11.0,Attacker
 163,Borussia Mönchengladbach,38753,N. Kühn,25,19.0,Attacker
 163,Borussia Mönchengladbach,47895,I. Lidberg,27,3.0,Attacker
@@ -202,7 +202,7 @@ team_id,team,player_id,name,age,number,position
 167,1899 Hoffenheim,24823,K. Gjasula,36,5.0,Midfielder
 167,1899 Hoffenheim,418888,Cajetan Benjamin Lenz,19,32.0,Midfielder
 167,1899 Hoffenheim,419804,Juan Tiago Esteban Poller,18,45.0,Midfielder
-167,1899 Hoffenheim,7327,A. Prass,24,22.0,Midfielder
+167,1899 Hoffenheim,7327,A. Prass,24,22.0,Defender
 167,1899 Hoffenheim,202501,F. Asllani,23,11.0,Attacker
 167,1899 Hoffenheim,362564,A. Daghim,20,14.0,Midfielder
 167,1899 Hoffenheim,404024,J. Fields,18,11.0,Attacker
@@ -288,7 +288,7 @@ team_id,team,player_id,name,age,number,position
 170,FC Augsburg,143831,R. Fellhauer,27,19.0,Midfielder
 170,FC Augsburg,606184,L. Husic,17,38.0,Midfielder
 170,FC Augsburg,279993,A. Kade,21,30.0,Attacker
-170,FC Augsburg,178093,Y. Keitel,25,14.0,Midfielder
+170,FC Augsburg,178093,Y. Keitel,25,14.0,Defender
 170,FC Augsburg,348888,M. Kömür,20,10.0,Attacker
 170,FC Augsburg,110,H. Massengo,24,4.0,Midfielder
 170,FC Augsburg,163032,F. Rieder,23,32.0,Midfielder
