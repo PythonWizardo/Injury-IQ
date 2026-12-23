@@ -125,7 +125,7 @@ team_id,team,player_id,name,age,number,position
 164,FSV Mainz 05,26234,A. Schwolow,33,1.0,Goalkeeper
 164,FSV Mainz 05,25906,R. Zentner,31,27.0,Goalkeeper
 164,FSV Mainz 05,25907,S. Bell,34,16.0,Defender
-164,FSV Mainz 05,22244,A. Caci,28,19.0,Midfielder
+164,FSV Mainz 05,22244,A. Caci,28,19.0,Defender
 164,FSV Mainz 05,202845,F. Gruber,23,3.0,Defender
 164,FSV Mainz 05,694797,Fynn Hillbrunner,18,,Defender
 164,FSV Mainz 05,979,D. Kohr,31,31.0,Defender
@@ -313,13 +313,13 @@ team_id,team,player_id,name,age,number,position
 172,VfB Stuttgart,48481,L. Stergiou,23,20.0,Defender
 172,VfB Stuttgart,24868,J. Vagnoman,25,4.0,Defender
 172,VfB Stuttgart,13,D. Zagadou,26,23.0,Defender
-172,VfB Stuttgart,340573,B. El Khannouss,21,11.0,Attacker
+172,VfB Stuttgart,340573,B. El Khannouss,21,11.0,Midfielder
 172,VfB Stuttgart,24963,A. Karazor,29,16.0,Midfielder
-172,VfB Stuttgart,24806,N. Nartey,25,28.0,Defender
+172,VfB Stuttgart,24806,N. Nartey,25,28.0,Midfielder
 172,VfB Stuttgart,24854,G. Prömel,30,21.0,Midfielder
 172,VfB Stuttgart,535120,Y. Spalt,18,47.0,Midfielder
 172,VfB Stuttgart,137210,A. Stiller,24,6.0,Midfielder
-172,VfB Stuttgart,570641,E. Yigit,17,10.0,Midfielder
+172,VfB Stuttgart,570641,E. Yigit,17,19.0,Midfielder
 172,VfB Stuttgart,46930,E. Demirović,27,9.0,Attacker
 172,VfB Stuttgart,24798,C. Führich,27,10.0,Midfielder
 172,VfB Stuttgart,128533,J. Leweling,24,18.0,Attacker
@@ -364,9 +364,9 @@ team_id,team,player_id,name,age,number,position
 174,FC Schalke 04,584046,J. Siebeking,19,36.0,Goalkeeper
 174,FC Schalke 04,361362,M. Ayhan,19,43.0,Defender
 174,FC Schalke 04,90977,T. Becker,28,5.0,Defender
-174,FC Schalke 04,361411,Vitalie  Becker,20,33.0,Midfielder
-174,FC Schalke 04,266192,A. Gantenbein,24,17.0,Defender
-174,FC Schalke 04,30422,R. Gosens,31,8.0,Midfielder
+174,FC Schalke 04,361411,Vitalie  Becker,20,33.0,Defender
+174,FC Schalke 04,266192,A. Gantenbein,24,17.0,Midfielder
+174,FC Schalke 04,30422,R. Gosens,31,8.0,Defender
 174,FC Schalke 04,1741,N. Katić,29,25.0,Defender
 174,FC Schalke 04,583908,M. Khadr,19,45.0,Defender
 174,FC Schalke 04,81164,H. Kuruçay,28,4.0,Defender
@@ -376,7 +376,7 @@ team_id,team,player_id,name,age,number,position
 174,FC Schalke 04,90594,J. Dina Ebimbe,25,29.0,Midfielder
 174,FC Schalke 04,280090,S. El-Faouzi,23,23.0,Midfielder
 174,FC Schalke 04,566877,E. Gashi,20,40.0,Midfielder
-174,FC Schalke 04,25466,K. Karaman,31,19.0,Attacker
+174,FC Schalke 04,25466,K. Karaman,31,19.0,Midfielder
 174,FC Schalke 04,1725,D. Ljubičić,28,21.0,Midfielder
 174,FC Schalke 04,26525,F. Porath,28,27.0,Midfielder
 174,FC Schalke 04,88140,R. Schallenberg,27,6.0,Midfielder
@@ -384,7 +384,7 @@ team_id,team,player_id,name,age,number,position
 174,FC Schalke 04,585777,L. Vozar,18,38.0,Midfielder
 174,FC Schalke 04,125173,J. Adamu,24,20.0,Attacker
 174,FC Schalke 04,790,E. Džeko,39,10.0,Attacker
-174,FC Schalke 04,24888,Hwang Hee-Chan,29,7.0,Attacker
+174,FC Schalke 04,24888,Hwang Hee-Chan,29,7.0,Midfielder
 174,FC Schalke 04,24228,B. Lasme,27,11.0,Attacker
 174,FC Schalke 04,634823,J. Ndiaye,20,35.0,Attacker
 174,FC Schalke 04,115,M. Sylla,26,9.0,Attacker
@@ -418,16 +418,17 @@ team_id,team,player_id,name,age,number,position
 175,Hamburger SV,1167,Y. Poulsen,31,15.0,Attacker
 175,Hamburger SV,470282,Alexander Røssing-Lelesiit,18,38.0,Midfielder
 175,Hamburger SV,444962,Otto Emerson Stange,18,19.0,Attacker
+175,Hamburger SV,668673,J. von Diczelski,17,47.0,Attacker
 182,Union Berlin,127471,C. Klaus,31,25.0,Goalkeeper
 182,Union Berlin,262815,M. Raab,27,31.0,Goalkeeper
 182,Union Berlin,1798,F. Rønnow,33,1.0,Goalkeeper
 182,Union Berlin,24839,M. Friedrich,30,5.0,Defender
 182,Union Berlin,14330,J. Juranović,30,18.0,Defender
-182,Union Berlin,128853,D. Köhn,27,17.0,Midfielder
+182,Union Berlin,128853,D. Köhn,27,17.0,Defender
 182,Union Berlin,413294,Andrik Markgraf,19,3.0,Defender
 182,Union Berlin,288206,L. Querfeld,22,14.0,Defender
-182,Union Berlin,324957,T. Rothe,21,15.0,Defender
-182,Union Berlin,24848,C. Trimmel,38,28.0,Defender
+182,Union Berlin,324957,T. Rothe,21,15.0,Midfielder
+182,Union Berlin,24848,C. Trimmel,38,28.0,Midfielder
 182,Union Berlin,25406,F. Uduokhai,28,2.0,Defender
 182,Union Berlin,303679,Z. Van Den Bosch,22,4.0,Defender
 182,Union Berlin,951,M. Aebischer,28,20.0,Midfielder
@@ -504,6 +505,8 @@ team_id,team,player_id,name,age,number,position
 192,1. FC Köln,80497,I. Rondić,26,15.0,Attacker
 192,1. FC Köln,181908,J. Thielmann,23,29.0,Midfielder
 192,1. FC Köln,26260,L. Waldschmidt,30,7.0,Attacker
+192,1. FC Köln,697668,N. Yacobi,19,36.0,Attacker
+192,1. FC Köln,608317,N. Yacobi,19,36.0,Attacker
 1660,SV Elversberg,25113,T. Boss,32,28.0,Goalkeeper
 1660,SV Elversberg,667663,E. Etringer,18,,Goalkeeper
 1660,SV Elversberg,178194,N. Kristof,26,20.0,Goalkeeper
