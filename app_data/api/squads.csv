@@ -169,7 +169,7 @@ team_id,team,player_id,name,age,number,position
 165,Borussia Dortmund,162410,G. Konstantelias,22,45.0,Midfielder
 165,Borussia Dortmund,465666,Justin Lerma,17,28.0,Midfielder
 165,Borussia Dortmund,637,F. Nmecha,25,8.0,Midfielder
-165,Borussia Dortmund,313236,E. Nwaneri,18,18.0,Attacker
+165,Borussia Dortmund,313236,E. Nwaneri,18,18.0,Midfielder
 165,Borussia Dortmund,1159,M. Sabitzer,31,20.0,Midfielder
 165,Borussia Dortmund,37749,J. Veerman,27,25.0,Midfielder
 165,Borussia Dortmund,568612,T. Yamamoto,18,43.0,Midfielder
@@ -180,7 +180,7 @@ team_id,team,player_id,name,age,number,position
 165,Borussia Dortmund,478991,S. Inacio,17,40.0,Attacker
 165,Borussia Dortmund,129791,Fábio Silva,24,21.0,Attacker
 167,1899 Hoffenheim,702,O. Baumann,35,1.0,Goalkeeper
-167,1899 Hoffenheim,288097,L. Petersson,21,36.0,Goalkeeper
+167,1899 Hoffenheim,288097,L. Petersson,21,1.0,Goalkeeper
 167,1899 Hoffenheim,163066,L. Philipp,25,37.0,Goalkeeper
 167,1899 Hoffenheim,637696,Natnael Abraha,17,29.0,Defender
 167,1899 Hoffenheim,18964,Bernardo,30,13.0,Defender
@@ -193,7 +193,7 @@ team_id,team,player_id,name,age,number,position
 167,1899 Hoffenheim,202976,V. Lässig,22,47.0,Defender
 167,1899 Hoffenheim,33067,K. Machida,28,28.0,Defender
 167,1899 Hoffenheim,408853,M. Rots,19,39.0,Defender
-167,1899 Hoffenheim,468966,Tristan Spranger,18,40.0,Defender
+167,1899 Hoffenheim,468966,Tristan Spranger,18,13.0,Defender
 167,1899 Hoffenheim,390586,L. Avdullahu,21,7.0,Midfielder
 167,1899 Hoffenheim,37153,W. Burger,24,18.0,Midfielder
 167,1899 Hoffenheim,279905,B. Conté,22,20.0,Midfielder
@@ -201,7 +201,7 @@ team_id,team,player_id,name,age,number,position
 167,1899 Hoffenheim,455332,L. Engelns,18,16.0,Midfielder
 167,1899 Hoffenheim,24823,K. Gjasula,36,5.0,Midfielder
 167,1899 Hoffenheim,418888,Cajetan Benjamin Lenz,19,32.0,Midfielder
-167,1899 Hoffenheim,419804,Juan Tiago Esteban Poller,18,45.0,Midfielder
+167,1899 Hoffenheim,419804,Juan Tiago Esteban Poller,18,20.0,Midfielder
 167,1899 Hoffenheim,7327,A. Prass,24,22.0,Defender
 167,1899 Hoffenheim,202501,F. Asllani,23,11.0,Attacker
 167,1899 Hoffenheim,362564,A. Daghim,20,14.0,Midfielder
@@ -211,7 +211,7 @@ team_id,team,player_id,name,age,number,position
 167,1899 Hoffenheim,726,A. Kramarić,34,27.0,Attacker
 167,1899 Hoffenheim,203040,T. Lemperle,23,19.0,Attacker
 167,1899 Hoffenheim,387973,Max Moerstedt,19,9.0,Attacker
-167,1899 Hoffenheim,621889,L. Wagenbach,19,11.0,Attacker
+167,1899 Hoffenheim,621889,L. Wagenbach,19,18.0,Attacker
 167,1899 Hoffenheim,126642,P. Wimmer,24,8.0,Midfielder
 167,1899 Hoffenheim,548529,Y. B. Zor Muhammed,20,10.0,Attacker
 168,Bayer Leverkusen,37246,J. Blaswich,34,28.0,Goalkeeper
@@ -287,9 +287,9 @@ team_id,team,player_id,name,age,number,position
 170,FC Augsburg,20634,A. Claude-Maurice,27,20.0,Midfielder
 170,FC Augsburg,143831,R. Fellhauer,27,19.0,Midfielder
 170,FC Augsburg,606184,L. Husic,17,38.0,Midfielder
-170,FC Augsburg,279993,A. Kade,21,30.0,Attacker
+170,FC Augsburg,279993,A. Kade,21,30.0,Midfielder
 170,FC Augsburg,178093,Y. Keitel,25,14.0,Defender
-170,FC Augsburg,348888,M. Kömür,20,10.0,Attacker
+170,FC Augsburg,348888,M. Kömür,20,10.0,Midfielder
 170,FC Augsburg,110,H. Massengo,24,4.0,Midfielder
 170,FC Augsburg,163032,F. Rieder,23,32.0,Midfielder
 170,FC Augsburg,585671,T. Schnitzer,17,37.0,Midfielder
