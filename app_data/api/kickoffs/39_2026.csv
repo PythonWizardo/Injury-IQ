@@ -169,9 +169,9 @@ fixture_id,kickoff,league_id,season,status,home_id,home,away_id,away,goals_home,
 1557528,2026-12-27T14:00:00+00:00,39,2026,FT,1346,Coventry,49,Chelsea,1.0,3.0
 1557534,2026-12-27T16:30:00+00:00,39,2026,FT,33,Manchester United,65,Nottingham Forest,2.0,0.0
 1557529,2026-12-27T19:00:00+00:00,39,2026,FT,52,Crystal Palace,42,Arsenal,1.0,1.0
-1557546,2026-12-29T19:30:00+00:00,39,2026,NS,47,Tottenham,51,Brighton,,
-1557542,2026-12-29T19:30:00+00:00,39,2026,NS,64,Hull City,63,Leeds,,
-1557540,2026-12-29T20:15:00+00:00,39,2026,NS,45,Everton,50,Manchester City,,
+1557546,2026-12-29T19:30:00+00:00,39,2026,FT,47,Tottenham,51,Brighton,1.0,1.0
+1557542,2026-12-29T19:30:00+00:00,39,2026,FT,64,Hull City,63,Leeds,0.0,5.0
+1557540,2026-12-29T20:15:00+00:00,39,2026,FT,45,Everton,50,Manchester City,0.0,0.0
 1557544,2026-12-30T19:30:00+00:00,39,2026,NS,33,Manchester United,746,Sunderland,,
 1557545,2026-12-30T19:30:00+00:00,39,2026,NS,34,Newcastle,65,Nottingham Forest,,
 1557541,2026-12-30T19:30:00+00:00,39,2026,NS,36,Fulham,42,Arsenal,,
