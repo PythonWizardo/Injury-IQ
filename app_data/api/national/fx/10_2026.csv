@@ -1,5 +1,4 @@
 fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goals_home,goals_away
-1667370,2026-12-31,10,Friendlies,Group Stage,HT,19626,Iraq U20,10312,Iran U20,0.0,0.0
 1514456,2026-01-27,10,Friendlies,Friendly International,CANC,10300,Qatar U20,7527,Lusail City,,
 1514457,2026-01-30,10,Friendlies,Friendly International,CANC,10300,Qatar U20,4220,Pakhtakor,,
 1514458,2026-02-02,10,Friendlies,Friendly International,CANC,10300,Qatar U20,4220,Pakhtakor,,
@@ -995,5 +994,6 @@ fixture_id,date,league_id,competition,round,status,home_id,home,away_id,away,goa
 1657489,2026-12-17,10,Friendlies,Friendly International,FT,10307,Uruguay U20,16201,Chile U20,4.0,0.0
 1667323,2026-12-27,10,Friendlies,Friendly International,FT,18982,Japan U19,21061,Uzbekistan U20,0.0,1.0
 1667324,2026-12-27,10,Friendlies,Friendly International,FT,19627,Jordan U20,19628,Lebanon U20,0.0,0.0
-1667368,2026-12-28,10,Friendlies,Group Stage,FT,19626,Iraq U20,10312,Iran U20,1.0,2.0
-1667369,2026-12-30,10,Friendlies,Group Stage,FT,19627,Jordan U20,19628,Lebanon U20,1.0,1.0
+1667368,2026-12-28,10,Friendlies,Friendly International,FT,19626,Iraq U20,10312,Iran U20,1.0,2.0
+1667369,2026-12-30,10,Friendlies,Friendly International,FT,19627,Jordan U20,19628,Lebanon U20,1.0,1.0
+1667370,2026-12-31,10,Friendlies,Friendly International,FT,19626,Iraq U20,10312,Iran U20,0.0,0.0
