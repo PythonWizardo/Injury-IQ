@@ -179,7 +179,7 @@ fixture_id,kickoff,league_id,season,status,home_id,home,away_id,away,goals_home,
 1557538,2026-12-30T19:30:00+00:00,39,2026,FT,1346,Coventry,55,Brentford,1.0,3.0
 1557543,2026-12-30T20:15:00+00:00,39,2026,FT,57,Ipswich,49,Chelsea,0.0,4.0
 1557537,2026-12-30T20:15:00+00:00,39,2026,FT,66,Aston Villa,40,Liverpool,2.0,5.0
-1557552,2027-01-01T20:00:00+00:00,39,2026,NS,63,Leeds,45,Everton,,
+1557552,2027-01-01T20:00:00+00:00,39,2026,FT,63,Leeds,45,Everton,3.0,1.0
 1557550,2027-01-02T12:30:00+00:00,39,2026,NS,51,Brighton,33,Manchester United,,
 1557553,2027-01-02T15:00:00+00:00,39,2026,NS,40,Liverpool,1346,Coventry,,
 1557547,2027-01-02T15:00:00+00:00,39,2026,NS,42,Arsenal,57,Ipswich,,
